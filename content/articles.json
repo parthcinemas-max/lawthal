@@ -35881,5 +35881,3989 @@
       ]
     },
     "publishAt": "2026-12-13T22:59:00+05:30"
+  },
+  {
+    "slug": "fund-management-entities-gift-ifsc-guide-20261213",
+    "title": "Fund Management Entities in GIFT IFSC: registration, KMPs, net worth and the 2026 changes",
+    "shortTitle": "FMEs in GIFT IFSC",
+    "dek": "A guide to who must register as a fund management entity in GIFT IFSC, the three categories, the people and capital each needs, and what changed in 2025-26.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Fund Management) Regulations, 2025, as amended up to 10 September 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, Sections 12, 13 and 28",
+      "IFSCA (Fund Management) Regulations, 2025, Regulations 3, 5, 6, 7, 8, 9, 10, 13, 14, 17, 118-125, 134, 137, 138-143, 148 and First, Second and Third Schedules",
+      "IFSCA (Fund Management) (Amendment) Regulations, 2026, Regulation 2",
+      "IFSCA (Fund Management) (Second Amendment) Regulations, 2026, paragraphs 43-49"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "fund management entity",
+      "FME registration",
+      "key managerial personnel",
+      "net worth",
+      "certification",
+      "fund managers",
+      "compliance officer"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA (Fund Management) Regulations, 2025, as amended up to September 10, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a2a508&fileName=IFSCA__Fund_Management__Regulations__2025__as_amended_up_to_September_10__2026_20260914_0701.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-14"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Fund Management) (Second Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d04599998d035&fileName=115_IFSCA__Fund_Management___Second_Amendment__Regulations__2026_20260911_1117.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-11"
+      },
+      {
+        "title": "IFSCA (Fund Management) (Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=36ff47aaeb9222f627d166fe86841979&fileName=106_IFSCA__Fund_Management___Amendment__Regulations__2026_20260202_0720.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-30"
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs) on International Financial Services Centres Authority (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7daba881&fileName=FAQs_for_website_final_20260803_0125.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-03"
+      },
+      {
+        "title": "Guidelines on Ascertaining KMP Eligibility in Accordance with Regulation 7 of the IFSCA (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=21626bde60601ef44a0ed0220150e4f6&fileName=Guidelines_on_KMP_eligiblity_Final_Published_25_July_2025_20250725_0402.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-07-25"
+      },
+      {
+        "title": "Appointment and Change of Key Managerial Personnel by a Fund Management Entity",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f318179b&fileName=appointment-and-change-of-key-managerial-personnel-by-a-fund-management-entity20022025061756.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-02-20"
+      },
+      {
+        "title": "Amendment to Circular on Appointment and Change of KMP by an FME",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a895927a&fileName=Amendment_to_Circular_on_Appointment_and_Change_of_KMP_by_an_FME_20260401_0541.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-01"
+      },
+      {
+        "title": "Circular on Specification of Certification Course for KMPs/Employees under IFSCA (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a895a672&fileName=Circular_on_Specification_of_Certification_Course_for_KMPs___Employees_20260401_0543.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-01"
+      },
+      {
+        "title": "Specification of Certification Course for the employees of Fund Management Entities under the IFSCA (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7dda5164&fileName=Specification_of_Certification_Course_for_the_employees_of_FMEs_under_IFSCA__Fund_Management__Regulations__2025_20260810_0652.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-10"
+      },
+      {
+        "title": "Extension of timeline for completion of Certification Course by KMPs and employees of Fund Management Entities under the IFSCA (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999e77c6f&fileName=Circular_KMP_Course_Timeline_Extension_290926_20260929_0404.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-29"
+      },
+      {
+        "title": "Requirement for Fund Management Entities (FMEs) to maintain a website or webpage",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459994ee804&fileName=Circular_Requirement_for_Fund_Management_Entities__FMEs__to_maintain_a_website_or_webpage_26_Aug_2026_20260827_0806.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-26"
+      },
+      {
+        "title": "Governance and oversight of Schemes in IFSC - Segregation of the role of Fiduciaries",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a8bb71ec&fileName=Governance_and_oversight_of_Schemes_in_IFSC___Segregation_of_the_role_of_Fiduciaries__20260410_0759.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-10"
+      },
+      {
+        "title": "Transition to IFSCA (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f318ca97&fileName=transition-to-ifsca-fund-management-regulations-202508042025093121.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-08"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A fund management entity (FME) is the regulated manager of funds and portfolios in GIFT IFSC, and under Regulation 3(1) of the IFSCA (Fund Management) Regulations, 2025 no entity may start fund management operations there without a certificate of registration from the International Financial Services Centres Authority (IFSCA).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall not commence operations in an IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 3(4) offers three categories: Authorised FME, Registered FME (Non-Retail) and Registered FME (Retail).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "any of the following three categories:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An Authorised FME runs venture capital schemes, including angel schemes, or is set up by a single family to manage that family's investment fund.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "permitted to set up Venture Capital Schemes (including Angel Schemes)",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Single Family to manage its Family Investment Fund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A Registered FME (Non-Retail) runs restricted schemes, which are offered by private placement, and may also offer portfolio management services.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "set up Restricted Schemes, offer Portfolio Management Services,",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "investors investing at least USD 150,000 by way of private placement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A Registered FME (Retail) may run retail schemes and exchange traded funds and may also do whatever the two lower categories may do.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "permitted to set up Retail Schemes (Mutual Funds), Exchange Traded Funds,",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "permitted to Registered FME (Non-Retail) and Authorised FME,",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The category therefore turns largely on the investor base a manager wants to reach, from accredited investors and high-ticket investors reached by private placement up to retail schemes and ETFs.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "investors investing at least USD 150,000 by way of private placement",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "permitted to set up Retail Schemes (Mutual Funds), Exchange Traded Funds,",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The principal text is the IFSCA (Fund Management) Regulations, 2025, which replaced the 2022 regulations in February 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "have been published in the official gazette on February 19, 2025, repealing the IFSCA (Fund Management) Regulations, 2022",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's consolidated text is stated to be as amended up to 10 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "[As amended up to September 10, 2026]",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two amendments made in 2026 are folded in: the Amendment Regulations notified as IFSCA/GN/2026/006 in January and the Second Amendment Regulations notified as IFSCA/GN/2026/015, dated 31 August 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "IFSCA/GN/2026/006.—In exercise of the powers conferred",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Gandhinagar, the 31st August 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "IFSCA/GN/2026/ 015.—In exercise of the powers conferred by sub-section (1) of section 28 read with sub-",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Around the regulations sit the KMP circular of 20 February 2025 and its amendment of 1 April 2026, the KMP eligibility guidelines of 25 July 2025, three certification circulars of April, August and September 2026, a fiduciaries circular of 10 April 2026 and a website circular of 26 August 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "F. No. IFSCA-IF-10PR/1/2023-Capital Markets/6 February 20, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "shall come into force from December 01,",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Upon review, it has been decided that Paragraph 4 of the aforementioned KMP Circular, shall stand omitted with immediate effect.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "it has been decided to issue a brief set of ‘Guidelines for Ascertaining KMP Eligibility’ under Regulation 7",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "offered by The Institute of Company Secretaries of India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "offered by the Institute of Chartered Accountants of India",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "has been extended to December 31, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "a FME shall not appoint an entity acting as a fiduciary to a scheme, to provide fund administration, valuation, audit, and lending or financing services to that scheme,",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "every FME registered under the FM Regulations, 2025, shall maintain a website or a webpage,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs of 3 August 2026 explain the regime but expressly disclaim being an interpretation of law.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "intended to constitute an interpretation of law",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An FME may also operate in the IFSC as a branch, but a branch is open only to an entity already registered or regulated by a financial sector regulator in India or a foreign jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "permitted only for a FME which is already registered",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A Retail FME cannot be an LLP and must have at least four directors, at least half of them independent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(Retail) shall not be permitted in the form of an LLP or branch thereof:",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at least four (4) directors with at least fifty per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 6 requires a sound track record: for a Retail FME this means at least five years of experience in managing assets, either within its group or through its controlling shareholders, while for the other two categories it means employees with the relevant experience.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "collectively managing Assets under Management (AUM)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "employees have relevant experience as specified",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The applicant, its principal officer, directors or partners, KMPs and controlling shareholders must be fit and proper at all times under Regulation 9.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "fit and proper person criteria specified in Regulation 9",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An FME registered in one category may not later change its category without IFSCA's prior approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "cannot change its category, except with the prior approval",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: net worth, people and substance",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Second Schedule sets minimum net worth at USD 75,000 for an Authorised FME, USD 500,000 for a Non-Retail FME and USD 1 million for a Retail FME, to be met at all times.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Category Net Worth 1 Authorised FME USD 75,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Registered FME (Non-retail) USD 5,00,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Registered FME (Retail) USD 1,000,000",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A Retail FME relying on its controlling shareholders' track record needs USD 2 million, and IFSCA's FAQs say an FME offering third-party fund management keeps an additional USD 500,000.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "net worth of at least USD 2 million.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "an additional net worth of USD 500,000",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A branch may hold the net worth at parent level, and IFSCA's FAQs say an FME whose net worth falls short cannot launch new schemes until it is restored.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "maintained at the parent level.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "launch new schemes in IFSC;",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "till the time the net-worth is restored.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Every FME designates a principal officer; a Registered FME adds a compliance officer; a Retail FME adds a fund management KMP before filing its first retail scheme or ETF; and any FME with assets under management of at least USD 1 billion adds a fund management KMP.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall designate a principal officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "additional KMP shall be designated as Compliance Officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "its first retail scheme or ETF",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "an AUM of at least USD 1 billion",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "These KMPs must be based out of the IFSC and meet minimum educational qualification and experience requirements, with a graduate degree in any field enough for a principal officer who has at least 15 years of experience in activities related to fund management.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall be based out of IFSC and meet the following educational qualification and experience requirements:",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "work experience of at least 15 (fifteen) years",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the minimum educational qualification required for such person shall be a graduate degree in any field:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The base experience requirement is five years in an eligible institution, reduced to three years for a professionally qualified compliance officer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "an experience of at least five (5) years in related activities in the securities market or financial products in an eligible institution:",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the experience mentioned in clause (b) shall be required for a minimum period of 3 (three) years, if such KMP possesses a professional qualification:",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Substance is built into several provisions: portfolio proposals must be initiated by someone based in the IFSC office, and that office must be dedicated, secured and accessible only to the FME's authorised persons.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "based in the office of the FME in the IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "dedicated, secured and accessible only by authorised person(s)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "FMEs are bound by the Code of Conduct in the Third Schedule, which includes policies to identify, monitor and mitigate conflicts of interest.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "identify, monitor and appropriately mitigate conflicts of interest",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Books and records are kept in electronic form for at least eight years, and FMEs file quarterly reports with IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "for a minimum of eight years",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "shall intimate any subsequent change in such URL in the subsequent quarterly report filings.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A registered FME keeps a business continuity plan that it reviews every year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "annual review of the BCP.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 125 generally requires IFSCA's prior approval for any direct or indirect change in control of an FME.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "indirect change in control of the FME.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Since 1 December 2026 every FME must keep a public website or webpage, and a Retail FME must keep an independent official website.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "every FME registered under the FM Regulations, 2025, shall maintain a website or a webpage,",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "A Registered FME (Retail) shall maintain an independent official website dedicated to its fund management activities in the IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "Management Regulations, 2025 and shall come into force from December 01,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The page must name the principal officer and compliance officer and must disclose any material regulatory or enforcement action against the FME or its KMPs.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "Name, designation and contact details (including e-mail address and telephone number) of the Principal Officer, the Compliance Officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "Details of any material regulatory or enforcement action taken against the FME or its key managerial personnel",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA may at any time appoint one or more inspecting authorities to examine an FME.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "one or more persons as Inspecting Authority",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 29 September 2026 IFSCA extended the deadline for KMPs and core fund management employees to complete the specified certification course to 31 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "has been extended to December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Second Amendment Regulations, dated 31 August 2026 and reflected in IFSCA's consolidated text as amended up to 10 September 2026, added a duty to keep records of internal policies and standard operating procedures, required those policies to be approved by the board or a delegated committee or official, and extended the deadline for annual scheme reports from four to six months.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "records pertaining to internal policies, frameworks, plans or standard operating procedures prepared by the FME",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The FME shall ensure that all the policies, frameworks, plans, by whatever name called,",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "shall be substituted with the word and symbols “six (6)”.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Gandhinagar, the 31st August 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "[As amended up to September 10, 2026]",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same amendment requires fiduciaries to ensure, before any investor agreement is signed, that auditors, a registered fund administrator (unless the FME can do this in-house), an independent valuer and any required custodian are in place.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "ensure before the execution of the agreement with any investor in the scheme, that it has, -",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "appointed independent valuer for valuation of the portfolio of scheme; and",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The website circular of 26 August 2026 required every FME to report its URL to IFSCA by 1 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "the uniform resource locator (URL) of its website or webpage on or before December 01, 2026,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 10 August 2026 IFSCA added an ICAI course as an alternative to the ICSI course it had specified on 1 April 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "offered by the Institute of Chartered Accountants of India",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "successful completion of anyone of the certificate courses referred to in paragraph 2 or 3 above shall be deemed sufficient.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 10 April 2026 IFSCA barred an entity acting as a scheme's fiduciary from also providing fund administration, valuation, audit or lending to that scheme, with existing schemes given until 30 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "a FME shall not appoint an entity acting as a fiduciary to a scheme, to provide fund administration, valuation, audit, and lending or financing services to that scheme,",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "comply with the provisions of this Circular by September 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 1 April 2026 IFSCA omitted paragraph 4 of the KMP circular, which had promised comments on a KMP filing within seven working days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Paragraph 4 of the aforementioned KMP Circular, shall stand omitted with immediate effect.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall be communicated within seven (7) working days",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The January 2026 Amendment Regulations rewrote the KMP experience test around eligible institutions and opened a shorter route for candidates holding valid IFSCA-specified certifications: two years' post-qualification experience for a compliance officer and three years for other KMPs.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "an individual with post-qualification experience of at least 2 (two) years in an eligible institution in IFSC, India or any foreign jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall be considered eligible for the KMP referred under sub-regulations (1), (3) and (4).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also gave schemes required to appoint a custodian in the IFSC 24 months to do so.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "such appointment may be made within twenty four (24) months from the date of commencement",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The KMP eligibility guidelines of July 2025 reproduce the earlier Regulation 7(5)(b), with its two-year cap on consultancy experience, but the January 2026 rewrite dropped that cap and expressly counts finance, accounts, secretarial and law roles in any company.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "would be considered as consulting firm experience which would cumulatively be subject to a maximum of 2 years as provided under the FM Regulations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "a company, whether private or public, if the experience is in relation to finance/ accounts/ secretarial/ law departments of such company.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where the two conflict the amended regulation governs, but neither text says which of the guidelines' other exclusions, such as non-core roles like accounts inside regulated firms, survive the rewrite.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Individuals working in IT/Accounts/Training and Development/Audit etc. (non-core areas) in the intermediary / regulator may not be considered as relevant working experience.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "a company, whether private or public, if the experience is in relation to finance/ accounts/ secretarial/ law departments of such company.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "With the seven-day comment window gone, the KMP process now combines a hard six-month limit on vacancies with no stated time for IFSCA's response, while the guidelines call it advisable to appoint only after IFSCA confirms eligibility.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "a KMP position shall not remain vacant for a period more than six (6) months from the date such vacancy arises,",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "It is advisable to appoint the proposed KMPs only after receiving confirmation from the Authority regarding the candidate’s eligibility.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Upon review, it has been decided that Paragraph 4 of the aforementioned KMP Circular, shall stand omitted with immediate effect.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The certification circulars cover KMPs and all employees doing core fund management work, so the 31 December 2026 deadline reaches beyond the named officers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "the Authority hereby specifies the following certificate course for KMPs and all other employees discharging the core fund management activities,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 5(1) says a Retail FME is not permitted \"in the form of an LLP or branch thereof\", which can be read as excluding branches altogether or only branches of an LLP; FAQ 8 takes the second reading by allowing a Retail FME to be a company or its branch, and the FAQs disclaim being an interpretation of law.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(Retail) shall not be permitted in the form of an LLP or branch thereof:",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "either as a Company or its branch",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "intended to constitute an interpretation of law",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a manager weighing GIFT City, the capital needed for the lightest category is modest, but much of the regime's cost lies in people and premises.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Category Net Worth 1 Authorised FME USD 75,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "to appoint Key Managerial Personnel (KMPs) based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "dedicated, secured and accessible only by authorised person(s)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the categories cascade, a firm can begin as an Authorised or Non-Retail FME and move up later, but only with IFSCA's prior approval and only on meeting the higher capital, track record and board requirements.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "permitted to Registered FME (Non-Retail) and Authorised FME,",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "cannot change its category, except with the prior approval",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at least four (4) directors with at least fifty per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2026 changes point in one direction: more of an FME's governance is now visible to investors, written down and certified, and more of it must be in place before the first investor signs.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "every FME registered under the FM Regulations, 2025, shall maintain a website or a webpage,",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "ensure before the execution of the agreement with any investor in the scheme, that it has, -",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "the Authority hereby specifies the following certificate course for KMPs and all other employees discharging the core fund management activities,",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "GIFT IFSC has three FME categories, Authorised, Registered (Non-Retail) and Registered (Retail), and each higher category may do what the lower ones do.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "any of the following three categories:",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "permitted to Registered FME (Non-Retail) and Authorised FME,",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Minimum net worth is USD 75,000, USD 500,000 and USD 1 million respectively, at all times.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Category Net Worth 1 Authorised FME USD 75,000",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "Registered FME (Non-retail) USD 5,00,000",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "Registered FME (Retail) USD 1,000,000",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The principal officer and other KMPs must be based out of the IFSC, and a KMP vacancy cannot last more than six months.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "to appoint Key Managerial Personnel (KMPs) based out of IFSC",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "a KMP position shall not remain vacant for a period more than six (6) months from the date such vacancy arises,",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "KMPs and core fund management employees must complete an IFSCA-specified certification course by 31 December 2026.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 9,
+            "quote": "has been extended to December 31, 2026.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 1 December 2026 every FME must keep a public website or webpage with specified disclosures.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 10,
+            "quote": "every FME registered under the FM Regulations, 2025, shall maintain a website or a webpage,",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For an asset manager, the category decision fixes the investor base it can reach, the capital it must hold and the people it must place in GIFT City.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "any of the following three categories:",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "Registered FME (Non-retail) USD 5,00,000",
+              "note": ""
+            },
+            {
+              "source": 5,
+              "quote": "to appoint Key Managerial Personnel (KMPs) based out of IFSC",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Groups operating through a branch can keep net worth at the parent, but the branch route is closed to firms without existing regulation for similar activities.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "maintained at the parent level.",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "permitted only for a FME which is already registered",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The fiduciaries circular means a trustee or scheme board cannot double as the scheme's administrator, valuer, auditor or lender, which affects how service providers are chosen.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 11,
+              "quote": "a FME shall not appoint an entity acting as a fiduciary to a scheme, to provide fund administration, valuation, audit, and lending or financing services to that scheme,",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The regime shows how a regulator builds substance into licensing: local KMPs, a dedicated office and portfolio proposals initiated in the IFSC.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 5,
+              "quote": "to appoint Key Managerial Personnel (KMPs) based out of IFSC",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "based in the office of the FME in the IFSC",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "It also shows layered rule-making, where regulations, circulars, guidelines and FAQs interact and the FAQs disclaim legal force.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "intended to constitute an interpretation of law",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum net worth does the Second Schedule set for a Registered FME (Non-Retail)?",
+        "options": [
+          "USD 75,000",
+          "USD 500,000",
+          "USD 1 million",
+          "USD 2 million"
+        ],
+        "answer": 1,
+        "why": "The Second Schedule sets USD 500,000 for a Registered FME (Non-Retail).",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Registered FME (Non-retail) USD 5,00,000",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Within what period must a vacant KMP position be filled?",
+        "options": [
+          "Seven working days",
+          "Three months",
+          "Six months",
+          "Twelve months"
+        ],
+        "answer": 2,
+        "why": "The KMP circular says a KMP position shall not remain vacant for more than six months.",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "a KMP position shall not remain vacant for a period more than six (6) months from the date such vacancy arises,",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "By what date must KMPs and core fund management employees complete the specified certification course, after the September 2026 extension?",
+        "options": [
+          "30 September 2026",
+          "1 December 2026",
+          "31 December 2026",
+          "30 January 2028"
+        ],
+        "answer": 2,
+        "why": "The 29 September 2026 circular extended the timeline to 31 December 2026.",
+        "evidence": [
+          {
+            "source": 9,
+            "quote": "has been extended to December 31, 2026.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "377453326",
+      "alt": "A glass office tower at night with warm light glowing on each floor",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:22.826Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:10:00+05:30"
+  },
+  {
+    "slug": "venture-capital-and-restricted-schemes-gift-ifsc-guide-20261213",
+    "title": "Venture Capital Schemes and restricted schemes in GIFT IFSC: the law as at 13 December 2026",
+    "shortTitle": "VC and restricted schemes",
+    "dek": "A guide to the two private-placement fund vehicles under the IFSCA Fund Management Regulations, as amended up to 10 September 2026, and the circulars that now shape them.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Fund Management) Regulations, 2025, as amended up to 10 September 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Fund Management) Regulations, 2025, Regulations 2(1)(ee) and (mm), 3(4), 17, 18-29, 30-41, 53-60, 107A-107L and 131",
+      "IFSCA (Fund Management) (Amendment) Regulations, 2026",
+      "IFSCA (Fund Management) (Second Amendment) Regulations, 2026"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "venture capital scheme",
+      "restricted scheme",
+      "AIF",
+      "placement memorandum",
+      "fund management",
+      "co-investment",
+      "blended finance",
+      "special situation fund"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA (Fund Management) Regulations, 2025, as amended up to 10 September 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a2a508&fileName=IFSCA__Fund_Management__Regulations__2025__as_amended_up_to_September_10__2026_20260914_0701.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-14"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Fund Management) (Second Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d04599998d035&fileName=115_IFSCA__Fund_Management___Second_Amendment__Regulations__2026_20260911_1117.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-11"
+      },
+      {
+        "title": "IFSCA (Fund Management) (Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=36ff47aaeb9222f627d166fe86841979&fileName=106_IFSCA__Fund_Management___Amendment__Regulations__2026_20260202_0720.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-30"
+      },
+      {
+        "title": "Framework for differential distribution in Venture Capital Schemes and Restricted Schemes to facilitate blended finance and other fund structures",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999d9838b&fileName=Regulatory_Framework_for_Differential_Distribution_final_20260925_0214.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-25"
+      },
+      {
+        "title": "Framework to facilitate Co-investment by Venture Capital Scheme and Restricted Scheme",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=f4ac1b5b4a9f69ca6f378d84bb20ae89&fileName=framework_to_facilitate_co_investment_by_venture_capital_scheme_and_restricted_scheme_circular21052025101801_20250610_1200.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-05-21"
+      },
+      {
+        "title": "Extension of validity of expired placement memorandum",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459999d2857&fileName=Circular_on_Extension_of_validity_of_expired_PPMs_20260911_0710.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-11"
+      },
+      {
+        "title": "One-time window to extend the validity of the Placement Memorandum",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=36ff47aaeb9222f627d166fe866cdd07&fileName=Final_circular_on_Extension_of_the_PPM_27012026_20260127_0615.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-27"
+      },
+      {
+        "title": "Procedure and clarification on filing of scheme application under Third-Party Fund Management Arrangement",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=36ff47aaeb9222f627d166fe8643b3cc&fileName=Procedure_and_clarification_on_filing_of_scheme_application_under_Third_Party_Fund_Management_Arrangement_20260116_0557.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-16"
+      },
+      {
+        "title": "Governance and oversight of Schemes in IFSC - Segregation of the role of Fiduciaries",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a8bb71ec&fileName=Governance_and_oversight_of_Schemes_in_IFSC___Segregation_of_the_role_of_Fiduciaries__20260410_0759.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-10"
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs) on IFSCA (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7daba881&fileName=FAQs_for_website_final_20260803_0125.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-03"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Chapter III of the IFSCA (Fund Management) Regulations, 2025 provides, among other schemes, two vehicles for accredited and high-ticket investors in GIFT IFSC: the Venture Capital Scheme and the restricted, or non-retail, scheme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "accredited investors or investors investing at least USD 1,50,000 and not having more than 1000 investors",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "invests primarily in unlisted securities of start-ups",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Investors investing at least USD 250,000.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A Venture Capital Scheme invests primarily in unlisted securities of start-ups and early-stage ventures (Regulation 2(1)(mm)) and is filed as a Category I venture capital fund (Regulation 18).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "invests primarily in unlisted securities of start-ups",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "venture capital fund under Category I Alternative Investment Fund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A restricted scheme is open to accredited investors or investors putting in at least USD 150,000, and may have up to 1,000 investors (Regulation 2(1)(ee)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "accredited investors or investors investing at least USD 1,50,000 and not having more than 1000 investors",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Restricted schemes are filed as Category I, II or III Alternative Investment Funds, and only Category III may be open-ended (Regulation 30(2)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "Category III AIF may be set up either as an open-ended or a close-ended scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Category I and Category II AIFs may be set up only as close-ended",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The two parts overlap: a venture strategy can sit in either, and Explanation II to Regulation 30(1)(a) frees venture capital funds set up as restricted schemes from the Venture Capital Scheme conditions.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Venture capital funds under this Part shall not be required to comply",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "venture capital fund under Category I Alternative Investment Fund",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The base text is the IFSCA (Fund Management) Regulations, 2025, which IFSCA publishes in a consolidated version as amended up to 10 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "As amended up to September 10, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two amending instruments of 2026 matter: the Fund Management (Amendment) Regulations, 2026, made at Gandhinagar on 27 January 2026, and the Second Amendment Regulations, made on 31 August 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Gandhinagar, the 27th January, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Gandhinagar, the 31st August 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Frameworks on co-investment (21 May 2025, under Regulations 29(1) and 41(1)) and differential distribution (25 September 2026, under Regulations 23(5) and 35(6)) fill in enabling provisions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "sub-regulation (1) of regulation 29 and sub-regulation (1) of regulation 41",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "sub-regulation (5) of regulation 23 and sub-regulation (6) of regulation 35",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Circulars also cover third-party fund management filings (16 January 2026), lapsed placement memoranda (27 January and 11 September 2026) and fiduciaries (10 April 2026).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "All scheme applications shall be filed via the IFSCA Single Window IT System",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "a one-time window of 03 (three) months",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "a FME shall not appoint an entity acting as a fiduciary to a scheme, to provide fund administration, valuation, audit, and lending or financing services to that scheme",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs of 3 August 2026 explain the regime but state that the regulations and circulars prevail over them.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "Regulations / Rules / Circulars, the latter shall prevail",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility, filing and the placement memorandum",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "FME registration (a separate guide) is the gateway: all three FME categories may launch a Venture Capital Scheme, but only a Registered FME (Non-Retail or Retail) may launch a restricted scheme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "All categories of FME [i.e., Authorised FME, Registered FME (Non-Retail) and Registered FME (Retail)] are eligible",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Registered FME (Non-Retail) and Registered FME (Retail) are eligible to set up a Restricted Scheme.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Each vehicle is launched by filing a placement memorandum under a green channel, and the scheme opens for subscription as soon as IFSCA communicates that the memorandum has been taken on record (Regulations 19(2) and 31(2)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "open for subscription by investors immediately upon communication",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The memorandum is valid for 12 months from that communication, and within that period the FME must declare a first close by reaching the minimum corpus (Regulations 19(3) and 31(3)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "valid for a period of twelve (12) months from the date of communication",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "declare the first close of the scheme, during the aforesaid period",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "If it falls short, it may extend in six-month blocks, applying while the memorandum is still valid, at 25% of the fresh-scheme filing fee for the first extension and 50% for each later one.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "each such extension shall be for a period of six (6) months",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "by filing an application at such time when the placement memorandum is still valid",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "for each subsequent extension, fifty per cent. (50%) of the applicable fee",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "for the first extension, twenty-five per cent. (25%) of the applicable fee",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An open-ended restricted scheme may start investing once USD 1 million is raised, but must still reach USD 3 million within the same 12 months (Regulation 35(2)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "investment activities are permitted to be commenced upon raising at least USD 1 Million in funds",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "achieve the minimum corpus of USD 3 Million within 12 months",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A scheme that has raised money but fails to reach the minimum corpus within the validity or extended validity of its memorandum falls within Regulation 131(1)(c), a winding-up ground.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "fails to achieve the minimum corpus during the validity or extended validity",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "If the FME has raised funds from the investors under the scheme",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A Venture Capital Scheme may have at most 50 investors, who generally invest at least USD 250,000 unless accredited (Regulation 20).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "A Venture Capital Scheme shall not have more than 50 investors.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Investors investing at least USD 250,000.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Accredited Investors (without any investment threshold), and",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its corpus must be at least USD 3 million and may not exceed USD 200 million (Regulation 23(1)); a restricted scheme also needs USD 3 million (Regulation 35(2)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "minimum corpus size of USD 3 million and the total corpus shall not exceed USD 200 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "achieve the minimum corpus of USD 3 Million within 12 months",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A Venture Capital Scheme is close-ended with a tenure of at least three years (Regulation 21).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "can only be close-ended in nature with a minimum tenure of 3 years",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "At least 80% of a Venture Capital Scheme's corpus must go into investee companies no more than ten years old (Regulation 23(3)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "at least 80% of the corpus in investee companies where not more than ten (10) years have elapsed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An open-ended restricted scheme may hold no more than 25% of its corpus in unlisted securities, and none until it reaches USD 3 million (Regulation 35(1)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "unlisted securities should not exceed twenty-five per cent. (25%) of the corpus",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall be undertaken only upon achieving the minimum corpus of USD 3 Million",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Investing in an associate, or dealing with associates, other schemes of the FME or an investor committed to half the corpus, needs prior approval of 75% of investors by value (Regulations 23 and 35).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "obtained from seventy-five per cent. (75%) investors in the scheme by value",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Either vehicle may borrow or use leverage if the maximum leverage and its method of calculation are disclosed in the memorandum (Regulations 25 and 37).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "along with the methodology for calculation of leverage",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The FME or its associate must contribute at least 2.5% of the corpus or USD 750,000, whichever is lower, up to a 10% ceiling (Regulations 28(1) and 40(1)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall be at least 2.5% of the corpus or USD 750,000, whichever is lower",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "subject to such contribution not exceeding 10% of the corpus",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an open-ended restricted scheme the floor is 5% of corpus or USD 1.5 million, whichever is lower.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "at least 5% of the corpus or USD 1,500,000, whichever is lower",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The contribution is not mandatory for schemes relocated to IFSC from abroad.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall not be mandatory in case of relocated schemes",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under the May 2025 framework, a co-investment SPV (a Special Scheme) may hold only one portfolio company, must be at least 25% owned by the existing scheme, and files with IFSCA within 45 days of investing.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "permitted to invest only in a single portfolio company",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "hold a minimum of atleast 25% of the equity share capital",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "shall be filed with the Authority within 45 days from the date of investment",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its tenure runs with the existing scheme, its leverage stays within the existing scheme's disclosed limit, and the FME's own contribution to it is optional.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall be co-terminus with the tenure of the Existing Scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "within the overall leverage limits specified in the Placement Memorandum of the Existing Scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The FME, in its sole discretion, may choose to contribute in the Special Scheme.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Money received before first close may be parked only in permissible investments that preserve capital and liquidity, as disclosed in the memorandum (Regulations 22(1) and 34(1)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "support preservation of capital and adequate liquidity of the monies deployed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A Venture Capital Scheme discloses NAV and portfolio to investors at least yearly, while a restricted scheme discloses NAV monthly if open-ended and half-yearly if close-ended, and its portfolio quarterly (Regulations 24 and 36).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "disclosed to the investors at least on a yearly basis",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "at least on a monthly basis in case of an open-ended scheme and half-yearly",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "disclosed to the investors at least on a quarterly basis",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under the April 2026 circular, an FME may not appoint an entity acting as fiduciary to a scheme to provide it fund administration, valuation, audit, or lending or financing services, directly or through its associate.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "a FME shall not appoint an entity acting as a fiduciary to a scheme, to provide fund administration, valuation, audit, and lending or financing services to that scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "either directly or through its associate",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Schemes already filed or on record when the circular was issued had until 30 September 2026 to comply.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "comply with the provisions of this Circular by September 30, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since the Second Amendment, fiduciaries must also ensure that, where the regulations call for it, the FME obtains investor approval or makes prominent disclosure.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "obtains the approval of the investors or makes adequate and prominent disclosures",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Special situation funds and third-party management",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Part D of Chapter III governs special situation funds, which Regulation 60(2) treats as a category of restricted scheme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "considered as a category under restricted schemes",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It may borrow only to meet day-to-day operational requirements, and its minimum corpus is left to be specified by IFSCA (Regulations 58 and 59).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "other than to meet day-to-day operational requirements",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall have the minimum corpus as may be specified",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under Part D of Chapter VI, an FME may manage restricted schemes on behalf of a third party, provided each scheme's corpus does not exceed USD 50 million (Regulation 107G).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "does not exceed the corpus of USD 50 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall manage Restricted Schemes under third-party fund management arrangement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The third party is deemed the FME's associate for the related-party and contribution rules, and filings include a look-through chart of its ultimate beneficial owners.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "deemed to be an associate of the FME",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "A look-through chart showing the ultimate beneficial owners (UBOs)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "25 September 2026: the differential distribution framework, aimed at blended finance, lets both vehicles issue one class of senior units and one or more junior or subordinate classes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "facilitate blended finance and other fund structures",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "there shall be only one class of senior units",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Junior holders may bear losses beyond their pro-rata share or accept zero returns, and ESG schemes may take grants of up to 49% of corpus.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "bear portfolio losses in excess of their pro-rata share",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "accept zero financial returns from their investments",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall not be more than forty-nine per cent. (49%) of the corpus of the scheme",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Junior units need at least USD 2 million (USD 1 million for accredited investors), and the memorandum must illustrate the distribution waterfall in tables.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "classes of units of the Eligible Schemes shall be USD 2 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the minimum investment shall be USD 1 million in case of an accredited investor",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "illustrating the distribution waterfall under various scenarios",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "11 September 2026: IFSCA may now extend a placement memorandum that has already expired, charging an extension fee of 50% of the fresh-scheme fee plus a late fee of half that extension fee.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "the Authority may also extend the validity of an expired placement memorandum",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "an extension fee equal to fifty per cent. of the fee applicable for filing a fresh scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "a late fee equal to fifty per cent. of the applicable extension fee",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The name and key terms may not change, the late fee may not be passed to the scheme or investors, and IFSCA keeps its power to act over investments made during the lapse.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall not make any material changes in the placement memorandum with respect to the name",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall not be charged, recovered, reimbursed or otherwise passed on",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "undertaking investments, during the expiry period",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "10 September 2026: the Second Amendment set the sponsor contribution by reference to corpus and let managers with Indian-resident ownership investing only in IFSC or abroad contribute up to 25% of corpus.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall be at least 2.5% of the corpus or USD 750,000, whichever is lower",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the said contribution does not exceed 25% of the corpus",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "As amended up to September 10, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also allowed a Venture Capital Scheme to make follow-on investments in investee companies past the ten-year mark, provided its fully diluted stake does not rise, and dropped certificates of deposit from the parking list.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "may further invest during the subsequent round(s) of fund raising",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "does not exceed its pre-issue beneficial interest",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the words and symbol certificates of deposit, shall be omitted",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "January 2026: the first 2026 amendment replaced the one-time six-month extension of a Venture Capital Scheme's memorandum (Regulation 19(3)) with repeatable extensions, and added a winding-up route where no investor has been onboarded.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the one-time option to extend the validity",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "each such extension shall be for a period of six (6) months",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "When no investors have been onboarded into the scheme and no funds have been collected",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular of 27 January 2026 opened a three-month window to extend lapsed memoranda.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "a one-time window of 03 (three) months",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Extensions now run on three tracks: the amended regulations for live memoranda, the September 2026 circular for lapsed ones at a higher price, and the old one-time rule still in Regulation 55(3) for special situation funds.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "each such extension shall be for a period of six (6) months",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the Authority may also extend the validity of an expired placement memorandum",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the one-time option to extend the validity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The September circular cites only Regulations 19 and 31, so whether it reaches a special situation fund, treated by Regulation 60(2) as a category of restricted scheme, is not stated.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "As per regulation 19 and regulation 31",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "considered as a category under restricted schemes",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The 3 August 2026 FAQs predate the Second Amendment and still describe the sponsor contribution in terms of targeted corpus; by their own terms the regulations prevail.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "at least 2.5% of the targeted corpus",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "shall be at least 2.5% of the corpus or USD 750,000, whichever is lower",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Regulations / Rules / Circulars, the latter shall prevail",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The junior-unit minimum of USD 2 million (USD 1 million for accredited investors) is eight times the USD 250,000 Venture Capital ticket, confining subordinated positions to much larger commitments.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "classes of units of the Eligible Schemes shall be USD 2 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Investors investing at least USD 250,000.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the minimum investment shall be USD 1 million in case of an accredited investor",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Venture Capital Scheme fits a concentrated early-stage fund of up to 50 investors and USD 200 million, and is open even to an Authorised FME.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "All categories of FME [i.e., Authorised FME, Registered FME (Non-Retail) and Registered FME (Retail)] are eligible",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "minimum corpus size of USD 3 million and the total corpus shall not exceed USD 200 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "A Venture Capital Scheme shall not have more than 50 investors.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The restricted scheme asks for a higher registration category but offers scale and range: up to 1,000 investors, a lower ticket, open-ended Category III funds and third-party management for outside managers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "accredited investors or investors investing at least USD 1,50,000 and not having more than 1000 investors",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Registered FME (Non-Retail) and Registered FME (Retail) are eligible to set up a Restricted Scheme.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "does not exceed the corpus of USD 50 million",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2025-26 changes mostly add room (repeatable and even retrospective extensions, follow-on rounds, blended-finance tranches), each hedged by fees, stake limits, investment minimums or disclosure.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "the Authority may also extend the validity of an expired placement memorandum",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "may further invest during the subsequent round(s) of fund raising",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "facilitate blended finance and other fund structures",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "a late fee equal to fifty per cent. of the applicable extension fee",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "does not exceed its pre-issue beneficial interest",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "classes of units of the Eligible Schemes shall be USD 2 million",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Gaps remain, notably the unspecified corpus rules for special situation funds.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall have the minimum corpus as may be specified",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "All FME categories may launch a Venture Capital Scheme, capped at 50 investors; only Registered FMEs may launch restricted schemes.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 9,
+            "quote": "All categories of FME [i.e., Authorised FME, Registered FME (Non-Retail) and Registered FME (Retail)] are eligible",
+            "note": ""
+          },
+          {
+            "source": 9,
+            "quote": "A Venture Capital Scheme shall not have more than 50 investors.",
+            "note": ""
+          },
+          {
+            "source": 9,
+            "quote": "Registered FME (Non-Retail) and Registered FME (Retail) are eligible to set up a Restricted Scheme.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Restricted schemes take accredited investors or tickets of USD 150,000, up to 1,000 investors, and only Category III may be open-ended.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "accredited investors or investors investing at least USD 1,50,000 and not having more than 1000 investors",
+            "note": ""
+          },
+          {
+            "source": 9,
+            "quote": "Category III AIF may be set up either as an open-ended or a close-ended scheme",
+            "note": ""
+          },
+          {
+            "source": 9,
+            "quote": "Category I and Category II AIFs may be set up only as close-ended",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A placement memorandum lasts 12 months to first close and can be extended in six-month blocks; since 11 September 2026 even an expired one can be revived for a 50% extension fee plus a late fee.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "valid for a period of twelve (12) months from the date of communication",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "each such extension shall be for a period of six (6) months",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "a late fee equal to fifty per cent. of the applicable extension fee",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "an extension fee equal to fifty per cent. of the fee applicable for filing a fresh scheme",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Sponsor contribution for a Venture Capital Scheme or close-ended restricted scheme is at least 2.5% of corpus or USD 750,000, whichever is lower, capped at 10%.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "shall be at least 2.5% of the corpus or USD 750,000, whichever is lower",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "subject to such contribution not exceeding 10% of the corpus",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 25 September 2026 both vehicles may issue senior and junior units, with a USD 2 million minimum for junior units.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "there shall be only one class of senior units",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "classes of units of the Eligible Schemes shall be USD 2 million",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A group setting up a GIFT IFSC fund chooses between a Venture Capital Scheme with tighter limits and lighter registration and a restricted scheme with wider scope that needs a Registered FME.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 9,
+              "quote": "All categories of FME [i.e., Authorised FME, Registered FME (Non-Retail) and Registered FME (Retail)] are eligible",
+              "note": ""
+            },
+            {
+              "source": 9,
+              "quote": "Registered FME (Non-Retail) and Registered FME (Retail) are eligible to set up a Restricted Scheme.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The 2026 extension rules lower the cost of a slow first close, but a lapse now carries a late fee borne by the FME, and investments made in the gap remain open to action.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "for the first extension, twenty-five per cent. (25%) of the applicable fee",
+              "note": ""
+            },
+            {
+              "source": 5,
+              "quote": "shall not be charged, recovered, reimbursed or otherwise passed on",
+              "note": ""
+            },
+            {
+              "source": 5,
+              "quote": "undertaking investments, during the expiry period",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Fund groups that used one entity as fiduciary and as administrator, valuer, auditor or lender to the same existing scheme had to separate those roles by 30 September 2026.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 8,
+              "quote": "a FME shall not appoint an entity acting as a fiduciary to a scheme, to provide fund administration, valuation, audit, and lending or financing services to that scheme",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "comply with the provisions of this Circular by September 30, 2026",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Compare Regulations 19(3) and 55(3): after January 2026 the first allows repeatable extensions, while the second still speaks of a one-time option.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "each such extension shall be for a period of six (6) months",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "the one-time option to extend the validity",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note how Explanation II to Regulation 30(1)(a) lets a venture fund avoid the Venture Capital Scheme conditions by filing as a Category I restricted scheme.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "Venture capital funds under this Part shall not be required to comply",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What is the maximum number of investors in a Venture Capital Scheme?",
+        "options": [
+          "50",
+          "200",
+          "1,000",
+          "No limit"
+        ],
+        "answer": 0,
+        "why": "The FAQs and Regulation 20(1) cap a Venture Capital Scheme at 50 investors.",
+        "evidence": [
+          {
+            "source": 9,
+            "quote": "A Venture Capital Scheme shall not have more than 50 investors.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under the 11 September 2026 circular, what late fee applies when an expired placement memorandum is extended?",
+        "options": [
+          "None",
+          "25% of the fresh-scheme fee",
+          "50% of the applicable extension fee",
+          "100% of the fresh-scheme fee"
+        ],
+        "answer": 2,
+        "why": "The circular adds a late fee equal to fifty per cent of the applicable extension fee.",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "a late fee equal to fifty per cent. of the applicable extension fee",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What is the minimum investment in junior or subordinate units under the differential distribution framework, for an investor who is not accredited?",
+        "options": [
+          "USD 150,000",
+          "USD 250,000",
+          "USD 1 million",
+          "USD 2 million"
+        ],
+        "answer": 3,
+        "why": "Clause 7 of the framework sets USD 2 million, or USD 1 million for an accredited investor.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "classes of units of the Eligible Schemes shall be USD 2 million",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "377453326",
+      "alt": "A glass office tower at night with warm light glowing on each floor",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:22.985Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:11:00+05:30"
+  },
+  {
+    "slug": "retail-schemes-and-etfs-gift-ifsc-guide-20261213",
+    "title": "Retail schemes and ETFs in GIFT IFSC: a guide to the Fund Management Regulations as at 13 December 2026",
+    "shortTitle": "Retail schemes and ETFs",
+    "dek": "Who may launch public-offer funds and ETFs in GIFT IFSC, the limits they run under, how they list, and what the January and September 2026 amendments changed.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Fund Management) Regulations, 2025, as amended up to 10 September 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Fund Management) Regulations, 2025, Regulations 3(c), 5, 7(3), 17, 42 to 52 (Chapter III Part C)",
+      "IFSCA (Fund Management) Regulations, 2025, Regulations 61 to 71 (Chapter IV) and 108 to 117 (Chapter VII)",
+      "IFSCA (Fund Management) Regulations, 2025, Regulations 124, 128, 131, 132 and 134; Second and Third Schedules",
+      "IFSCA (Fund Management) (Amendment) Regulations, 2026",
+      "IFSCA (Fund Management) (Second Amendment) Regulations, 2026"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "retail schemes",
+      "mutual funds",
+      "ETF",
+      "fund of funds",
+      "market makers",
+      "fund management",
+      "listing",
+      "NAV"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA (Fund Management) Regulations, 2025, as amended up to September 10, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a2a508&fileName=IFSCA__Fund_Management__Regulations__2025__as_amended_up_to_September_10__2026_20260914_0701.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-14"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Fund Management) (Second Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d04599998d035&fileName=115_IFSCA__Fund_Management___Second_Amendment__Regulations__2026_20260911_1117.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-11"
+      },
+      {
+        "title": "IFSCA (Fund Management) (Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=36ff47aaeb9222f627d166fe86841979&fileName=106_IFSCA__Fund_Management___Amendment__Regulations__2026_20260202_0720.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-30"
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs) on International Financial Services Centres Authority (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7daba881&fileName=FAQs_for_website_final_20260803_0125.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-03"
+      },
+      {
+        "title": "Governance and oversight of Schemes in IFSC - Segregation of the role of Fiduciaries",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a8bb71ec&fileName=Governance_and_oversight_of_Schemes_in_IFSC___Segregation_of_the_role_of_Fiduciaries__20260410_0759.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-10"
+      },
+      {
+        "title": "Requirement for Fund Management Entities (FMEs) to maintain a website or webpage",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459994ee804&fileName=Circular_Requirement_for_Fund_Management_Entities__FMEs__to_maintain_a_website_or_webpage_26_Aug_2026_20260827_0806.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-26"
+      },
+      {
+        "title": "IFSCA (Fund Management) Regulations, 2025 (as notified)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f31809ee&fileName=85-ifsca-fund-managemnet-regulations-202519022025125910.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-02-19"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Retail schemes are the public-offer funds of GIFT IFSC: schemes that a Registered FME (Retail) may launch for all investors or a section of them, with no ceiling on investor numbers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "launched by Registered FMEs (Retail)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "no ceiling as to number of investors",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Exchange traded funds (ETFs) are a separate product in Chapter IV, and only the same class of manager may set them up.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Only registered FME (Retail) can set up ETFs.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Chapter VII governs the listing of schemes and ETFs on recognised stock exchanges.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "may list its open-ended schemes",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "ETF shall be mandatorily listed and traded",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The regime matters to asset managers wanting to sell pooled products beyond the accredited and high-ticket investors of venture capital and restricted schemes, which Lawthal covers in separate guides.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "no ceiling as to number of investors",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "launched by Registered FMEs (Retail)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fund of funds schemes, which invest in other schemes in the IFSC, India or abroad, run through the same rules with tailored exemptions noted below.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "invests in other schemes whether in IFSC or India",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The core text is the International Financial Services Centres Authority (Fund Management) Regulations, 2025; IFSCA's consolidated copy, uploaded on 14 September 2026, is stated to be as amended up to 10 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "As amended up to September 10, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Retail schemes sit in Part C of Chapter III (Regulations 42 to 52), ETFs in Chapter IV (Regulations 61 to 71) and listing in Chapter VII (Regulations 108 to 117); Chapter VIII adds general obligations, including on custodians and winding up.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "launched by Registered FMEs (Retail)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "ETF shall be mandatorily listed and traded",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "may list its open-ended schemes",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "following schemes:- (a) Retail schemes;",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "fails to achieve the minimum corpus during the validity or extended validity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two amending instruments of 2026 shaped the provisions covered here: the (Amendment) Regulations, 2026, in force from 30 January 2026, and the (Second Amendment) Regulations, 2026, which the consolidated copy shows in force from 10 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "were published in the Gazette of India on January 30, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Second Amendment) Regulations, 2026, w.e.f. September 10, 2026",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Around them sit IFSCA's FAQs of 3 August 2026, a circular of 10 April 2026 separating fiduciaries from service providers, and a circular of 26 August 2026 on FME websites, in force from 1 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "F. No. IFSCA-IF-10PR/7/2024-Capital Markets/10042026 April 10, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall come into force from December 01, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs say that where they conflict with the regulations or circulars, the latter prevail.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Rules / Circulars, the latter shall prevail",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and filing",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Only the top tier of fund management entity, the Registered FME (Retail), may launch retail schemes or ETFs; registration of the FME itself is the subject of a separate guide.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "launched by Registered FMEs (Retail)",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Only registered FME (Retail) can set up ETFs.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under Regulation 5 that tier cannot be an LLP and must have at least four directors, half of them independent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not be permitted in the form of an LLP or branch thereof",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "four (4) directors with at least fifty per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Second Schedule sets its net worth at USD 1 million, and Regulation 7(3) requires an additional key managerial person (KMP) responsible for fund management to be appointed before the offer document of its first retail scheme or ETF is filed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "3 Registered FME (Retail) USD 1,000,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "its first retail scheme or ETF, an additional KMP",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A retail scheme is launched by filing: under Regulation 43 a fiduciary-approved draft offer document is filed with IFSCA, with fees, at least 21 working days before launch.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "a draft offer document, duly approved by the fiduciaries",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "at least twenty-one (21) working days before the launch",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's comments must be incorporated before launch, and the offer document is valid for 12 months from the date of IFSCA's communication.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "comments of the Authority are incorporated",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "twelve (12) months from the date of",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 61 applies the same 21-working-day filing period to ETFs, and actively managed ETFs also need the prior approval of the exchange where they will list.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "at least twenty-one (21) working days before its launch",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Actively managed ETF shall require prior approval",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under Regulation 17(4), an FME intending to launch retail schemes needs IFSCA's prior approval for every person it appoints as a fiduciary.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "prior approval of the Authority for appointing any person",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions for retail schemes",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A retail scheme needs at least 20 investors, none holding more than 25%, and has six months from the close of the offer to comply.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "at least 20 investors with no single investor investing more than 25%",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "(6) months from the closure of the offer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It may be open-ended or close-ended and is constituted as a company or trust; a close-ended scheme runs for at least three years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "as a Company or a Trust",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "minimum tenure of a close-ended scheme shall be 3 years.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The minimum size is USD 3 million, and under Regulation 47(6) a scheme that misses it in time has a one-time option to extend the offer document's validity, against a fee.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "minimum corpus of USD 3 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "one-time option to extend the validity",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "As a general rule, Regulation 47 caps an open-ended scheme's unlisted securities at 15% of AUM, while a close-ended scheme may hold up to 50%, with a USD 10,000 minimum ticket once it exceeds 15%.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not exceed fifteen per cent. (15%) of the total AUM",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "not invest more than fifty per cent. (50%) in unlisted",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in unlisted securities, shall be USD 10,000",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A scheme may hold no more than 10% of AUM in one company or 25% in one sector, subject to the provisos in Regulation 47(3) and (4).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "10% of its AUM in securities of a single company",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "(25%) of its AUM in a single sector",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Derivatives are allowed only for hedging, and borrowing is capped at 20% of AUM.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "only for the purpose of hedging",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "maximum borrowing up to 20% of the AUM",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FME or its associate must invest in each scheme, subject to exemptions that now include index schemes and certain fund of funds schemes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(iii) an index scheme; or (iv) a fund of funds scheme",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "ETFs: structure, market makers and listing",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "ETFs must be listed and traded on a recognised stock exchange and may be equity index, debt index, commodity, hybrid or actively managed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "ETF shall be mandatorily listed and traded",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Hybrid ETFs (investing in 2 or more asset class)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An equity index ETF must track an index of at least ten stocks and replicate it to at least 95% of total assets, and a commodity ETF must hold at least 90% in its commodity or related instruments.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "minimum of ten (10) stocks as its constituents",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "extent of at least ninety-five per cent.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Commodity based ETFs shall invest at least ninety per cent.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Every ETF needs a market maker, market makers may create and redeem units directly with the FME, and the exchanges set detailed rules for market makers on matters such as spreads.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "mandatory for a FME to appoint a market maker",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "create units and seek redemptions directly",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "rules for market makers viz. maximum",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Among the triggers in Regulation 70, other investors may redeem directly with the FME without exit load if the units trade at a discount of more than 5% to NAV for the period set in clause (a), or if no quotes appear for five consecutive trading days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "directly approach the FME for redemption of ETFs",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "discount of more than five per cent. (5%)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "for five (5) consecutive trading days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FME computes ETF NAV daily and publishes it on its website.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "NAV of each ETF on a daily basis",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under Chapter VII listing of open-ended schemes is optional, while ETF units must be listed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "may list its open-ended schemes",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "ETF shall be mandatorily listed and traded",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under Regulation 114, an ETF already listed elsewhere may also undertake a secondary listing on an IFSC exchange, subject to the conditions that regulation sets.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "to undertake a secondary listing and trade",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "NAV of a retail scheme is disclosed daily for open-ended and weekly for close-ended schemes, counted from when the scheme commences investment activities, and the portfolio at least quarterly.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "daily basis in case of an open-ended scheme and at least on weekly basis",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in which the scheme commences investment activities",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "monies received from the contributors prior to achieving the minimum size",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Assets are valued by an independent service provider, except investments in other regulated schemes that are independently valued.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "valued by an independent service provider",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "in other scheme(s), that are regulated by a financial sector regulator",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 132 requires an independent custodian for retail schemes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "following schemes:- (a) Retail schemes;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Since 30 January 2026, a scheme may also be wound up where money was raised but the minimum corpus was not reached within the offer document's validity or extended validity, or where no investors have been onboarded, no funds collected and the FME chooses to wind it up.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "fails to achieve the minimum corpus during the validity or extended validity",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "When no investors have been onboarded into the scheme and no funds have been collected",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "From 1 December 2026 a Registered FME (Retail) must keep an independent website showing, for retail schemes, NAV, total expense ratio and distribution commission.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "A Registered FME (Retail) shall maintain an independent official website",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "Net Asset Value, the total expense ratio and its components, and distribution commission",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Second Amendment, in force from 10 September 2026, removed certificates of deposit from the parking proviso and confines money received before minimum size to capital-preserving, liquid instruments.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Second Amendment) Regulations, 2026, w.e.f. September 10, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the words and symbol “certificates of deposit,” shall be omitted",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "monies received from the contributors prior to achieving the minimum size",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "preservation of capital and adequate liquidity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It tied NAV and portfolio disclosure to the start of investment activities and added NAV methodology and conflicts of interest to the offer document.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in which the scheme commences investment activities",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "methodology of computation and disclosure of NAV",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the words and symbol “conflicts of interest,” shall be inserted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It replaced the fund of funds sector-cap test with one asking whether the underlying schemes are regulated at home and open to retail investors there.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "investing in other scheme(s) which are regulated by the concerned regulatory authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "permitted for offering to retail investors in their home jurisdiction(s)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It exempted index schemes, and fund of funds investing only in index schemes or passive ETFs, from the FME contribution, and confined the older fund of funds exemption to schemes without active management.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(iii) an index scheme; or (iv) a fund of funds scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "a fund of funds scheme investing only in index schemes or passive ETFs",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "does not involve active management by the FME",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also redefined associate, with a carve-out for scheme fiduciaries, and made fiduciaries confirm that service providers, including the custodian, are appointed before any investor agreement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall not be deemed to be an associate",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "before the execution of the agreement with any investor",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "appointed the custodian for the scheme, if applicable",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The circular of 10 April 2026 bars a scheme's fiduciary from also acting as its administrator, valuer, auditor or lender, with existing schemes given until 30 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall not appoint an entity acting as a fiduciary to a scheme, to provide fund administration, valuation, audit, and lending or financing services",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "comply with the provisions of this Circular by September 30, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The January 2026 amendment added the winding-up grounds noted above and gave schemes required to have an IFSC custodian 24 months from its commencement to appoint one, allowing a regulated custodian in India or abroad in the meantime.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "fails to achieve the minimum corpus during the validity or extended validity",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "such appointment may be made within twenty four (24) months",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "may appoint an independent custodian in India, or any foreign jurisdiction",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The FAQs of 3 August 2026 predate the Second Amendment, so on certificates of deposit, the fund of funds sector test and the contribution exemptions they describe the rules as they stood before 10 September 2026.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "FME may invest money in certificates of deposit",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "does not have investment in a single sector in excess of 25%",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "investing in scheme(s) which has such similar requirements",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Rules / Circulars, the latter shall prevail",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On legal form, the FAQs say a Registered FME (Retail) may be a company or its branch, while Regulation 5(1) bars that tier from being an LLP or branch thereof; the two are consistent if 'thereof' refers to the LLP, and if they are read as differing, the FAQs' own disclaimer makes the regulation govern.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "set up either as a Company or its branch",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "not be permitted in the form of an LLP or branch thereof",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Rules / Circulars, the latter shall prevail",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Chapter IV sets no minimum corpus, investor count, borrowing limit or FME contribution of its own for ETFs, relying instead on index norms, market makers and redemption triggers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "minimum of ten (10) stocks as its constituents",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "mandatory for a FME to appoint a market maker",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "directly approach the FME for redemption of ETFs",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Whether an ETF counts as a retail scheme for Regulations 44 to 52 and the custodian rule is not stated in terms, though the definition of retail scheme is broad.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "no ceiling as to number of investors",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "following schemes:- (a) Retail schemes;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a manager choosing GIFT City, the retail tier opens the widest investor base, but it comes with entity-level conditions of its own and IFSCA's prior approval of each fiduciary.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "four (4) directors with at least fifty per cent.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "3 Registered FME (Retail) USD 1,000,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "prior approval of the Authority for appointing any person",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2026 changes ease the economics of passive and fund of funds products while tightening governance over fiduciaries, valuation and early money.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a fund of funds scheme investing only in index schemes or passive ETFs",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "shall not appoint an entity acting as a fiduciary to a scheme, to provide fund administration, valuation, audit, and lending or financing services",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "appointed independent valuer for valuation of the portfolio of scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "preservation of capital and adequate liquidity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "ETFs add a market-structure layer, since liquidity depends on market makers and exchange rules the regulations leave to the exchanges.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "rules for market makers viz. maximum",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "create units and seek redemptions directly",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Only a Registered FME (Retail) may launch retail schemes and ETFs, by filing a fiduciary-approved draft offer document at least 21 working days before launch.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "Only registered FME (Retail) can set up ETFs.",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "a draft offer document, duly approved by the fiduciaries",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "at least twenty-one (21) working days before the launch",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A retail scheme needs at least 20 investors, none above 25%, and a minimum size of USD 3 million.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "at least 20 investors with no single investor investing more than 25%",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "minimum corpus of USD 3 million",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "ETFs must be listed and must appoint a market maker, and other investors may redeem directly when exchange liquidity fails.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "ETF shall be mandatorily listed and traded",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "mandatory for a FME to appoint a market maker",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "directly approach the FME for redemption of ETFs",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Second Amendment, in force from 10 September 2026, changed the NAV, parking, fund of funds and FME-contribution rules for retail schemes.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Second Amendment) Regulations, 2026, w.e.f. September 10, 2026",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "in which the scheme commences investment activities",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "a fund of funds scheme investing only in index schemes or passive ETFs",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The August 2026 FAQs predate that amendment, and on several retail points the regulations now say something different.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "FME may invest money in certificates of deposit",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "Rules / Circulars, the latter shall prevail",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A group planning a retail fund or ETF in GIFT IFSC faces entity-level conditions as well as scheme-level rules on investors, corpus and diversification.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "four (4) directors with at least fifty per cent.",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "at least 20 investors with no single investor investing more than 25%",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "10% of its AUM in securities of a single company",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Index schemes, and fund of funds investing only in index schemes or passive ETFs, no longer require the FME to commit its own money.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "a fund of funds scheme investing only in index schemes or passive ETFs",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "(iii) an index scheme; or (iv) a fund of funds scheme",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Service-provider choices are constrained, since a fiduciary cannot also be the administrator, valuer, auditor or lender.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "shall not appoint an entity acting as a fiduciary to a scheme, to provide fund administration, valuation, audit, and lending or financing services",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Public disclosure now runs through a dedicated website as well as the offer document.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 5,
+              "quote": "A Registered FME (Retail) shall maintain an independent official website",
+              "note": ""
+            },
+            {
+              "source": 5,
+              "quote": "Net Asset Value, the total expense ratio and its components, and distribution commission",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The regime shows how a regulator layers product rules onto a licensing tier, with exemptions tailored to fund of funds and index products.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "invests in other schemes whether in IFSC or India",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "(iii) an index scheme; or (iv) a fund of funds scheme",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "It also shows how FAQs can fall out of date when regulations are amended weeks later.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "FME may invest money in certificates of deposit",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "the words and symbol “certificates of deposit,” shall be omitted",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Within what period must a retail scheme meet the 20-investor, 25%-cap requirement?",
+        "options": [
+          "Before filing the offer document",
+          "Within 21 working days of launch",
+          "Within six months from the closure of the offer",
+          "Within 12 months of the first NAV"
+        ],
+        "answer": 2,
+        "why": "Regulation 44 allows up to six months from the closure of the offer.",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "(6) months from the closure of the offer",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "When may an investor other than a market maker redeem ETF units directly with the FME without exit load?",
+        "options": [
+          "Whenever the ETF trades at any discount to NAV",
+          "When no quotes are available on the exchange for five consecutive trading days",
+          "Only after the ETF is delisted",
+          "Never; only market makers may redeem"
+        ],
+        "answer": 1,
+        "why": "Regulation 70(b) makes five consecutive trading days without quotes one of the triggers.",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "for five (5) consecutive trading days",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which of these did the Second Amendment remove from the instruments a retail scheme may use to park money?",
+        "options": [
+          "Bank deposits",
+          "Overnight funds",
+          "Certificates of deposit",
+          "Money market instruments"
+        ],
+        "answer": 2,
+        "why": "It omitted the words certificates of deposit from the proviso to Regulation 46(1).",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "the words and symbol “certificates of deposit,” shall be omitted",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "377453326",
+      "alt": "A glass office tower at night with warm light glowing on each floor",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:23.143Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:12:00+05:30"
   }
 ]
