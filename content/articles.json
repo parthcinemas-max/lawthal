@@ -19233,5 +19233,3250 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T22:41:00+05:30"
+  },
+  {
+    "title": "Supreme Court on the Dharavi tender: a highest bid is not a contract, and mandamus cannot enforce one",
+    "shortTitle": "Dharavi tender: no mandamus",
+    "dek": "Dismissing Seclink's appeal, the Court held that no contract arose without the Letter of Award, upheld the 2020 cancellation and the 2022 re-tender, and said a writ court will not ordinarily order specific performance or award determinable damages.",
+    "eventDate": "2026-12-04",
+    "dateLabel": "Judgment",
+    "court": "Supreme Court of India",
+    "bench": "Justice M. M. Sundresh and Justice Prasanna B. Varale (judgment by Sundresh J)",
+    "citation": "Seclink Technologies Corporation v. The State of Maharashtra & Ors., 2026 INSC 1316, Civil Appeal arising out of SLP (C) No. 6090 of 2025 (judgment of 4 December 2026)",
+    "section": "supreme-court",
+    "audience": "india",
+    "format": "Deep dive",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 4 December 2026 a bench of Justices M. M. Sundresh and Prasanna B. Varale dismissed the appeal of Seclink Technologies Corporation against the State of Maharashtra and others, reported as 2026 INSC 1316.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Cause Title- Seclink Technologies Corporation v. State of Maharashtra and Others (Neutral Citation: 2026 INSC 1316)",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Date of Judgment- December 4, 2026 Coram- Justice M.M. Sundresh, Justice Prasanna B. Varale",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "[HEARD BY: HON. M.M. SUNDRESH AND HON. PRASANNA B. VARALE, JJ.]",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Justice Sundresh wrote the judgment, which, as LawStreet Journal's Ritu Raj records, upheld the Bombay High Court's decision of 20 December 2024 dismissing Seclink's writ petition.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "[ JUDGMENT BY: HON. MR. JUSTICE M.M. SUNDRESH ]",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "upheld the Bombay High Court ’s judgment of 20.12.2024, which had dismissed Seclink’s writ petition",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court departed from the High Court on one point only, Seclink's standing to attack the second tender, and that correction brought Seclink no substantive relief.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Supreme Court disagreed with the Bombay High Court only on Seclink’s standing to challenge the subsequent process.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Therefore, correcting the High Court’s view on standing did not entitle Seclink to substantive relief.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Ritu Raj records that Seclink's consortium was the highest bidder under the 2018 tender for the Dharavi redevelopment, at ₹7,200 crore; Verdictum reports the Court's finding that the prescribed Letter of Award was never issued.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the appellant-led consortium emerged as the highest bidder, quoting ₹7,200 crore",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "According to Ritu Raj, the State cancelled that tender by a Government Resolution of 5 November 2020 and floated a fresh tender with modified conditions on 1 October 2022, under which respondent No. 3 received a Letter of Award on 17 July 2023.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "a Government Resolution cancelling the tender followed on 05.11.2020",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "A fresh tender, with modified conditions, was floated on 01.10.2022, and respondent No. 3 was declared the highest bidder and issued a Letter of Award on 17.07.2023.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment names the winner only as respondent No. 3; LawStreet Journal, citing news reports, identifies it as Adani Properties Pvt. Ltd., and LawBeat's Aishwarya Iyer reports an award to Adani for ₹5,069 crore.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "identified in news reports as Adani Properties Pvt. Ltd.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "a new tender was issued in 2022 which was allotted to Adani for Rs. 5069 crore",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court worked in three steps: whether a contract had been formed, whether the cancellation and the new tender could be faulted, and what a writ court can give a bidder who loses out.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It also found the revised conditions were rationally connected to the railway land and the scale of redevelopment.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Such a remedy cannot be used to direct specific performance of a contract, nor can it be used to claim damages, especially when the loss is determinable.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On formation, it began from the rule that a tender document is only an invitation to offer, so that the bid is the offer and nothing binds until the authority accepts in the prescribed way.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A document of tender is only an invitation to offer.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the 2018 tender made the Letter of Award the point of acceptance, the Court held that there was no concluded contract until that letter was signed, whatever the bidder's rank.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "till the LoA is signed, there is no concluded contract",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It found support in Seclink's own letter of June 2019, which Ritu Raj reports suggested that the railway land be excluded, and which the Court read as showing that Seclink knew there was no concluded contract.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "suggesting that the railway land be excluded",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the appellant was aware that there was no concluded contract",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On the cancellation, Verdictum's Muhib Makhdoomi reports that Seclink argued the railway land was already part of the first tender, and that the Court found the cancellation followed deliberations by the Committee of Secretaries, advice from the Advocate General and approval by the Cabinet and State Government.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Seclink argued that railway land was already included in the earlier tender",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Court found that the cancellation followed deliberations by the Committee of Secretaries, advice from the Advocate General, and approval by the Cabinet and State Government.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Ritu Raj notes the Court's view that the burden of proving malice is onerous and that such allegations in tender matters attract stricter scrutiny.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the burden of proving malice is onerous, and allegations of malice in tender matters attract stricter scrutiny",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Makhdoomi adds that the Court found the revised conditions rationally connected to the railway land and to the scale of the redevelopment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "It also found the revised conditions were rationally connected to the railway land and the scale of redevelopment.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On remedy, the Court said that where an authority errs in not confirming a bid, the normal course is to seek compensation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "erred in not confirming the bid, the normal course would be to seek compensation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It held that mandamus cannot be used to direct specific performance of a contract or to claim damages, especially where the loss is determinable.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Such a remedy cannot be used to direct specific performance of a contract, nor can it be used to claim damages, especially when the loss is determinable.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The formation analysis pairs the Court's own statement of the invitation-to-offer rule with a passage from Anson recognising that a tender with a clear, orderly and familiar procedure may be an offer to consider all conforming tenders.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A document of tender is only an invitation to offer.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "if the invitation to tender prescribes a clear, orderly, and familiar procedure, it may be an offer to consider all conforming tenders",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the limits of review, Makhdoomi reports that the Court drew on Jagdish Mandal, Tata Cellular and Maa Binda Express Carrier, the authorities it cited on judicial review of tenders.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Referring to Jagdish Mandal v. State of Orissa, Tata Cellular v. Union of India and Maa Binda Express Carrier v. North-East Frontier Railway",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Agatha Shukla's weekly overview for Verdictum records the boundary those authorities preserve: writ interference remains available for apparent illegality, irrationality, mala fides, manifest arbitrariness or a colourable exercise of power.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The Apex Court clarified that writ interference remains available where action by a State instrumentality discloses apparent illegality, irrationality, mala fides, manifest arbitrariness or a colourable exercise of power.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read against those authorities, the remedy passage restates judicial restraint rather than inventing it; its contribution is to say together that mandamus will deliver neither specific performance nor determinable damages.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Referring to Jagdish Mandal v. State of Orissa, Tata Cellular v. Union of India and Maa Binda Express Carrier v. North-East Frontier Railway",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Such a remedy cannot be used to direct specific performance of a contract, nor can it be used to claim damages, especially when the loss is determinable.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The Supreme Court has held that a writ of mandamus cannot ordinarily be used to compel specific performance of a tender contract or claim determinable damages.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For bidders, the ruling places the risk of a post-bid change in scope on the bidder until the award letter is signed.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "till the LoA is signed, there is no concluded contract",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "annul the Selection Process and reject all Bids at any time without any liability",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Clause 2.6.1 of the 2018 tender let the authority annul the process and reject all bids at any time without liability, and without a concluded contract nothing displaced that power.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "annul the Selection Process and reject all Bids at any time without any liability",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "till the LoA is signed, there is no concluded contract",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Ritu Raj records that the redevelopment of about 75,000 sq. m. of railway quarters and buildings was not part of the original tender, and that the Court accepted changes including a higher net worth requirement of ₹20,000 crore for the expanded scope.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the redevelopment of about 75,000 sq. m. of existing railway quarters and buildings were not part of the tender",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "a higher net worth requirement of ₹20,000 crore in view of the expanded scope",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The commercial effect, on terms like these, is that an authority which reshapes a project after bids are opened may restart the process rather than negotiate the new scope with the highest bidder, provided the revised conditions are rational.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "annul the Selection Process and reject all Bids at any time without any liability",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It also found the revised conditions were rationally connected to the railway land and the scale of redevelopment.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "LawBeat's Aishwarya Iyer reports that the State attributed the fresh tender to the effect of COVID-19 and the Russia-Ukraine war on financial and economic conditions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The government contended that a fresh tender was issued because the financial and economic conditions were affected by COVID-19 and the Russia-Ukraine war.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "She also reports that the hearing followed Seclink's offer to raise its ₹7,200 crore bid by 20 per cent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "A Bench comprising Justices MM Sundresh and PB Varale had heard the case after Seclink said it would increase its offer of ₹7,200 crore by 20 per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A higher price could not help once the Court had held that no contract existed and that the new conditions were rationally connected to the larger project.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "till the LoA is signed, there is no concluded contract",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It also found the revised conditions were rationally connected to the railway land and the scale of redevelopment.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In writ proceedings, the result is that a losing bidder bears a cancellation unless it can show illegality, irrationality, mala fides, manifest arbitrariness or a colourable exercise of power.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The Apex Court clarified that writ interference remains available where action by a State instrumentality discloses apparent illegality, irrationality, mala fides, manifest arbitrariness or a colourable exercise of power.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "till the LoA is signed, there is no concluded contract",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The standing ruling widens access to court: where the modified conditions themselves disentitle a bidder, its failure to take part in the new tender does not bar a challenge.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "When the modification of conditions itself disentitles the appellant from participating, non-participation in the subsequent tender will not bar them from challenging it.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Yet the review on the merits stays deferential, as Seclink's own result shows, so the lower threshold opens the door without changing the standard applied once inside.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "When the modification of conditions itself disentitles the appellant from participating, non-participation in the subsequent tender will not bar them from challenging it.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Therefore, correcting the High Court’s view on standing did not entitle Seclink to substantive relief.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For authorities, the judgment rewards layered decision-making, since the cancellation was tested against a record of deliberation by the Committee of Secretaries, the Advocate General and the Cabinet.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Court found that the cancellation followed deliberations by the Committee of Secretaries, advice from the Advocate General, and approval by the Cabinet and State Government.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For contract drafters, it shows how much turns on a clearly stated mode of acceptance and a broad annulment clause.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "annul the Selection Process and reject all Bids at any time without any liability",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The judgment says compensation is the normal course where a bid is wrongly left unconfirmed, yet it does not say whether Seclink itself has any such claim.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "erred in not confirming the bid, the normal course would be to seek compensation",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "not being part of the lis and, in any case, such an exercise is not expected from a Constitutional Court",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It declined the alternative prayer for compensation because the prayer was not part of the lis and because such an exercise is not expected of a constitutional court.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not being part of the lis and, in any case, such an exercise is not expected from a Constitutional Court",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Neither reason is a finding that no civil claim exists, so the question remains undecided, although the Court's reading of Seclink's June 2019 letter bears on it.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not being part of the lis and, in any case, such an exercise is not expected from a Constitutional Court",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the appellant was aware that there was no concluded contract",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "There is also a tension: the tender allowed annulment without any liability and the Court found no concluded contract, so the legal basis of the compensation it calls the normal course is left unidentified.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "annul the Selection Process and reject all Bids at any time without any liability",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "erred in not confirming the bid, the normal course would be to seek compensation",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "till the LoA is signed, there is no concluded contract",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The strongest alternative reading comes from the passage the Court itself quoted: Anson notes that a tender prescribing a clear, orderly and familiar procedure may be an offer to consider all conforming tenders.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "if the invitation to tender prescribes a clear, orderly, and familiar procedure, it may be an offer to consider all conforming tenders",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On that reading, a detailed tender could bind the authority to a fair process towards conforming bidders before any award letter, and a breach could sound in damages.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "if the invitation to tender prescribes a clear, orderly, and familiar procedure, it may be an offer to consider all conforming tenders",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "erred in not confirming the bid, the normal course would be to seek compensation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court did not build on that passage; it treated the signed Letter of Award as the only acceptance the tender allowed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "till the LoA is signed, there is no concluded contract",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its remedy holding does not shut the door on such a claim, since it points to compensation, not mandamus, as the normal course for a wrongly unconfirmed bid.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "erred in not confirming the bid, the normal course would be to seek compensation",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Such a remedy cannot be used to direct specific performance of a contract, nor can it be used to claim damages, especially when the loss is determinable.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "LawBeat's Aishwarya Iyer describes Seclink as a Seychelles-based firm, and Ritu Raj notes that the project's lead partner was to be chosen through global bidding.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "In December 2024, Bombay High Court had dismissed a petition filed by the Seychelles-based firm",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "a lead partner to be chosen through global bidding",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign bidder reading the judgment would ask three questions: when exactly acceptance occurs under an Indian tender, how far an annulment clause protects the authority, and which forum hears a claim for loss.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "annul the Selection Process and reject all Bids at any time without any liability",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "erred in not confirming the bid, the normal course would be to seek compensation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment answers the first two clearly on these tender terms, but on the third it points only to compensation as the ordinary course without naming a forum.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "till the LoA is signed, there is no concluded contract",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "annul the Selection Process and reject all Bids at any time without any liability",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "erred in not confirming the bid, the normal course would be to seek compensation",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Nothing remains before the Supreme Court in this appeal, and the High Court's judgment of 20 December 2024 stands.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "upheld the Bombay High Court ’s judgment of 20.12.2024, which had dismissed Seclink’s writ petition",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Supreme Court disagreed with the Bombay High Court only on Seclink’s standing to challenge the subsequent process.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Any further proceedings by Seclink for compensation would be separate from the appeal the Court decided.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not being part of the lis and, in any case, such an exercise is not expected from a Constitutional Court",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The broader point to follow is how courts apply these limits on mandamus in other tender challenges.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Such a remedy cannot be used to direct specific performance of a contract, nor can it be used to claim damages, especially when the loss is determinable.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The Supreme Court has held that a writ of mandamus cannot ordinarily be used to compel specific performance of a tender contract or claim determinable damages.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Under the 2018 Dharavi tender, being declared highest bidder created no contract because the Letter of Award was never issued.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "till the LoA is signed, there is no concluded contract",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Court found no ground to fault the 2020 cancellation or the revised conditions of the 2022 tender.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Court found that the cancellation followed deliberations by the Committee of Secretaries, advice from the Advocate General, and approval by the Cabinet and State Government.",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "It also found the revised conditions were rationally connected to the railway land and the scale of redevelopment.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Mandamus cannot ordinarily be used to direct specific performance of a tender contract or to claim damages where the loss is determinable.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Such a remedy cannot be used to direct specific performance of a contract, nor can it be used to claim damages, especially when the loss is determinable.",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "The Supreme Court has held that a writ of mandamus cannot ordinarily be used to compel specific performance of a tender contract or claim determinable damages.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A bidder excluded by new tender conditions may challenge the new tender without having bid, but Seclink gained nothing from that correction.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "When the modification of conditions itself disentitles the appellant from participating, non-participation in the subsequent tender will not bar them from challenging it.",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "Therefore, correcting the High Court’s view on standing did not entitle Seclink to substantive relief.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Until an award letter is issued in the mode the tender prescribes, a winning rank gives no enforceable contract right.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "till the LoA is signed, there is no concluded contract",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "A broad annulment clause, read with the ruling, leaves the authority free to restart a process when scope changes after bids open, provided the revised conditions are rational.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "annul the Selection Process and reject all Bids at any time without any liability",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "It also found the revised conditions were rationally connected to the railway land and the scale of redevelopment.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Claims for loss from an unconfirmed bid are steered away from writ courts towards compensation proceedings.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "erred in not confirming the bid, the normal course would be to seek compensation",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "Such a remedy cannot be used to direct specific performance of a contract, nor can it be used to claim damages, especially when the loss is determinable.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Compare the Court's offer-and-acceptance analysis with the Anson passage it quoted on tenders as possible offers to consider conforming bids.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "A document of tender is only an invitation to offer.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "if the invitation to tender prescribes a clear, orderly, and familiar procedure, it may be an offer to consider all conforming tenders",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note the separate holding on standing for a non-participant excluded by new conditions.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "When the modification of conditions itself disentitles the appellant from participating, non-participation in the subsequent tender will not bar them from challenging it.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "Constitution of India, Article 226 (writ jurisdiction)",
+      "2018 Dharavi tender, clauses 2.3.6 and 2.6.1"
+    ],
+    "tags": [
+      "tenders",
+      "public procurement",
+      "writ of mandamus",
+      "contract formation",
+      "Dharavi",
+      "judicial review",
+      "Supreme Court"
+    ],
+    "quiz": [
+      {
+        "q": "What did the Court treat as the required mode of acceptance under the 2018 Dharavi tender?",
+        "options": [
+          "Opening of the financial bids",
+          "Notification as highest bidder",
+          "Issue of the Letter of Award",
+          "Cabinet approval"
+        ],
+        "answer": 2,
+        "why": "The Court held no contract was concluded because the prescribed Letter of Award was never issued.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What did the Court say mandamus cannot be used for?",
+        "options": [
+          "Reviewing any tender decision",
+          "Specific performance or determinable damages",
+          "Challenging a cancelled tender",
+          "Examining mala fides"
+        ],
+        "answer": 1,
+        "why": "The Court held that mandamus cannot direct specific performance or claim damages, especially when the loss is determinable.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Such a remedy cannot be used to direct specific performance of a contract, nor can it be used to claim damages, especially when the loss is determinable.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "On which point did the Supreme Court disagree with the Bombay High Court?",
+        "options": [
+          "Existence of a contract",
+          "Malice in the cancellation",
+          "Seclink's standing to challenge the 2022 tender",
+          "Rationality of new conditions"
+        ],
+        "answer": 2,
+        "why": "The Court disagreed with the High Court only on Seclink's standing to challenge the subsequent tender.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Supreme Court disagreed with the Bombay High Court only on Seclink’s standing to challenge the subsequent process.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Seclink Technologies Corporation v. The State of Maharashtra & Ors., 2026 INSC 1316 (judgment)",
+        "url": "https://indiankanoon.org/doc/164861375/",
+        "publisher": "Supreme Court of India (text via Indian Kanoon)",
+        "byline": "",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Daily Cause List dated 04-12-2026, Court No. 4 (supplementary list)",
+        "url": "https://api.sci.gov.in/jonew/cl/2026-12-04/M_J_2.pdf",
+        "publisher": "Supreme Court of India",
+        "byline": "",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Writ Of Mandamus Cannot Ordinarily Be Used To Secure Specific Performance Of Tender Contract Or Determinable Damages: Supreme Court",
+        "url": "https://www.verdictum.in/supreme-court/seclink-technologies-corporation-v-state-of-maharashtra-and-others-2026-insc-1316-1627175",
+        "publisher": "Verdictum",
+        "byline": "Muhib Makhdoomi",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "Weekly Overview | Supreme Court Judgments: November 30 – December 4, 2026",
+        "url": "https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-november-30-december-4-2026-1627286",
+        "publisher": "Verdictum",
+        "byline": "Agatha Shukla",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Dharavi Tender: SC Explains Malice in Fact vs Malice in Law",
+        "url": "https://lawstreet.co/judiciary/dharavi-tender-sc-explains-malice-in-fact-vs-malice-in-law",
+        "publisher": "LawStreet Journal",
+        "byline": "Ritu Raj",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Supreme Court Rejects Seclink Technologies' Plea Against Dharavi Redevelopment Tender Allotment To Adani",
+        "url": "https://lawbeat.in/top-stories/supreme-court-rejects-seclink-technologies-plea-against-dharavi-redevelopment-tender-allotment-to-adani-1657692",
+        "publisher": "LawBeat",
+        "byline": "Aishwarya Iyer",
+        "date": "2026-12-04"
+      }
+    ],
+    "significance": 6,
+    "slug": "sc-dharavi-tender-mandamus-no-specific-performance-seclink-20261204",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "130596395",
+      "alt": "A gold-nibbed fountain pen on black",
+      "focus": "55% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:15:57.154Z",
+      "flagsAcknowledged": [
+        "allegation"
+      ]
+    },
+    "publishAt": "2026-12-13T22:45:00+05:30"
+  },
+  {
+    "title": "Supreme Court: consenting to an arbitrator's appointment waives a limitation objection to the Section 11 petition",
+    "shortTitle": "Section 11 limitation waived",
+    "dek": "The Court separated limitation for seeking an appointment from limitation of the claims, and sent an award on a ₹22.37 crore claim back to the same arbitrator on the second question alone, without disturbing it.",
+    "eventDate": "2026-12-04",
+    "dateLabel": "Judgment",
+    "court": "Supreme Court of India",
+    "bench": "Justice J.B. Pardiwala and Justice K. Vinod Chandran (judgment by K. Vinod Chandran J)",
+    "citation": "Dhanalakshmi Srinivasan Charitable and Educational Trust v. M/s. Consolidated Construction Consortium Ltd., 2026 INSC 1314, Civil Appeal arising out of SLP (C) No. 22171 of 2026 (judgment of 4 December 2026)",
+    "section": "supreme-court",
+    "audience": "india",
+    "format": "Deep dive",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 4 December 2026 a bench of Justices J.B. Pardiwala and K. Vinod Chandran of the Supreme Court decided the appeal of Dhanalakshmi Srinivasan Charitable and Educational Trust against M/s. Consolidated Construction Consortium Ltd., reported as 2026 INSC 1314.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Date of Judgment- December 4, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Coram- Justice J.B. Pardiwala, Justice K. Vinod Chandran",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Dhanalakshmi Srinivasan Charitable and Educational Trust v. M/s. Consolidated Construction Consortium Ltd. (Neutral Citation: 2026 INSC 1314)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Justice K. Vinod Chandran wrote the judgment, and the appeal was disposed of with directions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "JUDGEMENT K. VINOD CHANDRAN, J. Leave granted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Court made the observations while disposing of an appeal",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court held that a party which consented to the appointment of an arbitrator, without objecting that the Section 11(6) petition was filed out of time, cannot raise that objection afterwards before the arbitral tribunal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "In this case, the Section 11(6) petition was filed beyond three years from the notice invoking arbitration, yet the ground was held to be waived.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "stands waived and there is no question of it being raised before the sole Arbitrator",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It held, in the same breath, that whether the claims themselves were already time-barred when arbitration was invoked is a separate question that the tribunal must decide.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The court clarified that the limitation period for seeking the appointment of an Arbitrator is different from the limitation period for the underlying claims.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "If the notice for arbitration itself was beyond the period of limitation",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Finding that the sole arbitrator had wrongly treated that second question as closed, the Court did not set aside the award, which the courts had already upheld under Sections 34 and 37.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "it did not set aside the award, which had been sustained under Sections 34 and 37",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "This was a wrong understanding since the directions issued by the High Court",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Instead, with both sides agreeing, it sent the matter back to the same arbitrator to decide only whether the substantive claims were within time, a course LiveLawBiz's Kirit Singhania reports as a remit without disturbing the award.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the Court therefore considered it appropriate to remit the matter without disturbing the award at this stage",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The result is a two-part rule: one limitation objection can be lost at the appointment stage, while the other survives and belongs to the tribunal.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Even if a party consents to the appointment of an Arbitrator and participates in the proceedings, it can still argue that the claims are time-barred.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "In this case, the Section 11(6) petition was filed beyond three years from the notice invoking arbitration, yet the ground was held to be waived.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "As Verdictum's Agatha Shukla reports, the contractor invoked arbitration by a notice of 8 November 2012, claiming ₹22.37 crore from the Trust.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "issued a notice invoking arbitration on November 8, 2012, seeking Rs 22.37 crore from the appellant",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its Section 11(6) petition was filed on 4 August 2016, more than three years after that notice, and the Chief Justice of the Madras High Court appointed the arbitrator on 18 November 2016 with the Trust's consent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The Section 11(6) petition had been filed on August 4, 2016, more than three years after the notice",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "appointed on 18.11.2016 by the Chief Justice of the High Court of Judicature at Madras",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "because it had consented to the appointment of the Arbitrator and participated in the proceedings without objection",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An application before the arbitrator to dismiss the claim on limitation was disposed of on 15 July 2017.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "An application to dismiss the claim on limitation was disposed of by the arbitrator on July 15, 2017.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 13 September 2017 the High Court held that an objection to the timing of the Section 11 petition could not be taken before the tribunal, but left the limitation of the claim itself to the tribunal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Endorsing the High Court's view, the Court said Section 16 allows a party to challenge the Tribunal's own jurisdiction as a preliminary issue",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "limitation of the claim itself \"shall be considered and decided by the Tribunal in due course\"",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Supreme Court endorsed both limbs and, as Verdictum summarises it, explained the first through Section 11(6-A), inserted in 2015, which confines the referral court to a narrow inquiry that includes whether the right High Court has been approached.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "after the 2015 insertion of Section 11(6-A), the referral court confines itself to whether the correct High Court has been approached",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Relying on Arif Azim and Aslam Ismail Khan Deshmukh, it treated the timeliness of the Section 11 petition as a matter for a limited check by the referral court, with the claims' limitation left to the arbitrator.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "and leaves the claim's limitation to the arbitrator",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The court clarified that the limitation period for seeking the appointment of an Arbitrator is different from the limitation period for the underlying claims.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 16 lets a party contest the tribunal's own jurisdiction, but the Court held that it cannot be used to contest the jurisdiction the High Court exercised in appointing the tribunal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Endorsing the High Court's view, the Court said Section 16 allows a party to challenge the Tribunal's own jurisdiction as a preliminary issue",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "it cannot challenge, before the Tribunal, the jurisdiction exercised by the High Court in appointment of the Tribunal itself",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the Trust did not raise the delay, consented to the appointment and then took part in the arbitration, the ground was treated as waived even though the petition had in fact been filed more than three years after the notice.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "because it had consented to the appointment of the Arbitrator and participated in the proceedings without objection",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "In this case, the Section 11(6) petition was filed beyond three years from the notice invoking arbitration, yet the ground was held to be waived.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The claims' limitation stood on a different footing: if the notice invoking arbitration came after the period for the substantive claim had run, the tribunal had to consider it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "If the notice for arbitration itself was beyond the period of limitation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "LiveLawBiz's Kirit Singhania reports that the arbitrator treated that question as already decided; the Court held this a wrong understanding of the High Court's directions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "However, the Arbitrator treated the latter issue as already decided and proceeded to pass an award against the Trust.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "This was a wrong understanding since the directions issued by the High Court",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2017 High Court order that the Court approved had drawn on SBP & Co. and Boghara Polyfab, together with the 2015 amendment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "noticed SBP & Co. v. Patel Engineering Ltd. and Another",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also used J.C. Budhraja to separate the limitation for a claim from the limitation for a Section 11 petition, which arises only when the other side fails to act on the notice.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the latter arising only when the other side fails to comply with the notice",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Arif Azim, a three-judge bench decision, had already drawn that distinction between the two periods, and the present case applies it rather than extending it.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The court clarified that the limitation period for seeking the appointment of an Arbitrator is different from the limitation period for the underlying claims.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "and leaves the claim's limitation to the arbitrator",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On remedy, the Court reviewed Kinnari Mullick, Dyna Technologies and I-Pay Clearing Services; LiveLawBiz reads them, as the Court did, as allowing a court to defer a Section 34 challenge for the tribunal to cure a defect only on a party's written application.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "this power is limited to cases where a party makes a written application seeking such an opportunity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same line of cases, as the Court summarised it, forbids sending an award back to the tribunal once it has been set aside.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "there can be no remit after setting aside the award on any of the grounds under Section 34",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The route the Court took came instead from Mutha Construction, which recognised that parties may agree to a fresh decision by the same arbitrator.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the parties could still agree for fresh arbitration by the same Arbitrator",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The money at stake is a ₹22.37 crore claim, and the award on it had survived challenges under both Section 34 and Section 37.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "issued a notice invoking arbitration on November 8, 2012, seeking Rs 22.37 crore from the appellant",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "An award was later passed against the appellant and sustained under Sections 34 and 37.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The contractor therefore keeps an award that two layers of courts have upheld, but its value now rests on a single finding on whether the claims were in time when arbitration began.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "it did not set aside the award, which had been sustained under Sections 34 and 37",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "If the notice for arbitration itself was beyond the period of limitation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Verdictum's Agatha Shukla reports that the contractor at first objected to sending the matter back, the consequence of such an objection being that the entire award would be set aside.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "It objected to a remand because, it said, the consequence of an objection would be setting aside the entire award.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For the paying side, the procedural objection to the late Section 11 petition is gone, but the more substantial defence, that the claims were already out of time when the 2012 notice issued, remains open.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "stands waived and there is no question of it being raised before the sole Arbitrator",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "If the notice for arbitration itself was beyond the period of limitation",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The cost is split: the contractor carries the risk of one more round on limitation, while the Trust bears the consequence of its consent.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "because it had consented to the appointment of the Arbitrator and participated in the proceedings without objection",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the Court therefore considered it appropriate to remit the matter without disturbing the award at this stage",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The decision makes the hearing of the Section 11 petition the point at which delay in filing that petition must be raised, and treats consent to the appointment as giving the point up.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "In this case, the Section 11(6) petition was filed beyond three years from the notice invoking arbitration, yet the ground was held to be waived.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "because it had consented to the appointment of the Arbitrator and participated in the proceedings without objection",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the appointment here was made by consent, the consequence attaches to agreement as well as to silence.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "appointed on 18.11.2016 by the Chief Justice of the High Court of Judicature at Madras",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "because it had consented to the appointment of the Arbitrator and participated in the proceedings without objection",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For arbitrators, the case shows the risk of treating a framed issue as closed by an order on a different limitation question.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "However, the Arbitrator treated the latter issue as already decided and proceeded to pass an award against the Trust.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "This was a wrong understanding since the directions issued by the High Court",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For courts, it shows a consent-based way of sending a single issue back while the award stays intact, distinct from Section 34(4), which needs a written application and cannot follow a setting aside.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the Court therefore considered it appropriate to remit the matter without disturbing the award at this stage",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "this power is limited to cases where a party makes a written application seeking such an opportunity",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "there can be no remit after setting aside the award on any of the grounds under Section 34",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The judgment does not say what becomes of the award if the arbitrator now finds that the claims were time-barred when arbitration was invoked.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the Court therefore considered it appropriate to remit the matter without disturbing the award at this stage",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "approach the Sections 34 and 37 Courts, but confined to that issue",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It provides only that the party prejudiced by that finding may approach the Section 34 and 37 courts on that issue alone, leaving open how a finding against the claimant would sit with an award the Court chose not to disturb.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "approach the Sections 34 and 37 Courts, but confined to that issue",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "it did not set aside the award, which had been sustained under Sections 34 and 37",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Nor does it consider whether consent to an appointment expressed to be subject to objections would have preserved the point, because the waiver here rested on consent and participation together.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "because it had consented to the appointment of the Arbitrator and participated in the proceedings without objection",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "stands waived and there is no question of it being raised before the sole Arbitrator",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A further question is left untouched: whether a referral court, conducting the limited check that Arif Azim allows, must act on an obviously late Section 11 petition even when the other side agrees to the appointment.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "In this case, the Section 11(6) petition was filed beyond three years from the notice invoking arbitration, yet the ground was held to be waived.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "after the 2015 insertion of Section 11(6-A), the referral court confines itself to whether the correct High Court has been approached",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The contractor's reading, as Verdictum reports it, was that the arbitrator had found the Trust to have abandoned its limitation plea, so that nothing remained to decide.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The respondent said the arbitrator had found the appellant abandoned the plea.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court did not accept it because the High Court's 2017 directions had expressly left the claims' limitation to the tribunal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "This was a wrong understanding since the directions issued by the High Court",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "limitation of the claim itself \"shall be considered and decided by the Tribunal in due course\"",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A second reading would treat a valid limitation ground against the Section 11 petition as a bar that consent cannot cure, given that the petition was filed more than three years after the notice.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The Section 11(6) petition had been filed on August 4, 2016, more than three years after the notice",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "In this case, the Section 11(6) petition was filed beyond three years from the notice invoking arbitration, yet the ground was held to be waived.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court instead grounded waiver in the narrow scope of the referral inquiry and the limits of Section 16, which together leave no later forum for that objection.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "it cannot challenge, before the Tribunal, the jurisdiction exercised by the High Court in appointment of the Tribunal itself",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "after the 2015 insertion of Section 11(6-A), the referral court confines itself to whether the correct High Court has been approached",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A third reading, drawn from the strict Section 34(4) cases, would have left the Court to set the award aside rather than send one issue back.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "there can be no remit after setting aside the award on any of the grounds under Section 34",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "this power is limited to cases where a party makes a written application seeking such an opportunity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court avoided that result through the parties' consent, following Mutha Construction rather than extending the statutory power.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the parties could still agree for fresh arbitration by the same Arbitrator",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the Court therefore considered it appropriate to remit the matter without disturbing the award at this stage",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A foreign party may read the decision as dividing limitation in Indian arbitration between two decision-makers: the referral court for the appointment petition and the tribunal for the claims.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The court clarified that the limitation period for seeking the appointment of an Arbitrator is different from the limitation period for the underlying claims.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "If the notice for arbitration itself was beyond the period of limitation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An overseas counterparty would ask whether agreeing to an appointment before an Indian court is treated as giving up procedural objections to that application, and on these facts it was.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "because it had consented to the appointment of the Arbitrator and participated in the proceedings without objection",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "stands waived and there is no question of it being raised before the sole Arbitrator",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It would also note that the Supreme Court chose to keep an award already upheld under Sections 34 and 37 rather than restart the arbitration.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "it did not set aside the award, which had been sustained under Sections 34 and 37",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the Court therefore considered it appropriate to remit the matter without disturbing the award at this stage",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The parties were directed to appear before the arbitrator on 9 December 2026 for a hearing confined to the limitation of the substantive claims.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The parties were directed to appear before the Arbitrator on December 9, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "If the notice for arbitration itself was beyond the period of limitation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Whatever the arbitrator finds, any challenge under Sections 34 and 37 is confined to that issue.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "approach the Sections 34 and 37 Courts, but confined to that issue",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "A party that consents to an arbitrator's appointment without objecting to a late Section 11(6) petition cannot raise that delay later before the tribunal.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "In this case, the Section 11(6) petition was filed beyond three years from the notice invoking arbitration, yet the ground was held to be waived.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "stands waived and there is no question of it being raised before the sole Arbitrator",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Section 16 lets a party contest the tribunal's own jurisdiction, not the jurisdiction the High Court exercised in appointing it.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "it cannot challenge, before the Tribunal, the jurisdiction exercised by the High Court in appointment of the Tribunal itself",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Whether the claims were time-barred when arbitration was invoked remains a question the tribunal must decide.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "If the notice for arbitration itself was beyond the period of limitation",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "Even if a party consents to the appointment of an Arbitrator and participates in the proceedings, it can still argue that the claims are time-barred.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Court left the award standing and, on consent, sent only the claims' limitation back to the same arbitrator.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "the Court therefore considered it appropriate to remit the matter without disturbing the award at this stage",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "it did not set aside the award, which had been sustained under Sections 34 and 37",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Consent to an appointment at the Section 11 stage now carries the loss of any objection that the petition itself was late.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "because it had consented to the appointment of the Arbitrator and participated in the proceedings without objection",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "stands waived and there is no question of it being raised before the sole Arbitrator",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "A defence that the claims were time-barred when arbitration began is not lost by that consent and is decided by the tribunal.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "Even if a party consents to the appointment of an Arbitrator and participates in the proceedings, it can still argue that the claims are time-barred.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "An award upheld under Sections 34 and 37 can still be reopened on a single issue where the tribunal failed to decide it.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "it did not set aside the award, which had been sustained under Sections 34 and 37",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "approach the Sections 34 and 37 Courts, but confined to that issue",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Distinguish the limitation period for a Section 11 petition from the limitation period for the substantive claims, as Arif Azim did.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "The court clarified that the limitation period for seeking the appointment of an Arbitrator is different from the limitation period for the underlying claims.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note the Court's reading of Section 34(4): deferral for the tribunal to cure a defect requires a party's written application.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "this power is limited to cases where a party makes a written application seeking such an opportunity",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare the J.C. Budhraja point that Section 11 limitation arises only when the other side fails to act on the notice.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the latter arising only when the other side fails to comply with the notice",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "Arbitration and Conciliation Act, 1996, Sections 11(6), 11(6-A), 16, 34(4) and 37"
+    ],
+    "tags": [
+      "arbitration",
+      "limitation",
+      "Section 11",
+      "Section 16",
+      "waiver",
+      "Supreme Court"
+    ],
+    "quiz": [
+      {
+        "q": "Where must an objection that a Section 11(6) petition was filed out of time be raised?",
+        "options": [
+          "Before the arbitral tribunal under Section 16",
+          "Before the referral court hearing the Section 11 petition",
+          "In a Section 34 challenge to the award",
+          "In a Section 37 appeal"
+        ],
+        "answer": 1,
+        "why": "The Court held that Section 16 does not allow the tribunal to examine the jurisdiction the High Court exercised in appointing it, so the delay had to be raised at the Section 11 stage and was otherwise waived.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "it cannot challenge, before the Tribunal, the jurisdiction exercised by the High Court in appointment of the Tribunal itself",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "In this case, the Section 11(6) petition was filed beyond three years from the notice invoking arbitration, yet the ground was held to be waived.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Who decides whether the substantive claims were time-barred when arbitration was invoked?",
+        "options": [
+          "The referral court",
+          "The Chief Justice's designate",
+          "The arbitral tribunal",
+          "The Section 37 appellate court in the first instance"
+        ],
+        "answer": 2,
+        "why": "The Court held that if the notice invoking arbitration was beyond the limitation period for the claim, the tribunal must consider it.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "If the notice for arbitration itself was beyond the period of limitation",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "On what basis did the Supreme Court send the limitation issue back without setting aside the award?",
+        "options": [
+          "A Section 34(4) application by the respondent",
+          "The consent of both parties",
+          "A finding of patent illegality",
+          "A direction under Section 11(6-A)"
+        ],
+        "answer": 1,
+        "why": "With both sides agreeing, the Court sent the issue back without disturbing the award, following Mutha Construction.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "the Court therefore considered it appropriate to remit the matter without disturbing the award at this stage",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "the parties could still agree for fresh arbitration by the same Arbitrator",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Dhanalakshmi Srinivasan Charitable and Educational Trust v. M/s. Consolidated Construction Consortium Ltd., 2026 INSC 1314 (judgment)",
+        "url": "https://www.sci.gov.in/sci-get-pdf/?diary_no=185892026&type=j&order_date=2026-12-04&from=latest_judgements_order",
+        "publisher": "Supreme Court of India",
+        "byline": "",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Even Valid Limitation Objection To Application U/S 11(6) A&C Act Cannot Be Later Raised Before Arbitral Tribunal After Consenting To Appointment: Supreme Court",
+        "url": "https://www.verdictum.in/supreme-court/dhanalakshmi-srinivasan-charitable-and-educational-trust-v-ms-consolidated-construction-consortium-ltd-limitation-setting-award-1627132",
+        "publisher": "Verdictum",
+        "byline": "Agatha Shukla",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Arbitrator Must Examine Whether Claims Are Time-Barred Despite Party's Consent To Appointment: Supreme Court",
+        "url": "https://www.livelawbiz.com/arbitration/supreme-court/arbitrator-must-examine-whether-claims-are-time-barred-despite-partys-consent-to-appointment-supreme-court-561575",
+        "publisher": "LiveLawBiz",
+        "byline": "Kirit Singhania",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Weekly Overview| Supreme Court Judgments: November 30 – December 4, 2026",
+        "url": "https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-november-30-december-4-2026-1627286",
+        "publisher": "Verdictum",
+        "byline": "Agatha Shukla",
+        "date": "2026-12-08"
+      }
+    ],
+    "significance": 6,
+    "slug": "sc-limitation-objection-waived-after-consent-arbitrator-20261204",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "130596395",
+      "alt": "A gold-nibbed fountain pen on black",
+      "focus": "55% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:15:57.242Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T22:46:00+05:30"
+  },
+  {
+    "title": "Supreme Court: empty LPG cylinders are not 'packing materials' for Karnataka entry tax",
+    "shortTitle": "LPG cylinders and entry tax",
+    "dek": "Reading 'and the like' in Entry 66(ii) against its heading and the Sales Tax Act's separate 'Containers' entry, the Court reversed the Karnataka High Court for the 1991-1998 period.",
+    "eventDate": "2026-12-02",
+    "dateLabel": "Judgment",
+    "court": "Supreme Court of India",
+    "bench": "Justice J.B. Pardiwala and Justice K. Vinod Chandran (judgment by K. Vinod Chandran J)",
+    "citation": "M/s Indian Oil Corporation Limited v. The State of Karnataka, 2026 INSC 1311, Civil Appeal Nos. 11435-11436 of 2011 with connected appeals (judgment of 2 December 2026)",
+    "section": "supreme-court",
+    "audience": "india",
+    "format": "Deep dive",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 2 December 2026 a bench of Justices J.B. Pardiwala and K. Vinod Chandran of the Supreme Court held that empty LPG cylinders are not taxable as packing materials under the Karnataka Tax on Entry of Goods Act, 1979.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The Supreme Court on Wednesday (December 2) held that LPG cylinders cannot be treated as “packing materials”",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "A bench of Justice JB Pardiwala and Justice K. Vinod Chandran",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment, written by Justice Vinod Chandran, allowed the appeals of Indian Oil Corporation Limited and of other assessees and reversed the Karnataka High Court.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the judgment authored by Justice Chandran observed that the items mentioned in Entry 66(ii) belonged to the category of packing materials",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The Court allowed appeals filed by Indian Oil Corporation Limited and other assessees",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "it allowed Indian Oil Corporation Limited’s appeals and reversed the Karnataka High Court’s decision that treated the cylinders as subject to entry tax",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The dispute concerned empty cylinders that oil companies bought in order to supply gas to consumers, and the tax period ran from 1 April 1991 to 31 March 1998.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Empty LPG cylinders purchased by oil companies for supplying gas to consumers are not liable to entry tax",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The disputed notifications covered the period from April 1, 1991, to March 31, 1998.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The High Court had treated LPG cylinders as akin to steel drums and barrels and had upheld entry tax on them at 2 per cent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "it treated LPG cylinders as articles similar to steel drums and barrels and held them taxable at 2%",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "against a Karnataka High Court ruling that had upheld a 2% entry tax on LPG cylinders under the category of packing materials",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In doing so it followed its own earlier Division Bench decision of 26 February 2010 in the Jyothi Gas case (C.R.P. No. 366 of 2007).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The impugned judgment followed another Division Bench decision dated 26.02.2010 in C.R.P. No.366 of 2007",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Supreme Court's answer is narrow in form, since it concerns one clause of one schedule entry, but its method of classification reaches further than the result.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the judgment authored by Justice Chandran observed that the items mentioned in Entry 66(ii) belonged to the category of packing materials",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The entry in question, Entry 66(ii) of the First Schedule, lists tin plate containers, foil, tubes, and aluminium or steel drums, barrels and crates, followed by the words 'and the like'.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "tin plate containers (cans, tins and boxes) tin sheets, aluminium foil, aluminium tubes, collapsible tubes, aluminium or steel drums, barrels and crates and the like",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court first refused to use Section 2(B) of the Entry Tax Act, which borrows undefined words and expressions from the Karnataka Sales Tax Act, 1957, as a bridge between the two Schedules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Words and expressions used in this Act, but not defined, shall have the meaning assigned to them in the Karnataka Sales Tax Act, 1957",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "That is not the intention behind Section 2(B) which enables the definition of the Sales Tax Act to be adopted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "As Verdictum's Muhib Makhdoomi reports, the Court held that an entry in one Act's Schedule cannot be defined by an entry in another Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "An Entry in the Schedule of one Act cannot be defined by an entry in another Act",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Court then rejected the argument that cylinders escape entry tax because they are capital goods, cost more than the gas they hold, or stay with the oil company.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The court rejected the capital goods argument but ruled that the cylinders were not covered by the taxable entry.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "These factors do not prevent entry tax if the cylinders are otherwise included in the statutory Schedule.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It relied on Hindustan Lever, under which goods need not be marketable to fall within the Entry Tax Act, and noted that the cylinder remains the oil company's property against a consumer deposit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Marketability was held to be not a sine qua non for something to qualify under the Entry Tax Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "remains the property of the Oil Company on which mere security deposit is paid by the consumers",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The decisive step was classification: the Court observed that the Sales Tax Act places metallic gas cylinders under a separate 'Containers' head, while the Entry Tax Act speaks only of 'Packing materials'.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "While they qualify as containers, they are not packing materials.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It held that leaving gas cylinders out of the packing-materials entry could not be treated as an accidental omission.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "It cannot, by any stretch of imagination be treated as an accidental omission",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It added that the use of steel does not bring every steel article within the entry, and read 'and the like' restrictively, concluding that the legislature did not intend LPG cylinders to be taxed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The mere use of steel cannot be taken as including everything which is made of steel, unless it follows the description.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "can form a common genus of 'Packing materials', but it cannot include one in the nature of a metallic gas cylinder",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "did not intend that an LPG gas cylinder should be so taxed",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The High Court's position traced back to Jyothi Gas, so the ruling displaces a line of Karnataka authority that had stood since 2010.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The impugned judgment followed another Division Bench decision dated 26.02.2010 in C.R.P. No.366 of 2007",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "it treated LPG cylinders as articles similar to steel drums and barrels and held them taxable at 2%",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Supreme Court built its reading on its own decisions on ejusdem generis, including the rule that the canon gives way where a contrary intention appears.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the ejusdem generis principle applies only when a contrary intention does not appear",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It quoted Siddeshwari Cotton Mills for the proposition that, where no class can be found, the rule does not apply and a broad construction is favoured.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "If no class can be found, ejusdem generis rule is not attracted and such broad construction as the subsequent words may admit will be favoured.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "To these canons the Court added a side-by-side reading of two Karnataka taxing statutes, using the Sales Tax Act as evidence of intention while denying it the force of a definition.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "An Entry in the Schedule of one Act cannot be defined by an entry in another Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Entry tax under Section 3(1) is charged on goods entering a local area for consumption, use or sale, at a rate set on their value.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "into a local area for consumption, use or sale therein, at such rates not exceeding five percent of the value of the goods",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Value is defined as the purchase value of the goods, so the levy fell on the price of each cylinder brought in, not on the gas.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "'Value of the goods' shall mean the purchase value of such goods, that is to say, the purchase price at which a dealer has purchased the goods",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Empty LPG cylinders purchased by oil companies for supplying gas to consumers are not liable to entry tax",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The consolidated text of the Act published by PRS, which may not be the text in force between 1991 and 1998, excludes liquefied petroleum gas from the petroleum-products entry; on that text, the dispute was about taxing the vessel rather than the fuel.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "but excluding aviation fuel, liquid petroleum gas (LPG), kerosene and naptha for use in the manufacture of fertilizers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because a cylinder stays with the oil company and the household pays only a deposit, a tax on cylinders falls on the oil company's fixed assets rather than on the gas it sells.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "remains the property of the Oil Company on which mere security deposit is paid by the consumers",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For the oil companies the result removes the 2 per cent levy that the High Court had upheld on cylinders for the seven years from 1991 to 1998, and the State loses the corresponding revenue for that period.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "against a Karnataka High Court ruling that had upheld a 2% entry tax on LPG cylinders under the category of packing materials",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The disputed notifications covered the period from April 1, 1991, to March 31, 1998.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment does not quantify the sums involved, and none of the reports reviewed gives a figure.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "it allowed Indian Oil Corporation Limited’s appeals and reversed the Karnataka High Court’s decision that treated the cylinders as subject to entry tax",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Empty LPG cylinders purchased by oil companies for supplying gas to consumers are not liable to entry tax",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The method has uses beyond gas, because Entry 66 is a long list of receptacles, from glass bottles and jars to laminated papers, with clause after clause closing with 'and the like'.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "glass bottles, jars and carboys and the like",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "laminated packing materials such as bitumanised paper and hessian based paper and the like",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In this ruling the Court read the closing words against the heading and the shared character of the listed items, not against the raw material from which an article is made.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The mere use of steel cannot be taken as including everything which is made of steel, unless it follows the description.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "can form a common genus of 'Packing materials', but it cannot include one in the nature of a metallic gas cylinder",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IOCL's emphasis on pressure and safety valves, and the regulation of cylinders under explosives law, formed part of its case, but the reported reasoning turned on the heading and the legislature's separate treatment of gas cylinders, so regulatory character matters chiefly as evidence that an article differs from the listed packing materials.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "governed by safety requirements under the Indian Explosives Act, 1884 and the Gas Cylinder Rules, 1981",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "IOCL argued that LPG cylinders differ from ordinary packing materials because they store petroleum gas under pressure and include safety valves.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court's refusal to treat capital-goods status as decisive, however, means that the equipment argument succeeds only where classification also favours the taxpayer.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "These factors do not prevent entry tax if the cylinders are otherwise included in the statutory Schedule.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court rejected the capital goods argument but ruled that the cylinders were not covered by the taxable entry.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For drafters of State schedules the message is that a heading does real work: the legislature's choice of 'Packing materials' over 'Containers' decided the case.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "While they qualify as containers, they are not packing materials.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The judgment contains a tension in its use of ejusdem generis that the reports do not discuss.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "There is no common class in so far as the words preceding the general words.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "can form a common genus of 'Packing materials', but it cannot include one in the nature of a metallic gas cylinder",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "At one point the Court says the words preceding 'and the like' share no common class, save that they all serve as receptacles of goods.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "There is no common class in so far as the words preceding the general words.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "cannot be said to fall under the same category, but for the fact that they serve as receptacles of goods",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two paragraphs later it says the same items can form a common genus of packing materials which cannot include a gas cylinder.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "can form a common genus of 'Packing materials', but it cannot include one in the nature of a metallic gas cylinder",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "If no class exists, the Siddeshwari passage the Court itself quotes points towards a broad reading of the general words, which would favour the State.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "If no class can be found, ejusdem generis rule is not attracted and such broad construction as the subsequent words may admit will be favoured.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "There is no common class in so far as the words preceding the general words.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The better reading is that the outcome rests less on the canon than on contrary intention, shown by the heading and by the separate treatment of gas cylinders in the Sales Tax Act.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the ejusdem generis principle applies only when a contrary intention does not appear",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It cannot, by any stretch of imagination be treated as an accidental omission",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That makes the decision stronger where a parallel statute shows the legislature's own classification, and less certain where no such comparison is available.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "An Entry in the Schedule of one Act cannot be defined by an entry in another Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment also says nothing about refunds or the reopening of assessments for the 1991 to 1998 period.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "it allowed Indian Oil Corporation Limited’s appeals and reversed the Karnataka High Court’s decision that treated the cylinders as subject to entry tax",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The disputed notifications covered the period from April 1, 1991, to March 31, 1998.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The State's reading was simple: cylinders store and carry LPG, they are made of steel, and the words 'and the like' follow steel drums and barrels.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The State argued that the cylinders store and transport LPG and are made of steel",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "it treated LPG cylinders as articles similar to steel drums and barrels and held them taxable at 2%",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That reading has textual support, since the Court accepted that the listed items have in common only their role as receptacles, and a cylinder is plainly a receptacle.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "cannot be said to fall under the same category, but for the fact that they serve as receptacles of goods",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "While they qualify as containers, they are not packing materials.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also fits the Court's own refusal to let the Sales Tax Act's Schedule define the Entry Tax Act's entries.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "An Entry in the Schedule of one Act cannot be defined by an entry in another Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "That is not the intention behind Section 2(B) which enables the definition of the Sales Tax Act to be adopted",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Court did not adopt it because it treated the Sales Tax Act as an aid to intention rather than as a definition, and found that the legislature had consciously separated gas cylinders from packing materials.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It cannot, by any stretch of imagination be treated as an accidental omission",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The distinction between borrowing a definition and reading a parallel statute for intention is fine, but it is the hinge of the judgment.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "That is not the intention behind Section 2(B) which enables the definition of the Sales Tax Act to be adopted",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "An Entry in the Schedule of one Act cannot be defined by an entry in another Act",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A foreign reader would note that this was a State-level tax on goods entering a local area, distinct from the sales tax on the same goods.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "into a local area for consumption, use or sale therein, at such rates not exceeding five percent of the value of the goods",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A multinational supplying gas or equipment in returnable containers would ask whether such articles are taxed as packing or as assets, and this judgment answers that by statutory heading and character rather than by commercial function alone.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "While they qualify as containers, they are not packing materials.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The mere use of steel cannot be taken as including everything which is made of steel, unless it follows the description.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An overseas lawyer would also observe that the dispute concerned purchases between 1991 and 1998 and reached a final answer only in December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The disputed notifications covered the period from April 1, 1991, to March 31, 1998.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The Supreme Court on Wednesday (December 2) held that LPG cylinders cannot be treated as “packing materials”",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court gave no further directions beyond allowing the appeals, which covered IOCL and other assessees in a batch of connected matters.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The Court allowed appeals filed by Indian Oil Corporation Limited and other assessees",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "it allowed Indian Oil Corporation Limited’s appeals and reversed the Karnataka High Court’s decision that treated the cylinders as subject to entry tax",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The points to watch are how revenue authorities apply the reasoning to other receptacles listed under Entry 66, and whether the 'no common class' passage is cited by either side in later disputes.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "There is no common class in so far as the words preceding the general words.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Empty LPG cylinders bought by oil companies were not taxable as packing materials under Entry 66(ii) of the Karnataka entry tax Schedule.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "Empty LPG cylinders purchased by oil companies for supplying gas to consumers are not liable to entry tax",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "The Supreme Court on Wednesday (December 2) held that LPG cylinders cannot be treated as “packing materials”",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Section 2(B) borrows definitions from the Sales Tax Act, but one Act's Schedule entry cannot define another's.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "That is not the intention behind Section 2(B) which enables the definition of the Sales Tax Act to be adopted",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "An Entry in the Schedule of one Act cannot be defined by an entry in another Act",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Capital-goods status, high cost and ownership by the oil company do not by themselves defeat entry tax.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "These factors do not prevent entry tax if the cylinders are otherwise included in the statutory Schedule.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The decisive factor was the legislature's separate treatment of gas cylinders as containers, not packing materials.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "While they qualify as containers, they are not packing materials.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Businesses that bring returnable or specialised receptacles into Karnataka local areas can read this ruling as tying classification to the statutory heading and the shared character of listed items.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "The mere use of steel cannot be taken as including everything which is made of steel, unless it follows the description.",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "can form a common genus of 'Packing materials', but it cannot include one in the nature of a metallic gas cylinder",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Arguments based only on capital-goods status did not succeed here, so classification remains the main question.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "The court rejected the capital goods argument but ruled that the cylinders were not covered by the taxable entry.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Compare the Court's statement that the listed items share no common class with its later finding of a common genus of packing materials.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "There is no common class in so far as the words preceding the general words.",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "can form a common genus of 'Packing materials', but it cannot include one in the nature of a metallic gas cylinder",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Read Siddeshwari Cotton Mills on what happens when no class can be found.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "If no class can be found, ejusdem generis rule is not attracted and such broad construction as the subsequent words may admit will be favoured.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "Karnataka Tax on Entry of Goods Act, 1979, Sections 2(B) and 3(1); First Schedule, Entry 66(ii)",
+      "Karnataka Sales Tax Act, 1957, Second Schedule ('Containers' entry)"
+    ],
+    "tags": [
+      "entry tax",
+      "Karnataka",
+      "LPG",
+      "ejusdem generis",
+      "classification",
+      "indirect tax",
+      "Supreme Court"
+    ],
+    "quiz": [
+      {
+        "q": "Under which head did the Karnataka Sales Tax Act place metallic gas cylinders?",
+        "options": [
+          "Packing materials",
+          "Containers",
+          "Petroleum products",
+          "Capital goods"
+        ],
+        "answer": 1,
+        "why": "The Court noted that the legislature treated metallic gas cylinders as containers distinct from packing materials.",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "The court observed that the legislature had consciously treated metallic gas cylinders differently from other containers under the Sales Tax Act.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Why did the Court refuse to read the Entry Tax Schedule through Section 2(B)?",
+        "options": [
+          "Section 2(B) had been repealed",
+          "Section 2(B) adopts definitions of words, not Schedule entries",
+          "The Sales Tax Act did not apply to LPG",
+          "The State had conceded the point"
+        ],
+        "answer": 1,
+        "why": "The Court held that Section 2(B) lets Sales Tax Act definitions be adopted, but a Schedule entry in one Act cannot define another's.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "That is not the intention behind Section 2(B) which enables the definition of the Sales Tax Act to be adopted",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "An Entry in the Schedule of one Act cannot be defined by an entry in another Act",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What did the Court say about treating LPG cylinders as capital goods?",
+        "options": [
+          "It is enough to exclude entry tax",
+          "It is irrelevant to every tax",
+          "It does not by itself prevent entry tax if the goods are in the Schedule",
+          "It makes the cylinders packing materials"
+        ],
+        "answer": 2,
+        "why": "Capital-goods status, cost and ownership did not prevent the levy if the goods fell within the Schedule.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "These factors do not prevent entry tax if the cylinders are otherwise included in the statutory Schedule.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "M/s Indian Oil Corporation Limited v. The State of Karnataka, 2026 INSC 1311 (judgment)",
+        "url": "https://indiankanoon.org/doc/27293224/",
+        "publisher": "Supreme Court of India (via Indian Kanoon)",
+        "byline": "",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "The Karnataka Tax on Entry of Goods Act, 1979 (consolidated text)",
+        "url": "https://prsindia.org/files/bills_acts/acts_states/karnataka/1979/1979KR27.pdf",
+        "publisher": "PRS Legislative Research",
+        "byline": "",
+        "date": ""
+      },
+      {
+        "title": "Empty LPG Cylinders Are Not \"Packing Materials\" Under Karnataka Tax on Entry of Goods Act: Supreme Court",
+        "url": "https://www.verdictum.in/supreme-court/ms-indian-oil-corporation-limited-v-state-of-karnataka-2026-insc-1311-1626994",
+        "publisher": "Verdictum",
+        "byline": "Muhib Makhdoomi",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "LPG Cylinders Not 'Packing Materials', Cannot Be Taxed Under Karnataka Entry Tax Act: Supreme Court",
+        "url": "https://www.livelaw.in/supreme-court/lpg-cylinders-not-packing-materials-cannot-be-taxed-under-karnataka-entry-tax-act-supreme-court-561008",
+        "publisher": "LiveLaw",
+        "byline": "Yash Mittal",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "LPG Cylinders Not Liable To Entry Tax Under Karnataka Act, As They Are Not Packing Materials: Supreme Court",
+        "url": "https://www.livelawbiz.com/others-taxes/lpg-cylinders-not-liable-to-entry-tax-under-karnataka-act-as-they-are-not-packing-materials-supreme-court-561042",
+        "publisher": "LiveLawBiz",
+        "byline": "Rajnandini Dutta",
+        "date": "2026-12-03"
+      }
+    ],
+    "significance": 6,
+    "slug": "sc-empty-lpg-cylinders-not-packing-materials-entry-tax-iocl-20261202",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "563712207",
+      "alt": "A cardboard box opening with light inside, on black",
+      "focus": "60% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:15:57.328Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T22:47:00+05:30"
   }
 ]
