@@ -30,3 +30,15 @@ Mark a request done (with the slug, or the reason it was dropped) when finished.
 
 ## Request 6 (13 Dec 2026, publisher): fresh coverage only
 The publisher removed every piece from the original launch batch. Do not re-add any of these slugs or re-cover their subjects, the front-of-pack food-labelling judgment above all: sc-front-of-pack-*, gujarat-hc-ca-firm-is-industry-*, sc-balance-sheet-entries-*, karnataka-hc-bnss-223-*, gujarat-hc-successor-bank-*, gujarat-hc-penal-charges-*, ifsca-gpu-ai-data-centre-*, sez-third/fourth/fifth-amendment-rules-2026-*, analysis-exam-brief-section-7-*, delhi-hc-interim-order-facial-recognition-*. Fill the site with fresh developments, newest first.
+
+## Request 7 (13 Dec 2026, publisher): archive of at least 100 more pieces
+Being done by eight one-off "Lawthal archive desk" sessions, one partition each. The daily newsroom must NOT work these partitions; it continues with new developments only. Each desk marks its line done here with its count.
+- A. supreme-court, decided 1 Nov - 13 Dec 2026
+- B. supreme-court, decided 1 Sep - 31 Oct 2026
+- C. supreme-court, decided 1 Jul - 31 Aug 2026
+- D. high-courts (other than Gujarat), decided 1 Nov - 13 Dec 2026
+- E. high-courts (other than Gujarat), decided 1 Aug - 31 Oct 2026
+- F. gujarat (Gujarat High Court, GSTAT/NCLT Ahmedabad, Gujarat tribunals), decided 1 Aug - 13 Dec 2026
+- G. gift-city (IFSCA regulations, circulars, master circulars, DEA/RBI/SEBI notifications for IFSC), issued 1 Jun - 13 Dec 2026
+- H. sez (SEZ Rules amendments, DoC instructions, Board of Approval decisions, SEZ court rulings), issued 1 Jun - 13 Dec 2026
+Bar 6/10. Fresh, newest first within each partition. Never re-cover anything listed under Request 6.
