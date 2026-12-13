@@ -12992,5 +12992,1993 @@
       ]
     },
     "publishAt": "2026-12-13T22:27:00+05:30"
+  },
+  {
+    "title": "IFSCA clarifies no deal-by-deal approval for Indian ODI in IFSC intermediaries, save on change in control",
+    "shortTitle": "ODI in IFSC intermediaries",
+    "dek": "A short clarification tells Indian financial-services entities that their ODI in intermediaries incorporated in GIFT IFSC needs IFSCA's prior approval only where it changes control.",
+    "eventDate": "2026-12-11",
+    "dateLabel": "Circular",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA Circular F. No. IFSCA-CMIR/63/2026-CMIR dated 11 December 2026",
+    "section": "gift-city",
+    "audience": "india",
+    "format": "Deep dive",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, Sections 12 and 13",
+      "Foreign Exchange Management (Overseas Investment) Rules, 2022, rule 2, rule 4(a), rule 15, Schedule I paragraph 2(1) and Schedule V",
+      "IFSCA (Capital Market Intermediaries) Regulations, 2025, Regulations 2(1)(k), 4(1), 23 and 45"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "overseas direct investment",
+      "ODI",
+      "FEMA",
+      "Overseas Investment Rules",
+      "capital market intermediaries",
+      "change in control",
+      "broker dealer"
+    ],
+    "sources": [
+      {
+        "title": "Circular F. No. IFSCA-CMIR/63/2026-CMIR: Clarification regarding approval requirement on Overseas Direct Investment made in Capital Market Intermediaries",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc7778f04d&fileName=Circular_Clarification_regarding_approval_requirement_on_Overseas_Direct_Investment_made_in_Capital_Market_Intermediaries__20261211_0629.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Foreign Exchange Management (Overseas Investment) Rules, 2022",
+        "url": "https://rbi.org.in/Scripts/Bs_viewcontent.aspx?Id=5087",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2022-08-22"
+      },
+      {
+        "title": "IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a553a8&fileName=IFSCA__Capital_Market_Intermediaries__Regulations__2025_as_amended_up_to_05_September_2026_20260916_0112.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-16"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 11 December 2026 the International Financial Services Centres Authority (IFSCA) issued a circular to every capital market intermediary in the IFSC answering a narrow question that market participants had put to it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The Authority has received representation from market participants seeking clarification",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "To, All Capital Market Intermediaries in the International Financial Services Centres (IFSC)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The question was whether an Indian entity engaged in financial services needs prior approval or a no-objection certificate from IFSCA for every transaction that results in overseas direct investment (ODI) in an intermediary registered with IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The Authority has received representation from market participants seeking clarification",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's answer is that it does not: such investment may be made under the Overseas Investment Rules without a separate transaction-specific approval from IFSCA as the host-jurisdiction regulator.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The circular carves out one case: where the investment results in a direct or indirect change in control of an intermediary incorporated in the IFSC, IFSCA's prior approval is still required.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It adopts the meaning of control in the Capital Market Intermediaries Regulations, 2025 (the CMI Regulations), and it takes effect at once.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the term ‘control’ shall have the same meaning as assigned to it under the CMI Regulations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "read with regulation 45 of the CMI Regulations, and shall come into force with immediate effect.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The starting point is Schedule I to the Foreign Exchange Management (Overseas Investment) Rules, 2022, under which an Indian entity in financial services may invest in a foreign financial-services entity only if three conditions are met.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "(i) the Indian entity has posted net profits during the preceding three financial years",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "(ii) the Indian entity is registered with or regulated by a financial services regulator in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The third condition is that the Indian entity has the approvals, as may be required, of the regulators of that activity both in India and in the host jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "obtained approval as may be required from the regulators of such financial services activity, both in India and the host country or host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Rules count an entity in the IFSC as a foreign entity and the IFSC itself as a host jurisdiction, so an Indian broker's GIFT subsidiary is, for this purpose, an overseas investee, and the circular describes IFSCA as the regulator of that host jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "“foreign entity” means an entity formed or registered or incorporated outside India, including International Financial Services Centre that has limited liability",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "“host country” or “host jurisdiction” means the country or jurisdiction, including the International Financial Services Centre, in which the foreign entity is formed",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Read literally, the host-regulator condition could be taken to demand IFSCA's sign-off on every tranche, which would explain why the question reached the regulator.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "obtained approval as may be required from the regulators of such financial services activity, both in India and the host country or host jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "The Authority has received representation from market participants seeking clarification",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The circular does not set out its reasoning, but its result fits a reading of the words \"as may be required\" as pointing to what the host regulator's own rules demand: Regulation 23(2) of the CMI Regulations requires prior approval for a change in control of an incorporated intermediary, and the circular asks for nothing beyond that.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "obtained approval as may be required from the regulators of such financial services activity, both in India and the host country or host jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "(2) Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority, in case of any direct or indirect change in control of the intermediary.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Among the powers the circular invokes is Regulation 45 of the CMI Regulations, which lets IFSCA specify norms, procedures and processes by way of circulars, guidelines or directions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the Authority may specify norms, procedures, processes, additional requirements etc. by way of circulars or guidelines or directions.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "read with regulation 45 of the CMI Regulations, and shall come into force with immediate effect.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Overseas Investment Rules already treated ODI into the IFSC more gently than ODI abroad: an approval by the financial services regulator concerned must be decided within 45 days of a complete application, failing which it is deemed granted.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall be decided within forty-five days from the date of application complete in all respects failing which it shall be deemed to be approved",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For investment that does not shift control, the circular goes a step further than a time limit on an approval: it confirms that no transaction-specific IFSCA approval is needed at all.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall be decided within forty-five days from the date of application complete in all respects failing which it shall be deemed to be approved",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 23 of the CMI Regulations had already drawn the line the circular now uses.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "(2) Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority, in case of any direct or indirect change in control of the intermediary.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An intermediary operating as a branch need only tell IFSCA within fifteen days after a direct or indirect change in control, while an incorporated intermediary must seek approval beforehand.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Where a CMI is operating in the form of branch in an IFSC, it shall intimate the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "within fifteen days of any direct or indirect change in control of the intermediary.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "(2) Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority, in case of any direct or indirect change in control of the intermediary.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The circular's proviso adopts the incorporated-intermediary half of that split, requiring prior approval on a change in control exactly as Regulation 23(2) does.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "(2) Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority, in case of any direct or indirect change in control of the intermediary.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The intermediaries affected are wide: the CMI Regulations require registration for eleven activities, from broker dealers, clearing members, credit rating agencies and custodians to investment advisers, investment bankers and research entities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "(a) Broker dealer; (b) Clearing member; (c) Credit rating agency; (d) Custodian;",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "(i) Investment adviser; (j) Investment banker; and (k) Research Entity.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where an Indian parent funds such a GIFT unit in stages, each further equity investment is overseas investment under the Rules, because the unit is a foreign entity.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "“foreign entity” means an entity formed or registered or incorporated outside India, including International Financial Services Centre that has limited liability",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For such parents the clarification confirms that a capital call which leaves control where it was needs no IFSCA approval, which can shorten funding timetables for growing IFSC businesses.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The cost of the relief falls on the control test, which now decides whether a deal needs IFSCA's approval at all.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the term ‘control’ shall have the same meaning as assigned to it under the CMI Regulations.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the CMI Regulations control includes the right to appoint a majority of the directors or to control management or policy decisions, and a holding of more than half of the voting rights or interest.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall include the right to appoint majority of the directors or to control the management or policy decisions",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "including by holding interest, whether direct or indirect, to the extent of more than fifty per cent. (50%) of voting rights or interest",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An investor holding less than half but with the right to appoint a majority of the directors or to control management or policy decisions may therefore still need prior approval, because the definition counts those rights in their own right.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall include the right to appoint majority of the directors or to control the management or policy decisions",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The circular speaks only for IFSCA; it says that any other approval required from another financial sector regulator must still be obtained under the Overseas Investment Rules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Any other approvals, if required, from any other financial sector regulator for making ODI in the CMI shall be obtained as per OI Rules.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A SEBI-registered broker investing in its GIFT subsidiary therefore still has to satisfy whatever its Indian regulator requires, and the circular does not purport to dispense with that.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Any other approvals, if required, from any other financial sector regulator for making ODI in the CMI shall be obtained as per OI Rules.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "(ii) the Indian entity is registered with or regulated by a financial services regulator in India",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For compliance teams, the weight of the work moves from seeking a certificate to testing each transaction for an indirect change in control, including changes caused by restructuring higher up the group.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "(2) Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority, in case of any direct or indirect change in control of the intermediary.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the clarification is published, parties can point to it when an investment is questioned, rather than each seeking an individual answer from the regulator.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "The Authority has received representation from market participants seeking clarification",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The circular does not say how IFSCA fits the Overseas Investment Rules' definition of a financial service regulator, which names the Reserve Bank, SEBI, the Insurance Regulatory and Development Authority and the Pension Fund Regulatory and Development Authority, but not IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "include the Reserve Bank, the Securities and Exchange Board of India, the Insurance Regulatory and Development Authority and the Pension Fund Regulatory and Development Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The definition is inclusive, and the circular describes IFSCA's role only as regulator of the host jurisdiction, not as an Indian regulator of the investing parent.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "include the Reserve Bank, the Securities and Exchange Board of India, the Insurance Regulatory and Development Authority and the Pension Fund Regulatory and Development Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That leaves open whether the 45-day deemed approval in Schedule V, which applies to approval by the financial services regulator concerned, reaches an IFSCA approval on a change in control.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall be decided within forty-five days from the date of application complete in all respects failing which it shall be deemed to be approved",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A further limit concerns direction: the Rules exclude from their scope altogether any investment made outside India by a financial institution in an IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "any investment made outside India by a financial institution in an IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The circular deals with investment into IFSC intermediaries by Indian entities and does not touch onward investment made by IFSC units, which, where the unit is such a financial institution, sits outside the Rules in any event.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "any investment made outside India by a financial institution in an IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A stricter reading of Schedule I would treat the host-regulator condition as requiring a positive approval from the host regulator for every investment, whatever that regulator's own rules say.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "obtained approval as may be required from the regulators of such financial services activity, both in India and the host country or host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA did not adopt it, and the text leaves room not to: approval is needed only as may be required, and it is the host regulator's own rules that say what is required.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "obtained approval as may be required from the regulators of such financial services activity, both in India and the host country or host jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The circular's own limit, confining itself to IFSCA's approval and leaving other regulators' requirements untouched, keeps the clarification within that role.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Any other approvals, if required, from any other financial sector regulator for making ODI in the CMI shall be obtained as per OI Rules.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a foreign reader the starting point is that, for overseas investment, Indian exchange control treats an entity in GIFT IFSC as a foreign entity and the IFSC as a host jurisdiction, so an Indian parent's investment there is overseas investment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "“foreign entity” means an entity formed or registered or incorporated outside India, including International Financial Services Centre that has limited liability",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "“host country” or “host jurisdiction” means the country or jurisdiction, including the International Financial Services Centre, in which the foreign entity is formed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign co-investor in a GIFT intermediary with an Indian parent will ask whether its own entry needs approval; the circular does not answer that, because it deals only with ODI by Indian entities.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "What it does show an overseas joint-venture partner is where IFSCA draws its line: capital that leaves control unchanged moves without an IFSCA approval, while capital that changes control needs prior approval.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The circular is already in force, and prior approval under Regulation 23(2) remains the gate for any transaction that changes control of an incorporated intermediary.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "read with regulation 45 of the CMI Regulations, and shall come into force with immediate effect.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "(2) Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority, in case of any direct or indirect change in control of the intermediary.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The other approvals it preserves, from regulators other than IFSCA, continue to be governed by the Overseas Investment Rules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Any other approvals, if required, from any other financial sector regulator for making ODI in the CMI shall be obtained as per OI Rules.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Indian financial-services entities may make ODI in IFSC-incorporated capital market intermediaries without a transaction-specific IFSCA approval or NOC.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "IFSCA's prior approval is still needed where the ODI causes a direct or indirect change in control of the intermediary.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "(2) Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority, in case of any direct or indirect change in control of the intermediary.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Control follows the CMI Regulations, which count the right to appoint a majority of directors or to control management or policy decisions, as well as holdings above fifty per cent.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "the term ‘control’ shall have the same meaning as assigned to it under the CMI Regulations.",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "shall include the right to appoint majority of the directors or to control the management or policy decisions",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "including by holding interest, whether direct or indirect, to the extent of more than fifty per cent. (50%) of voting rights or interest",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Approvals from other regulators are not affected and remain governed by the Overseas Investment Rules.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Any other approvals, if required, from any other financial sector regulator for making ODI in the CMI shall be obtained as per OI Rules.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For Indian financial-services groups funding an IFSC-incorporated intermediary through further equity, the effect is that tranches not resulting in a change in control fall outside IFSCA's approval requirement.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The control test under the CMI definition remains decisive for each tranche, and approvals required by other financial sector regulators are unaffected.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the term ‘control’ shall have the same meaning as assigned to it under the CMI Regulations.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "Any other approvals, if required, from any other financial sector regulator for making ODI in the CMI shall be obtained as per OI Rules.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Trace how the Overseas Investment Rules make the IFSC a host jurisdiction and IFSCA a host regulator for Indian investors.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "“host country” or “host jurisdiction” means the country or jurisdiction, including the International Financial Services Centre, in which the foreign entity is formed",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare the 15-day intimation for branches with prior approval for incorporated intermediaries under Regulation 23.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "Where a CMI is operating in the form of branch in an IFSC, it shall intimate the Authority",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "(2) Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority, in case of any direct or indirect change in control of the intermediary.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "When does an Indian entity's ODI in an IFSC-incorporated capital market intermediary still need IFSCA's prior approval?",
+        "options": [
+          "Always, for every tranche",
+          "When it results in a direct or indirect change in control",
+          "Only when the amount exceeds USD 1 million",
+          "Never"
+        ],
+        "answer": 1,
+        "why": "The circular preserves prior approval where the ODI results in a direct or indirect change in control of the intermediary.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under Regulation 23 of the CMI Regulations, what must an intermediary operating as a branch in the IFSC do on a change in control?",
+        "options": [
+          "Seek prior approval",
+          "Intimate IFSCA within fifteen days",
+          "Close the branch",
+          "Nothing"
+        ],
+        "answer": 1,
+        "why": "A branch must intimate the Authority within fifteen days of any direct or indirect change in control.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "Where a CMI is operating in the form of branch in an IFSC, it shall intimate the Authority",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "within fifteen days of any direct or indirect change in control of the intermediary.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What does the circular say about approvals from regulators other than IFSCA?",
+        "options": [
+          "They are waived",
+          "They are replaced by IFSCA approval",
+          "They must still be obtained as per the OI Rules",
+          "They now require IFSCA's prior NOC"
+        ],
+        "answer": 2,
+        "why": "The circular says any other approvals required from another financial sector regulator shall be obtained as per the OI Rules.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Any other approvals, if required, from any other financial sector regulator for making ODI in the CMI shall be obtained as per OI Rules.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "ifsca-clarifies-no-deal-by-deal-approval-for-indian-odi-in-ifsc-interm-20261211",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "421136593",
+      "alt": "Black globe with country outlines, low-key light",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:06:55.734Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T22:36:00+05:30"
+  },
+  {
+    "title": "IFSCA bars new business at two GIFT aircraft lessors that lacked the capital or staff their registrations required",
+    "shortTitle": "IFSCA aircraft lessor orders",
+    "dek": "Two enforcement orders of 4 December treat owned funds and staff on the ground as continuing conditions of registration, stop short of cancellation, and read a new SEZ proviso in one company's favour.",
+    "eventDate": "2026-12-04",
+    "dateLabel": "Orders",
+    "court": "International Financial Services Centres Authority, Quasi-Judicial Authority for Enforcement",
+    "bench": "Fly91: Dr. Praveen Trivedi, Gyan Chand Jain and Riddhi Bhandari; Sandhill: Riddhi Bhandari, Gyan Chand Jain and Pradeep Ramakrishnan (Members, QJAE)",
+    "citation": "Orders dated 4 December 2026 in the matters of Fly91 Aircraft Leasing IFSC Private Limited (F.No. IFSCA-RPRA0EFD/22/2026-RPRA) and Sandhill Aviation IFSC Private Limited (F.No. IFSCA-RPRA0EFD/12/2026-RPRA)",
+    "section": "gift-city",
+    "audience": "india",
+    "format": "Deep dive",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, Section 12",
+      "IFSCA (Finance Company) Regulations, 2021, Regulations 3(5)(i), 3(7), 5(3A), 10(1) and 11",
+      "IFSCA Framework for Aircraft Lease (Circular no. 172/IFSCA/Finance Company Regulations/2022-23/01, 18 May 2022), Paras O(ii) and P",
+      "Special Economic Zones Rules, 2006, Rule 19(4), fourth proviso (G.S.R. 895(E), 15 October 2026), as cited in the Fly91 order"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "aircraft leasing",
+      "enforcement",
+      "finance company",
+      "owned fund",
+      "substance",
+      "QJAE"
+    ],
+    "sources": [
+      {
+        "title": "Order in the matter of Fly91 Aircraft Leasing IFSC Private Limited, 4 December 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=fc2cfb582037f82d92801abc7746f7d5&fileName=Order_dated_December_4__2026_in_the_matter_of_Fly91_Aircraft_Leasing_IFSC_Private_Limited_20261204_0658.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Order in the matter of Sandhill Aviation IFSC Private Limited, 4 December 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=fc2cfb582037f82d92801abc77557501&fileName=Enforcement_Order_in_the_matter_of_Sandhill_Aviation_IFSC_Private_Limited_20261208_1057.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Enforcement Actions",
+        "url": "https://ifsca.gov.in/Pages/Contents/Enforcement-Actions",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 4 December 2026 IFSCA's Quasi-Judicial Authority for Enforcement (QJAE) passed orders against two finance companies registered in GIFT IFSC to lease aircraft, Fly91 Aircraft Leasing IFSC Private Limited and Sandhill Aviation IFSC Private Limited.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "December 4, 2026 Order in the matter of Fly91 Aircraft Leasing IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "December 4, 2026 Order in the matter of Sandhill Aviation IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Neither registration was cancelled; IFSCA lists both orders as the issuance of a direction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "December 4, 2026 Order in the matter of Fly91 Aircraft Leasing IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "December 4, 2026 Order in the matter of Sandhill Aviation IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fly91 may not seek new business out of the IFSC until it restores its minimum owned fund, and Sandhill may not undertake new business until it deploys the resources its registration requires.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "direct that the Noticee shall not seek new business out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Noticee shall not undertake any new business activity until it deploys the requisite resources at its IFSC office.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The two cases arise from different failures.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "stood at $0.1421 million, well below the threshold limit of USD 200,000 (Approx. Rs.1.62 Cr.)",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "it is an admitted fact that the Noticee has not deployed any manpower",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fly91's capital and reserves had fallen to $0.1421 million against a USD 200,000 floor, about ₹1.62 crore.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "stood at $0.1421 million, well below the threshold limit of USD 200,000 (Approx. Rs.1.62 Cr.)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Sandhill, by its own admission, had not deployed any staff at its GIFT office.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "it is an admitted fact that the Noticee has not deployed any manpower",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Fly91 order records that the company had never contested the shortfall; the question that remained was whether to give it until 31 March 2027 to inject funds, as it had asked.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the Noticee has never contested this charge",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Noticee requested for further time till March 31, 2027",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "At the hearing the company had undertaken to meet the requirement by 30 November 2026; it then asked for more time, and the QJAE refused, citing that change of position and, more particularly, a default lasting more than a year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "undertook to fulfill the minimum owned fund criteria/requirement by November 30, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Noticee requested for further time till March 31, 2027",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Noticee is at default since more than a year",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Sandhill order relies on the requirement in the Framework for Aircraft Lease that a lessor deploy resources commensurate with its business operations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The lessor shall deploy resources commensurate with its business operations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The QJAE accepted that staffing may be scaled to the business, but held that this does not allow a finance company to operate with no employee at all.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "However, this does not mean the Finance Company can operate without any employee.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the company had admitted the failure and had not kept its promise, made at the hearing, to deploy staff within 15 days, the QJAE restrained new business until it does.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "it is an admitted fact that the Noticee has not deployed any manpower",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "to deploy manpower at its IFSC office within 15 days from the date of the hearing.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Noticee shall not undertake any new business activity until it deploys the requisite resources at its IFSC office.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In both matters, then, the outcome rested largely on admissions rather than on contested findings of fact.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the Noticee has never contested this charge",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "it is an admitted fact that the Noticee has not deployed any manpower",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 11 of the Finance Company Regulations, as the Sandhill order quotes it, allows IFSCA, where a condition of registration is not fulfilled, to take any action it deems fit, including suspension, withdrawal or cancellation of registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "including suspension, withdrawal or cancellation of registration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The QJAE chose instead a bar on new business, a measure short of the three that the regulation names.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "including suspension, withdrawal or cancellation of registration",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "direct that the Noticee shall not seek new business out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Noticee shall not undertake any new business activity until it deploys the requisite resources at its IFSC office.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's enforcement page lists the two orders after several other 2026 orders against IFSC entities, each recorded as issuing a direction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "October 16, 2026 Order in the matter of Vels Aviation Services IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "November 16, 2026 Order in the matter of Imperial Chartering IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "November 25, 2026 Order in the matter of Velocity Aviation IFSC Private Limited Issuance of Warning and Direction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Vels Aviation Services was directed on 16 October 2026, Imperial Chartering on 16 November, and Velocity Aviation was warned and directed on 25 November.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "October 16, 2026 Order in the matter of Vels Aviation Services IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "November 16, 2026 Order in the matter of Imperial Chartering IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "November 25, 2026 Order in the matter of Velocity Aviation IFSC Private Limited Issuance of Warning and Direction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Lawthal has read only the listing of those earlier orders, not the orders themselves, so their grounds are not compared here.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "November 25, 2026 Order in the matter of Velocity Aviation IFSC Private Limited Issuance of Warning and Direction",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The orders show two continuing costs that an IFSC aircraft-leasing registration carries: a capital floor that must be maintained and staff in the zone.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "stood at $0.1421 million, well below the threshold limit of USD 200,000 (Approx. Rs.1.62 Cr.)",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The lessor shall deploy resources commensurate with its business operations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fly91 explained that the fresh capital would be an overseas direct investment by its holding company, for which bank approval would take time.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the proposed transaction will be an Overseas Direct Investment for its holding company",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Sandhill attributed its stalled operations to pending FEMA compliances and the non-execution of a lease deed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "its operations remained stalled due to pending FEMA compliances and the non-execution of the lease deed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Both explanations point to approvals and paperwork that sit outside the IFSC unit itself, yet neither order treats them as a reason to defer action.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the proposed transaction will be an Overseas Direct Investment for its holding company",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "its operations remained stalled due to pending FEMA compliances and the non-execution of the lease deed",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Noticee is at default since more than a year",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For promoters, the economic point is that a GIFT registration is not an option to be held cheaply until a deal appears; it carries continuing obligations whose breach can freeze the platform.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "direct that the Noticee shall not seek new business out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Noticee shall not undertake any new business activity until it deploys the requisite resources at its IFSC office.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Undertakings given at a hearing carry weight in both orders.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "undertook to fulfill the minimum owned fund criteria/requirement by November 30, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "to deploy manpower at its IFSC office within 15 days from the date of the hearing.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In Fly91 the refusal of more time followed the company's retreat from its promise to restore capital by 30 November 2026, and in Sandhill the restraint followed its failure to staff the office within the 15 days it had offered.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "undertook to fulfill the minimum owned fund criteria/requirement by November 30, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Noticee requested for further time till March 31, 2027",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "to deploy manpower at its IFSC office within 15 days from the date of the hearing.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Entities facing IFSCA proceedings can draw from this that a timetable offered at a hearing becomes the measure against which they are judged.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "undertook to fulfill the minimum owned fund criteria/requirement by November 30, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "to deploy manpower at its IFSC office within 15 days from the date of the hearing.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect of the Fly91 order is that a broken undertaking, together with a default of more than a year, was treated as enough to refuse an extension.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "undertook to fulfill the minimum owned fund criteria/requirement by November 30, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Noticee requested for further time till March 31, 2027",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Noticee is at default since more than a year",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA also found Sandhill's office closed on surprise visits in August and November 2024 and again in June 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "During the visits conducted on August 29, 2024, and November 06, 2024, the office of the Noticee was found closed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the office of the Noticee was again found closed and no manpower was present.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This suggests that physical inspection, and not only filings, is part of how the regulator tests substance in the zone.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "During the visits conducted on August 29, 2024, and November 06, 2024, the office of the Noticee was found closed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the office of the Noticee was again found closed and no manpower was present.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Fly91 also faced a charge in the show-cause notice that it had not commenced business; the order records that it had not reported commencement to IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "had not submitted any information to the IFSCA related to the commencement of the business",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The QJAE declined to press that charge by reference to a fourth proviso to Rule 19(4) of the SEZ Rules, under which the grant of IFSCA's first registration in final form to an IFSC unit counts as commencement of service activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the grant of the first registration by IFSCA in its final form \"shall be considered as commencement of service activity\"",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It did so while acknowledging that the rule applies prospectively unless otherwise specified, relying on its intent and spirit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the rule has prospective application, given the intent and spirit of the Rule, we do not wish to press this charge further.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The order does not explain how a deeming rule written for the SEZ regime, and inserted by an amendment of October 2026, answers a charge that a condition of an IFSCA registration had not been met.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "has recently been amended vide Notification G.S.R. 895(E), dated October 15, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the grant of the first registration by IFSCA in its final form \"shall be considered as commencement of service activity\"",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the rule has prospective application, given the intent and spirit of the Rule, we do not wish to press this charge further.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Nor does it indicate whether the reading is meant to apply beyond this case.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the rule has prospective application, given the intent and spirit of the Rule, we do not wish to press this charge further.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A stricter reading would hold that a rule the authority itself treats as prospective cannot answer a charge framed before the rule was made, and that the non-commencement charge should have been decided on the law as it then stood.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "has recently been amended vide Notification G.S.R. 895(E), dated October 15, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the rule has prospective application, given the intent and spirit of the Rule, we do not wish to press this charge further.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The QJAE did not take that course, describing its decision as one not to press the charge rather than a finding that no breach occurred.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the rule has prospective application, given the intent and spirit of the Rule, we do not wish to press this charge further.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Read that way, the passage is an exercise of enforcement discretion grounded in the direction of policy, not a holding on the retrospective effect of the proviso.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the rule has prospective application, given the intent and spirit of the Rule, we do not wish to press this charge further.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the grant of the first registration by IFSCA in its final form \"shall be considered as commencement of service activity\"",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The direction it did issue, tied to the owned-fund breach that the company admitted, rests on firmer ground.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "direct that the Noticee shall not seek new business out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "stood at $0.1421 million, well below the threshold limit of USD 200,000 (Approx. Rs.1.62 Cr.)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Foreign lessors and airlines considering GIFT IFSC as a leasing base may read the two orders as evidence that the regulator checks capital and people, not merely registrations on paper.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "stood at $0.1421 million, well below the threshold limit of USD 200,000 (Approx. Rs.1.62 Cr.)",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "During the visits conducted on August 29, 2024, and November 06, 2024, the office of the Noticee was found closed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They may also note the procedure the orders record: a show-cause notice, a personal hearing, and in Sandhill's case a final opportunity of hearing after earlier ones were not used.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a final opportunity of personal hearing was granted to the Noticee on October 23, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "undertook to fulfill the minimum owned fund criteria/requirement by November 30, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a lessor weighing jurisdictions, the measured sanction also suggests that IFSCA, in these cases, sought to bring a non-compliant registration back into compliance rather than cancel it outright.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "direct that the Noticee shall not seek new business out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "including suspension, withdrawal or cancellation of registration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign reader may ask how a bar on new business affects leases already written; neither order records any existing lease, and neither direction addresses one.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "direct that the Noticee shall not seek new business out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Noticee shall not undertake any new business activity until it deploys the requisite resources at its IFSC office.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Both directions run until compliance: for Fly91, restoration of the minimum owned fund, and for Sandhill, deployment of the requisite resources at its IFSC office.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "direct that the Noticee shall not seek new business out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Noticee shall not undertake any new business activity until it deploys the requisite resources at its IFSC office.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Neither order sets a further date or provides for cancellation if compliance does not follow.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "direct that the Noticee shall not seek new business out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Noticee shall not undertake any new business activity until it deploys the requisite resources at its IFSC office.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "IFSCA's enforcement authority barred new business at Fly91 Aircraft Leasing IFSC until it restores its USD 200,000 minimum owned fund.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "direct that the Noticee shall not seek new business out of IFSC",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "stood at $0.1421 million, well below the threshold limit of USD 200,000 (Approx. Rs.1.62 Cr.)",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Sandhill Aviation IFSC may not undertake new business until it deploys the requisite resources at its IFSC office.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "The Noticee shall not undertake any new business activity until it deploys the requisite resources at its IFSC office.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Both companies had not kept undertakings given at their hearings, and the orders record this against them.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "undertook to fulfill the minimum owned fund criteria/requirement by November 30, 2026",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "the Noticee requested for further time till March 31, 2027",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "to deploy manpower at its IFSC office within 15 days from the date of the hearing.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The QJAE declined to press Fly91's non-commencement charge by reference to a new SEZ Rules proviso, while noting that the rule is prospective.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "the grant of the first registration by IFSCA in its final form \"shall be considered as commencement of service activity\"",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "the rule has prospective application, given the intent and spirit of the Rule, we do not wish to press this charge further.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A GIFT finance company's capital floor and staffing are continuing conditions; a breach can freeze new business without cancelling the licence.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "direct that the Noticee shall not seek new business out of IFSC",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "The lessor shall deploy resources commensurate with its business operations",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "In these orders, timetables offered to IFSCA at a hearing were treated as commitments, and missing them counted against the entity.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "undertook to fulfill the minimum owned fund criteria/requirement by November 30, 2026",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "the Noticee requested for further time till March 31, 2027",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "to deploy manpower at its IFSC office within 15 days from the date of the hearing.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Compare Regulation 11's listed sanctions with the narrower directions the QJAE actually issued.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "including suspension, withdrawal or cancellation of registration",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "direct that the Noticee shall not seek new business out of IFSC",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Consider how the QJAE used a prospective SEZ proviso to decline to press a charge, without holding that no breach occurred.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the rule has prospective application, given the intent and spirit of the Rule, we do not wish to press this charge further.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What did the QJAE direct in Fly91 Aircraft Leasing IFSC's case?",
+        "options": [
+          "Cancellation of its registration",
+          "A monetary penalty",
+          "That it shall not seek new business out of the IFSC until it restores its minimum owned fund",
+          "Closure of its office"
+        ],
+        "answer": 2,
+        "why": "The QJAE directed that Fly91 shall not seek new business out of the IFSC.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "direct that the Noticee shall not seek new business out of IFSC",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What failure did Sandhill Aviation IFSC admit?",
+        "options": [
+          "Not filing annual accounts",
+          "Not deploying any manpower at its IFSC office",
+          "Leasing aircraft without approval",
+          "Missing a tax return"
+        ],
+        "answer": 1,
+        "why": "The QJAE recorded that it is an admitted fact that the company had not deployed any manpower.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "it is an admitted fact that the Noticee has not deployed any manpower",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Why did the QJAE not press Fly91's non-commencement charge?",
+        "options": [
+          "The company proved it had commenced business",
+          "It relied on the intent and spirit of a new SEZ Rules proviso",
+          "The charge was time-barred",
+          "IFSCA withdrew the show-cause notice"
+        ],
+        "answer": 1,
+        "why": "The QJAE noted the rule is prospective unless specified but declined to press the charge given its intent and spirit.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "the rule has prospective application, given the intent and spirit of the Rule, we do not wish to press this charge further.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "ifsca-bars-new-business-at-two-gift-aircraft-lessors-that-lacked-the-c-20261204",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "294553252",
+      "alt": "A passenger jet on the apron at night, lit against a black sky",
+      "focus": "50% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:06:55.776Z",
+      "flagsAcknowledged": [
+        "pending-matter"
+      ]
+    },
+    "publishAt": "2026-12-13T22:37:00+05:30"
   }
 ]

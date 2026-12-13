@@ -9,7 +9,7 @@ before starting, and `README.md` sections "The Lawthal lens" and "Evidence and b
 
 ## GIFT City live wire
 
-content/wire.json lists every official update from IFSCA, GIFT City and GIFT SEZ (refreshed every 10 minutes by .github/workflows/wire.yml; shown at https://lawthal.com/wire.html). Screen it first for GIFT City candidates: every new circular, regulation, notification, framework, master circular and press release there is a candidate for analysis; tenders, careers and events are not.
+content/wire.json lists every official update from IFSCA, GIFT City and GIFT SEZ (refreshed every 10 minutes by .github/workflows/wire.yml; shown at https://lawthal.com/wire.html). Screen it first for GIFT City candidates. Standing instruction from the publisher: GIFT City runs as commentary on EVERY official update, at a bar of 3/10 (schedule.minSignificanceBySection["gift-city"]): every regulation, circular, master circular, framework, notification, FAQ set, informal guidance, enforcement order and press release of substance, and every consultation paper (written as commentary on a proposal: say plainly it is a proposal open for comments until its closing date, set out what it would change, and do not predict the outcome). Small same-day items may be grouped into one piece. Tenders, careers, events and canteen notices are not analysed; they appear on the wire only.
 
 ## SEZ commentary (standing instruction from the publisher)
 

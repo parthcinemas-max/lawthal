@@ -64,7 +64,8 @@
     "analysisSectionsPerDay": 1,
     "minEventDate": "2026-12-01",
     "minSignificanceBySection": {
-      "sez": 3
+      "sez": 3,
+      "gift-city": 3
     }
   },
   "publisher": {
