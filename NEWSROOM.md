@@ -66,6 +66,17 @@ Every SEZ gets many updates a month. The sez section runs as commentary on those
 
 Accuracy before volume: a day with no piece is acceptable; a wrong fact is not.
 
+## Court websites: access notes
+
+- **Bombay High Court** (bombayhighcourt.gov.in): its server needs legacy TLS renegotiation, which OpenSSL 3 refuses by default
+  ("unsafe legacy renegotiation disabled"). Fetch it with `OPENSSL_CONF=scripts/tools/openssl-legacy.cnf curl -sL ...`
+  (certificate verification stays on). Its judgment PDF links (`/bhc/file/download/...?expires=...&signature=...`) are signed
+  and expire within days, so never cite them as a source. Cite the same judgment's Indian Kanoon page
+  (`https://indiankanoon.org/doc/<id>/`, matched by CNR number), with publisher "Bombay High Court (via Indian Kanoon)",
+  after checking that every quotation appears in that text.
+- **Indian Kanoon** document pages download with `curl -A "Mozilla/5.0"`; search pages may need a web-fetch tool.
+- **Delhi High Court** judgment PDFs (`delhihighcourt.nic.in/app/showFileJudgment/...`) are stable and download with plain curl.
+
 ## Grievances
 
 Grievances are handled by `scripts/grievance.mjs` (GitHub Actions) and the "Lawthal grievance analyst"

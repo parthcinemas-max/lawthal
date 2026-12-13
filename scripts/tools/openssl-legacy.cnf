@@ -1,0 +1,9 @@
+# Lets curl/Node reach bombayhighcourt.gov.in, whose server needs legacy TLS renegotiation.
+# Certificate verification stays on. Use per command: OPENSSL_CONF=scripts/tools/openssl-legacy.cnf curl ...
+openssl_conf = openssl_init
+[openssl_init]
+ssl_conf = ssl_sect
+[ssl_sect]
+system_default = system_default_sect
+[system_default_sect]
+Options = UnsafeLegacyRenegotiation

@@ -1703,3 +1703,7 @@ Counter-reading: Rohan Builders warns against rogue litigants and treats discret
 Global view: a foreign party would note the statutory clock for domestic arbitration, that a lapsed mandate can be revived by court, that stamp duty is a gating step to admissibility, and that costs are the court's lever. No foreign-law comparison in the sources.
 
 What to watch: costs deposit within two weeks of 7 December 2026; mandate to 31 December 2027; tribunal's decision on release or set-off; any application to mould or modify the interim deposit; pending contempt proceedings (no comment).
+
+
+# Link update (13 Dec 2026, after publication)
+The signed bombayhighcourt.gov.in download links in the Mehra, Jiostar and Tata dossiers expire. The published pieces now cite the same judgments on Indian Kanoon, matched by CNR: Mehra https://indiankanoon.org/doc/86386575/ (CNR HCBM020307972023), Jiostar https://indiankanoon.org/doc/71533511/ (CNR HCBM020124992026), Tata https://indiankanoon.org/doc/32052246/ (CNR HCBM020150402026). Every quotation the pieces attribute to the court copy was checked word for word against the Indian Kanoon text before the switch (25 of 25 matched).
