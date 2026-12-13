@@ -88,7 +88,7 @@ ${fonts()}
   <div class="intro-copy">
     <p class="ik">From Lothal to ${esc(CONFIG.name)}</p>
     <h1>${esc(CONFIG.name)}</h1>
-    <p class="il">More than four thousand years ago, ships left Lothal in Gujarat, one of the world's earliest known dockyards, carrying sealed goods as far as Mesopotamia. Trade needed trust; trust needed rules.</p>
+    <p class="il">Four thousand years ago, Lothal in Gujarat was India's gateway to the world's trade, with one of the earliest known dockyards. Today, GIFT City and the Special Economic Zones are. ${esc(CONFIG.name)} analyses the law that governs them.</p>
     <p class="ib"><button type="button" id="introGo">Enter</button><a href="#why-lawthal" id="introWhy">Why ${esc(CONFIG.name)}</a></p>
   </div>
   <p class="icap">An artist's impression of Lothal, created with AI</p>
