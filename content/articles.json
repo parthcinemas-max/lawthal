@@ -31538,5 +31538,3231 @@
       ]
     },
     "publishAt": "2026-12-13T22:55:00+05:30"
+  },
+  {
+    "title": "IFSCA proposes mandatory account safeguards for global access providers in GIFT IFSC",
+    "shortTitle": "Global access safeguards",
+    "dek": "A draft circular, open for comment until 17 December 2026, would turn six account-security practices into uniform duties for global access providers and make them answerable for referral partners' advertisements.",
+    "eventDate": "2026-12-10",
+    "dateLabel": "Consultation paper",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA Consultation Paper F. No. IFSCA-DSI/12/2025-Capital Markets dated 10 December 2026",
+    "section": "gift-city",
+    "audience": "india",
+    "format": "Commentary",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, Sections 12 and 13",
+      "IFSCA (Capital Market Intermediaries) Regulations, 2025, Regulation 27",
+      "IFSCA Circular on Regulatory Framework for Global Access in the IFSC, 12 August 2025, clauses 18, 19, 26, 29, 34 and 45"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "global access",
+      "Global Access Provider",
+      "Introducing Broker",
+      "multi-factor authentication",
+      "investor protection",
+      "consultation paper",
+      "Liberalised Remittance Scheme"
+    ],
+    "sources": [
+      {
+        "title": "Consultation Paper F. No. IFSCA-DSI/12/2025-Capital Markets: Additional Safeguards for Global Access Providers and Introducing Brokers in IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=fc2cfb582037f82d92801abc776bc292&fileName=Consultation_Paper_on_Additional_Safeguards_for_Global_Access_Providers_and_Introducing_Brokers_in_IFSC_20261210_0351.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Circular eF.No. IFSCA-PLNP/80/2024-Capital Markets: Regulatory Framework for Global Access in the IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=21626bde60601ef44a0ed022017ca6ad&fileName=Final_Circular___Regulatory_Framework_for_Global_Access_in_the_IFSC_20250812_0553.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-08-12"
+      },
+      {
+        "title": "Press Release: Advisory to Consumers on Safe Practices while using Digital Platforms for IFSC related financial products and services",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=fc2cfb582037f82d92801abc7724de6a&fileName=Advisory_to_Consumers_on_Safe_Practices_while_using_Digital_Platforms_for_IFSC_related_financial_20261130_0209.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-11-30"
+      }
+    ],
+    "significance": 4,
+    "slug": "ifsca-proposes-mandatory-account-safeguards-for-global-access-providers-20261210",
+    "sections": [
+      {
+        "heading": "The proposal",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 10 December 2026 the International Financial Services Centres Authority (IFSCA) issued a consultation paper seeking public comment on a draft circular for additional safeguards for Global Access Providers (GAPs) and Introducing Brokers (IBs) in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "additional safeguards for Global Access Providers and Introducing Brokers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It is a proposal, not a rule: the draft is open for comments until 17 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "latest by December 17, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "As drafted, the circular would require all GAPs to implement six measures in the systems through which they give retail and non-retail clients access to global markets, by 1 January 2027.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "All the GAPs shall ensure that the following measures",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "to clients (retail and non-retail) by January 01, 2027:",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The six measures are multi-factor authentication, geo-location based restrictions, mandatory notifications to clients, device binding, a kill switch that would let a client stop further client-initiated transactions, and account limits that every client would set.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "performed by the GAP itself, even if the foreign broker",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "restricted to a jurisdiction, in which she was onboarded.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "immediate notifications are sent to clients",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "maintain a record of devices",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "no client-initiated transactions, shall be permitted in the account.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "every client sets various account level limits",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Separately, the draft would make the GAP or IB that holds the agreement with a referral partner responsible where that partner advertises false, exaggerated or misleading information about global access.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "advertise false/exaggerated/misleading information regarding the global access, then GAP or the IB shall be responsible.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "whichever is having the agreement to source clients from such referral partner shall be responsible for monitoring",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Taken together, the effect would be to move these safeguards from practices each firm adopts in its own way to a common floor fixed by the regulator.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "different practices are followed by the GAPs and IBs.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "mandate the various market practices uniformly",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The paper's legal hook is clause 34 of the August 2025 framework for global access, which reserves to IFSCA the power to specify additional norms and requirements for GAPs.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "additional norms and requirements as may be specified by the Authority in relation to global access",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It gives two reasons for acting: continuous growth in the IFSC client base with a consequent rise in transactions routed through GAPs, and the fact that GAPs and IBs currently follow different practices.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "continuous growth in the client base",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "different practices are followed by the GAPs and IBs.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its stated response is to mandate those practices uniformly for all market participants.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "mandate the various market practices uniformly",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The logic rests on scale and inconsistency together: more clients and more transactions raise the stakes, while divergent practice means the level of protection depends on which firm a client happens to use.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "continuous growth in the client base",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "different practices are followed by the GAPs and IBs.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Relying on clause 34 places the safeguards inside the existing global access framework as additional norms, rather than as a free-standing regime with its own definitions.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "additional norms and requirements as may be specified by the Authority in relation to global access",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft also puts one authentication step squarely on the GAP: at least one factor would have to be performed by the GAP itself, even where the foreign broker runs its own check.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "performed by the GAP itself, even if the foreign broker",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2025 framework already required a GAP to maintain risk management and internal controls adequate to protect its clients' interests.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "risk management and internal controls to ensure that the interests of its clients are adequately protected.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also set an advertisement code barring statements that are false, exaggerated, misleading, biased or deceptive, and it kept the GAP or IB responsible for compliance where clients came through a referral arrangement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Advertisements shall not contain statements which are false, exaggerated, misleading, biased or deceptive",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the GAP or the Introducing Broker, as the case may be, shall be responsible for compliances",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 30 November 2026, an IFSCA advisory to consumers warned of risks including unauthorised access to investment accounts, misuse of login credentials and unauthorised transactions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "unauthorized access to investment accounts, compromise of personal and financial information, misuse of login credentials and unauthorised transactions.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That advisory asked consumers to enable multi-factor authentication, transaction alerts, login notifications and transaction limits where available and, where an account is affected, to block it and terminate unfamiliar active sessions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Use strong, unique passwords for all financial accounts and enable multi-factor authentication wherever available.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Where available, enable transaction alerts, login notifications and appropriate security controls offered by the financial service provider.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Where available, configure appropriate transaction limits and other transaction security controls offered by the financial service provider.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "temporarily block or restrict the affected account or transaction facilities, change compromised credentials using a trusted device, and terminate unfamiliar active sessions.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The draft circular reads as the supplier-side counterpart of that advisory: controls that consumers were told to switch on where available would become controls the GAP has to provide.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Where available, enable transaction alerts, login notifications and appropriate security controls offered by the financial service provider.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Where available, configure appropriate transaction limits and other transaction security controls offered by the financial service provider.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "immediate notifications are sent to clients",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "every client sets various account level limits",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read in sequence, the three texts move from a general duty of internal control, through consumer guidance, to specific and enumerated obligations on the intermediary.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "risk management and internal controls to ensure that the interests of its clients are adequately protected.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Where available, enable transaction alerts, login notifications and appropriate security controls offered by the financial service provider.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "All the GAPs shall ensure that the following measures",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2025 framework permits GAPs to serve persons resident outside India as well as resident Indian individuals, whose access is limited to products permitted under the Liberalised Remittance Scheme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "A person resident outside India, as provided under the provisions of the Foreign Exchange Management Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "resident Indian individual is provided only for making investments in such products which are permitted under the Liberalised Remittance Scheme",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The cost of the proposal would fall on GAPs, which would have to build authentication, geo-restriction, notification, device-tracking, freeze and limit-setting functions into their systems by the proposed date.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "All the GAPs shall ensure that the following measures",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "to clients (retail and non-retail) by January 01, 2027:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The benefit would run to clients, for whom the investor-protection resources of IFSC exchanges are, by the framework's own required disclosure, not available for global access.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "resources of the Recognised Stock Exchanges in the IFSC shall not be available to the clients for global access:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where exchange-level protection is absent, account-level controls at the GAP become a principal defence against unauthorised trading and withdrawals.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "resources of the Recognised Stock Exchanges in the IFSC shall not be available to the clients for global access:",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "unauthorized access to investment accounts, compromise of personal and financial information, misuse of login credentials and unauthorised transactions.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The authentication proviso also gives the IFSC intermediary a gate of its own on access to the account, whatever checks the foreign broker runs.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "performed by the GAP itself, even if the foreign broker",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft would require every client to set account-level limits, including caps on order quantity, order value and daily withdrawals.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "every client sets various account level limits",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That places part of the risk decision with the client, while the GAP's systems would enforce the ceilings the client chooses.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "every client sets various account level limits",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Beyond the false-advertising rule set out above, the draft would make whichever of the GAP or IB holds the agreement with a referral partner responsible for monitoring that partner's advertisements.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "whichever is having the agreement to source clients from such referral partner shall be responsible for monitoring",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The contractual effect is that referral agreements would need to support that monitoring, since responsibility would attach to advertisements the GAP or IB does not itself publish.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "whichever is having the agreement to source clients from such referral partner shall be responsible for monitoring",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "advertise false/exaggerated/misleading information regarding the global access, then GAP or the IB shall be responsible.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The six measures are imposed on all GAPs, although the paper's title and stated objective name IBs as well.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "All the GAPs shall ensure that the following measures",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "additional safeguards for Global Access Providers and Introducing Brokers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the 2025 framework an IB is a broker dealer with no direct relationship with a foreign broker, and either the GAP or the IB may discharge the framework's obligations under their agreement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a Broker Dealer which does not have any direct relationship with a foreign broker",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "either the GAP or the Introducing Broker may comply with the obligations and responsibilities laid down in this circular.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For clients sourced through an IB, the allocation clauses in GAP-IB agreements may therefore matter in deciding who builds and operates each control, although the six measures themselves are framed as duties of the GAP.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "either the GAP or the Introducing Broker may comply with the obligations and responsibilities laid down in this circular.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "All the GAPs shall ensure that the following measures",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For the regulator, a uniform list would also make supervision more comparable, since every GAP would be tested against the same enumerated measures.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "mandate the various market practices uniformly",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The draft does not define the jurisdiction in which a client was onboarded, so it leaves open whether the restriction operates by country, by network location or by some other test.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "restricted to a jurisdiction, in which she was onboarded.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The question matters for any client who would access the account from outside the jurisdiction of onboarding, including clients resident outside India.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "A person resident outside India, as provided under the provisions of the Foreign Exchange Management Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "restricted to a jurisdiction, in which she was onboarded.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft lets a GAP offer clients a choice of the jurisdictions from which they may access the platform, but does not require it to do so.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "GAP may provide option to the clients to choose the jurisdictions",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft does not say what follows if a client declines to set the limits every client is required to set, or whether the GAP may then refuse access.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "every client sets various account level limits",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Once activated, the kill switch would bar only client-initiated transactions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "no client-initiated transactions, shall be permitted in the account.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft does not address transactions initiated by the GAP or the foreign broker on a frozen account, such as the closing out of positions.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "no client-initiated transactions, shall be permitted in the account.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Third-factor authentication for transactions such as withdrawals is framed as something the GAP may ensure, so the most demanding layer of the proposal would remain discretionary.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "may ensure to have an additional third factor",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The strongest alternative reading is that a uniform mandate sits uneasily with proportionality, because the six measures would apply to retail and non-retail clients alike.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "to clients (retail and non-retail) by January 01, 2027:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On that view, non-retail clients might be better served by safeguards matched to their risk, and firms whose existing practices differ from the prescribed list would bear the cost of re-engineering.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "to clients (retail and non-retail) by January 01, 2027:",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "different practices are followed by the GAPs and IBs.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The paper does not address proportionality directly; its premise is that divergent practice is itself the problem, and uniformity is its stated aim.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "mandate the various market practices uniformly",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "different practices are followed by the GAPs and IBs.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft also leaves some room, since a GAP may offer clients a choice of access jurisdictions and the third authentication factor is permissive rather than mandatory.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "GAP may provide option to the clients to choose the jurisdictions",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "may ensure to have an additional third factor",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a foreign broker linked to a GAP, the most visible change is that its own authentication would not displace the factor the GAP must perform itself.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "performed by the GAP itself, even if the foreign broker",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The other measures are likewise framed as duties of the GAP.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "All the GAPs shall ensure that the following measures",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft does not say how far the foreign broker's systems could be used to meet the other measures under the GAP's agreement with it.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "performed by the GAP itself, even if the foreign broker",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a non-resident client, the geo-location rule would tie access to the jurisdiction of onboarding unless the GAP offers, and the client takes up, a choice of other jurisdictions.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "A person resident outside India, as provided under the provisions of the Foreign Exchange Management Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "restricted to a jurisdiction, in which she was onboarded.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "GAP may provide option to the clients to choose the jurisdictions",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Comments on the draft are due by 17 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "latest by December 17, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft proposes 1 January 2027 as the date by which GAPs would implement the six measures.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "to clients (retail and non-retail) by January 01, 2027:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The two dates are about two weeks apart, so the timetable in any final circular is itself a point to watch.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "latest by December 17, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "to clients (retail and non-retail) by January 01, 2027:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Other points to watch are whether any final text addresses IBs expressly, defines the jurisdiction test and deals with clients who do not set limits.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "All the GAPs shall ensure that the following measures",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "restricted to a jurisdiction, in which she was onboarded.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "every client sets various account level limits",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "IFSCA's draft circular, open for comment until 17 December 2026, would require all GAPs to implement six account safeguards for retail and non-retail clients by 1 January 2027.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "latest by December 17, 2026.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "to clients (retail and non-retail) by January 01, 2027:",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "At least one authentication factor would have to be performed by the GAP itself, whatever checks the foreign broker runs.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "performed by the GAP itself, even if the foreign broker",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The GAP or IB holding a referral agreement would be responsible for that partner's false, exaggerated or misleading advertising about global access.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "advertise false/exaggerated/misleading information regarding the global access, then GAP or the IB shall be responsible.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "whichever is having the agreement to source clients from such referral partner shall be responsible for monitoring",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The draft leaves open how the onboarding jurisdiction is determined, what follows if a client sets no limits, and how far the measures reach IBs.",
+        "kind": "question",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "restricted to a jurisdiction, in which she was onboarded.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "every client sets various account level limits",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "All the GAPs shall ensure that the following measures",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For GAPs, the draft would mean system changes across authentication, geo-restriction, notifications, device records, an account freeze and client limits, against a proposed date of 1 January 2027.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "All the GAPs shall ensure that the following measures",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "to clients (retail and non-retail) by January 01, 2027:",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "For GAPs and IBs that source clients through referral partners, responsibility for those partners' advertisements would attach to whichever of them holds the referral agreement.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "advertise false/exaggerated/misleading information regarding the global access, then GAP or the IB shall be responsible.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "whichever is having the agreement to source clients from such referral partner shall be responsible for monitoring",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "For examinations, the draft illustrates how a reserved power in clause 34 of the 2025 framework, to specify additional norms, can serve as the base for a detailed set of duties.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "additional norms and requirements as may be specified by the Authority in relation to global access",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "It also invites comparison between the November 2026 advisory, which asks consumers to enable controls where available, and the draft's duties on the GAP to provide such controls.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "Where available, enable transaction alerts, login notifications and appropriate security controls offered by the financial service provider.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "immediate notifications are sent to clients",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "By what date would the draft circular require GAPs to implement the six measures?",
+        "options": [
+          "17 December 2026",
+          "1 January 2027",
+          "31 March 2027",
+          "12 August 2025"
+        ],
+        "answer": 1,
+        "why": "The draft sets 1 January 2027 for implementation; 17 December 2026 is the deadline for comments.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "to clients (retail and non-retail) by January 01, 2027:",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "latest by December 17, 2026.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under the draft, who would be responsible if a referral partner publishes misleading advertisements about global access?",
+        "options": [
+          "Only the referral partner",
+          "The GAP or IB that holds the referral agreement",
+          "The foreign broker",
+          "The client"
+        ],
+        "answer": 1,
+        "why": "The draft makes the GAP or the IB responsible for such advertisements by its referral partner.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "advertise false/exaggerated/misleading information regarding the global access, then GAP or the IB shall be responsible.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "whichever is having the agreement to source clients from such referral partner shall be responsible for monitoring",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under the draft, who would have to perform at least one of the authentication factors for a client's account?",
+        "options": [
+          "The foreign broker",
+          "The GAP itself",
+          "The referral partner",
+          "The client's bank"
+        ],
+        "answer": 1,
+        "why": "The draft requires at least one authentication factor to be performed by the GAP itself, even where the foreign broker has its own mechanism.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "performed by the GAP itself, even if the foreign broker",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "commentary",
+    "image": {
+      "id": "421136593",
+      "alt": "Black globe with country outlines, low-key light",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:28:17.428Z",
+      "flagsAcknowledged": [
+        "pending-matter"
+      ]
+    },
+    "publishAt": "2026-12-13T22:58:00+05:30"
+  },
+  {
+    "title": "IFSCA proposes letting GIFT IFSC treasury centres buy and sell goods on their own account when re-invoicing",
+    "shortTitle": "GRCTC re-invoicing redefined",
+    "dek": "A draft circular, open for comment until 26 December 2026, would recast the GRCTC re-invoicing centre from a financier acting on behalf of service recipients into a party that buys, sells and invoices on its own account.",
+    "eventDate": "2026-12-04",
+    "dateLabel": "Consultation paper",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA Consultation Paper e-file No. IFSCA/24/2024-Banking dated 4 December 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Commentary",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, Sections 12 and 13",
+      "IFSCA (Finance Company) Regulations, 2021",
+      "Framework for Finance Company/Finance Unit undertaking the activity of Global/ Regional Corporate Treasury Centres, clause 13(1)(h) and Annex II",
+      "Notification S.O. 6195(E) dated 13 November 2026",
+      "Notification S.O. 6196(E) dated 13 November 2026",
+      "Foreign Exchange Management Act, 1999"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "GRCTC",
+      "corporate treasury",
+      "re-invoicing",
+      "commodity trading",
+      "consultation paper",
+      "finance company"
+    ],
+    "sources": [
+      {
+        "title": "Consultation paper e-file No. IFSCA/24/2024-Banking: proposed change in the definition of ‘Re-invoicing’ in the GRCTC Framework",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=fc2cfb582037f82d92801abc774202f5&fileName=Approved_Public_Consultation_Reinvoicing_definition_04_12_26_20261204_0234.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Circular F. No. IFSCA/24/2024-Banking-FC/01: Framework for Finance Company/Finance Unit undertaking the activity of Global/ Regional Corporate Treasury Centres (updated as on 9 June 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=f4ac1b5b4a9f69ca6f378d84bb21232c&fileName=grctc_framework_updated_as_on_june_09_202509062025030915_20250610_1224.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-06-09"
+      },
+      {
+        "title": "S.O. 6195(E): notification of ‘commodity trading’ as financial service",
+        "url": "https://egazette.gov.in/WriteReadData/2026/277890.pdf",
+        "publisher": "Ministry of Finance (Department of Economic Affairs)",
+        "byline": "",
+        "date": "2026-11-13"
+      },
+      {
+        "title": "S.O. 6196(E): notification of ‘commodity trading contract’ as financial product",
+        "url": "https://egazette.gov.in/WriteReadData/2026/277891.pdf",
+        "publisher": "Ministry of Finance (Department of Economic Affairs)",
+        "byline": "",
+        "date": "2026-11-13"
+      }
+    ],
+    "significance": 4,
+    "slug": "ifsca-proposes-gift-treasury-centres-re-invoice-goods-on-own-account-20261204",
+    "sections": [
+      {
+        "heading": "The proposal",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 4 December 2026 the International Financial Services Centres Authority (IFSCA) published a consultation paper proposing to change how its framework for Global/Regional Corporate Treasury Centres (GRCTCs) in GIFT IFSC defines \"re-invoicing\".",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "submit their comments/suggestions on the proposed circular",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "GRCTC may act as a re-invoicing centre, wherein re-invoicing shall mean any arrangement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The change is set out in a draft circular annexed to the paper, and the public may send comments on it until 26 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "submit their comments/suggestions on the proposed circular",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "on or before December 26, 2026, in the format given below.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It is a proposal only: until IFSCA issues a final circular, the framework's existing definition remains the operative text.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "submit their comments/suggestions on the proposed circular",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "GRCTC may act as a re-invoicing centre for financing the purchase and sale of goods on behalf of the service recipients",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The framework allows a GRCTC to act as a re-invoicing centre, and its guidelines in Annex II describe this as a centre for financing the purchase and sale of goods on behalf of service recipients.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "GRCTC may act as a re-invoicing centre for financing the purchase and sale of goods on behalf of the service recipients",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That description carries two conditions: the GRCTC may not take physical possession of the goods, and one of the parties to each re-invoicing transaction must be a service recipient.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft would replace it with a definition under which re-invoicing means any arrangement in which the GRCTC is interposed between the original seller and the final buyer of goods or commodities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "GRCTC may act as a re-invoicing centre, wherein re-invoicing shall mean any arrangement",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a GRCTC is interposed between the original seller and the final buyer of goods / commodities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The GRCTC would buy from the seller and sell to the buyer on its own account for the benefit of a service recipient, and would issue a fresh invoice to the buyer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a GRCTC is interposed between the original seller and the final buyer of goods / commodities",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The goods bought and sold would have to align with the definition of \"commodity\" in the Central Government's notifications S.O. 6195(E) and S.O. 6196(E) of 13 November 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in alignment with the definition of the term “commodity” in Gazette notifications S.O. 6195 (E) and S.O. 6196 (E) dated November 13, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft also states that the circular, if issued, would come into force with immediate effect.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall come into force with immediate effect.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The paper links the proposal to the two notifications of 13 November 2026, by which the Government notified \"commodity trading\" as a financial service and \"commodity trading contract\" as a financial product under the IFSCA Act, 2019.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "has notified ‘commodity trading’ as financial service and ‘commodity trading contract’ as financial product",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "S.O. 6196(E) describes a commodity trading contract as one under which a unit in an IFSC trades a commodity with another party.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "a contract under which a unit of an International Financial Services Centre trades a commodity with another party.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The paper does not set out the legal link in further detail; the inference is that once commodity trading by an IFSC unit is a notified financial service, IFSCA sees room to let a treasury centre buy and sell in its own name within re-invoicing.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "has notified ‘commodity trading’ as financial service and ‘commodity trading contract’ as financial product",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "permit the GRCTC to buy/sell the goods in its own name as part of the re-invoicing structure.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The paper states the aim in terms: to permit the GRCTC to buy and sell goods in its own name as part of the re-invoicing structure.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "permit the GRCTC to buy/sell the goods in its own name as part of the re-invoicing structure.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The existing text, by contrast, frames the activity as financing purchases and sales on behalf of others, language closer to the role of a financier or agent than to that of a trader.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "GRCTC may act as a re-invoicing centre for financing the purchase and sale of goods on behalf of the service recipients",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The GRCTC framework opens by reciting the IFSCA (Finance Company) Regulations, 2021, notified by IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "had notified International Financial Services Centres Authority (Finance Company) Regulations, 2021",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Clause 13(1) of the framework lists the activities a GRCTC may undertake, and its last item admits any other activity notified under a specified provision of the IFSCA Act, with IFSCA's prior approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "notified under sub-clause (xiv) of clause (e) of sub-section (1) of section 3 of the Act, with the prior approval of the Authority.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The paper does not say whether the November notifications could be taken up through that residual item; it proposes instead to rewrite the named re-invoicing activity itself.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "notified under sub-clause (xiv) of clause (e) of sub-section (1) of section 3 of the Act, with the prior approval of the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "has notified ‘commodity trading’ as financial service and ‘commodity trading contract’ as financial product",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The framework already ties one neighbouring trade-finance activity to a separate regime, requiring a GRCTC to register as a Factor before it offers factoring.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "A GRCTC shall seek registration as a Factor under the IFSCA (Registration of Factors and Registration of Assignment of Receivables) Regulations, 2024",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft text, as published, does not mention any separate registration for the trading it would permit, and anchors the activity instead to the commodity definition in the notifications.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in alignment with the definition of the term “commodity” in Gazette notifications",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "A GRCTC shall seek registration as a Factor under the IFSCA (Registration of Factors and Registration of Assignment of Receivables) Regulations, 2024",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under the present text the GRCTC finances a service recipient's purchases and sales without taking physical possession of the goods; under the draft it would itself buy and sell.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "GRCTC may act as a re-invoicing centre for financing the purchase and sale of goods on behalf of the service recipients",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the draft's wording that moves the centre from a financier's position into the contractual chain, as the buyer from the seller and the seller to the final buyer.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a GRCTC is interposed between the original seller and the final buyer of goods / commodities",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This suggests that the final buyer's credit risk, and the risk of disputes over the goods, would fall on the GRCTC as the selling party.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a GRCTC is interposed between the original seller and the final buyer of goods / commodities",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For groups that run procurement or sales through a regional hub, the fresh invoice is significant, because the buyer would be invoiced by the IFSC entity as its counterparty.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The trade would be for the benefit of a service recipient, and under the framework service recipients are group entities of the GRCTC or of its parent, resident in India or outside it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "permissible activities for its Group Entities and/or for the Group Entities of its Parent",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "a person resident in India or a person resident outside India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The commodity definition would set the outer edge of what can be traded: goods of every description capable of being delivered and traded, excluding, among other things, actionable claims, money, currency and securities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "“commodity” shall mean goods of every description, which are capable of being delivered and traded, but excludes:-",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "(i) actionable claims, money, currency, securities;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Because the draft requires the goods to be in alignment with the notified definition, the goods in a treasury centre's re-invoicing trades would be tested against the definition of \"commodity\" and its list of exclusions.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in alignment with the definition of the term “commodity” in Gazette notifications",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "“commodity” shall mean goods of every description, which are capable of being delivered and traded, but excludes:-",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where a service recipient is resident in India, the framework already requires a GRCTC dealing with it to comply with the Foreign Exchange Management Act, 1999, and nothing in the draft displaces that requirement.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "who are person resident in India, shall comply with the provisions of the Foreign Exchange Management Act, 1999",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "If a GRCTC's re-invoicing trades are commodity trading within S.O. 6195(E), that notification's statement that commodity trading is subject to the applicable laws in force in India would mean the activity does not sit in a self-contained IFSC regime.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The activity of commodity trading shall be subject to the provisions of the applicable laws in force in India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in alignment with the definition of the term “commodity” in Gazette notifications",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft text, as published, provides no transition period for arrangements made under the present definition and states that it would take effect immediately.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall come into force with immediate effect.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "As published, the draft definition does not repeat either condition in the current text: the bar on taking physical possession and the requirement that a service recipient be a party to each transaction.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "GRCTC may act as a re-invoicing centre, wherein re-invoicing shall mean any arrangement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Nor does the draft say in terms what becomes of those conditions: its new text is framed as the meaning of re-invoicing, and it contains no express saving for them.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "GRCTC may act as a re-invoicing centre, wherein re-invoicing shall mean any arrangement",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft's own words do not settle the point: buying in its own name does not by itself say whether the GRCTC may take delivery, and a trade made for the benefit of a service recipient need not, on those words alone, have that service recipient as a party.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The phrase \"for the benefit of a Service Recipient\" is itself not defined in the draft.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A second open point concerns the movement of goods: the draft ties the goods to the definition of \"commodity\" and does not refer to the separate definition of commodity trading in S.O. 6195(E), which speaks of trading by an IFSC unit involving shipment from one country to another or within a foreign country.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in alignment with the definition of the term “commodity” in Gazette notifications",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "trading of a commodity under a commodity trading contract by a unit of an International Financial Services Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Whether a GRCTC's re-invoicing would also have to meet that shipment element, or only the commodity definition, is a question the draft text leaves open.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in alignment with the definition of the term “commodity” in Gazette notifications",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "One reading is that little changes in substance, because a trade on the GRCTC's own account would still be for the benefit of a service recipient and so remain group-centred.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "permissible activities for its Group Entities and/or for the Group Entities of its Parent",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On that reading, the group-centred character that the party requirement protected might be thought to follow from the framework's wider structure, which confines a GRCTC to activities for its group entities, although that structure says nothing about physical possession.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "permissible activities for its Group Entities and/or for the Group Entities of its Parent",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The paper's own statement of purpose points the other way, since it speaks of permitting the GRCTC to buy and sell in its own name, a change of role and not only of wording.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "permit the GRCTC to buy/sell the goods in its own name as part of the re-invoicing structure.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft's reliance on notifications that made commodity trading a financial service is also consistent with reading the activity as trading in its own right, not as a form of financing.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "has notified ‘commodity trading’ as financial service and ‘commodity trading contract’ as financial product",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a foreign multinational, the relevant facts are that a GRCTC may serve group entities resident outside India and that the draft would let it be the invoicing counterparty in trades made for their benefit.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a person resident in India or a person resident outside India",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign treasury team would ask whether its hub could take physical possession of goods during a trade, which the present text bars and on which the draft text is silent.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a GRCTC is interposed between the original seller and the final buyer of goods / commodities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It would also ask whether trades between foreign group entities, with goods never passing through India, are covered; if the notification's definition of commodity trading applies, its reference to shipment with or without touching Indian ports bears on that question.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "And it would want to know how the clause in S.O. 6195(E) subjecting commodity trading to the applicable laws in force in India applies to a treasury centre in GIFT IFSC that trades for group entities abroad.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The activity of commodity trading shall be subject to the provisions of the applicable laws in force in India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "a person resident in India or a person resident outside India",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Comments on the draft are due on or before 26 December 2026, sent by e-mail to IFSCA in the format the paper prescribes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "on or before December 26, 2026, in the format given below.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "submit their comments/suggestions on the proposed circular",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The next step lies with IFSCA, which may or may not issue a final circular in the form of the draft.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "submit their comments/suggestions on the proposed circular",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall come into force with immediate effect.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Any final text can be read for three things: whether the two existing conditions are kept, how the benefit of a service recipient is described, and whether the shipment element of commodity trading is carried across.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "IFSCA's draft circular of 4 December 2026 is open for public comment until 26 December 2026; it does not yet change the GRCTC framework.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "submit their comments/suggestions on the proposed circular",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "on or before December 26, 2026, in the format given below.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The draft would let a GRCTC buy goods from the seller and sell them to the buyer on its own account for the benefit of a service recipient, issuing a fresh invoice.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "a GRCTC is interposed between the original seller and the final buyer of goods / commodities",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Goods traded would have to align with the definition of \"commodity\" in S.O. 6195(E) and S.O. 6196(E), which excludes items such as money, currency and securities.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "in alignment with the definition of the term “commodity” in Gazette notifications",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "(i) actionable claims, money, currency, securities;",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The draft text does not repeat the current bar on physical possession or the requirement that a service recipient be a party to each transaction, and does not say in terms what becomes of them.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "GRCTC may act as a re-invoicing centre, wherein re-invoicing shall mean any arrangement",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For groups using a GIFT IFSC treasury centre as a regional hub, the draft would allow that centre to be the buyer, seller and invoicing party in trades for the benefit of group entities, which suggests buyer credit risk would sit on its own books.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "a GRCTC is interposed between the original seller and the final buyer of goods / commodities",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The draft does not address in terms the fate of the physical-possession bar or of the party requirement, and the comment period runs to 26 December 2026.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "provided that the GRCTC does not take physical possession of such goods and one of the parties to each re-invoicing transaction is a service recipient.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "on or before December 26, 2026, in the format given below.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The draft is a useful study in how a sectoral regulator adjusts a permitted activity after the Government notifies a new financial service and financial product under the IFSCA Act, 2019.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "has notified ‘commodity trading’ as financial service and ‘commodity trading contract’ as financial product",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The core of the change lies in the contrast between financing purchases and sales on behalf of service recipients and buying and selling on the GRCTC's own account.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "GRCTC may act as a re-invoicing centre for financing the purchase and sale of goods on behalf of the service recipients",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Under the current GRCTC framework, how is a re-invoicing centre described?",
+        "options": [
+          "A centre that buys and sells goods in its own name",
+          "A centre for financing the purchase and sale of goods on behalf of service recipients",
+          "A registered factor for group receivables",
+          "A commodity exchange member"
+        ],
+        "answer": 1,
+        "why": "The framework describes it as a centre for financing the purchase and sale of goods on behalf of service recipients.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "GRCTC may act as a re-invoicing centre for financing the purchase and sale of goods on behalf of the service recipients",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What would the draft circular let a GRCTC do as a re-invoicing centre?",
+        "options": [
+          "Take deposits from the public",
+          "Buy from the seller and sell to the buyer on its own account, issuing a fresh invoice",
+          "Trade securities for group entities",
+          "Act only as an agent without invoicing"
+        ],
+        "answer": 1,
+        "why": "The draft would let the GRCTC buy and sell on its own account for the benefit of a service recipient and issue a fresh invoice to the buyer.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "on its own account for the benefit of a Service Recipient, and issuing a fresh invoice to the buyer",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which of these does S.O. 6195(E) exclude from the definition of \"commodity\"?",
+        "options": [
+          "Agricultural produce",
+          "Metals",
+          "Money, currency and securities",
+          "Energy products"
+        ],
+        "answer": 2,
+        "why": "The notification excludes, among other things, actionable claims, money, currency and securities.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "(i) actionable claims, money, currency, securities;",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "“commodity” shall mean goods of every description, which are capable of being delivered and traded, but excludes:-",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "commentary",
+    "image": {
+      "id": "547302521",
+      "alt": "A cargo ship docked at night, its lights reflected in black water",
+      "focus": "50% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:28:17.491Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T22:59:00+05:30"
+  },
+  {
+    "title": "IFSCA FAQs restate the certification course duty for capital market intermediary staff ahead of 31 December 2026",
+    "shortTitle": "CMI staff certification FAQs",
+    "dek": "Guidance that restates three circulars also describes the covered staff as those based out of IFSC, words absent from the April 2026 circular's statement of the duty.",
+    "eventDate": "2026-12-11",
+    "dateLabel": "FAQs",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA FAQs on Specification of Certification Courses for KMPs and other employees of Capital Market Intermediaries, 11 December 2026",
+    "section": "gift-city",
+    "audience": "india",
+    "format": "Commentary",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, Sections 12 and 13",
+      "IFSCA (Capital Market Intermediaries) Regulations, 2025, Regulations 3, 9(1), 9(5), 9(7) and 45",
+      "Companies Act, 2013, section 2(51)"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "capital market intermediaries",
+      "certification course",
+      "key managerial personnel",
+      "ICSI",
+      "ICAI",
+      "compliance",
+      "FAQs"
+    ],
+    "sources": [
+      {
+        "title": "Frequently Asked Questions (FAQs) On Specification of Certification Courses for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=fc2cfb582037f82d92801abc7778cea6&fileName=FAQs___Certification_Courses_under_the_CMI_Regulations_20261211_0610.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Circular F. No. IFSCA-PLNP/80/2024-Capital Markets: Specification of Certification Course for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=d575554ec59b09e7fde503d3a89be802&fileName=Specification_of_Certification_Course_for_KMPs_and_other_employees_of_Capital_Market_Intermediaries_under_the_IFSCA__Capital_Market_Intermediaries__Regulations__2025_20260402_0517.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-02"
+      },
+      {
+        "title": "Circular F. No. IFSCA-PLNP/80/2024-Capital Markets: Specification of Certification Course for KMPs and other employees of Capital Market Intermediaries (August 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=29709e474fe6b066fc0cb19f7dc5f6a0&fileName=Circular_Certification_Course_for_KMPs_and_other_employees_of_CMIs_under_the_IFSCA__CMI_Reg_20260806_0641.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-06"
+      },
+      {
+        "title": "Circular F. No. IFSCA-PLNP/80/2024-Capital Markets: Extension of timeline for completion of Certification Course by KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=b64bc220b28b988fb41d045999f71638&fileName=Circular_on_Extension_of_timeline_for_completion_of_Certification_Course_by_KMPs_and_other_employees_of_CMIs_in_IFSC_20260930_0650.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-30"
+      },
+      {
+        "title": "IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=b64bc220b28b988fb41d045999a553a8&fileName=IFSCA__Capital_Market_Intermediaries__Regulations__2025_as_amended_up_to_05_September_2026_20260916_0112.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-16"
+      },
+      {
+        "title": "Circular F. No. IFSCA-AIF/127/2026-Capital Markets/1: Extension of timeline for completion of Certification Course by KMPs and employees of Fund Management Entities under the IFSCA (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/ViewFile?id=b64bc220b28b988fb41d045999e77c6f&fileName=Circular_KMP_Course_Timeline_Extension_290926_20260929_0404.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-29"
+      }
+    ],
+    "significance": 3,
+    "slug": "ifsca-faqs-certification-course-for-cmi-staff-by-31-december-2026-20261211",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 11 December 2026 the International Financial Services Centres Authority (IFSCA) published frequently asked questions on the certification courses it has specified for staff of capital market intermediaries (CMIs) in the International Financial Services Centre (IFSC).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "specified for employees of the CMIs in the International Financial Services Centre (IFSC).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs are guidance rather than a new rule: they state that they are not intended to interpret the law but only to clarify the circulars, and that the relevant Acts, regulations, rules and circulars prevail over them in case of any inconsistency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not intended to constitute an interpretation of law but are meant solely to provide clarity on the circulars",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "any inconsistency between these FAQs and the provisions of relevant Acts / Regulations / Rules / Circulars, the latter shall prevail.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Their substance is short: a CMI must ensure that the employees who are required to do so complete a specified course on or before 31 December 2026, and completing either of the two specified courses satisfies Regulation 9(5) of the CMI Regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "required employees successfully complete the certification course on or before December 31, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "either one of the two specified certification courses shall be sufficient for compliance with Regulation 9(5)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The FAQs identify those covered as key managerial personnel (KMPs) of CMIs and all employees discharging core business activities, in each case where the person is based out of IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "b) All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Staff in non-operational or support services are outside the mandatory requirement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "No, it is not mandatory for employees involved in non-operational or support services.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Arriving twenty days before the deadline, the FAQs read as a restatement of three circulars issued between April and September 2026, gathered into one document.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "required employees successfully complete the certification course on or before December 31, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "successful completion of either the certificate course referred to in paragraph 2 above or the certificate course referred to in paragraph 3 above shall be sufficient.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The obligation rests on Regulation 9(5) of the IFSCA (Capital Market Intermediaries) Regulations, 2025, which requires a CMI to ensure that its employees undergo the certification courses the Authority specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "A CMI shall ensure that its employees shall undergo such certification courses from such institutions, as may be specified by the Authority.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The April 2026 circular that first specified a course was issued under Sections 12 and 13 of the International Financial Services Centres Authority Act, 2019, read with Regulation 9(5) and Regulation 45 of the CMI Regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "issued in exercise of the powers conferred under Sections 12 and 13 of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "read with sub-regulation (5) of regulation 9 and regulation 45 of the CMI Regulations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That circular described Regulation 9(5) as empowering the Authority to specify courses for the employees of CMIs in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "which empowers the Authority to specify certification courses for the employees of capital market intermediaries (‘CMIs’) in the IFSC.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The FAQs follow the same line: they say the courses have been specified for employees of CMIs in the IFSC and then list the persons for whom the course is mandatory, each qualified by the words based out of IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "specified for employees of the CMIs in the International Financial Services Centre (IFSC).",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "b) All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that a phrase describing the employees for whom the courses were specified becomes, in the FAQs' list, a location qualifier attached to each category of covered person, and the FAQs give no further explanation for that step.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "specified for employees of the CMIs in the International Financial Services Centre (IFSC).",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "b) All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "which empowers the Authority to specify certification courses for the employees of capital market intermediaries (‘CMIs’) in the IFSC.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The April 2026 circular imposed the original duty: a CMI was to ensure that its KMPs and all other employees discharging core business activities completed the course by 30 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular of 6 August 2026 specified a second course, offered by the Institute of Chartered Accountants of India, and provided that completing either course is sufficient.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "it has been decided to specify certificate course titled “Regulatory Framework for Capital Markets Intermediaries and Listing Requirements of IFSCA” offered by The Institute of Chartered Accountants of India",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "successful completion of either the certificate course referred to in paragraph 2 above or the certificate course referred to in paragraph 3 above shall be sufficient.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 30 September 2026, the day the original deadline fell due, IFSCA extended the timeline to 31 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The encouragement to support staff to take the course voluntarily also dates from the April circular, which presented it as a means of raising professional competence.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "employees of the CMIs involved in providing non-operational / support services are encouraged to undertake this certification to enhance professional competence",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read against this history, the FAQs largely restate the circulars; the location words in the list of covered persons are the most significant point at which their wording differs from the April circular.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "successful completion of either the certificate course referred to in paragraph 2 above or the certificate course referred to in paragraph 3 above shall be sufficient.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Because the duty to ensure completion is placed on the CMI, the work of identifying covered staff and securing their completion sits with the intermediary rather than with individual employees.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "A CMI shall ensure that its employees shall undergo such certification courses from such institutions, as may be specified by the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "required employees successfully complete the certification course on or before December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs leave the choice of course to the CMI, to be made on the roles, expertise and training requirements of its employees, which lets a firm match the course to the functions its staff perform rather than certifying every employee through the same programme.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "either one of the two specified certification courses shall be sufficient for compliance with Regulation 9(5)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "based on the roles, expertise and training requirements of its employees.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs, repeating the April circular, make the CMI and the persons in control of it responsible for completion, so responsibility is placed on whoever controls a GIFT IFSC intermediary as well as on the intermediary itself.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the person(s) in control of the CMI shall be responsible for ensuring timely completion of the specified certification courses",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The CMI and the person(s) in control of the CMI shall be responsible for ensuring timely completion of the specified certification course by its employees",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The scope of the duty determines how many people must be certified: excluding support staff reduces that number, and if the FAQs' location words were the measure, KMPs and core staff of a CMI who are not based out of IFSC would fall outside the list, so the difference between the two texts bears on headcount as well as wording.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "No, it is not mandatory for employees involved in non-operational or support services.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "b) All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Because the requirement turns on whether an employee discharges core business activities or provides non-operational or support services, sorting staff into these two groups becomes a compliance step in its own right.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "b) All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "No, it is not mandatory for employees involved in non-operational or support services.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Neither phrase is defined in the FAQs or in the April circular, so the line between them is left to each intermediary to draw on the facts of its own business.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "b) All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "employees of the CMIs involved in providing non-operational / support services are encouraged to undertake this certification",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The regulations already place a supervisory duty on the principal officer, who must ensure that other employees of the CMI comply with their obligations under the regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall also ensure that other employees of the CMI comply with the obligations under these regulations.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This suggests that the certification exercise also falls within the principal officer's general remit, although neither the circulars nor the FAQs mention the principal officer.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The principal officer shall be responsible for the overall operations undertaken by the CMI",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "shall also ensure that other employees of the CMI comply with the obligations under these regulations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the person(s) in control of the CMI shall be responsible for ensuring timely completion of the specified certification courses",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The phrase based out of IFSC is not new to the regulations: Regulation 9(1) requires a CMI to designate a principal officer and a separate compliance officer based out of IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "A capital market intermediary shall designate a principal officer and a separate compliance officer based out of IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs use the same phrase for the wider group of KMPs and core staff, although Regulation 9(5), the provision the courses implement, refers simply to a CMI's employees.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "A capital market intermediary shall designate a principal officer and a separate compliance officer based out of IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "A CMI shall ensure that its employees shall undergo such certification courses from such institutions, as may be specified by the Authority.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": []
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Paragraph 3 of the April circular, which sets the duty, covers a CMI's KMPs and all other employees discharging core business activities, and does not say where those employees must be located.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs, answering the question of who must complete the course, attach to both categories the words based out of IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "b) All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Whether those words only describe the group the circulars already cover or describe a narrower one is a question the documents do not answer; the FAQs' disclaimer says the circulars prevail in case of inconsistency, but it does not say whether this difference in wording is one.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "any inconsistency between these FAQs and the provisions of relevant Acts / Regulations / Rules / Circulars, the latter shall prevail.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "not intended to constitute an interpretation of law but are meant solely to provide clarity on the circulars",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The regulations define KMP by reference to section 2(51) of the Companies Act, 2013 for a company incorporated in India, and for a company incorporated outside India by a list that includes the chief executive officer and any officer the board designates.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall have the same meaning as assigned to it under clause (51) of section 2 of the Companies Act, 2013",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "(i) the chief executive officer or the managing director or the manager;",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "(v) such other officer as may be designated as key managerial personnel by the Board of the company;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The question therefore carries most weight for an intermediary that is a company incorporated abroad, since some of the persons who meet that definition may be located outside the IFSC, and it is for them that the difference in wording between the two texts matters.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "(i) the chief executive officer or the managing director or the manager;",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "(v) such other officer as may be designated as key managerial personnel by the Board of the company;",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On the strongest reading against any tension, there is no inconsistency to resolve: the April circular itself describes Regulation 9(5) as a power to specify courses for employees of CMIs in the IFSC, so the location words in the FAQs would only make explicit a limit already present, using the phrase Regulation 9(1) applies to designated officers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "which empowers the Authority to specify certification courses for the employees of capital market intermediaries (‘CMIs’) in the IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "specified for employees of the CMIs in the International Financial Services Centre (IFSC).",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "A capital market intermediary shall designate a principal officer and a separate compliance officer based out of IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The opposing reading rests on the text of the duty, which refers to the CMI's KMPs and all other employees discharging core business activities without any reference to location, and on the disclaimer, which subordinates the FAQs to the circulars.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "any inconsistency between these FAQs and the provisions of relevant Acts / Regulations / Rules / Circulars, the latter shall prevail.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs' wording is consistent with the first reading, since it moves from courses specified for employees in the IFSC to a list of persons based out of IFSC; they do not discuss the second reading, and their disclaimer says they are not intended to interpret the law.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "specified for employees of the CMIs in the International Financial Services Centre (IFSC).",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "not intended to constitute an interpretation of law but are meant solely to provide clarity on the circulars",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A foreign reader would ask whether the chief executive officer of a CMI incorporated outside India, who is a KMP under the regulations, falls within the duty if that officer works outside the IFSC, given the difference between the April wording and the FAQ wording.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "(i) the chief executive officer or the managing director or the manager;",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same reader would ask how the line between core business activities and support services applies to group staff who serve the IFSC entity from another jurisdiction, since neither phrase is defined.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "b) All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "No, it is not mandatory for employees involved in non-operational or support services.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The deadline for CMIs is 31 December 2026, the date set by the September extension and restated in the FAQs.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "required employees successfully complete the certification course on or before December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A parallel regime for fund management entities runs to the same date: a circular of 29 September 2026 extended the timeline for KMPs and employees of fund management entities to 31 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 1, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That regime has its own courses, including one offered by the Institute of Company Secretaries of India, so a group with both a CMI and a fund management entity in GIFT IFSC would have two certification duties falling due on the same day.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 1, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "“Regulatory Framework for Fund Management in IFSC: AIFs and Retail Schemes” offered by the Institute of Company Secretaries of India",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "required employees successfully complete the certification course on or before December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Whether IFSCA issues a further circular that addresses the location wording is the point to follow, since the FAQs themselves defer to the circulars.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "any inconsistency between these FAQs and the provisions of relevant Acts / Regulations / Rules / Circulars, the latter shall prevail.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "IFSCA's FAQs of 11 December 2026 restate that a CMI must ensure required employees complete a specified course by 31 December 2026.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "required employees successfully complete the certification course on or before December 31, 2026.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Completing either of the two specified courses is sufficient, and staff in non-operational or support services are not required to take one.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "either one of the two specified certification courses shall be sufficient for compliance with Regulation 9(5)",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "No, it is not mandatory for employees involved in non-operational or support services.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The FAQs describe covered KMPs and core staff as those based out of IFSC, words absent from the April 2026 circular's duty, while their own disclaimer gives the circulars priority.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "any inconsistency between these FAQs and the provisions of relevant Acts / Regulations / Rules / Circulars, the latter shall prevail.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Core business activities and support services are undefined, so each intermediary draws that line for its own staff.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "b) All employees discharging core business activities of CMIs and based out of IFSC.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "No, it is not mandatory for employees involved in non-operational or support services.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Responsibility for completion rests with the CMI and the persons in control of it, so the obligation reaches whoever controls the intermediary as well as the intermediary itself.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the person(s) in control of the CMI shall be responsible for ensuring timely completion of the specified certification courses",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "For CMIs with KMPs or core staff outside the IFSC, the difference between the April circular's wording and the FAQs' location words bears on how many people fall within the 31 December 2026 duty.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "required employees successfully complete the certification course on or before December 31, 2026.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Groups that also run a fund management entity in GIFT IFSC face a parallel certification duty falling due on the same date.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 5,
+              "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 1, 2026, has been extended to December 31, 2026.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The FAQs illustrate how regulatory guidance relates to the instruments it explains: they disclaim any interpretation of law and yield to the circulars in case of inconsistency.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "not intended to constitute an interpretation of law but are meant solely to provide clarity on the circulars",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "any inconsistency between these FAQs and the provisions of relevant Acts / Regulations / Rules / Circulars, the latter shall prevail.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Comparing the April circular's duty with the FAQ list of covered persons is a useful exercise in reading for qualifying words.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "a) Key Managerial Personnel of CMIs and based out of IFSC",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "By what date must a CMI ensure that required employees complete a specified certification course?",
+        "options": [
+          "30 September 2026",
+          "31 December 2026",
+          "2 April 2026",
+          "31 March 2027"
+        ],
+        "answer": 1,
+        "why": "The September 2026 circular extended the original 30 September deadline to 31 December 2026, and the FAQs restate that date.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "required employees successfully complete the certification course on or before December 31, 2026.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "According to the FAQs, for which staff is the certification course not mandatory?",
+        "options": [
+          "Key managerial personnel of CMIs based out of IFSC",
+          "Employees discharging core business activities based out of IFSC",
+          "Employees involved in non-operational or support services",
+          "None: the course is mandatory for every employee"
+        ],
+        "answer": 2,
+        "why": "The FAQs state that the course is not mandatory for employees in non-operational or support services.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "No, it is not mandatory for employees involved in non-operational or support services.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under the FAQs' disclaimer, what happens if the FAQs are inconsistent with a circular?",
+        "options": [
+          "The FAQs prevail",
+          "The later document prevails",
+          "The circular prevails",
+          "The question goes to the Authority's board"
+        ],
+        "answer": 2,
+        "why": "The disclaimer provides that the relevant Acts, regulations, rules and circulars prevail over the FAQs in case of inconsistency.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "any inconsistency between these FAQs and the provisions of relevant Acts / Regulations / Rules / Circulars, the latter shall prevail.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "commentary",
+    "image": {
+      "id": "183180961",
+      "alt": "An old open book and leather-bound volumes on a black table",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:28:17.543Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:00:00+05:30"
   }
 ]

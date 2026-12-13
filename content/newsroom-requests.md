@@ -46,6 +46,7 @@ Every SEZ gets many updates a month: cover them as commentary, bar 3/10 for the 
 
 ## Request 10 (13 Dec 2026, publisher): GIFT City commentary on every official update
 Bar for gift-city is now 3/10 (like SEZ). Cover every IFSCA / GIFT City / GIFT SEZ update of substance on the live wire (content/wire.json) from 1 December onwards, including consultation papers as commentary on proposals (see NEWSROOM.md, "GIFT City live wire"). Desk G's two checked drafts (ODI clarification; aircraft lessors) were published by the publisher's session.
+- Desk G2 (wire items 1-13 Dec 2026): DONE, 3 pieces (ifsca-proposes-mandatory-account-safeguards-for-global-access-providers-20261210, ifsca-proposes-gift-treasury-centres-re-invoice-goods-on-own-account-20261204, ifsca-faqs-certification-course-for-cmi-staff-by-31-december-2026-20261211); FATF relay skipped. See content/newsroom-log/*-desk-G2.md. The daily newsroom continues from 14 December.
 
 ## Request 11 (13 Dec 2026, publisher): GIFT City guides to the law in force today
 GIFT City is the reason Lawthal exists. Besides commentary on every December update, write GUIDES that explain the rules in force as at 13 December 2026 (format "Guide", kind "guide", eventDate 2026-12-13, dateLabel "Law as at 13 December 2026"). Each guide is built from the CURRENT text of the regulations, read on ifsca.gov.in (check the latest amendment and any later circular before relying on a provision), and cites provisions precisely. No legal advice; explain, don't advise. Three desks:
