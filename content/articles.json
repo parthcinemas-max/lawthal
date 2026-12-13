@@ -39865,5 +39865,4062 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:12:00+05:30"
+  },
+  {
+    "slug": "family-investment-funds-gift-ifsc-guide-20261213",
+    "title": "Family Investment Funds in GIFT IFSC: a guide to Part C of the IFSCA Fund Management Regulations",
+    "shortTitle": "Family Investment Funds",
+    "dek": "How a single family can pool its own money in a GIFT IFSC fund: who counts as family, the USD 10 million corpus, permitted assets, leverage, the Authorised FME that runs it and the 2026 changes.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Fund Management) Regulations, 2025, as amended up to 10 September 2026, Chapter VI Part C",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, Sections 12, 13 and 28",
+      "IFSCA (Fund Management) Regulations, 2025, Regulations 2(1)(l), 2(1)(ii), 3(4)(a)(ii), 7, 104 to 107, 119 and 148, and Second Schedule",
+      "IFSCA (Fund Management) (Amendment) Regulations, 2026, clause 2",
+      "IFSCA (Fund Management) (Second Amendment) Regulations, 2026, clauses 42 and 43",
+      "IFSCA Circular F. No. 333/IFSCA/FIF/2022-23 dated 1 March 2023"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "family investment fund",
+      "family office",
+      "fund management",
+      "Authorised FME",
+      "single family",
+      "alternative investment funds"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA (Fund Management) Regulations, 2025, as amended up to September 10, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a2a508&fileName=IFSCA__Fund_Management__Regulations__2025__as_amended_up_to_September_10__2026_20260914_0701.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-14"
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs) on International Financial Services Centres Authority (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7daba881&fileName=FAQs_for_website_final_20260803_0125.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-03"
+      },
+      {
+        "title": "Circular F. No. 333/IFSCA/FIF/2022-23: Clarifications in relation to Family Investment Funds",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f30f8491&fileName=clarifications-in-relation-to-family-investment-funds01032023062215.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2023-03-01"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Fund Management) (Second Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d04599998d035&fileName=115_IFSCA__Fund_Management___Second_Amendment__Regulations__2026_20260911_1117.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-11"
+      },
+      {
+        "title": "IFSCA (Fund Management) (Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=36ff47aaeb9222f627d166fe86841979&fileName=106_IFSCA__Fund_Management___Amendment__Regulations__2026_20260202_0720.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-30"
+      },
+      {
+        "title": "Circular IFSCA-DTFA/1/2026: Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a810d93a&fileName=02_03_2026_IFSCA_Fee_Circular_FY_2026_27_20260302_0641.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-02"
+      },
+      {
+        "title": "Circular IFSCA-DTFA/2/2026: Corrigendum to the Fee Circular dated March 02, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a84dfe0b&fileName=Corrigendum_to_the_Fee_Circular_dated_March_02__2026_20260313_0737.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-13"
+      },
+      {
+        "title": "Circular IFSCA-SOF/2/2026-Capital Markets: Requirement for Fund Management Entities (FMEs) to maintain a website or webpage",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459994ee804&fileName=Circular_Requirement_for_Fund_Management_Entities__FMEs__to_maintain_a_website_or_webpage_26_Aug_2026_20260827_0806.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-26"
+      },
+      {
+        "title": "Circular F. No. IFSCA-AIF/127/2026-Capital Markets/1: Extension of timeline for completion of Certification Course by KMPs and employees of Fund Management Entities",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999e77c6f&fileName=Circular_KMP_Course_Timeline_Extension_290926_20260929_0404.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-29"
+      },
+      {
+        "title": "Guidelines on Ascertaining KMP Eligibility in Accordance with Regulation 7 of the IFSCA (Fund Management) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=21626bde60601ef44a0ed0220150e4f6&fileName=Guidelines_on_KMP_eligiblity_Final_Published_25_July_2025_20250725_0402.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-07-25"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A Family Investment Fund (FIF) is a fund that pools money only from a single family, through one or more investment vehicles, set up in GIFT IFSC under the IFSCA (Fund Management) Regulations, 2025 (Regulation 2(1)(l)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "pooling money only from a single family",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs describe it as a self-managed fund.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a self-managed fund pooling money only from a single family",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It exists for one family's own wealth: IFSCA's March 2023 circular says an FIF shall not seek money from anyone outside the single family.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A FIF shall not seek money from individuals or entities outside of the single family.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "which by their very nature represent the interests of a single family",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under Regulation 2(1)(ii), restated in IFSCA's FAQs, the single family means the lineal descendants of a common ancestor with their spouses and children, including stepchildren, adopted children and ex nuptial children.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "lineal descendants of a common ancestor and includes their spouses",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "and children (including stepchildren, adopted children, ex nuptial children)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also covers family entities in which family members exercise control and hold substantial economic interest.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "exercises control and directly or indirectly hold substantial economic interest",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs, following the 2023 circular, set that interest at no less than 90%.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall mean at least 90% economic interest",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The core text is the IFSCA (Fund Management) Regulations, 2025, which IFSCA has consolidated as amended up to 10 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "[As amended up to September 10, 2026]",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FIF rules sit in Part C of Chapter VI (Regulations 104 to 107), with the definitions in Regulation 2(1) and the registration category in Regulation 3(4)(a)(ii).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "pooling money only from a single family",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "set up by a Single Family to manage its Family Investment Fund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two amendments were made in 2026: the FM (Amendment) Regulations, 2026, notified on 27 January 2026, and the FM (Second Amendment) Regulations, 2026, notified on 31 August 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Gandhinagar, the 27th January, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Gandhinagar, the 31st August 2026",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's circular F. No. 333/IFSCA/FIF/2022-23 of 1 March 2023 adds FIF-specific clarifications; it was issued under the 2022 Regulations, which the 2025 Regulations repealed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "F. No. 333/IFSCA/FIF/2022-23 March 01, 2023",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "notified in the official Gazette on April 19, 2022.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "(Fund Management) Regulations, 2022, shall stand repealed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 148(5) treats circulars issued under the 2022 Regulations as issued under the 2025 Regulations unless and until IFSCA specifically supersedes or modifies them.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "unless and until they are specifically superseded or modified by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs of 3 August 2026 restate the FIF rules at FAQs 123 to 129, while disclaiming that they interpret the law.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "not intended to constitute an interpretation of law",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "a self-managed fund pooling money only from a single family",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fees come from Circular IFSCA-DTFA/1/2026 of 2 March 2026, as corrected on 13 March 2026, applicable from FY 2026-27.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "IFSCA-DTFA/1/2026 March 02, 2026 To All Regulated Entities",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 3(4)(a)(ii) places the manager that a single family sets up to run its FIF in the Authorised FME category.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set up by a Single Family to manage its Family Investment Fund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Second Schedule, reproduced in the FAQs, sets the net worth of an Authorised FME at USD 75,000.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "1 Authorised FME USD 75,000",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The FIF itself may be a company, a contributory trust, an LLP or another form IFSCA permits (Regulation 104(1)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "as a Company, Contributory Trust or LLP or any other form",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A trust's beneficiaries must be identifiable from the deed, and their shares must not turn on the trustee's discretion.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall not be at the discretion of the trustee",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 104(2) switches off the general legal-form and net-worth rules in Regulations 5 and 8 for the FIF.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "pertaining to Legal form and Net-worth of a FME respectively",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the March 2026 fee schedule an FIF pays a USD 15,000 registration fee, against USD 5,000 for other Authorised FMEs; the USD 2,500 application fee and USD 3,000 annual fee in the same table apply across the FME rows, FIFs included.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "ii. Family Investment Fund $2,500 Registration $15,000 Annual $3,000 N.A. Nil Nil",
+                    "note": "In the PDF (page 14) the application-fee, fee-type and annual-fee cells are merged across rows i to iv; only the registration amount differs by row."
+                  },
+                  {
+                    "source": 5,
+                    "quote": "Authorised FME (except i. $5,000 Family Investment Fund)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An FIF must reach a minimum corpus of USD 10 million within three years of registration and keep it (Regulation 104(3)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "minimum corpus of USD 10 million within a period of 3 years",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It may add investment vehicles after filing documents and paying the fee, and the vehicles are counted together for the USD 10 million test (Regulation 104(5)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "after filing documents for such vehicles with the Authority and payment of applicable fee",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be considered in conjunction for the purpose of meeting",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under Explanation II to Regulation 104(5), the FIF or a vehicle may be treated as a Category I, II or III Alternative Investment Fund depending on its investment strategy.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Alternative Investment Fund, depending on the investment strategy adopted.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 106 allows investment in instruments or entities in the IFSC, India or foreign jurisdictions, but only in the manner and to the extent IFSCA specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "instruments or entities in IFSC, India or foreign jurisdictions",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in the manner and to the extent as specified by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The list includes units of investment schemes, derivatives including commodity derivatives, and physical assets such as real estate, bullion and art.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(f) Units of investment schemes; (g) Derivatives including commodity derivatives;",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Physical assets such as real estate, bullion, art",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 107 lets the FIF borrow and use leverage under its own risk management policy, with no numerical ceiling in the text.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "borrow funds and engage in leveraging activities",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Authorised FME needs a principal officer based out of the IFSC (Regulation 7(5)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall be based out of IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since January 2026 the officer needs five years' experience in an eligible institution, or three years with a valid IFSCA-specified certification.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "an experience of at least five (5) years in related activities in the securities market or financial products in an eligible institution",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "post-qualification experience of at least 3 (three) years in an eligible institution in IFSC, India or any foreign jurisdiction and who holds valid certification(s)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's KMP guidelines of July 2025, which predate that amendment, say experience in family offices not registered with a regulator may count, but managing one's own funds will not.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "Family Offices not registered with any Financial Sector Regulator or similar activities may be considered.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Individuals engaged in trading/ managing their own funds and not registered with any financial sector regulator will not be considered.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Portfolio proposals must be initiated by a person based in the FME's IFSC office (Regulation 7(7)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "initiated by a person who is based in the office of the FME in the IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Before the FIF invests, each contributing family member gives the principal officer an undertaking that they understand the risks, costs and benefits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall give an undertaking to the Principal Officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "they understand the risks, costs and benefits of investing in the FIF",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They also acknowledge that disclosures, inspection and supervision may not protect them to the same extent as investors in other IFSC schemes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the usual investor protection measures such as disclosures, regulatory inspection and supervision",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Employees, directors, the FME and service providers may share in the FIF's economic interest, but contributions for that purpose cannot exceed 20% of the FIF's profits in aggregate.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "may share economic interest with its employees, directors, FME or other persons providing services",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "which in no case shall exceed an aggregate of twenty percent (20%) of FIF’s profits.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Outsiders holding permitted interests in a family entity must be told the risks, and any exit offered to them must be priced no lower than an independent valuation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall be informed of the risks of investment in the FIF and an exit may be offered",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the price determined by an independent third-party service provider",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "As an FME, the manager files quarterly reports with IFSCA, keeps records for at least eight years, and needs prior approval for any direct or indirect change in control.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Quarterly reports to IFSCA in the manner",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for a minimum of eight years",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "in case of any direct or indirect change in control",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The flat annual fee falls due on 1 April and is payable by 30 April.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "the flat recurring fee shall become due on 01st of April and be paid by 30th of April",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "From 1 December 2026 every registered FME must keep a website or webpage, which may be a dedicated page on a parent or group site.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "every FME registered under the FM Regulations, 2025, shall maintain a website or a webpage",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "A dedicated webpage hosted on the website of its parent entity, holding company or group entity.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "shall come into force from December 01, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Employees must complete an IFSCA-specified certification course, a deadline now extended to 31 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 1, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "1 December 2026: the FME website circular took effect.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "shall come into force from December 01, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "29 September 2026: the certification deadline for FME employees and KMPs moved to 31 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 1, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "10 September 2026: the consolidated text reflects the Second Amendment, notified on 31 August, which added that an FIF or vehicle treated as an AIF shall accordingly be taken on record by IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Gandhinagar, the 31st August 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "[As amended up to September 10, 2026]",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "and shall accordingly be taken on record by the Authority.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same amendment added Regulation 119(2)(fa), requiring records of internal policies, frameworks, plans and standard operating procedures.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "records pertaining to internal policies, frameworks, plans or standard operating procedures prepared by the FME",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "3 August 2026: the FAQs restated the FIF rules, including the 90% test.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall mean at least 90% economic interest",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "2 March 2026: the current fee circular, applicable from FY 2026-27, set the FIF registration fee at USD 15,000.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "ii. Family Investment Fund $2,500 Registration $15,000 Annual $3,000 N.A. Nil Nil",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "27 January 2026: the first amendment, notified that day, rewrote the KMP experience rule and added a certification route.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Gandhinagar, the 27th January, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "post-qualification experience of at least 3 (three) years in an eligible institution in IFSC, India or any foreign jurisdiction and who holds valid certification(s)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The regime has two layers: the FIF vehicle under Part C and the Authorised FME that runs it.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set up by a Single Family to manage its Family Investment Fund",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "pooling money only from a single family",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 104(2) frees the FIF from the net-worth rule, yet the Second Schedule sets USD 75,000 for every Authorised FME; does the family's FME still have to meet it?",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "pertaining to Legal form and Net-worth of a FME respectively",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "1 Authorised FME USD 75,000",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two core FIF rules live in the 2023 circular rather than the regulation, the 90% economic-interest test and the 20% cap; the circular also spells out the bar on outside money that the regulation's definition implies.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall mean at least 90% economic interest",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "pooling money only from a single family",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "A FIF shall not seek money from individuals or entities outside of the single family.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "which in no case shall exceed an aggregate of twenty percent (20%) of FIF’s profits.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The 2023 circular required prior approval for additional vehicles, while Regulation 104(5) speaks of filing and a fee; Regulation 148(5) keeps the circular alive unless modified, and no IFSCA text reconciles the two.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A FIF may set-up additional investment vehicles subject to prior approval of the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "after filing documents for such vehicles with the Authority and payment of applicable fee",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "unless and until they are specifically superseded or modified by the Authority",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "This guide has no FEMA section because the IFSCA texts on FIFs are silent on how family members resident in India may contribute; the FAQs mention the Liberalised Remittance Scheme only for portfolio management clients.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the Liberalised Remittance Scheme of Reserve Bank of India.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Investment into India is allowed only as IFSCA specifies, and no FIF-specific India limit appears in the texts read.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "instruments or entities in IFSC, India or foreign jurisdictions",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in the manner and to the extent as specified by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs list FIFs set up in IFSC among deemed accredited investors, and Regulation 106 lets an FIF hold units of investment schemes, so an FIF can also sit on the investor side of other funds.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Family investment funds set up in IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "(f) Units of investment schemes; (g) Derivatives including commodity derivatives;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a family weighing GIFT City, the entry terms are set out plainly: USD 10 million over three years, counted across vehicles, a choice of company, trust or LLP, and assets reaching to real estate and art.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "minimum corpus of USD 10 million within a period of 3 years",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "as a Company, Contributory Trust or LLP or any other form",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Physical assets such as real estate, bullion, art",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Leverage is left to the family's own policy, and the regime openly trades investor-protection machinery for that flexibility.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "borrow funds and engage in leveraging activities",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the usual investor protection measures such as disclosures, regulatory inspection and supervision",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The price is substance: an IFSC-based principal officer, portfolio proposals originating in the IFSC, records, reports, a website and annual fees.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall be based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "initiated by a person who is based in the office of the FME in the IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "ii. Family Investment Fund $2,500 Registration $15,000 Annual $3,000 N.A. Nil Nil",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because key rules sit in a 2023 circular, any structure turns as much on how that circular is read with the 2025 text as on the regulation itself.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A FIF may set-up additional investment vehicles subject to prior approval of the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "unless and until they are specifically superseded or modified by the Authority",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "An FIF pools money only from a single family, defined by lineage and extended to family entities with at least 90% economic interest.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "pooling money only from a single family",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "shall mean at least 90% economic interest",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The family's manager registers as an Authorised FME; the FIF may be a company, contributory trust or LLP.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "set up by a Single Family to manage its Family Investment Fund",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "as a Company, Contributory Trust or LLP or any other form",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The FIF needs a USD 10 million corpus within three years, counted across its vehicles.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "minimum corpus of USD 10 million within a period of 3 years",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "shall be considered in conjunction for the purpose of meeting",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "It may invest in the IFSC, India or abroad, including physical assets, and borrow under its own risk policy.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "instruments or entities in IFSC, India or foreign jurisdictions",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "borrow funds and engage in leveraging activities",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "2026 brought a new KMP experience rule, an on-record step for AIF treatment, a records clause and a website duty.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "an experience of at least five (5) years in related activities in the securities market or financial products in an eligible institution",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "and shall accordingly be taken on record by the Authority.",
+            "note": ""
+          },
+          {
+            "source": 7,
+            "quote": "every FME registered under the FM Regulations, 2025, shall maintain a website or a webpage",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A family-controlled company can fall within the single family if family members control it and hold at least 90% economic interest.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "exercises control and directly or indirectly hold substantial economic interest",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "shall mean at least 90% economic interest",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Staff and service providers can share in FIF profits only within an aggregate 20% cap.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "may share economic interest with its employees, directors, FME or other persons providing services",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "which in no case shall exceed an aggregate of twenty percent (20%) of FIF’s profits.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The IFSC-based principal officer and portfolio-origination rules mean the vehicle carries real operating substance in GIFT City.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "shall be based out of IFSC",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "initiated by a person who is based in the office of the FME in the IFSC",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Regulation 104(2) shows a regulator relaxing structural rules where the investors and the owners are the same family.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "pertaining to Legal form and Net-worth of a FME respectively",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "which by their very nature represent the interests of a single family",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Regulation 148(5) shows how a circular made under repealed regulations can survive through a savings clause.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "unless and until they are specifically superseded or modified by the Authority",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "notified in the official Gazette on April 19, 2022.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "(Fund Management) Regulations, 2022, shall stand repealed.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum corpus must an FIF reach, and by when?",
+        "options": [
+          "USD 3 million at launch",
+          "USD 10 million within three years of registration",
+          "USD 75,000 at all times",
+          "USD 15,000 within one year"
+        ],
+        "answer": 1,
+        "why": "Regulation 104(3), restated in the FAQs, requires a minimum corpus of USD 10 million within three years of registration.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "minimum corpus of USD 10 million within a period of 3 years",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under the March 2023 circular, what cap applies to contributions from employees and service providers given economic interest in an FIF?",
+        "options": [
+          "10% of the FIF's assets",
+          "20% of the FIF's profits in aggregate",
+          "50% of the FIF's corpus",
+          "No cap"
+        ],
+        "answer": 1,
+        "why": "The circular caps such contributions at an aggregate of 20% of the FIF's profits.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "may share economic interest with its employees, directors, FME or other persons providing services",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "which in no case shall exceed an aggregate of twenty percent (20%) of FIF’s profits.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "In which FME category does the regulation place the manager a single family sets up for its FIF?",
+        "options": [
+          "Registered FME (Retail)",
+          "Registered FME (Non-Retail)",
+          "Authorised FME",
+          "Third-party fund manager"
+        ],
+        "answer": 2,
+        "why": "Regulation 3(4)(a)(ii) lists FMEs set up by a single family to manage its FIF as Authorised FMEs.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "set up by a Single Family to manage its Family Investment Fund",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "1201915122",
+      "alt": "A white calculator and a magnifying glass on black",
+      "focus": "45% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:28.070Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:10:00+05:30"
+  },
+  {
+    "slug": "capital-market-intermediaries-gift-ifsc-guide-20261213",
+    "title": "Capital market intermediaries in GIFT IFSC: registration, net worth, officers and compliance under the 2025 Regulations",
+    "shortTitle": "Capital market intermediaries",
+    "dek": "A guide to the eleven intermediary categories IFSCA registers, the Master Key, net worth, officer and certification rules, and the reporting and audit cycle, as the law stands on 13 December 2026.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Capital Market Intermediaries) Regulations, 2025, Regulations 3(1)(bb), 3(1)(k), 4(1), 6, 7, 9, 16, 17, 23, 25, 27, 28(5) and 45, Schedule I",
+      "IFSCA (Capital Market Intermediaries) (Amendment) Regulations, 2026",
+      "IFSCA (Capital Market Intermediaries) (Second Amendment) Regulations, 2026",
+      "International Financial Services Centres Authority Act, 2019"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "capital market intermediaries",
+      "Master Key",
+      "net worth",
+      "principal officer",
+      "certification",
+      "compliance audit",
+      "change in control"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA (Capital Market Intermediaries) Regulations 2025 as amended upto 05th September, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a553a8&fileName=IFSCA__Capital_Market_Intermediaries__Regulations__2025_as_amended_up_to_05_September_2026_20260916_0112.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-16"
+      },
+      {
+        "title": "IFSCA (Capital Market Intermediaries) (Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=36ff47aaeb9222f627d166fe862f826a&fileName=IFSCA__Capital_Market_Intermediaries___Amendment__Regulations__2026_20260113_0533.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-13"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Capital Market Intermediaries) (Second Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459998145b9&fileName=IFSCA_CMI_Regulations_Amendment_Notification_Aug_25__2026_20260907_0330.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-07"
+      },
+      {
+        "title": "Unified Registration for multiple Capital Market Activities under the IFSCA (Capital Market Intermediaries) Regulations, 2025 (Master Key)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=36ff47aaeb9222f627d166fe86c6ec20&fileName=Unified_Registration_for_multiple_Capital_Market_Activities_under_the_IFSCA__Capital_Market_Intermediaries__Regulations__2025__Master_Key__20260213_0615.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-02-13"
+      },
+      {
+        "title": "Computation of liquid net worth under IFSCA (Capital Market Intermediaries) Regulations, 2025 - Clarifications",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=38fea9cc5969551d78bf00e670dd011f&fileName=Computation_of_liquid_net_worth_under_IFSCA__Capital_Market_Intermediaries__Regulations__2025___Clarifications_20251230_0906.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-12-30"
+      },
+      {
+        "title": "IFSCA (CMI) Regulations, 2025 - Extension of deadline for compliance with revised net worth requirements",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=21626bde60601ef44a0ed02201c763e6&fileName=IFSCA__CMI__Regulations__2025___Extension_of_deadline_for_compliance_with_revised_net_worth_requirements_20250912_1129.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-09-12"
+      },
+      {
+        "title": "Extension of deadline for implementing revised norms for principal officer and compliance officer for capital market intermediaries",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=21626bde60601ef44a0ed02201af1afa&fileName=IFSCA__CMI__Regulations__2025___Extension_of_deadline_for_implementing_revised_norms_for_principal_officer_and_compliance_officer_20250904_0824.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-09-04"
+      },
+      {
+        "title": "IFSCA (CMI) Regulations, 2025 – Extension of deadline for implementing revised norms for Principal Officer and Compliance Officer",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=38fea9cc5969551d78bf00e670e03187&fileName=IFSCA__CMI__Regulations__2025_%E2%80%93_Extension_of_deadline_for_implementing_revised_norms_for_Principal_Officer_and_Compliance_Officer_20251231_0614.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-12-31"
+      },
+      {
+        "title": "Specification of Certification Course for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a89be802&fileName=Specification_of_Certification_Course_for_KMPs_and_other_employees_of_Capital_Market_Intermediaries_under_the_IFSCA__Capital_Market_Intermediaries__Regulations__2025_20260402_0517.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-02"
+      },
+      {
+        "title": "Specification of Certification Course for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7dc5f6a0&fileName=Circular_Certification_Course_for_KMPs_and_other_employees_of_CMIs_under_the_IFSCA__CMI_Reg_20260806_0641.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-06"
+      },
+      {
+        "title": "Extension of timeline for completion of Certification Course by KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999f71638&fileName=Circular_on_Extension_of_timeline_for_completion_of_Certification_Course_by_KMPs_and_other_employees_of_CMIs_in_IFSC_20260930_0650.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-30"
+      },
+      {
+        "title": "FAQs on Specification of Certification Courses for KMPs and other employees of Capital Market Intermediaries under the IFSCA (Capital Market Intermediaries) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc7778cea6&fileName=FAQs___Certification_Courses_under_the_CMI_Regulations_20261211_0610.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Clarification regarding approval requirement on Overseas Direct Investment made in Capital Market Intermediaries",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc7778f04d&fileName=Circular_Clarification_regarding_approval_requirement_on_Overseas_Direct_Investment_made_in_Capital_Market_Intermediaries__20261211_0629.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Reporting Norms for Capital Market Intermediaries",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a8b10bd3&fileName=Circular_CMI_reporting_final_pdf_20260409_1010.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-08"
+      },
+      {
+        "title": "Reporting format and norms for Annual Compliance Audit for CMIs in IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=91427247c5628a865846d173bca7e304&fileName=Circular___ACAR___Signed_1__20260605_0645.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-06-05"
+      },
+      {
+        "title": "Clarification regarding the Circular dated May 12, 2026, titled Implementation Services by Investment Advisers in the IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7dd94dc2&fileName=Implementation_Circular___Clarification_10_08_2026_20260810_0540.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-10"
+      },
+      {
+        "title": "IFSCA (Capital Market Intermediaries) Regulations, 2025 (as notified, Gazette of India, 16 April 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3190bcd&fileName=ifsca-cmi-regulations-202517042025051646.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-17"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The International Financial Services Centres Authority (Capital Market Intermediaries) Regulations, 2025 (the CMI Regulations) are the framework for capital market intermediaries (CMIs) in India's international financial services centres, including GIFT IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "providing the regulatory framework for capital market intermediaries in the IFSC, repealing the IFSCA (Capital Market Intermediaries) Regulations, 2021",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under Regulation 4(1), a unit in an IFSC needs a certificate of registration from IFSCA before carrying on any of eleven activities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "shall obtain a certificate of registration from the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They are broker dealer, clearing member, credit rating agency, custodian, debenture trustee, depository participant, distributor, ESG ratings and data products provider (ERDPP), investment adviser, investment banker and research entity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "2.1. Broker Dealer; 2.2. Clearing Member; 2.3. Credit Rating Agency; 2.4. Custodian;",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "2.5. Debenture Trustee; 2.6. Depository Participant; 2.7. Distributor;",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "2.8. ESG Ratings and Data Products Provider; 2.9. Investment Adviser; 2.10. Investment Banker; 2.11. Research Entity.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Dealing in securities in foreign jurisdictions under Regulation 27 follows separate norms specified by IFSCA and is outside this guide.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "CMIs, including broker dealers, desirous of dealing in securities in foreign jurisdictions, shall comply with the norms",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The CMI Regulations were published in the Gazette on 16 April 2025 and repealed the 2021 regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "have been notified and published in the Official Gazette of India on April 16, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "providing the regulatory framework for capital market intermediaries in the IFSC, repealing the IFSCA (Capital Market Intermediaries) Regulations, 2021",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's consolidated text is stated to be as amended up to 5 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "As amended up to 05th September, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It reflects the Amendment Regulations carried in the Gazette issue of 12 January 2026 and the Second Amendment Regulations dated 25 August 2026, carried in the Gazette issue of 1 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "NEW DELHI, MONDAY, JANUARY 12, 2026/PAUSHA 22, 1947",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Gandhinagar, the 25th August, 2026 International Financial Services Centres Authority (Capital Market Intermediaries) (Second Amendment) Regulations, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "NEW DELHI, TUESDAY, SEPTEMBER 1, 2026/BHADRA 10, 1948",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 45 lets IFSCA set detail by circular, and the Master Key circular of 13 February 2026 is one example.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "additional requirements etc. by way of circulars or guidelines or directions",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "read with Regulation 4(1) and Regulation 45 of the IFSCA (Capital Market Intermediaries) Regulations, 2025",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's certification FAQs of 11 December 2026 say they are not intended as an interpretation of law and yield to the Acts, regulations, rules and circulars in case of inconsistency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "These FAQs are not intended to constitute an interpretation of law",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "In the event of any inconsistency between these FAQs and the provisions of relevant Acts / Regulations / Rules / Circulars, the latter shall prevail.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 6 requires a CMI to be present in the IFSC as a company, an LLP or a body corporate, or as a branch of one.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "company or an LLP or a body corporate, or branch thereof",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Applications are made on IFSCA's Single Window IT System (SWIT).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The application shall be filed through the Single Window IT System (SWIT) portal of IFSCA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since the January 2026 amendment, a proviso to Regulation 4(1) allows a unified registration for several activities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "may obtain a unified registration for such multiple activities, in such manner as may be specified by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Master Key circular, in force from 16 February 2026, makes one application enough for one or several of the eleven activities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Only one application is required to be filed for undertaking one or multiple activities permitted under the CMI Regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "This circular shall come into force w.e.f. February 16, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fees are not merged, however: the requisite fee is paid for each activity applied for, and registration, annual and other recurring fees are paid for each activity separately under the fee circular.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The applicant shall pay the requisite fee for each of the activities it has applied for",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the applicant shall pay registration, annual and other recurring fees as per applicable deadlines provided under the fee circular for each activity separately",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 7(1) requires the Schedule I net worth to be maintained at all times.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "which shall be maintained at all times",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Schedule I sets USD 200,000 for a credit rating agency, USD 1.5 million for a debenture trustee, USD 50,000 for a distributor, USD 100,000 for an investment banker and USD 25,000 each for an ERDPP, an investment adviser and a research entity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "3 Credit Rating Agency USD 200,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "5 Debenture Trustee USD 1.5 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "As specified by depository 7 Distributor USD 50,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "8 ESG Ratings and Data Products USD 25,000 Provider 9 Investment Adviser USD 25,000 10 Investment Banker USD 100,000 11 Research Entity USD 25,000",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since January 2026 a custodian needs USD 1 million.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for the words “As specified by the Authority from time to time” the following shall be substituted: “USD 1 million",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A branch may hold the net worth at parent level if it is earmarked for the IFSC branch, and an entity in several categories keeps the highest applicable figure (Regulation 7(2) and (4)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "shall be earmarked for its branch in IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "the highest of the applicable minimum net worth requirements",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For broker dealers and clearing members, the 30 December 2025 clarification counts their base minimum capital and interest-free deposits as part of liquid net worth, and excludes liabilities from the computation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Base minimum capital and interest free deposits maintained by the registered broker dealers and the registered clearing members",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "shall be considered as part of liquid net worth",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "any liability shall be excluded for the purpose of computation of “liquid” net worth",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 9(1) requires a principal officer and a separate compliance officer based out of IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "designate a principal officer and a separate compliance officer based out of IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The principal officer needs at least three years and the compliance officer at least two years of financial services experience.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "at least three years in the financial services market",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at least two years in the financial services market",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A principal officer is needed for each registration, but one person may serve across broker dealer, clearing member, depository participant, investment adviser, research entity, custodian and distributor registrations, with a separate vertical head for distribution.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the principal officer shall be appointed/ designated for each such registration separately",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "an entity with registration as a broker dealer, clearing member, depository participant, investment adviser, research entity, custodian or registered distributor may have the same person as principal officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "shall have a separate official as a vertical head for its distribution business activities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A credit rating agency and an ERDPP may also share a principal officer, and an entity with several registrations may have one compliance officer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "registration as credit rating agency and ERDPP may have the same person as principal officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the entity may have the same person as compliance officer",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 9(5) lets IFSCA specify certification courses for CMI employees.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "which empowers the Authority to specify certification courses for the employees of capital market intermediaries",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The April 2026 circular named the ICSI course for key managerial personnel and core-business employees, with a 30 September 2026 deadline, and made the CMI and the persons in control of it responsible.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Regulatory Framework for Capital Market Intermediaries in IFSC offered by The Institute of Company Secretaries of India",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "The CMI shall ensure that its Key Managerial Personnel and all other employees discharging core business activities, successfully complete the said certification course on or before September 30, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "The CMI and the person(s) in control of the CMI shall be responsible for ensuring timely completion of the specified certification course",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The August 2026 circular added an ICAI course as an alternative, and the September 2026 circular moved the deadline to 31 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "Regulatory Framework for Capital Markets Intermediaries and Listing Requirements of IFSCA” offered by The Institute of Chartered Accountants of India",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "successful completion of either the certificate course referred to in paragraph 2 above or the certificate course referred to in paragraph 3 above shall be sufficient",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs say the course is mandatory for key managerial personnel and core-business employees based out of IFSC, and not mandatory for employees in support or non-operational roles.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "Key Managerial Personnel of CMIs and based out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "No, it is not mandatory for employees involved in non-operational or support services.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A CMI keeps its records in electronic form for at least eight years (Regulation 16).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in electronic retrieval form for a minimum of eight years",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 17(2) requires it to tell IFSCA of any change in principal officer, compliance officer or key managerial personnel within 15 days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "any change in principal officer, compliance officer or key managerial personnel",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "within 15 days of such change",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 23 treats a change in control by legal form: a branch intimates IFSCA within fifteen days, while a CMI incorporated in the IFSC needs prior approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "operating in the form of branch in an IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "within fifteen days of any direct or indirect change in control",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The reporting circular of 8 April 2026, issued under Regulation 17(3) among other provisions, applies from 1 April 2026 and requires quarterly reports with a sheet for each registration held.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "read with sub-regulation (3) of regulations 17 and 27 of the International Financial Services Centres Authority (Capital Market Intermediaries) Regulations, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "This circular shall come into force from April 01, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "CMIs shall submit information to IFSCA in the specified format (provided at https://ifsca.gov.in/Download) on a quarterly basis.",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "Registration specific sheets - CMIs shall only fill the sheets for which they hold registration / authorisation.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Broker dealer, clearing member and depository participant reports go to the relevant market infrastructure institution, and other CMIs report to IFSCA within 21 calendar days of the quarter end.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "the reports for those registrations shall be submitted every quarter to the respective Market Infrastructure Institutions (MIIs) whose membership CMI is holding",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "the reports shall be submitted within 21 calendar days from the end of the quarter to IFSCA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The AML compliance sheet is filed half-yearly.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "compliance sheet shall be submitted half yearly i.e. with quarterly reports of quarters July-September and January- March.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 25 requires an annual compliance audit, and the 5 June 2026 circular requires the report and checklist to reach IFSCA by 30 September each year for the preceding financial year, starting with 2025-26.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "regulation 25 which inter alia, requires CMIs to conduct an annual audit in respect of their compliance with CMI Regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "by 30th of September each year, for the preceding Financial Year",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "the ACAC along with ACAR for Financial Year 2025-26 shall also be submitted by CMIs in accordance with this circular",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An ICAI, ICSI or ICMAI member conducting the audit is required to be peer reviewed; any compliance auditor is required to be independent, may serve at most three consecutive years, and may be reappointed only after a two-year cooling off.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "the member of ICAI / ICSI / ICMAI conducting annual audit shall be a peer reviewed member",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "the Compliance Auditor shall be independent and shall not have any conflict of interest",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "for a maximum period of three consecutive years",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "eligible for reappointment only after a cooling off period of two years",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "FEMA point: ODI into an IFSC intermediary",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's circular of 11 December 2026 says an Indian entity engaged in financial services may make overseas direct investment (ODI) in an IFSC-incorporated CMI under the Overseas Investment Rules without a transaction-specific IFSCA approval or no-objection certificate.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "may make ODI in the Capital Market Intermediaries incorporated in IFSC and registered with the Authority in accordance with the OI rules",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Prior approval under Regulation 23(2) is still needed where the ODI changes control, directly or indirectly, with control read as in the CMI Regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "the term ‘control’ shall have the same meaning as assigned to it under the CMI Regulations.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That definition includes holding more than 50% of voting rights or interest.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "to the extent of more than fifty per cent. (50%) of voting rights or interest",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Approvals from other financial sector regulators are unaffected.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "Any other approvals, if required, from any other financial sector regulator for making ODI in the CMI shall be obtained as per OI Rules.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "December 2026: the ODI clarification and the certification FAQs were issued.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "These FAQs are not intended to constitute an interpretation of law",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "September 2026: the Second Amendment, effective 5 September 2026 according to the consolidated text, widened the situations in which a credit rating agency may withdraw a rating to include those in its approved policy; the certification deadline moved to 31 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Intermediaries) (Second Amendment) Regulations, 2026 w.e.f. September 05, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "certain situations as per its approved policy, including but not limited to",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "August 2026: IFSCA added the ICAI course and clarified that its May 2026 implementation services circular for investment advisers does not apply to fund management entities giving advice.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "Regulatory Framework for Capital Markets Intermediaries and Listing Requirements of IFSCA” offered by The Institute of Chartered Accountants of India",
+                    "note": ""
+                  },
+                  {
+                    "source": 15,
+                    "quote": "it is hereby clarified that the Implementation Services Circular shall not apply to a Fund Management Entity providing advisory services",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "April to June 2026: new quarterly reporting norms replaced the February 2024 circular, and the audit format and auditor norms followed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "the extant circular dated February 08, 2024, shall stand superseded",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "the member of ICAI / ICSI / ICMAI conducting annual audit shall be a peer reviewed member",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "February 2026: the Master Key took effect.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "This circular shall come into force w.e.f. February 16, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "January 2026: the Amendment Regulations added unified registration, widened the qualifying disciplines to include fintech and STEM subjects, cut from ten to five years the experience required under the first proviso to Regulation 9(2)(a), let one principal officer serve seven categories, and set custodian net worth, with existing custodians given until 30 June 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "may obtain a unified registration for such multiple activities, in such manner as may be specified by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the words “, actuarial science, fintech, science, technology, engineering or mathematics” shall be substituted",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "in the first proviso, for the word “ten” the word “five” shall be substituted",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "an entity with registration as a broker dealer, clearing member, depository participant, investment adviser, research entity, custodian or registered distributor may have the same person as principal officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "shall comply with the revised norms by June 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Late 2025: the deadline for revised net worth was extended to 31 December 2025, and the principal and compliance officer norms, originally due by 1 October 2025, were extended to 31 December 2025 and then to 15 January 2026 or the amendment's publication, whichever came earlier.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "the timeline for compliance with revised minimum net worth requirements is extended till December 31, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "were required to meet the revised requirements on or before October 01, 2025 or any other date as may be specified by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "the deadline for implementation of sub-regulations (2), (3) and (8) of regulation 9 of the CMI Regulations has been extended",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "up to January 15, 2026 or till the date of publication of the IFSCA (Capital Market Intermediaries) (Amendment) Regulations, 2026 in the Official Gazette, whichever is earlier",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Master Key gives one application and certificate, but the regime stays activity by activity underneath: fees per activity, the highest applicable net worth, and a reporting sheet for each registration.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Only one application is required to be filed for undertaking one or multiple activities permitted under the CMI Regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The applicant shall pay the requisite fee for each of the activities it has applied for",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "the highest of the applicable minimum net worth requirements",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "Registration specific sheets - CMIs shall only fill the sheets for which they hold registration / authorisation.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Legal form carries weight: a branch may keep net worth at parent level and only intimates a change in control, while an incorporated CMI needs prior approval, which is also the one trigger the ODI circular keeps.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "shall be earmarked for its branch in IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "operating in the form of branch in an IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The liquid net worth clarification's inclusions speak only of broker dealers and clearing members, although Regulation 3(1)(cc) also measures an investment banker's net worth by liquid assets, so the texts do not say whether those inclusions reach investment bankers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Base minimum capital and interest free deposits maintained by the registered broker dealers and the registered clearing members",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "broker dealer, clearing member or investment banker",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 9(5) speaks of employees generally, and it is the circulars and the FAQs, the latter disclaiming any interpretation of law, that confine certification to key managerial personnel and core staff based out of IFSC.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "which empowers the Authority to specify certification courses for the employees of capital market intermediaries",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "All employees discharging core business activities of CMIs and based out of IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "These FAQs are not intended to constitute an interpretation of law",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The key managerial personnel definition in Regulation 3(1)(bb) is framed for companies, incorporated in India or abroad, so the texts reviewed do not say who counts as key managerial personnel of an LLP for certification.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(i) the chief executive officer or the managing director or the manager;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The preamble of the January 2026 amendment calls the principal regulations the Regulations, 2026, although the principal regulations are the 2025 Regulations published in the Gazette on 16 April 2025.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "further to amend the International Financial Services Centres Authority (Capital Market Intermediaries) Regulations, 2026 (hereinafter referred to as the principal regulations)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "have been notified and published in the Official Gazette of India on April 16, 2025",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Dates need similar care: the consolidated text dates the Second Amendment from 5 September 2026, but the Gazette issue carrying it is dated 1 September 2026, a gap the texts reviewed do not explain.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Intermediaries) (Second Amendment) Regulations, 2026 w.e.f. September 05, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "NEW DELHI, TUESDAY, SEPTEMBER 1, 2026/BHADRA 10, 1948",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a group running several intermediary lines from one entity, the 2026 changes reduce duplication: one Master Key application and a principal officer shared across seven categories, while a shared compliance officer was already allowed.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Only one application is required to be filed for undertaking one or multiple activities permitted under the CMI Regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "an entity with registration as a broker dealer, clearing member, depository participant, investment adviser, research entity, custodian or registered distributor may have the same person as principal officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "the entity may have the same person as compliance officer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Net worth, maintained at all times, is set by line: among the fixed figures it runs from USD 25,000 for advisory and research work to USD 1 million for custodians and USD 1.5 million for debenture trustees.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "which shall be maintained at all times",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "8 ESG Ratings and Data Products USD 25,000 Provider 9 Investment Adviser USD 25,000 10 Investment Banker USD 100,000 11 Research Entity USD 25,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for the words “As specified by the Authority from time to time” the following shall be substituted: “USD 1 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "5 Debenture Trustee USD 1.5 million",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The compliance calendar is concrete: quarterly reports within 21 days, an audit report by 30 September, staff certification by 31 December 2026 and 15-day notice of officer changes.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "the reports shall be submitted within 21 calendar days from the end of the quarter to IFSCA",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "by 30th of September each year, for the preceding Financial Year",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "within 15 days of such change",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA has moved compliance dates several times, at least once expressly after market representations, while leaving the underlying net worth and certification requirements in place.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Pursuant to representations received from market participants",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the timeline for compliance with revised minimum net worth requirements is extended till December 31, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "up to January 15, 2026 or till the date of publication of the IFSCA (Capital Market Intermediaries) (Amendment) Regulations, 2026 in the Official Gazette, whichever is earlier",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Eleven activities need IFSCA registration under Regulation 4(1) of the CMI Regulations, 2025, as amended up to 5 September 2026.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 16,
+            "quote": "shall obtain a certificate of registration from the Authority",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "As amended up to 05th September, 2026",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 16 February 2026 a single Master Key application can cover several activities, though fees are paid per activity.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "Only one application is required to be filed for undertaking one or multiple activities permitted under the CMI Regulations",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "The applicant shall pay the requisite fee for each of the activities it has applied for",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Among Schedule I's fixed figures, net worth ranges from USD 25,000 for advisers and research entities to USD 1.5 million for debenture trustees; multi-activity entities keep the highest applicable figure.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "8 ESG Ratings and Data Products USD 25,000 Provider 9 Investment Adviser USD 25,000 10 Investment Banker USD 100,000 11 Research Entity USD 25,000",
+            "note": ""
+          },
+          {
+            "source": 16,
+            "quote": "5 Debenture Trustee USD 1.5 million",
+            "note": ""
+          },
+          {
+            "source": 16,
+            "quote": "the highest of the applicable minimum net worth requirements",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Key managerial personnel and core staff based out of IFSC are required to finish an ICSI or ICAI course by 31 December 2026.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 11,
+            "quote": "Key Managerial Personnel of CMIs and based out of IFSC",
+            "note": ""
+          },
+          {
+            "source": 10,
+            "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "An incorporated CMI needs prior approval for a change in control, the only IFSCA approval the December 2026 ODI circular keeps for Indian ODI.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 16,
+            "quote": "Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority",
+            "note": ""
+          },
+          {
+            "source": 12,
+            "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A group planning several intermediary lines in GIFT IFSC can apply once and share a principal officer across many of them, but still bears per-activity fees and the highest applicable net worth.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "Only one application is required to be filed for undertaking one or multiple activities permitted under the CMI Regulations",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "an entity with registration as a broker dealer, clearing member, depository participant, investment adviser, research entity, custodian or registered distributor may have the same person as principal officer",
+              "note": ""
+            },
+            {
+              "source": 16,
+              "quote": "the highest of the applicable minimum net worth requirements",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Choosing a branch over an incorporated entity changes where net worth sits and whether a change in control needs approval or only notice.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 16,
+              "quote": "shall be earmarked for its branch in IFSC",
+              "note": ""
+            },
+            {
+              "source": 16,
+              "quote": "operating in the form of branch in an IFSC",
+              "note": ""
+            },
+            {
+              "source": 16,
+              "quote": "Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Indian entities engaged in financial services can invest in an IFSC-incorporated CMI without deal-by-deal IFSCA approval unless control shifts; approvals from other regulators are unaffected.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 12,
+              "quote": "without a separate transaction-specific approval or NOC from the Authority, as regulator of the host jurisdiction",
+              "note": ""
+            },
+            {
+              "source": 12,
+              "quote": "where the ODI results in a direct or indirect change in control of a CMI incorporated in the International Financial Services Centre, prior approval of Authority shall be obtained",
+              "note": ""
+            },
+            {
+              "source": 12,
+              "quote": "Any other approvals, if required, from any other financial sector regulator for making ODI in the CMI shall be obtained as per OI Rules.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The regime shows a regulator pairing a principal text with a stream of circulars under Regulation 45, and FAQs that disclaim being an interpretation of law.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "read with Regulation 4(1) and Regulation 45 of the IFSCA (Capital Market Intermediaries) Regulations, 2025",
+              "note": ""
+            },
+            {
+              "source": 11,
+              "quote": "These FAQs are not intended to constitute an interpretation of law",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Regulation 23(1) and 23(2) offer a compact study of how legal form changes regulatory treatment.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 16,
+              "quote": "operating in the form of branch in an IFSC",
+              "note": ""
+            },
+            {
+              "source": 16,
+              "quote": "Where a CMI is incorporated in an IFSC, it shall seek prior approval of the Authority",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "From when could a unit apply for a single Master Key registration covering several CMI activities?",
+        "options": [
+          "16 April 2025",
+          "16 February 2026",
+          "30 June 2026",
+          "31 December 2026"
+        ],
+        "answer": 1,
+        "why": "The Master Key circular came into force with effect from 16 February 2026.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "This circular shall come into force w.e.f. February 16, 2026.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "By when must KMPs and core-business employees of CMIs complete the specified certification course?",
+        "options": [
+          "30 September 2026",
+          "31 December 2025",
+          "31 December 2026",
+          "15 January 2026"
+        ],
+        "answer": 2,
+        "why": "The September 2026 circular extended the timeline to 31 December 2026.",
+        "evidence": [
+          {
+            "source": 10,
+            "quote": "The timeline for successful completion of the certification course, specified in paragraph 3 of the circular dated April 02, 2026, has been extended to December 31, 2026.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under Regulation 23, what must a CMI operating as a branch in an IFSC do on a change in control?",
+        "options": [
+          "Seek prior approval",
+          "Intimate IFSCA within fifteen days",
+          "Surrender its registration",
+          "Nothing"
+        ],
+        "answer": 1,
+        "why": "Regulation 23(1) requires a branch to intimate IFSCA within fifteen days.",
+        "evidence": [
+          {
+            "source": 16,
+            "quote": "operating in the form of branch in an IFSC",
+            "note": ""
+          },
+          {
+            "source": 16,
+            "quote": "within fifteen days of any direct or indirect change in control",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "1201915122",
+      "alt": "A white calculator and a magnifying glass on black",
+      "focus": "45% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:28.208Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:11:00+05:30"
+  },
+  {
+    "slug": "broker-dealers-clearing-members-and-global-access-gift-ifsc-guide-20261213",
+    "title": "Broker dealers, clearing members and Global Access in GIFT IFSC: a guide to the law in force",
+    "shortTitle": "Broker dealers & Global Access",
+    "dek": "How IFSCA registers and supervises broker dealers and clearing members, what its Global Access framework lets them offer overseas, and the 2025-26 rules on remote trading participants and algorithmic trading.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026; Master Circular for Broker Dealers and Clearing Members, 12 May 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Capital Market Intermediaries) Regulations, 2025, Regulations 3(1)(g), 3(1)(i), 3(1)(cc), 4, 5, 6, 7, 9, 16, 23, 25, 27 and Schedule I",
+      "Master Circular for Broker Dealers and Clearing Members, 12 May 2026, paragraphs 4, 6, 10.4, 12, 15, 17, 19, 23 and 27",
+      "Regulatory Framework for Global Access in the IFSC, 12 August 2025, paragraphs 8, 9, 13, 17, 20-22, 27, 29, 36-41, 47 and 49",
+      "Regulatory Framework for Global Access in the IFSC - Amendments, 12 September 2025, paragraph 4",
+      "Remote Trading Participants on the Stock Exchanges, 11 February 2025, paragraph 3",
+      "Guidelines for Algorithmic Trading on the Stock Exchanges, 16 October 2026, paragraphs 4, 9, 12, 19-21, 24, 27, 30, 36 and 38"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "broker dealer",
+      "clearing member",
+      "global access",
+      "remote trading participants",
+      "algorithmic trading",
+      "capital market intermediaries",
+      "LRS",
+      "net worth"
+    ],
+    "sources": [
+      {
+        "title": "Master Circular for Broker Dealers and Clearing Members",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=91427247c5628a865846d173bc320c24&fileName=Master_Circular_for_Broker_Dealers_and_Clearing_Members_20260512_0714.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-05-12"
+      },
+      {
+        "title": "Regulatory Framework for Global Access in the IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=21626bde60601ef44a0ed022017ca6ad&fileName=Final_Circular___Regulatory_Framework_for_Global_Access_in_the_IFSC_20250812_0553.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-08-12"
+      },
+      {
+        "title": "Regulatory Framework for Global Access in the IFSC - Amendments",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=21626bde60601ef44a0ed02201cad626&fileName=Regulatory_Framework_for_Global_Access_in_the_IFSC___Amendments_20250912_0653.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-09-12"
+      },
+      {
+        "title": "Remote Trading Participants on the Stock Exchanges",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f317e5ee&fileName=remote-trading-participants-on-the-stock-exchanges11022025094726.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-02-11"
+      },
+      {
+        "title": "Guidelines for Algorithmic Trading on the Stock Exchanges",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d26e8b88&fileName=Circular___Guidelines_for_Algorithmic_Trading_on_the_Stock_Exchanges_20261016_0659.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-10-16"
+      },
+      {
+        "title": "IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a553a8&fileName=IFSCA__Capital_Market_Intermediaries__Regulations__2025_as_amended_up_to_05_September_2026_20260916_0112.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-16"
+      },
+      {
+        "title": "Computation of liquid net worth under IFSCA (Capital Market Intermediaries) Regulations, 2025 - Clarifications",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=38fea9cc5969551d78bf00e670dd011f&fileName=Computation_of_liquid_net_worth_under_IFSCA__Capital_Market_Intermediaries__Regulations__2025___Clarifications_20251230_0906.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-12-30"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "In GIFT IFSC a broker dealer buys and sells securities and other permitted financial products, and the definition in the IFSCA (Capital Market Intermediaries) Regulations, 2025 covers a trading member of an IFSC stock exchange (Regulation 3(1)(g)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "buying and selling securities and other permitted financial products",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "includes a trading member of a recognised stock exchange",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A clearing member holds clearing and settlement rights in a recognised clearing corporation (Regulation 3(1)(i)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "clearing and settlement rights in a recognised clearing corporation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Both need a certificate of registration from IFSCA under Regulation 4(1).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "obtain a certificate of registration from the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This guide also covers three linked regimes: Global Access, through which IFSC broker dealers reach stock exchanges abroad; Remote Trading Participants (RTPs), foreign firms trading on IFSC exchanges without a presence there; and the 2026 algorithmic trading guidelines.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "through direct arrangement with foreign broker(s)",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "foreign entities not having a physical presence in IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "means all Broker Dealers registered with the Authority and includes all RTPs",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The base text is the CMI Regulations, 2025, in IFSCA's consolidated copy as amended up to 5 September 2026; Regulation 27 covers dealing in securities in Foreign Jurisdictions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "[As amended up to 05th September, 2026]",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "dealing in securities in Foreign Jurisdictions shall comply with the norms",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Master Circular for Broker Dealers and Clearing Members of 12 May 2026 consolidates IFSCA's earlier circulars for these entities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "consolidates all the circulars pertaining to Broker Dealers and Clearing Members",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under its paragraph 4(iii), the Master Circular covers business on IFSC stock exchanges only and does not apply to global access.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "is not applicable for the activities related to global access",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Global access is governed by the Regulatory Framework for Global Access in the IFSC of 12 August 2025, amended on 12 September 2025; RTPs by the circular of 11 February 2025; and algorithmic trading by the Guidelines for Algorithmic Trading on the Stock Exchanges of 16 October 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "obtained authorisation from the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "will have the option to either open bank account(s) with an IFSC Banking Unit licensed by the Authority or open account(s) with a PSP",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "dated April 03, 2024 is superseded by this circular",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "unless it has obtained the prior express approval of the Stock Exchange",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under the Regulation 5(1) proviso, a broker dealer or clearing member applies through the relevant stock exchange or clearing corporation, which examines eligibility and forwards the file to IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "additional information through the recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "forward the application to the Authority along with its recommendation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The applicant may be a company, an LLP, a body corporate or a branch of one (Regulation 6), and paragraph 4.1 of the Master Circular adds the eligibility criteria under the Securities Contracts (Regulation) Act, 1956 and its Rules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "an LLP or a body corporate, or branch",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "eligibility criteria as prescribed under the Securities Contracts (Regulation) Act, 1956",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A SEBI-registered stock broker may operate in the IFSC through a separate business unit, and a non-bank custodian operating as a branch may act as a clearing member only for its own custodial clients.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "under a Separate Business Unit (SBU)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Clearing Member exclusively for its own custodial clients",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since 13 January 2026, a proviso to Regulation 4(1) allows one unified registration for several CMI activities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "obtain a unified registration for such multiple activities",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: net worth, officers and client money",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Schedule I to the CMI Regulations fixes no dollar figure for broker dealers or clearing members; the amount is set by the stock exchange or clearing corporation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Broker dealer (Trading member) As specified by recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "net worth requirements as specified by the Stock Exchange/Clearing Corporation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For these entities net worth means liquid assets, and IFSCA's clarification of 30 December 2025 counts base minimum capital, interest-free deposits and trading margins while leaving liabilities out of the computation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall mean the aggregate value of its liquid assets",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Base minimum capital and interest free deposits",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Margins maintained by the registered broker dealers / clearing members",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An entity that falls short of its net worth may not carry on any existing or new business in the IFSC until it is restored (Master Circular paragraph 10.4).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not undertake any existing or new business activity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Each must designate a principal officer and a separate compliance officer based in the IFSC (Regulation 9(1)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "principal officer and a separate compliance officer based out of IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Paragraph 15.1 of the Master Circular requires separate accounts for proprietary and client capital.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "distinct, separate accounts for proprietary and client capital",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Client collateral may be used only for that client's own margin or settlement obligations, and every client must have a unique client code.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "exclusively for the respective client’s margin obligations or settlement pay-ins",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "use unique client code for all clients",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What global access permits, and for whom",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A Global Access Provider (GAP) is either an IFSC subsidiary of a recognised stock exchange or a broker dealer with a direct arrangement with a foreign broker; a broker dealer without that direct link acts as an Introducing Broker.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a subsidiary, set up in the IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "through direct arrangement with foreign broker(s)",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "any direct relationship with a foreign broker",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A GAP needs IFSCA authorisation before it starts, for a fee of USD 10,000.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "obtained authorisation from the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Global Access Provider 1. Authorisation Fee: USD 10,000/-",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Paragraph 13 sets minimum net worth of USD 500,000 for a GAP, USD 200,000 for a GAP trading only on its own account, and USD 100,000 for other broker dealers trading on their own account through a GAP, in addition to any other net worth requirement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "GAP 500,000 GAP accessing Global Markets only on proprietary basis 200,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "and accessing Global 100,000 Markets on proprietary basis through a GAP",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "segregated and in addition to the net worth requirements",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Clients may include persons resident in India, but only to the extent FEMA permits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "A person resident in India, to the extent permitted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a resident Indian individual, the guidance note to paragraph 21 confines access to products permitted under the Liberalised Remittance Scheme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "products which are permitted under the Liberalised Remittance Scheme",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Crypto-assets are excluded, and paragraph 22 bars routing trades to overseas index, single stock, bond or USD-INR derivatives that IFSC exchanges already list.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall not provide access to crypto-assets",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "index derivatives, single stock derivatives, bond derivatives or USD-INR/INR- USD derivatives",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Client funds must pass through an account in the IFSC; since 12 September 2025 that account may be with an IFSC Banking Unit or with a payment service provider authorised under the IFSCA (Payment Services) Regulations, 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "routed through a bank account in the IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "will have the option to either open bank account(s) with an IFSC Banking Unit licensed by the Authority or open account(s) with a PSP",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "authorised under the IFSCA (Payment Services) Regulations, 2024",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The resources of IFSC exchanges, including investor protection, are not available to clients for global access, and the framework requires GAPs to disclose this.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall not be available to the clients for global access",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Rights of investors or investor protection",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Remote trading participants and algorithmic trading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An RTP may be a body corporate regulated by its home securities regulator, or an unregulated entity that is a member of one of the listed foreign exchanges, but an entity incorporated in India cannot qualify.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "regulated by the securities market regulator in its home jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "is a member of any of the following Stock Exchanges",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "An entity incorporated in India will not qualify to be onboarded by the Stock Exchanges as a RTP.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An RTP may trade only on its own account and only in cash-settled derivatives, clearing through an IFSCA-registered clearing member, while the exchanges set its net worth, security deposit and fees.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "trade only on a proprietary basis and shall not be permitted to onboard clients",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "transact only in cash-settled derivative products",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "agreement with an IFSCA registered Clearing Member for clearing and settlement",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "specify the net- worth criteria, security deposit, application fee, annual fee",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The October 2026 guidelines apply to every broker dealer and every RTP, and none may deploy, offer or facilitate algorithmic trading without the exchange's prior express approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "means all Broker Dealers registered with the Authority and includes all RTPs",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "unless it has obtained the prior express approval of the Stock Exchange",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Every participant running algorithms needs a kill switch able to halt all outgoing algorithmic orders and cancel live ones, and every algorithmic order is tagged down to the client and the algorithm.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "capable of immediately halting all outgoing Algorithmic Trading Orders and cancelling live orders",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "up to the level of the individual client and the specific Trading Algorithm",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Broker dealers offering API access are responsible for pre-trade risk checks on orders routed through their systems, and the algorithms of direct market access clients need exchange approval before deployment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "routed through or facilitated by their systems are subject to appropriate pre-trade risk checks",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "of DMA/SA clients shall be approved by the Stock Exchange prior to deployment",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where AI is used, the participant must be able to explain its effect on the algorithm's decisions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "adequately explaining the impact of AI on the decision-making of the Trading Algorithm",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Broker dealers and clearing members file quarterly reports with their exchange or clearing corporation, and the annual compliance audit report under Regulation 25 reaches IFSCA by 30 September.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Stock Exchange/Clearing Corporation on a quarterly basis",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "by the 30th of September of such year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An entity incorporated in the IFSC needs IFSCA's prior approval for any direct or indirect change in control (Regulation 23(2)), and the Master Circular routes the application through the exchange or clearing corporation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "prior approval of the Authority, in case of any direct or indirect change in control",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "application for change in control shall be filed through respective Stock Exchange",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Master Circular adds an annual system audit, exchange approval before deploying any trading software, and reporting of technical glitches within one hour.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall be conducted on an annual basis",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "prior approval from the respective Stock Exchange(s) before deploying any software",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "no later than one hour from the time of such occurrence",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Global access brings its own duties, including an audit completed within six months of the financial year end and keeping all user, transaction and trade data in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "within six months of end of Financial Year",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "all user, transaction, and trade data within the IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "16 October 2026: the algorithmic trading guidelines superseded earlier SEBI algo circulars applicable in the IFSC and gave existing algorithms three months for initial conformance testing.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "issued by the Securities and Exchange Board of India relating to algorithmic trading",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "if not already undertaken, within a period of three months",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They also fold the algorithm audit into the broker dealer system audit and cap an auditor at three successive audits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "should form part of their system audit",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "a maximum of three successive system audits",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "12 May 2026: the Master Circular consolidated the broker dealer and clearing member circulars.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "consolidates all the circulars pertaining to Broker Dealers and Clearing Members",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "13 January 2026: the CMI Regulations were amended to allow unified registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "obtain a unified registration for such multiple activities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "30 December 2025: IFSCA clarified how liquid net worth is computed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "any liability shall be excluded for the purpose of computation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "12 September 2025: payment service providers became an alternative to IFSC Banking Units for global access fund flows.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "will have the option to either open bank account(s) with an IFSC Banking Unit licensed by the Authority or open account(s) with a PSP",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "12 August 2025 brought the global access framework, and 11 February 2025 the revised RTP eligibility norms.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "obtained authorisation from the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "dated April 03, 2024 is superseded by this circular",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A broker dealer active on IFSC exchanges and overseas works under two parallel rulebooks, because the Master Circular excludes global access and the August 2025 framework fills that space under Regulation 27.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "is not applicable for the activities related to global access",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "dealing in securities in Foreign Jurisdictions shall comply with the norms",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where it acts as a GAP or trades on its own account through one, its capital is stacked to match: the exchange-set liquid net worth for IFSC business plus the separate global access tier.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "net worth requirements as specified by the Stock Exchange/Clearing Corporation",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "segregated and in addition to the net worth requirements",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Resident Indians reach the system through two doors, authorised persons in India for IFSC exchange products under LRS and GAPs for overseas products, and in both the outer limit is set by FEMA rather than by IFSCA.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "access to resident Indian investors through Liberalized Remittance Scheme (LRS) route",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "A person resident in India, to the extent permitted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "RTPs are not registered intermediaries, yet the algo guidelines treat them as market participants and a registered clearing member carries their settlement, so their supervision runs largely through exchanges and clearing members.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "means all Broker Dealers registered with the Authority and includes all RTPs",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "agreement with an IFSCA registered Clearing Member for clearing and settlement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Much operative detail, including broker dealer net worth and RTP fees, sits in exchange rules these texts do not contain; even the guidelines' sanction of suspending a participant's proprietary trading for the opening hour turns on order-to-trade penalties that the exchange imposes.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Broker dealer (Trading member) As specified by recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "specify the net- worth criteria, security deposit, application fee, annual fee",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "more than ten occasions within any rolling thirty-day period",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "proprietary trading privileges for the opening hour",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a broking group weighing GIFT City, the texts offer a registration that can extend to clearing without a separate certificate and to other CMI activities through unified registration, including for a branch, while global access needs its own authorisation.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "may be permitted to act as a clearing member",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "obtain a unified registration for such multiple activities",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "an LLP or a body corporate, or branch",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "obtained authorisation from the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The trade-off is a substantial conduct and technology load: strict segregation, annual system audits, glitch reporting and, since October 2026, exchange-approved algorithms with kill switches.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "distinct, separate accounts for proprietary and client capital",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be conducted on an annual basis",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "unless it has obtained the prior express approval of the Stock Exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "capable of immediately halting all outgoing Algorithmic Trading Orders and cancelling live orders",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Global access is the regime's distinctive feature, but it is fenced: no crypto, no overseas versions of products listed in the IFSC, and for resident individuals only what LRS allows.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall not provide access to crypto-assets",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "index derivatives, single stock derivatives, bond derivatives or USD-INR/INR- USD derivatives",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "products which are permitted under the Liberalised Remittance Scheme",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Broker dealers and clearing members in GIFT IFSC register under the IFSCA (Capital Market Intermediaries) Regulations, 2025, applying through the relevant exchange or clearing corporation.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "additional information through the recognised stock exchange",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Their net worth is a liquid-asset test, with the amount set by the exchange or clearing corporation.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "shall mean the aggregate value of its liquid assets",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "Broker dealer (Trading member) As specified by recognised stock exchange",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A Global Access Provider needs separate IFSCA authorisation, and the framework sets segregated net worth of USD 500,000 for a GAP, USD 200,000 for a proprietary-only GAP and USD 100,000 for other broker dealers trading on their own account through a GAP.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "obtained authorisation from the Authority",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "GAP 500,000 GAP accessing Global Markets only on proprietary basis 200,000",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "and accessing Global 100,000 Markets on proprietary basis through a GAP",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "segregated and in addition to the net worth requirements",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Resident Indian individuals can use global access only for products permitted under the Liberalised Remittance Scheme.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "products which are permitted under the Liberalised Remittance Scheme",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 16 October 2026, algorithmic trading by a broker dealer or RTP needs the exchange's prior express approval.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "unless it has obtained the prior express approval of the Stock Exchange",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A broking group entering GIFT IFSC faces a capital test measured in liquid assets rather than book equity, with margins and exchange deposits counting toward it.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 5,
+              "quote": "shall mean the aggregate value of its liquid assets",
+              "note": ""
+            },
+            {
+              "source": 6,
+              "quote": "Margins maintained by the registered broker dealers / clearing members",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Acting as a Global Access Provider brings a second authorisation, a segregated net worth layer and separate audit and data duties.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "obtained authorisation from the Authority",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "segregated and in addition to the net worth requirements",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "all user, transaction, and trade data within the IFSC",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Firms running algorithms or offering API access carry exchange approval, kill-switch and pre-trade check duties under the October 2026 guidelines.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "unless it has obtained the prior express approval of the Stock Exchange",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "routed through or facilitated by their systems are subject to appropriate pre-trade risk checks",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The regime shows IFSCA's layering: regulations set categories and broad duties, master circulars and frameworks supply detail, and exchanges fill in figures such as net worth.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 5,
+              "quote": "dealing in securities in Foreign Jurisdictions shall comply with the norms",
+              "note": ""
+            },
+            {
+              "source": 5,
+              "quote": "Broker dealer (Trading member) As specified by recognised stock exchange",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Global access illustrates how IFSCA rules interact with FEMA, since the framework defers to FEMA and LRS for what resident clients may buy.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "A person resident in India, to the extent permitted",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "products which are permitted under the Liberalised Remittance Scheme",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Which instrument governs a broker dealer's global access business in GIFT IFSC?",
+        "options": [
+          "The Master Circular for Broker Dealers and Clearing Members, 2026",
+          "The Regulatory Framework for Global Access in the IFSC, 2025",
+          "The Remote Trading Participants circular, 2025",
+          "Schedule I of the CMI Regulations"
+        ],
+        "answer": 1,
+        "why": "The Master Circular does not apply to global access; the August 2025 framework, issued under Regulation 27, does.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "is not applicable for the activities related to global access",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "dealing in securities in Foreign Jurisdictions shall comply with the norms",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What may a Remote Trading Participant trade on IFSC stock exchanges?",
+        "options": [
+          "Any listed security, for clients",
+          "Equity shares only, on its own account",
+          "Cash-settled derivatives only, on its own account",
+          "Physically settled bullion contracts"
+        ],
+        "answer": 2,
+        "why": "The February 2025 circular limits RTPs to proprietary trading in cash-settled derivative products.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "trade only on a proprietary basis and shall not be permitted to onboard clients",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "transact only in cash-settled derivative products",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What minimum net worth does the global access framework set for a Global Access Provider?",
+        "options": [
+          "USD 100,000",
+          "USD 200,000",
+          "USD 500,000",
+          "As specified by the stock exchange"
+        ],
+        "answer": 2,
+        "why": "Paragraph 13 sets USD 500,000 for a GAP, in addition to other net worth requirements.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "GAP 500,000 GAP accessing Global Markets only on proprietary basis 200,000",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "segregated and in addition to the net worth requirements",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "421136593",
+      "alt": "Black globe with country outlines, low-key light",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:28.404Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:12:00+05:30"
   }
 ]
