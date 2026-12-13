@@ -71759,5 +71759,3793 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:26:00+05:30"
+  },
+  {
+    "slug": "gift-city-guide-foreign-universities-ifsc",
+    "title": "Foreign university campuses in GIFT IFSC: the IFSCA rules for branch campuses and offshore education centres",
+    "shortTitle": "Foreign campuses in IFSC",
+    "dek": "How foreign universities and institutions set up campuses in GIFT IFSC: eligibility, approval, course and degree rules, currency, fees, reporting and the carve-out from the UGC and AICTE Acts.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Setting up and Operation of International Branch Campuses and Offshore Education Centres) Regulations, 2022 (notified 12 October 2022); IFSCA reporting circular of 30 April 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, sections 3(1)(e)(xiv), 12, 13, 28 and 31(1)(a)",
+      "IFSCA (Setting up and Operation of International Branch Campuses and Offshore Education Centres) Regulations, 2022",
+      "Ministry of Finance Notification S.O. 2374(E), 23 May 2022",
+      "Ministry of Finance Notification S.O. 2265(E), 24 May 2023",
+      "Special Economic Zones Act, 2005"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "foreign universities",
+      "international branch campus",
+      "offshore education centre",
+      "higher education",
+      "AISP",
+      "UGC",
+      "AICTE",
+      "QS rankings"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA (Setting up and Operation of International Branch Campuses and Offshore Education Centres) Regulations, 2022 (No. IFSCA/2022-23/GN/REG027, Gazette of India, Extraordinary, Part III, Section 4, No. 509)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f30e6974&fileName=ifsca-ibc-and-oec-regulations-202213102022113639.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2022-10-12"
+      },
+      {
+        "title": "Ministry of Finance (Department of Economic Affairs) Notification S.O. 2374(E): courses offered by foreign universities or foreign institutions in the IFSC notified as financial service",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f31186b3&fileName=sec-3-gazette-notification16102023084414.pdf&TitleName=Legal",
+        "publisher": "Ministry of Finance, Government of India (published on ifsca.gov.in)",
+        "byline": "",
+        "date": "2022-05-23"
+      },
+      {
+        "title": "Ministry of Finance (Department of Economic Affairs) Notification S.O. 2265(E) under section 31(1)(a) of the IFSCA Act, 2019: UGC Act and AICTE Act not to apply",
+        "url": "https://ifsca.gov.in/Document/Markets/1_Sec_31_Notification.pdf",
+        "publisher": "Ministry of Finance, Government of India (published on ifsca.gov.in)",
+        "byline": "",
+        "date": "2023-05-24"
+      },
+      {
+        "title": "IFSCA Circular F.No.522/IFSCA/Foreign Universities and Institutions in IFSC/2021-22: Application form for setting up of International Branch Campus (IBC) or Offshore Education Centre (OEC) at IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f30f6cab&fileName=ifsca_ibc_oec_circular_application-form_23rd-february-2023_final-approved23022023074903.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2023-02-23"
+      },
+      {
+        "title": "IFSCA Circular eF.No.IFSCA-BDev./FU/1/2023-BD: Permitting IBCs and OECs at GIFT-IFSC to avail infrastructure services from Academic Infrastructure Service Providers (AISPs)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f31238b4&fileName=fu-circular14122023065622.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2023-12-14"
+      },
+      {
+        "title": "FAQs on IFSCA (Setting up and operation of International Branch Campus and Offshore Education Centre) Regulations, 2022",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f317d95c&fileName=faqs-on-foreign-university08022025094323.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-02-06"
+      },
+      {
+        "title": "IFSCA Circular IFSCA-DTFA/2/2026: Corrigendum to the Fee Circular dated March 02, 2026, with the corrected Fee Circular as Annexure-A",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a84dfe0b&fileName=Corrigendum_to_the_Fee_Circular_dated_March_02__2026_20260313_0737.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-13"
+      },
+      {
+        "title": "IFSCA Circular File No. IFSCA-BDev0FUNI/4/2026-BD: Norms and manner of reporting for the International Branch Campuses of Foreign Universities in the GIFT-IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=91427247c5628a865846d173bc02547e&fileName=IFSCA_Circular_IBCs_ARF_30_April_2026_20260501_1151.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-30"
+      },
+      {
+        "title": "List of Registered International Branch Campus or Offshore Education Centre in IFSC with IFSCA (Division of Foreign University, March 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a87ce606&fileName=25_03_2026_Directory_Foreign_Universities_20260325_0622.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-25"
+      },
+      {
+        "title": "The International Financial Services Centres Authority Act, 2019 (50 of 2019)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f302d34c&fileName=59-ifsca-act-2019_mol-j09092020074609.pdf&TitleName=Legal",
+        "publisher": "Government of India (published on ifsca.gov.in)",
+        "byline": "",
+        "date": "2019-12-19"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "GIFT IFSC has its own route for foreign higher education: a foreign university may set up an International Branch Campus (IBC) as a stand-alone branch, under regulations made by the International Financial Services Centres Authority (IFSCA).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a campus set up as a branch by a Foreign University on stand-alone basis",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign educational institution that is not a university sets up an Offshore Education Centre (OEC) instead.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set up as a branch by a Foreign Educational Institution (other than a Foreign University)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Regulations state an objective of making GIFT IFSC an international educational centre for both Indian and foreign students in the specified disciplines.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "To make the GIFT IFSC an international educational centre catering to both Indian and foreign students in the specified disciplines.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's directory of March 2026 lists three registered IBCs: Deakin University and the University of Wollongong, both of Australia, and Queen's University Belfast of the United Kingdom.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "List of registered International Branch Campuses (IBCs) of foreign universities in GIFT IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "a) Deakin University, Australia Deakin University GIFT City Campus, India",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "b) University of Wollongong, Australia University of Wollongong GIFT City Campus, India",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "c) Queen’s University Belfast, United Kingdom Queen’s University Belfast- GIFT City Campus",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The directory is headed as a list of IBCs of foreign universities and names no OEC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "List of registered International Branch Campuses (IBCs) of foreign universities in GIFT IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The starting point is the IFSCA Act, 2019, whose definition of financial services ends with any other service notified by the Central Government.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "(xiv) any other service that may be notified by the Central Government from time to time;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Using that power, the Department of Economic Affairs, by notification S.O. 2374(E) of 23 May 2022, notified courses in Financial Management, FinTech, Science, Technology, Engineering and Mathematics offered by foreign universities or foreign institutions in the IFSC as a financial service.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "In exercise of the powers conferred by sub-clause (xiv) of clause (e), of sub-section (1) of section 3 of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "notifies courses offered in Financial Management, FinTech, Science, Technology, Engineering and Mathematics by foreign universities or foreign institutions in the International Financial Services Centre, as financial service.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is to bring such courses within IFSCA's statutory duty to develop and regulate financial services in IFSCs, which is why an education regime sits with a financial regulator.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "it shall be the duty of the Authority to develop and regulate the financial products, financial services and financial institutions in the International Financial Services Centres",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "notifies courses offered in Financial Management, FinTech, Science, Technology, Engineering and Mathematics by foreign universities or foreign institutions in the International Financial Services Centre, as financial service.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "By S.O. 2265(E) of 24 May 2023, issued under section 31(1)(a) of the Act, the Central Government directed that the University Grants Commission Act, 1956 and the All India Council for Technical Education Act, 1987 do not apply to that financial service.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "In exercise of the powers conferred by clause (a) of sub-section (1) of section 31 of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "directs that the University Grants Commission Act, 1956 (3 of 1956) and the All India Council For Technical Education Act, 1987 (52 of 1987) shall not apply",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "(a) shall not apply to financial products, financial services or financial institutions, as the case may be, in an International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The core text is the IFSCA (Setting up and Operation of International Branch Campuses and Offshore Education Centres) Regulations, 2022, made under section 28(1) of the Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "conferred by sub-section (1) of Section 28",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA has added an application-form circular of 23 February 2023, a circular of 14 December 2023 on Academic Infrastructure Service Providers (AISPs), FAQs published in February 2025 and a reporting circular for IBCs of 30 April 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "followed by final approval for commencement of operations after meeting necessary prerequisites in terms of infrastructure and other arrangements.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "While the AISPs shall be governed as per the provisions of the SEZ Act 2005, applicable rules and regulations, the IBCs/OECs shall adhere to the conditions specified in this circular",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The application is reviewed by a Committee of Experts.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "in particular regulation 15, which inter-alia mandates the submission of an annual report by the IBC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fees are also set out in IFSCA's fee circular of 2 March 2026, as corrected on 13 March 2026, which applies from FY 2026-27.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "It is reiterated that the Fee Circular dated March 02, 2026, shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and the registration process",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A foreign university must rank within the top 500 of the latest QS World University Rankings, either in the global overall ranking or in a subject ranking.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "A foreign university must rank within the Top 500 in the QS World University Rankings",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "within Top 500 in global overall ranking and/or subject ranking in the latest QS World Universities ranking",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign educational institution must instead be reputed in its home jurisdiction, and the application form asks for details of its recognition as such by a statutory body or reputed agency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Details if the Applicant is recognised as a reputed Institution in its home jurisdiction by any statutory body or reputed agency",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The application must show, among other things, the funds required to operate for at least five years and attach the latest quality assurance audit report from a recognised agency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "requisite funds to operate for a minimum period of five years",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the latest Quality Assurance Audit report from a recognized Quality Assurance Agency",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Applications are reviewed by a Committee of Experts, after which IFSCA may grant in-principle approval giving the applicant 180 days to set up infrastructure and engage faculty.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The application is reviewed by a Committee of Experts.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "an in-principle approval for 180 days to set up infrastructure and engage faculty.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Chairperson may extend that period by up to 90 days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the Chairperson may extend the period for not more than Ninety (90) days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Final approval for commencement of operations follows once the infrastructure and other prerequisites are in place.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "followed by final approval for commencement of operations after meeting necessary prerequisites in terms of infrastructure and other arrangements.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Registration lasts five years and is renewable for further five-year terms.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Registration is valid for five years and can be renewed for additional five-year terms.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: courses, degrees, students and faculty",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Permitted subject areas are Financial Management, FinTech, Science, Technology, Engineering and Mathematics, including research programmes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "can be offered in Financial Management, FinTech, Science, Technology, Engineering, and Mathematics (STEM).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A course in GIFT IFSC must be identical in all respects with the parent's course at home, and the parent confers the award directly on IBC or OEC students.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "identical in all respects with the course or programme conducted by the Parent Entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "conferred upon the students of the IBC or OEC directly by the Parent Entity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The applicant undertakes that these awards enjoy the same recognition and status as if the parent had conducted the course at home.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall enjoy the same recognition and status as if they were conducted by the Parent Entity in its home jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For equivalence in India, however, recognition is subject to the requirements of the Association of Indian Universities or other agencies that accord academic equivalence.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall be subject to the requirements of Association of Indian Universities or other agencies vested with the responsibility of according academic equivalence",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Student and faculty selection must follow an identical or similar process to the parent's, and the form asks for the parent's policies on selecting students, including foreign students, and recruiting faculty, including foreign faculty.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall adopt identical or similar process for selection of student and faculty as followed by the Parent Entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Policy and process of the applicant for selection of students including selection of foreign students",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Policy and process of the applicant for recruitment of faculty including recruitment of foreign faculty",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2023 notification states that the home country's framework governs academic matters such as curriculum, faculty and admission criteria, while IFSCA's ambit is limited to terms of establishment, reporting and administrative functioning.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the regulatory framework of the respective home country shall apply in all academic matters such as curriculum, faculty, admission criteria or process, academic collaborations etc.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the regulatory ambit of the Authority shall be limited to terms and conditions of establishment including reporting requirements and administrative functioning of such foreign universities or foreign institutions",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The form also asks for the proposed fee structure compared with the parent's fees at home.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Provide comparison of fee structure proposed for courses and/or research programmes in IBC or OEC viz-a-viz applicant’s home jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An IBC or OEC cannot act as a representative office of its parent for promotional activities outside GIFT IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "cannot act as a representative office of the Parent Entity",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under the 2023 circular a campus may use an AISP for built-up campus, laboratory, library, classroom and related facilities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "providing built up campus facility, research and development facility, library, laboratories, incubation centres, teaching classroom, and such other related services.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The AISP must be a separate company incorporated in GIFT SEZ, with net worth of at least USD 1 million and at least three years' experience serving recognised universities or institutions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The AISP is incorporated as a separate company in GIFT SEZ;",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The AISP have a minimum net worth of 1 million USD or equivalent for providing AIS",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "at least three years of prior experience of providing similar services to recognized universities/ educational institutions in India or overseas.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It may also support admissions and student welfare, but the campus must undertake that its academic functions are not outsourced to the AISP in any manner.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Student onboarding, Admissions and Student Welfare services including facilitating entrance examinations, student counselling",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the academic functions of the IBCs and/or OECs, are not outsourced in any manner whatsoever, to the AISP directly or indirectly.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Each campus files an annual report covering admissions, programmes, fees collected, funds repatriated and degrees awarded.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "submit an Annual Report detailing student admissions, programs conducted, fees collected, funds repatriated, and degrees awarded.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For IBCs, the April 2026 circular requires the data in an editable Excel workbook within 30 days after the academic year closing on 31 March, with a signed undertaking that it is true, complete and accurate.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "The information at (a) above in relation to the operations of the IBC shall be submitted in an editable Excel workbook",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "within a period of thirty (30) days from the date of closure of Academic Year i.e., the period ending on 31st day of March every year.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "submit an undertaking, duly signed by its authorised person, affirming that the information submitted is true, complete and accurate.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Graduation outcomes are due within 30 days after the parent formally issues degrees, diplomas or certificates.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "shall be submitted within thirty (30) days from the date on which degrees, diplomas or certificates are formally issued by the foreign university/Parent Entity to the students.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Returns for academic years 2024-25 and 2025-26 were due by 30 May 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "for the Academic Years 2024-25 and 2025-26, the requisite information and documents shall be submitted to the Authority by 30th May, 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A campus may not discontinue or suspend courses without IFSCA's prior approval, and if a course is discontinued the parent must offer affected students an alternative.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "An IBC or OEC cannot discontinue or suspend courses without prior approval from IFSCA.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the Parent Entity must offer an alternative arrangement for affected students.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It must undergo quality assurance audit, and IFSCA may inspect it at any time.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall undergo quality assurance audit as specified",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall have right to inspect at all times",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Breaches can lead to suspension, cancellation or refusal of renewal of registration, and penalties.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "IFSCA may suspend, cancel, or refuse to renew the registration",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's fee schedule for IBCs and OECs sets an application fee of USD 1,000, a registration fee of USD 25,000 and an annual fee of USD 10,000 from the second year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "B. International Branch Campus & Offshore Education Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "i. $1,000 Registration $25,000 $10,000 N.A. Nil Nil",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The annual fee is payable from the financial year after registration, falling due on 1 April and payable by 30 April.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The flat recurring fee (annual) shall be payable from the financial year immediately succeeding the financial year in which the certificate of registration was granted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "the flat recurring fee shall become due on 01st of April and be paid by 30th of April of such financial year to which the fee pertains.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Currency, repatriation and the SEZ angle",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "All transactions of an IBC or OEC must be in freely convertible foreign currency, although administrative expenses may be paid in rupees through a Special Non-Resident Rupee (SNRR) account.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "All transactions must be in freely convertible foreign currency.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "administrative expenses can be paid in Indian Rupees",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Books of account are kept in the foreign currency declared in the application.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "All the books of accounts shall be maintained in such foreign currency",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The parent may repatriate profits without restriction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "the Parent Entity can repatriate profits without restrictions.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read literally, the currency rule admits no exception beyond administrative expenses, so it appears to reach fees charged to Indian students as well as foreign ones.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "All transactions must be in freely convertible foreign currency.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "administrative expenses can be paid in Indian Rupees",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "To make the GIFT IFSC an international educational centre catering to both Indian and foreign students in the specified disciplines.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The SEZ link runs through the AISP: the circular says AISPs are governed by the SEZ Act, 2005 and its rules, while campuses follow the circular's conditions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "While the AISPs shall be governed as per the provisions of the SEZ Act 2005, applicable rules and regulations, the IBCs/OECs shall adhere to the conditions specified in this circular",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A campus must file its agreement with the AISP with IFSCA immediately after signing.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "submit a copy of the agreement to the Authority immediately after its execution",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The FAQs published in February 2025 restate the eligibility, approval and currency rules in question-and-answer form.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "A foreign university must rank within the Top 500 in the QS World University Rankings",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "an in-principle approval for 180 days to set up infrastructure and engage faculty.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "All transactions must be in freely convertible foreign currency.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The University of Wollongong was registered on 8 November 2024 and Queen's University Belfast on 6 February 2026, after Deakin University on 9 January 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "b) Date of Registration 08-11-2024 c) Registration Number FUI2024IBC0002",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "b) Date of Registration 06-02-2026 c) Registration Number FUI2026IBC0003",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "b) Date of Registration 09-01-2024 c) Registration Number FUI2024IBC0001",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The fee circular applying from FY 2026-27 keeps the USD 1,000, USD 25,000 and USD 10,000 structure and provides that, on any inconsistency, applicable laws, including regulations, frameworks and guidelines, prevail over the circular.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "i. $1,000 Registration $25,000 $10,000 N.A. Nil Nil",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "in case of any inconsistency, the provisions of such applicable laws including regulation/framework/guidelines shall prevail to the extent of such inconsistency.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The most substantive change is the April 2026 reporting circular, addressed to all IBCs, which gives Regulation 15 a fixed format and timetable.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "To, All International Branch Campuses (IBCs) in the International Financial Services Centre (IFSC)",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "in particular regulation 15, which inter-alia mandates the submission of an annual report by the IBC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "within a period of thirty (30) days from the date of closure of Academic Year i.e., the period ending on 31st day of March every year.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for an institution choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The design is a split jurisdiction: IFSCA licenses and supervises the campus as an establishment, while the home system governs what is taught and who is admitted.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the regulatory ambit of the Authority shall be limited to terms and conditions of establishment including reporting requirements and administrative functioning of such foreign universities or foreign institutions",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the regulatory framework of the respective home country shall apply in all academic matters such as curriculum, faculty, admission criteria or process, academic collaborations etc.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Quality screening rests largely on external markers, namely a QS position or home reputation and a home quality assurance audit, rather than on an Indian academic approval.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "A foreign university must rank within the Top 500 in the QS World University Rankings",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Details if the Applicant is recognised as a reputed Institution in its home jurisdiction by any statutory body or reputed agency",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the latest Quality Assurance Audit report from a recognized Quality Assurance Agency",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the UGC and AICTE Acts are disapplied, the Indian question shifts from approval to equivalence, which the notification leaves to the Association of Indian Universities or similar agencies.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "directs that the University Grants Commission Act, 1956 (3 of 1956) and the All India Council For Technical Education Act, 1987 (52 of 1987) shall not apply",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall be subject to the requirements of Association of Indian Universities or other agencies vested with the responsibility of according academic equivalence",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For a parent, the economics resemble an offshore branch: foreign-currency operation, books in that currency and unrestricted profit repatriation.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "All transactions must be in freely convertible foreign currency.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "All the books of accounts shall be maintained in such foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the Parent Entity can repatriate profits without restrictions.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The AISP route can reduce the campus infrastructure a university must build for itself, but the bar on outsourcing academic functions keeps teaching accountability with the campus.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "providing built up campus facility, research and development facility, library, laboratories, incubation centres, teaching classroom, and such other related services.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the academic functions of the IBCs and/or OECs, are not outsourced in any manner whatsoever, to the AISP directly or indirectly.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The April 2026 circular is addressed only to IBCs, so on its terms its reporting format does not reach OECs, which remain subject to the general annual-report duty.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "To, All International Branch Campuses (IBCs) in the International Financial Services Centre (IFSC)",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "submit an Annual Report detailing student admissions, programs conducted, fees collected, funds repatriated, and degrees awarded.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "With three IBCs registered by March 2026, all from Australia and the United Kingdom, the framework is operating, though uptake so far is limited to those three campuses.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "List of registered International Branch Campuses (IBCs) of foreign universities in GIFT IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "a) Deakin University, Australia Deakin University GIFT City Campus, India",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "b) University of Wollongong, Australia University of Wollongong GIFT City Campus, India",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "c) Queen’s University Belfast, United Kingdom Queen’s University Belfast- GIFT City Campus",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Foreign universities in the QS top 500, and other reputed foreign institutions, may set up IBCs or OECs in GIFT IFSC for Financial Management, FinTech and STEM courses.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "A foreign university must rank within the Top 500 in the QS World University Rankings",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "can be offered in Financial Management, FinTech, Science, Technology, Engineering, and Mathematics (STEM).",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The UGC and AICTE Acts do not apply; home-country rules govern academics and IFSCA governs establishment, reporting and administration.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "directs that the University Grants Commission Act, 1956 (3 of 1956) and the All India Council For Technical Education Act, 1987 (52 of 1987) shall not apply",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "the regulatory ambit of the Authority shall be limited to terms and conditions of establishment including reporting requirements and administrative functioning of such foreign universities or foreign institutions",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Campuses operate in freely convertible foreign currency, and the parent may repatriate profits without restriction.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "All transactions must be in freely convertible foreign currency.",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "the Parent Entity can repatriate profits without restrictions.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since April 2026, IBCs file annual data in a set Excel format within 30 days after 31 March.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 7,
+            "quote": "The information at (a) above in relation to the operations of the IBC shall be submitted in an editable Excel workbook",
+            "note": ""
+          },
+          {
+            "source": 7,
+            "quote": "within a period of thirty (30) days from the date of closure of Academic Year i.e., the period ending on 31st day of March every year.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For a university weighing GIFT City, the fees payable to IFSCA are fixed US dollar sums, while the application must separately evidence the funds needed to operate for at least five years.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 6,
+              "quote": "i. $1,000 Registration $25,000 $10,000 N.A. Nil Nil",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "requisite funds to operate for a minimum period of five years",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Service providers can participate through an AISP company in GIFT SEZ, but only for infrastructure and support, not academic functions.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "The AISP is incorporated as a separate company in GIFT SEZ;",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "the academic functions of the IBCs and/or OECs, are not outsourced in any manner whatsoever, to the AISP directly or indirectly.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "A student at an IBC receives the parent university's own award, conferred directly by the parent.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "conferred upon the students of the IBC or OEC directly by the Parent Entity",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Its use in India for equivalence purposes depends on the Association of Indian Universities or similar agencies, not on IFSCA.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "shall be subject to the requirements of Association of Indian Universities or other agencies vested with the responsibility of according academic equivalence",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "the regulatory ambit of the Authority shall be limited to terms and conditions of establishment including reporting requirements and administrative functioning of such foreign universities or foreign institutions",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What ranking threshold must a foreign university meet to set up an IBC in GIFT IFSC?",
+        "options": [
+          "Top 100 in any global ranking",
+          "Top 500 in the latest QS World University Rankings, overall or by subject",
+          "Top 200 in the NIRF ranking",
+          "No ranking is required"
+        ],
+        "answer": 1,
+        "why": "The FAQs require a position within the top 500 of the QS World University Rankings, in the global or a subject ranking.",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "A foreign university must rank within the Top 500 in the QS World University Rankings",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "within Top 500 in global overall ranking and/or subject ranking in the latest QS World Universities ranking",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which Acts did the Central Government disapply to these courses in May 2023?",
+        "options": [
+          "The FEMA and the SEZ Act",
+          "The Companies Act and the Income-tax Act",
+          "The UGC Act, 1956 and the AICTE Act, 1987",
+          "The IFSCA Act, 2019"
+        ],
+        "answer": 2,
+        "why": "S.O. 2265(E) directs that the UGC Act, 1956 and the AICTE Act, 1987 shall not apply to the notified financial service.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "directs that the University Grants Commission Act, 1956 (3 of 1956) and the All India Council For Technical Education Act, 1987 (52 of 1987) shall not apply",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "In what currency must an IBC or OEC conduct its transactions?",
+        "options": [
+          "Indian rupees only",
+          "Freely convertible foreign currency, with an SNRR account allowed for administrative expenses",
+          "Any currency the parent chooses",
+          "US dollars only"
+        ],
+        "answer": 1,
+        "why": "The FAQs state that all transactions must be in freely convertible foreign currency, with administrative expenses payable in rupees through an SNRR account.",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "All transactions must be in freely convertible foreign currency.",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "administrative expenses can be paid in Indian Rupees",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "relatedSlug": "",
+    "seriesKey": "",
+    "part": 1,
+    "totalParts": 1,
+    "published": "2026-12-13",
+    "image": {
+      "id": "183180961",
+      "alt": "An old open book and leather-bound volumes on a black table",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:55:39.999Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:25:00+05:30"
+  },
+  {
+    "slug": "gift-city-guide-ifsca-enforcement-powers",
+    "title": "IFSCA's enforcement powers: inspection, penalties and appeals in GIFT IFSC as at December 2026",
+    "shortTitle": "IFSCA enforcement",
+    "dek": "How the IFSC regulator borrows the inspection, penalty and appeal machinery of the SEBI, RBI, IRDAI and PFRDA statutes, and how its 2026 orders use it.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "International Financial Services Centres Authority Act, 2019, sections 12 and 13; IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, sections 12, 13(1), 13(4), 13(5) and 18(2), First Schedule",
+      "Securities and Exchange Board of India Act, 1992, sections 15HB, 15JB, 15T and 15Z",
+      "IFSCA (Capital Market Intermediaries) Regulations, 2025, regulations 9, 37, 41 and 47",
+      "IFSCA (Fund Management) Regulations, 2025, regulations 138, 140 and 142",
+      "IFSCA (Prohibition of Market Abuse in Securities Markets) Regulations, 2026, regulations 10, 11 and 15",
+      "IFSCA (Finance Company) Regulations, 2021, regulation 11"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "enforcement",
+      "show cause notice",
+      "penalty",
+      "inspection",
+      "Securities Appellate Tribunal",
+      "section 13 IFSCA Act",
+      "market abuse",
+      "quasi-judicial"
+    ],
+    "sources": [
+      {
+        "title": "The International Financial Services Centres Authority Act, 2019 (No. 50 of 2019)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f302d34c&fileName=59-ifsca-act-2019_mol-j09092020074609.pdf&TitleName=Legal",
+        "publisher": "Ministry of Law and Justice (Legislative Department), Government of India",
+        "byline": "",
+        "date": "2019-12-19"
+      },
+      {
+        "title": "About Enforcement",
+        "url": "https://ifsca.gov.in/Pages/Contents/About_Enforcement",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Enforcement Actions",
+        "url": "https://ifsca.gov.in/Pages/Contents/Enforcement-Actions",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Unserved Notices",
+        "url": "https://ifsca.gov.in/Pages/Contents/Unserved-Notices",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a553a8&fileName=IFSCA__Capital_Market_Intermediaries__Regulations__2025_as_amended_up_to_05_September_2026_20260916_0112.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-16"
+      },
+      {
+        "title": "IFSCA (Fund Management) Regulations, 2025, as amended up to 10 September 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a2a508&fileName=IFSCA__Fund_Management__Regulations__2025__as_amended_up_to_September_10__2026_20260914_0701.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-14"
+      },
+      {
+        "title": "IFSCA (Prohibition of Market Abuse in Securities Markets) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459997e12ae&fileName=IFSCA__prohibition_of_Market_Abuse_in_Securities_Markets__Regulations__2026_20260907_1122.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-01"
+      },
+      {
+        "title": "The Securities and Exchange Board of India Act, 1992 (text hosted by IFSCA)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3051184&fileName=70-the-securities-and-exchange-board-of-india-act-199212092020034555.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "1992-04-04"
+      },
+      {
+        "title": "Order in the matter of Emkayglobal Financial Services IFSC Private Limited",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=850da50e42b9c192894a42a7d23f5797&fileName=Order_dated_October_8__2026_passed_in_the_matter_of_Emkayglobal_Financial_Services_IFSC_Private_Limited_20261009_0627.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-10-08"
+      },
+      {
+        "title": "Order in the matter of Imperial Chartering IFSC Private Limited",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=850da50e42b9c192894a42a7d2e6d77e&fileName=Enforcement_Order_in_the_matter_of_Imperial_Chartering_IFSC_Private_Limited_dated_16_11_2026_20261116_0615.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-11-16"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The International Financial Services Centres Authority (IFSCA) regulates financial services in India's International Financial Services Centres, and section 12(1) of its 2019 Act makes it the Authority's duty to develop and regulate financial products, services and institutions there by such measures as it deems fit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "develop and regulate the financial products, financial services and financial institutions in",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the International Financial Services Centres, by such measures as it deems fit.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its enforcement powers are mostly borrowed: section 13(1) transfers to IFSCA, inside the IFSCs, all the powers that the regulators listed in the Act's First Schedule exercise under the statutes they administer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "all powers exercisable by an appropriate regulator, specified under column (2) of the",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "exercised by the Authority in so far as it relates to the regulation of the financial products,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The First Schedule lists four such regulators, starting with the Reserve Bank of India, followed by the Securities and Exchange Board of India (SEBI), the Insurance Regulatory and Development Authority of India (IRDAI) and the Pension Fund Regulatory and Development Authority (PFRDA), each with the statutes it administers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "1. The Reserve Bank of India 1. The Reserve Bank of India Act, 1934",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "all powers exercisable by an appropriate regulator, specified under column (2) of the",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's own enforcement page states that it regulates more than 700 financial institutions of different sizes and systemic importance.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "As IFSCA regulates more than 700 financial institutions of varying sizes and systemic importance in IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "This guide is therefore relevant to every IFSCA-regulated entity, because the procedure for inspection, adjudication, penalty and appeal is common machinery, while each set of regulations adds its own grounds for action.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the procedure of inspection, investigation or prosecution of offences, settlement of civil and administrative proceedings, compounding or adjudication of any offence or penalty",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The Authority may take such action as deemed fit, including suspension or cancellation of registration, against a CMI if it:",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The base is the IFSCA Act, 2019 (Act 50 of 2019), chiefly section 12 on functions and section 13 on the powers of the appropriate regulators, read with the First Schedule.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "“Act” means the International Financial Services Centres Authority Act, 2019 (50 of 2019);",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "develop and regulate the financial products, financial services and financial institutions in",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "all powers exercisable by an appropriate regulator, specified under column (2) of the",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 13(4) applies, mutatis mutandis, the parent statutes' provisions on inspection, investigation, prosecution, settlement, compounding, adjudication and appeals.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the procedure of inspection, investigation or prosecution of offences, settlement of civil and administrative proceedings, compounding or adjudication of any offence or penalty",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "actions to be taken in furtherance of such inspection, investigation, or adjudication or filing of appeals arising therefrom",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For securities business, the parent statute most visible in IFSCA's orders is the Securities and Exchange Board of India Act, 1992, whose penalty and appeal provisions those orders apply.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "imposes a penalty of Rs. 1,00,000/- (Rupees One Lakh Only) on the Noticee under section 15HB of the SEBI Act, 1992",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Securities Appellate Tribunal having jurisdiction in the matter under Section 15T of the SEBI Act 1992",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Sector regulations then add their own inspection and action chapters; this guide reads two consolidated texts, the Capital Market Intermediaries (CMI) Regulations, 2025, as amended up to 5 September 2026, and the Fund Management Regulations, 2025, as amended up to 10 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Authority may take such action as deemed fit, including suspension or cancellation of registration, against a CMI if it:",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "As amended up to September 10, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IFSCA (Prohibition of Market Abuse in Securities Markets) Regulations, 2026 were notified at Gandhinagar on 25 August 2026 and came into force on publication in the Official Gazette.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Gandhinagar, the 25th August, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "They shall come into force on the date of their publication in the Official Gazette.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the powers apply: the borrowed-statute model",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's About Enforcement page says it investigates, inspects and examines under section 13 of the Act read with the Acts in column 3 of the First Schedule.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "IFSCA is empowered to conduct investigation/ inspections / examinations by the powers given under Section 13 (1) and (2) of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "read with respective Acts mentioned in Column 3 of Schedule I of IFSCA Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Emkayglobal order read for this guide goes further and expressly invokes section 13(4), the sub-section that carries over procedure, together with section 12.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Under Section 12 and 13(4) of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In practice the source of the penalty depends on the activity: the October 2026 Emkayglobal order levied a penalty under section 15HB of the SEBI Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "imposes a penalty of Rs. 1,00,000/- (Rupees One Lakh Only) on the Noticee under section 15HB of the SEBI Act, 1992",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The November 2026 Imperial Chartering order, by contrast, rested on section 12 of the IFSCA Act, the IFSCA (Finance Company) Regulations, 2021 and IFSCA's Framework for Ship Leasing circular of August 2022.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "Under Section 12 of International Financial Services Centres Authority Act, 2019 read with Regulation 11 of International Financial Services Centres Authority (Finance Company) Regulations, 2021",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Clause P of Circular F. No. 496/IFSCA/FC/SLF/2022-23/001 dated August 16, 2022, on ‘Framework for Ship Leasing’",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Section 13(5) adds a rule specific to the IFSC: penalties, fines, fees and settlement amounts are collected in the foreign currency equivalent of the amount imposed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The penalties, fines, fees and settlement amounts shall be collected or realised in the foreign currency equivalent of the penalty or fine imposed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that rupee figures in Indian statutes set the size of an IFSC penalty, while the payment itself is made in foreign currency.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The penalties, fines, fees and settlement amounts shall be collected or realised in the foreign currency equivalent of the penalty or fine imposed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "the Noticee shall deposit the penalty amount in the foreign currency equivalent",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Inspection, investigation and grounds for action",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under regulation 37(1) of the CMI Regulations, IFSCA may appoint an inspecting authority at any time, on its own motion or on receipt of information or a complaint.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Authority may suo motu or upon receipt of information or complaint at any time appoint one or more persons as inspecting authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Notice of inspection is the norm, but the inspecting authority may dispense with it in the interest of investors, recording its reasons in writing.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "in the interest of the investors no such notice should be given, it may, for reasons to be recorded in writing, dispense with such notice",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 41(1) allows any action IFSCA thinks fit, including suspension or cancellation of registration, on listed grounds that include failure to co-operate with an enquiry, inspection or investigation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Authority may take such action as deemed fit, including suspension or cancellation of registration, against a CMI if it:",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "does not co-operate in any enquiry, inspection or investigation conducted by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Fund Management Regulations extend inspection to investigating the affairs of schemes, and allow IFSCA to appoint an auditor to inspect a fund management entity's books, records, systems and affairs.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "or to investigate the affairs of schemes and activities as detailed under these regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The Authority may appoint an auditor to inspect the books of account, records, documents infrastructures, systems and procedures or affairs of an FME",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "After an inspection report and a hearing, regulation 142 lets IFSCA direct a fund management entity not to launch schemes or raise money for a period, to refund investors, or to stay out of the financial market for a specified period.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "after giving reasonable opportunity of being heard to the FME and/ or its partner, designated partner, trustee, director, chairperson, CEO, KMPs, and any agent",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "requiring FME not to launch new schemes or raise money from investors for a particular period",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "requiring the person concerned to refund any money or the assets to the concerned investors, along with or without interest, collected under the scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "prohibiting the person concerned from operating in the financial market or from accessing the financial market for a specified period",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's own list of possible outcomes runs from directions and warnings through monetary penalty and suspension or cancellation of registration to prosecution.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The enforcement actions may include the following: (i) Directions (Enforcement Nature) (ii) Warnings (ii) Monetary Penalty (iii) Suspension/ Cancellation of Registration (iv) Prosecution",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It says formal investigation follows only after weighing factors such as seriousness, harm, public interest, evidence and intent, and that illegal profit and victims' losses may also count.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "formal investigation of a matter is only undertaken after careful consideration of a range of factors",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The seriousness of the misconduct, including the extent of harm or loss caused by the misconduct The public interest in pursuing the misconduct",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "IFSCA may also consider the quantum of illegally-acquired profit made by the offender, as well as the loss caused to victims of the misconduct",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "From show cause notice to appeal",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Emkayglobal Financial Services IFSC Private Limited order of 8 October 2026 shows the sequence; the history it records includes surprise visits to the company's office in July and August 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "IFSCA conducted surprise visits at Noticee’s office on July 28, 2025 and August 14, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "October 8, 2026 Order in the matter of Emkayglobal Financial Services IFSC Private Limited Imposition of Penalty",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The order found breaches of regulation 9(1) of the CMI Regulations, which requires a principal officer and a separate compliance officer based out of the IFSC, and of regulations 9(6) and 15.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "A capital market intermediary shall designate a principal officer and a separate compliance officer based out of IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "for the violation of Regulation 9(1), 9(6) and 15 read with Clause 16",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A show cause notice dated 12 June 2026 followed, and the entity was heard by a Quasi-Judicial Authority for Enforcement constituted for the matter.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "a Show Cause Notice (SCN) dated June 12, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "personal hearing before the Quasi-Judicial Authority for Enforcement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That authority imposed a penalty of ₹1 lakh under section 15HB of the SEBI Act for the breaches it found.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "imposes a penalty of Rs. 1,00,000/- (Rupees One Lakh Only) on the Noticee under section 15HB of the SEBI Act, 1992",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 15HB, as printed in the text IFSCA hosts, sets a penalty of not less than ₹1 lakh and up to ₹1 crore.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "liable to a penalty which shall not be less one lakh rupees but which may extend to one crore rupees",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The order directed payment of the penalty in the foreign currency equivalent, as section 13(5) of the IFSCA Act requires, and named the Securities Appellate Tribunal, under section 15T of the SEBI Act, as the appellate forum.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "the Noticee shall deposit the penalty amount in the foreign currency equivalent",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Securities Appellate Tribunal having jurisdiction in the matter under Section 15T of the SEBI Act 1992",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "The penalties, fines, fees and settlement amounts shall be collected or realised in the foreign currency equivalent of the penalty or fine imposed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 15T requires an appeal within forty-five days, lets the tribunal confirm, modify or set aside the order, and also covers orders of the insurance and pension regulators.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Every appeal under sub-section (1) shall be filed within a period of forty-five days from the date",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "pass such orders thereon as it thinks fit, confirming, modifying or setting aside the order appealed against.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "by an order of the Insurance Regulatory and Development Authority or the Pension Fund Regulatory and Development Authority,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A further appeal lies to the Supreme Court within sixty days, on a question of law.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "may file an appeal to the Supreme Court within sixty days from the date of communication of the decision or order of the Securities Appellate Tribunal",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "on any question of law arising out of such order",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA also maintains an Unserved Notices page; as read, it lists a January 2026 show cause notice and a March 2026 hearing notice issued to Karvy Broking (IFSC) Limited.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "January 16, 2026 Show Cause Notice dated January 16, 2026 issued to Karvy Broking (IFSC) Limited Show Cause Notice",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "March 16, 2026 Hearing Notice in respect of Show Cause Notice dated January 16, 2026 issued to Karvy Broking (IFSC) Limited Hearing Notice",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Separately, the Enforcement Actions page lists a May 2026 order in the matter of the same company, categorised as cancellation of registration and issuance of directions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "May 21, 2026 Order passed in the matter of Karvy Broking (IFSC) Limited Cancellation of Registration and Issuance of Directions",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Market abuse: the 2026 enforcement provisions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "From their commencement, the 2026 market abuse regulations disapply the SEBI insider trading regulations of 2015 and the SEBI fraudulent and unfair trade practices regulations of 2003 in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "On and from the commencement of these Regulations, the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "(Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market) Regulations, 2003 shall not apply in the International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 10 provides that any contravention is dealt with under the corresponding provisions of the Act, and the regulations define the Act as the IFSCA Act, 2019.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Any contravention of these Regulations shall be dealt with by the Authority in accordance with the corresponding provisions of the Act.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "“Act” means the International Financial Services Centres Authority Act, 2019 (50 of 2019);",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 11 separately allows IFSCA, by a reasoned order, to issue a warning or censure, or to suspend or cancel the registration of a regulated person.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "by an order for reasons to be recorded in writing and in the interests of investors and securities market",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "(a) issue a warning or censure; or (b) suspend or cancel the registration of such person.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the IFSCA Act's penalty route runs through section 13(4), regulation 10 appears to depend on that import of parent-statute provisions rather than on a penalty scale of its own.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Any contravention of these Regulations shall be dealt with by the Authority in accordance with the corresponding provisions of the Act.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the procedure of inspection, investigation or prosecution of offences, settlement of civil and administrative proceedings, compounding or adjudication of any offence or penalty",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The CMI Regulations, 2025 repealed the 2021 regulations, but adjudications, investigations and show cause notices begun under the old text are treated as begun under the corresponding new provisions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the International Financial Services Centres Authority (Capital Market Intermediaries) Regulations, 2021 shall stand repealed",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "any adjudication, enquiry or investigation commenced or show-cause notice issued, under the repealed regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "shall be deemed to have been done or taken or commenced under the corresponding provisions of these regulations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The market abuse regulations of August 2026 replaced the borrowed SEBI market-conduct regulations with IFSCA's own text.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Gandhinagar, the 25th August, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "(Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market) Regulations, 2003 shall not apply in the International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "By Lawthal's count of the Enforcement Actions page on 13 December 2026, 33 of its 37 entries are dated in 2026, against an earliest entry of July 2024.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "July 29, 2024 Order in respect of Darwin Platform Aircraft Leasing and Financing IFSC Limited Cancellation of Registration",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "December 4, 2026 Order in the matter of Sandhill Aviation IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The page also shows interim directions being used: an interim order of July 2026 against one IFSC branch was followed by a confirmatory order in August 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "July 13, 2026 Interim Order in the matter of We Founder Circle Angel Accelerator LLP (IFSC Branch) Issuance of Direction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "August 25, 2026 Confirmatory order in the matter of We Founder Circle Angel Accelerator LLP (IFSC Branch) Issuance of Direction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In the November 2026 Imperial Chartering order, visits in February and May 2026 had found no personnel at the premises, and the order directs that if the company fails to deploy the required resources within the time set, it shall not undertake new business until it does.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "During subsequent surprise visits conducted on February 13, 2026, and also on May 12, 2026, it was again found that no personnel/official were present at its premises.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "If the Noticee fails to deploy the requisite resources within the timeline stipulated above, it shall not undertake any new business activity until then.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "November 16, 2026 Order in the matter of Imperial Chartering IFSC Private Limited Issuance of Direction",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Both orders read for this guide record repeated surprise visits at which required personnel were absent from the IFSC premises, which suggests that physical presence in the IFSC is an enforcement priority, not a paper condition.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "an advisory letter and a warning letter were also issued to the Noticee regarding absence of Principal Officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "During subsequent surprise visits conducted on February 13, 2026, and also on May 12, 2026, it was again found that no personnel/official were present at its premises.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Emkayglobal penalty sat at the statutory floor of section 15HB, and the order records that the recent appointment of a principal officer based out of GIFT IFSC was treated as a mitigating factor.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "imposes a penalty of Rs. 1,00,000/- (Rupees One Lakh Only) on the Noticee under section 15HB of the SEBI Act, 1992",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "liable to a penalty which shall not be less one lakh rupees but which may extend to one crore rupees",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "considered the recent appointment of Principal Officer based out of GIFT IFSC as mitigating factor",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a foreign group, the familiar feature is that securities penalties and appeals follow the onshore SEBI Act route to the Securities Appellate Tribunal, while the new feature is payment in foreign currency.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Securities Appellate Tribunal having jurisdiction in the matter under Section 15T of the SEBI Act 1992",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "The penalties, fines, fees and settlement amounts shall be collected or realised in the foreign currency equivalent of the penalty or fine imposed.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Section 15T, as read, names orders of SEBI, its adjudicating officers, IRDAI and PFRDA, so the appellate forum for a direction made under section 12 and non-securities regulations is not stated in the order read for this guide.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "by an order of the Insurance Regulatory and Development Authority or the Pension Fund Regulatory and Development Authority,",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Under Section 12 of International Financial Services Centres Authority Act, 2019 read with Regulation 11 of International Financial Services Centres Authority (Finance Company) Regulations, 2021",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 13(4) also imports the settlement of civil and administrative proceedings, but the SEBI Act requires settlement to follow procedure in regulations, and this guide found no IFSCA settlement procedure to describe.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the procedure of inspection, investigation or prosecution of offences, settlement of civil and administrative proceedings, compounding or adjudication of any offence or penalty",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "The settlement proceedings under this section shall be conducted in accordance with the procedure specified in the regulations made under this Act.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Section 13 of the IFSCA Act transfers to IFSCA, inside the IFSCs, the powers of RBI, SEBI, IRDAI and PFRDA under the statutes listed in the First Schedule, including their enforcement procedure.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "all powers exercisable by an appropriate regulator, specified under column (2) of the",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "the procedure of inspection, investigation or prosecution of offences, settlement of civil and administrative proceedings, compounding or adjudication of any offence or penalty",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Penalties come from the parent statute, such as section 15HB of the SEBI Act, but are paid in the foreign currency equivalent.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "imposes a penalty of Rs. 1,00,000/- (Rupees One Lakh Only) on the Noticee under section 15HB of the SEBI Act, 1992",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "The penalties, fines, fees and settlement amounts shall be collected or realised in the foreign currency equivalent of the penalty or fine imposed.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A securities enforcement order of IFSCA's Quasi-Judicial Authority for Enforcement is appealable to the Securities Appellate Tribunal under section 15T of the SEBI Act.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "Securities Appellate Tribunal having jurisdiction in the matter under Section 15T of the SEBI Act 1992",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Published enforcement activity is concentrated in 2026: by Lawthal's count, 33 of the 37 entries on IFSCA's Enforcement Actions page are dated in that year.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "July 29, 2024 Order in respect of Darwin Platform Aircraft Leasing and Financing IFSC Limited Cancellation of Registration",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "December 4, 2026 Order in the matter of Sandhill Aviation IFSC Private Limited Issuance of Direction",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For an IFSC entity, the Emkayglobal order shows that repeated surprise visits, an advisory letter and a warning letter preceded the show cause notice, and the order sets out that history before its findings.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 8,
+              "quote": "IFSCA conducted surprise visits at Noticee’s office on July 28, 2025 and August 14, 2025",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "an advisory letter and a warning letter were also issued to the Noticee regarding absence of Principal Officer",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "a Show Cause Notice (SCN) dated June 12, 2026",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Non-co-operation with an inspection is itself a ground for suspension or cancellation under the CMI Regulations.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "The Authority may take such action as deemed fit, including suspension or cancellation of registration, against a CMI if it:",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "does not co-operate in any enquiry, inspection or investigation conducted by the Authority",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Section 13(4) is a model of regulation by incorporation: procedure on inspection, adjudication and appeals is imported mutatis mutandis rather than written afresh.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the procedure of inspection, investigation or prosecution of offences, settlement of civil and administrative proceedings, compounding or adjudication of any offence or penalty",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "actions to be taken in furtherance of such inspection, investigation, or adjudication or filing of appeals arising therefrom",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare section 15T of the SEBI Act, which names orders of SEBI, IRDAI and PFRDA, with the IFSCA orders that rely on it through section 13(4).",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 7,
+              "quote": "by an order of the Insurance Regulatory and Development Authority or the Pension Fund Regulatory and Development Authority,",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "Securities Appellate Tribunal having jurisdiction in the matter under Section 15T of the SEBI Act 1992",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Which forum does the October 2026 Emkayglobal order name for an appeal against its penalty under section 15HB of the SEBI Act?",
+        "options": [
+          "The National Company Law Tribunal",
+          "The Securities Appellate Tribunal",
+          "The Gujarat High Court only",
+          "The Central Government"
+        ],
+        "answer": 1,
+        "why": "The October 2026 order names the Securities Appellate Tribunal under section 15T of the SEBI Act.",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "Securities Appellate Tribunal having jurisdiction in the matter under Section 15T of the SEBI Act 1992",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "In what currency are IFSCA penalties collected?",
+        "options": [
+          "Indian rupees only",
+          "The foreign currency equivalent of the penalty imposed",
+          "Any currency the entity chooses",
+          "US dollars at a fixed rate set by IFSCA"
+        ],
+        "answer": 1,
+        "why": "Section 13(5) requires collection in the foreign currency equivalent of the penalty or fine imposed.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "The penalties, fines, fees and settlement amounts shall be collected or realised in the foreign currency equivalent of the penalty or fine imposed.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What did the 2026 market abuse regulations do to the SEBI insider trading and PFUTP regulations in the IFSC?",
+        "options": [
+          "Made them binding alongside the new rules",
+          "Disapplied them in the IFSC",
+          "Converted them into guidelines",
+          "Left them untouched"
+        ],
+        "answer": 1,
+        "why": "The regulations provide that the SEBI PFUTP and insider trading regulations shall not apply in the IFSC.",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "On and from the commencement of these Regulations, the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "(Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market) Regulations, 2003 shall not apply in the International Financial Services Centre",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "relatedSlug": "",
+    "seriesKey": "",
+    "part": 1,
+    "totalParts": 1,
+    "published": "2026-12-13",
+    "image": {
+      "id": "366726144",
+      "alt": "A judge's gavel against a black background",
+      "focus": "55% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:55:40.124Z",
+      "flagsAcknowledged": [
+        "pending-matter"
+      ]
+    },
+    "publishAt": "2026-12-13T23:26:00+05:30"
+  },
+  {
+    "slug": "gift-city-guide-dispute-resolution-and-grievances",
+    "title": "Complaints and disputes in GIFT City: IFSCA's grievance circular, exchange arbitration and the courts",
+    "shortTitle": "IFSC disputes and grievances",
+    "dek": "How complaints against IFSC entities move from the firm to IFSCA, how exchange arbitration works, and where the proposed arbitration centre stands, as at 13 December 2026.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA Circular F. No. IFSCA-LPRA/3/2024 dated 2 December 2024 (in force from 1 April 2025 under circular of 13 January 2025), with FAQs of 18 September 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, sections 4(2), 12, 13 and 25",
+      "IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026, regulations 16, 18 and 19",
+      "IFSCA (Market Infrastructure Institutions) Regulations, 2021, as amended up to 1 November 2024, regulations 8, 27 and 28"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "grievance redressal",
+      "complaint handling",
+      "consumer protection",
+      "arbitration",
+      "market infrastructure institutions",
+      "capital market intermediaries",
+      "dispute resolution"
+    ],
+    "sources": [
+      {
+        "title": "Circular: Complaint Handling and Grievance Redressal by Regulated Entities in the IFSC (F. No. IFSCA-LPRA/3/2024)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3173a5b&fileName=complaint-handling-and-grievance-redressal-by-regulated-entities-in-the-ifsc02122024015438.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-12-02"
+      },
+      {
+        "title": "Circular: Extension of timeline for implementation of the Circular on Complaint Handling and Grievance Redressal",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f317aa03&fileName=extension-of-timeline-for-implementation-of-the-circular-titled-complaint-handling-and-grievance-redressal-by-regulated-entities-in-the-ifsc-dated-december-02-202413012025074603.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-01-13"
+      },
+      {
+        "title": "FAQs on Complaint Handling and Grievance Redressal by Regulated Entities in the IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999b69bdb&fileName=Frequently_Asked_Questions__FAQs__on_Complaint_Handling_and_Grievance_Redressal_by_Regulated_Entities_in_the_IFSC_20260918_0355.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-18"
+      },
+      {
+        "title": "The International Financial Services Centres Authority Act, 2019 (No. 50 of 2019)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f302d34c&fileName=59-ifsca-act-2019_mol-j09092020074609.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2019-12-19"
+      },
+      {
+        "title": "IFSCA (Market Infrastructure Institutions) Regulations, 2021, as amended up to 1 November 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f316e86d&fileName=ifsca-market-infrastructure-institutions-regulations-2021-as-amended-up-to-november-01-202407112024061520.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-11-07"
+      },
+      {
+        "title": "IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a553a8&fileName=IFSCA__Capital_Market_Intermediaries__Regulations__2025_as_amended_up_to_05_September_2026_20260916_0112.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-16"
+      },
+      {
+        "title": "Circular: Committees at Market Infrastructure Institutions (MIIs) in IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f30d32bd&fileName=committees-at-market-infrastructure-institutions-miis-in-ifsc-28062022095230.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2022-06-28"
+      },
+      {
+        "title": "Complaints (Consumers: Grievance Redressal)",
+        "url": "https://ifsca.gov.in/Pages/Contents/Complaints",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Grievance (online grievance form)",
+        "url": "https://ifsca.gov.in/Grievance",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Press release: Report of the Expert Committee for drafting institutional arbitral rules for the proposed International Arbitration Centre at GIFT IFSC",
+        "url": "https://www.ifsca.gov.in/Document/Legal/press-release-adr-committee16072024070634.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-07-16"
+      },
+      {
+        "title": "Press release: Conclusion of Conference on Developing Alternative Dispute Resolution and International Arbitration Centre in GIFT-IFSC",
+        "url": "https://ifsca.gov.in/Document/Legal/final-press-release-by-ifsca-27-9-2428092024044352.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-09-28"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Since 1 April 2025, entities regulated by the International Financial Services Centres Authority (IFSCA) that deal with consumers outside their own group have had to run a complaint-handling and grievance-redressal process set by IFSCA's circular of 2 December 2024, subject to listed exclusions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "any Consumer other than their Group Entities",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "Pursuant to Circular dated January 13, 2025, the said mechanism shall be effective with respect to April 01, 2025.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA presents the circular as part of a wider function: safeguarding the interests of financial consumers in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "One of the key regulatory functions of the IFSCA is to safeguard the interests of financial consumers.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Some categories are outside it, including ancillary service providers, BATF service providers, finance companies or units engaged in aircraft or ship leasing, and global or regional corporate treasury centres.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an Ancillary Service Provider, a BATF Service Provider",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "engaged in aircraft leasing or ship leasing",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "global/regional corporate treasury centre in the IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The circular separates retail consumers from professional and non-retail consumers, and attaches its detailed procedure to entities dealing with retail consumers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Requirements for Regulated Entities dealing with Retail Consumers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where IFSCA's rules for an activity draw no retail line, non-individual consumers are treated as non-retail.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not been specified in the regulations issued by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the non-individual consumers shall be considered as “non-retail” consumers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that the fixed timelines and internal appeal are aimed chiefly at individuals, while institutional relationships are covered by the general policy duties alone.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Requirements for Regulated Entities dealing with Retail Consumers",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the non-individual consumers shall be considered as “non-retail” consumers",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The core text is Circular F. No. IFSCA-LPRA/3/2024 of 2 December 2024; its extension of 13 January 2025 states that it was issued under sections 12 and 13 of the IFSCA Act, 2019.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "This circular is issued in exercise of powers conferred by Sections 12 and 13 of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It was to start on 15 January 2025, but after regulated entities cited operational challenges, a circular of 13 January 2025 moved the start to 1 April 2025 and left every other provision unchanged.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "mandating the Regulated Entities to align their complaint handling procedures with the norms and requirements specified in the Circular, w.e.f. January 15, 2025.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "IFSCA has received representations from Regulated Entities requesting an extension of the timeline, citing operational challenges",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the said Circular shall now come into force with effect from April 01, 2025.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "All other provisions of the Circular shall remain unchanged.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 18 September 2026 IFSCA published FAQs on the circular, which state that they are not an interpretation of law.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "These FAQs are not intended to constitute an interpretation of law",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The circular adds to, rather than replaces, grievance provisions in IFSCA's other regulations, and it superseded Module No. 10 of the Conduct of Business Directions in the IFSCA Banking Handbook.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in addition to the requirements on grievance redressal",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Module No. 10 of the Conduct of Business Directions-v6.0",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Sector rules sit beside it: the IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026, require every capital market intermediary (CMI) to take adequate steps to redress investor grievances on terms IFSCA specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "[As amended up to 05th September, 2026]",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "A CMI shall take adequate steps for redress of grievances of the investors in accordance with the requirements as may be specified by the Authority.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IFSCA (Market Infrastructure Institutions) Regulations, 2021, as amended up to 1 November 2024, make an investor grievance and arbitration mechanism a condition of recognising a stock exchange.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "[As amended up to November 01, 2024]",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the applicant has adequate investor grievances redressal mechanism and arbitration mechanism to resolve disputes arising out of trades and its settlement",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How a complaint moves: three tiers",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A consumer first goes to the regulated entity and its Complaint Redressal Officer (CRO).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "submit the complaint to its Complaint Redressal Officer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For retail consumers, the entity must acknowledge acceptance in writing within 3 working days or, if it does not accept the complaint, tell the complainant within 5 working days with reasons.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "acknowledge acceptance in writing within 3 working days of receipt",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "inform the person within 5 working days and give reasons",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An accepted complaint is to be disposed of preferably within 15 days and ordinarily within 30 days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "preferably be disposed of within 15 days and ordinarily no later than 30 days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A dissatisfied complainant may appeal to the Complaint Redressal Appellate Officer (CRAO), preferably within 21 days of the CRO's decision, and the CRAO must dispose of the appeal within 30 days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The appeal should preferably be filed within 21 days of receiving the CRO's decision.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "dispose of the Appeal within a period of 30 days",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Only after that internal appeal may the complainant go to IFSCA, by email to grievance-redressal@ifsca.gov.in, preferably within 21 days of the CRAO's decision.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "preferably be filed within 21 days of receiving the decision of the CRAO",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "For filing a complaint with IFSCA, send an email: grievance-redressal[at]ifsca[dot]gov[dot]in",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "IFSCA may refer the matter back to the complainant",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's website also offers an online form that asks whether the entity is regulated by IFSCA and whether the complainant is satisfied with its response, and that lets a complainant track the matter by grievance code.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Is the entity registered / authorized / licensed / regulated by IFSCA?",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Whether you are satisfied with the response from the Regulated Entity?",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Please enter the grievance code to check status of the Grievance",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "According to the FAQs, a complaint to IFSCA should describe the grievance with dates and the relief sought.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A brief description of the grievance, including relevant dates and the relief sought",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Complaints against trading members, clearing members, depository participants and bullion trading or clearing members go first to the relevant market infrastructure institution (MII) and only then to IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall first approach the relevant market infrastructure institution",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Anonymous complaints, other than whistleblower complaints, are not treated as complaints at all.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Anonymous complaints (except whistleblower complaints)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: the officers and IFSCA's role",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The CRAO must be a senior person at, or one level below, key managerial personnel.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "at the level of or one level below a Key Managerial Personnel",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A CRO who was involved in the transaction complained of may not handle the complaint; another designated officer must.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "handled by another officer designated by the Regulated Entity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A branch may draw its CRAO from its parent entity where its own framework allows.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "designate the CRAO from its parent entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "permitted under the relevant and applicable regulations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The complaint-handling policy must be approved by the board or governing body and published together with the names and contact details of the CRO and CRAO.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "approved by its governing body or its Board",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "prominently publish their policy on complaint handling and grievance redressal",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "At the third tier, the FAQs say IFSCA will try to get the complaint redressed through the entity, after which the complaint is closed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "try to get the complaint redressed through the relevant regulated entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The complaint will be treated as closed after such response from IFSCA.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On that text, the IFSCA stage reads as supervisory facilitation rather than adjudication: the FAQs describe no award or compensation order in favour of the complainant.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "try to get the complaint redressed through the relevant regulated entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The complaint will be treated as closed after such response from IFSCA.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A complaint that skips the entity's process may be referred back, although IFSCA may take up a complaint where it is satisfied that urgent intervention is needed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "IFSCA may refer the matter back to the complainant",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "where the IFSCA is satisfied that an urgent intervention is needed",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Where the entity's own regulations set no period, complaint records must be kept for at least six years from disposal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "no specific mention of such time period",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at least six years from the date of disposal",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "CMIs must keep records of complaint handling and grievance redressal in electronic form for at least eight years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "records relating to complaint handling and grievance redressal;",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "in electronic retrieval form for a minimum of eight years",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Registered distributors carry an added conduct duty to keep a robust complaint redressal mechanism and an escalation matrix.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "A registered distributor shall have a robust complaint redressal mechanism and an escalation matrix.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the circular sits on top of sector regulations, an entity's record-keeping and grievance duties are found by reading both together.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in addition to the requirements on grievance redressal",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at least six years from the date of disposal",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "in electronic retrieval form for a minimum of eight years",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Market disputes, arbitration and the courts",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A clearing corporation seeking recognition must have arrangements for resolving disputes and grievances arising from clearing and settlement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the applicant has the necessary arrangements in place for resolving disputes and redressal of grievances arising out of clearing and settlement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A recognised stock exchange must extend its arbitration mechanism to disputes or claims arising from the clearing and settlement of trades executed on it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "A recognised stock exchange shall extend its arbitration mechanism for settlement of disputes or claims arising out of clearing and settlement of trades executed on such stock exchange.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Arbitration and grievance redressal sit in an MII's \"Vertical 2\", which must be ring-fenced from its other functions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "(x) Arbitration and grievance redressal mechanism;",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Every market infrastructure institution shall ring-fence the functions and personnel under vertical 2",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's circular of 28 June 2022 requires each MII to have an Investor Grievance Redressal Committee (IGRC) that hears the parties and resolves disputes referred by the exchange.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "every MII in IFSC, shall constitute the Committees as under",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Dealing with the complaints referred to it by the Stock Exchange, hear the parties and resolve their complaints/disputes.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IGRC is one person for claims up to USD 35,000 and three above that, its members may not be associated with a broker dealer, and a three-member panel needs at least one technical expert.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The IGRC shall comprise a single person for claims upto USD 35,000, whereas, for claims above USD 35,000, the IGRC shall comprise three persons.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "The members of IGRC shall not be associated with a broker dealer in any manner.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "the three member Committee shall comprise at least one technical expert for handling complaints related to technology issues",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same circular gives an oversight committee the annual review of arbitrators and arbitration awards.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Annual review of arbitrators and arbitration awards (both quantum and quality of the awards).",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Disputes between a CMI and its clients or investors are to be dealt with under a dispute resolution mechanism \"as may be specified\" by IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "disputes between a CMI and its clients and/or investors arising out of or in relation to the activities of the CMI in IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall be dealt with in accordance with the dispute resolution mechanism as may be specified by the Authority.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under section 13 of the IFSCA Act, IFSCA exercises in the IFSCs the powers of the regulators named in the First Schedule, and those Acts' procedures, including for filing appeals, apply mutatis mutandis.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "all powers exercisable by an appropriate regulator, specified under column (2) of the First Schedule, under the respective Acts",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall, in the International Financial Services Centres, be exercised by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "or filing of appeals arising therefrom",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall, mutatis mutandis, apply to financial products, financial services and financial institutions under this Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA can sue and be sued in its own name, and section 25 bars legal proceedings against it for acts done in good faith under the Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall, by the said name, sue and be sued.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "No suit, prosecution or other legal proceedings shall lie against the Central Government or the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The appeal route against IFSCA's actions is therefore found by reading section 13(4) with the relevant First Schedule Act, such as the SEBI Act, 1992, rather than in a forum the IFSCA Act itself creates.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "or filing of appeals arising therefrom",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall, mutatis mutandis, apply to financial products, financial services and financial institutions under this Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The Securities and Exchange Board of India Act, 1992 (15 of 1992)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The three-tier process has applied since 1 April 2025, as IFSCA's consumer page confirms.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Pursuant to Circular dated January 13, 2025, the said mechanism shall be effective with respect to April 01, 2025.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs of September 2026 add practical detail on what a complaint to IFSCA should contain and on premature complaints, while disclaiming any interpretation of law.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A brief description of the grievance, including relevant dates and the relief sought",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "IFSCA may refer the matter back to the complainant",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "These FAQs are not intended to constitute an interpretation of law",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The consolidated CMI Regulations of September 2026 keep the grievance and dispute-resolution duties in place.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "[As amended up to 05th September, 2026]",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall be dealt with in accordance with the dispute resolution mechanism as may be specified by the Authority.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On arbitration, the Union Budget for 2022-23 announced that an International Arbitration Centre would be set up in GIFT City, and IFSCA set up an Expert Committee to draft institutional rules for the proposed centre.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "In the Union Budget for FY 2022-23, the Hon’ble Finance Minister announced that",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "An International Arbitration Centre will be set up in the GIFT City for timely settlement of disputes under international jurisprudence",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "the IFSCA had constituted an Expert Committee to draft the institutional arbitrational rules for the proposed International Arbitration Centre.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That committee reported on 16 July 2024 and proposed amendments to the IFSCA Act, the Arbitration and Conciliation Act, 1996 and the Mediation Act, 2023, including choice of governing law, recognition of third-party funding and a dedicated bench.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "has submitted its report to the Chairperson, IFSCA on July 16, 2024.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "amendments are proposed under IFSCA Act, 2019; Arbitration and Conciliation Act, 1996 and the Mediation Act, 2023",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "to provide choice of governing law for the parties, recognizing third party funding, dedicated bench for hearing the appeals and application for arbitration seated at IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also recommended a dedicated court structure for the IFSC in phases.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "A judicial framework for the IFSC wherein a dedicated court structure in various phases has been recommended.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "These are recommendations that depend on statutory change, a point IFSCA's September 2024 conference echoed in calling for legal enablers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "amendments are proposed under IFSCA Act, 2019; Arbitration and Conciliation Act, 1996 and the Mediation Act, 2023",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "highlighting the need for continuous dialogue and adequate legal enablers for enabling the establishment of International Arbitration Centre under International jurisprudence.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For most entities the regime is a matter of internal governance: a board-approved policy, two named officers and published contacts, with a fixed clock for retail business.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "approved by its governing body or its Board",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "prominently publish their policy on complaint handling and grievance redressal",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Requirements for Regulated Entities dealing with Retail Consumers",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "acknowledge acceptance in writing within 3 working days of receipt",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The heaviest load falls on entities with retail consumers, while units serving only non-retail clients carry the general duties without the fixed timelines.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Requirements for Regulated Entities dealing with Retail Consumers",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the non-individual consumers shall be considered as “non-retail” consumers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Branch structures may gain flexibility by drawing the CRAO from the parent where their framework permits it, which can ease staffing for a small IFSC branch.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "designate the CRAO from its parent entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at the level of or one level below a Key Managerial Personnel",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Aircraft and ship lessors and corporate treasury centres fall outside the circular, though any grievance provisions in their own regulations still apply.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "engaged in aircraft leasing or ship leasing",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "global/regional corporate treasury centre in the IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in addition to the requirements on grievance redressal",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For counterparty disputes, the IFSC offers exchange arbitration and the IGRC for trade-related claims, but no ombudsman award for other complaints.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "A recognised stock exchange shall extend its arbitration mechanism for settlement of disputes or claims arising out of clearing and settlement of trades executed on such stock exchange.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Dealing with the complaints referred to it by the Stock Exchange, hear the parties and resolve their complaints/disputes.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "try to get the complaint redressed through the relevant regulated entity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The CMI dispute-resolution mechanism is still to be specified, and the arbitration centre and IFSC court structure exist only as recommendations, so the effect is that disputes under IFSC commercial contracts fall within India's existing arbitration and court framework, which the 2024 committee recommended amending.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall be dealt with in accordance with the dispute resolution mechanism as may be specified by the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "amendments are proposed under IFSCA Act, 2019; Arbitration and Conciliation Act, 1996 and the Mediation Act, 2023",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "A judicial framework for the IFSC wherein a dedicated court structure in various phases has been recommended.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "IFSCA's complaint-handling circular has applied since 1 April 2025 to regulated entities dealing with consumers outside their group, with listed exclusions such as aircraft lessors and treasury centres.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 7,
+            "quote": "Pursuant to Circular dated January 13, 2025, the said mechanism shall be effective with respect to April 01, 2025.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "any Consumer other than their Group Entities",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "engaged in aircraft leasing or ship leasing",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "global/regional corporate treasury centre in the IFSC",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "For retail consumers the timelines are 3 working days to acknowledge, 15 to 30 days to dispose, and 30 days for the CRAO appeal, before any complaint to IFSCA.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "acknowledge acceptance in writing within 3 working days of receipt",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "preferably be disposed of within 15 days and ordinarily no later than 30 days",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "dispose of the Appeal within a period of 30 days",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "IFSCA's own stage, as the FAQs describe it, is to try to get the complaint redressed through the entity, not to make an award.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "try to get the complaint redressed through the relevant regulated entity",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "The complaint will be treated as closed after such response from IFSCA.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "On the official texts reviewed, an International Arbitration Centre and a dedicated IFSC court structure remain Expert Committee recommendations, resting on proposed amendments to three Acts.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 9,
+            "quote": "amendments are proposed under IFSCA Act, 2019; Arbitration and Conciliation Act, 1996 and the Mediation Act, 2023",
+            "note": ""
+          },
+          {
+            "source": 9,
+            "quote": "A judicial framework for the IFSC wherein a dedicated court structure in various phases has been recommended.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "The circular requires an IFSC entity serving retail consumers to have a board-approved policy and a published CRO and CRAO, the CRAO at or one level below key managerial personnel.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "approved by its governing body or its Board",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "prominently publish their policy on complaint handling and grievance redressal",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "at the level of or one level below a Key Managerial Personnel",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Exchange-traded disputes run through the exchange's arbitration mechanism and its IGRC, which sits as one person for claims up to USD 35,000 and as three above that.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "A recognised stock exchange shall extend its arbitration mechanism for settlement of disputes or claims arising out of clearing and settlement of trades executed on such stock exchange.",
+              "note": ""
+            },
+            {
+              "source": 6,
+              "quote": "The IGRC shall comprise a single person for claims upto USD 35,000, whereas, for claims above USD 35,000, the IGRC shall comprise three persons.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Section 13(4) of the IFSCA Act imports the procedures of the First Schedule Acts, including for appeals, mutatis mutandis, instead of creating a new forum.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "or filing of appeals arising therefrom",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "shall, mutatis mutandis, apply to financial products, financial services and financial institutions under this Act",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The FAQs of 18 September 2026 disclaim being an interpretation of law, so the circular remains the operative text.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "These FAQs are not intended to constitute an interpretation of law",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "This circular is issued in exercise of powers conferred by Sections 12 and 13 of the International Financial Services Centres Authority Act, 2019",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "From what date has IFSCA's complaint-handling circular applied to regulated entities?",
+        "options": [
+          "2 December 2024",
+          "15 January 2025",
+          "1 April 2025",
+          "18 September 2026"
+        ],
+        "answer": 2,
+        "why": "The circular of 13 January 2025 moved the start date from 15 January 2025 to 1 April 2025.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "mandating the Regulated Entities to align their complaint handling procedures with the norms and requirements specified in the Circular, w.e.f. January 15, 2025.",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "the said Circular shall now come into force with effect from April 01, 2025.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Where must a complaint against a depository participant go before it reaches IFSCA?",
+        "options": [
+          "Directly to a civil court",
+          "The relevant market infrastructure institution",
+          "The entity's statutory auditor",
+          "IFSCA's Banking Handbook desk"
+        ],
+        "answer": 1,
+        "why": "The circular requires complaints against depository participants and similar members to go first to the relevant market infrastructure institution.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall first approach the relevant market infrastructure institution",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under IFSCA's 2022 committees circular, when does an MII's Investor Grievance Redressal Committee sit as three persons?",
+        "options": [
+          "For all claims",
+          "For claims above USD 35,000",
+          "For claims above USD 100,000",
+          "Only for technology complaints"
+        ],
+        "answer": 1,
+        "why": "The IGRC is a single person for claims up to USD 35,000 and three persons for claims above that amount.",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "The IGRC shall comprise a single person for claims upto USD 35,000, whereas, for claims above USD 35,000, the IGRC shall comprise three persons.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "relatedSlug": "",
+    "seriesKey": "",
+    "part": 1,
+    "totalParts": 1,
+    "published": "2026-12-13",
+    "image": {
+      "id": "124846258",
+      "alt": "Brass scales of justice on a wooden table against a black background",
+      "focus": "50% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:55:40.254Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:27:00+05:30"
   }
 ]
