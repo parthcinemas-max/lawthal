@@ -39,6 +39,7 @@ Only developments decided or issued on or after 1 December 2026. newsroom-add an
 - Desk F (gujarat: Gujarat HC and NCLT Ahmedabad, decided 1-13 Dec 2026): DONE, 0 pieces. Three written and checked (Naval Overseas, Vapi v. Shashijit, Rasna CIRP costs), all re-rated 5 (see content/newsroom-log/2026-12-13-2244-desk-F.md).
 - Desk A (supreme-court, decided 1-13 Dec 2026): DONE, 5 pieces; 10 November drafts withheld by minEventDate (see content/newsroom-log/2026-12-13-*-desk-A.md).
 - Desk B (supreme-court, decided 1 Sep - 31 Oct 2026): STOPPED, 0 pieces (partition wholly before December; see content/newsroom-log/2026-12-13-*-desk-B.md).
+- Desk D (high-courts: every High Court except Gujarat, Delhi and Bombay, decided 1-13 Dec 2026): DONE, 5 pieces; 8 more written and dropped at 5 (see content/newsroom-log/2026-12-13-2258-desk-D.md).
 
 ## Request 9 (13 Dec 2026, publisher): SEZ commentary
 Every SEZ gets many updates a month: cover them as commentary, bar 3/10 for the sez section (see NEWSROOM.md, "SEZ commentary"). December 2026 onwards. Desk H is doing 1-13 December; the daily newsroom continues it every day.

@@ -34764,5 +34764,1122 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:00:00+05:30"
+  },
+  {
+    "title": "Time-barred GST refund appeal does not bar Section 74 recovery, Karnataka High Court holds",
+    "shortTitle": "Section 74 after a late appeal",
+    "dek": "The Revenue missed its appeal deadline against about ₹33.88 crore of export refunds, yet may still pursue recovery under Section 74. A point actually decided, though, cannot be reopened.",
+    "eventDate": "2026-12-04",
+    "dateLabel": "Judgment",
+    "court": "High Court of Karnataka",
+    "bench": "Chief Justice Vibhu Bakhru and Justice K.S. Hemalekha",
+    "citation": "The Commissioner of Central Tax, Bengaluru North-West Commissionerate & Anr. v. M/s Jeans Knit Private Limited, Writ Appeal No. 989 of 2026 (T-RES) (judgment of 4 December 2026)",
+    "section": "high-courts",
+    "audience": "india",
+    "format": "Deep dive",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 4 December 2026 a Division Bench of the Karnataka High Court, Chief Justice Vibhu Bakhru and Justice K.S. Hemalekha, decided Writ Appeal No. 989 of 2026, brought by the Revenue against Jeans Knit Private Limited.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "DATED THIS THE 4TH DAY OF DECEMBER, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It allowed the appeal and set aside the Single Judge's order insofar as that order had quashed an order under Section 74 of the Central Goods and Services Tax Act, 2017 (CGST Act) confirming a demand of about ₹29.62 crore.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the impugned order, insofar as it allows W.P.No.16372/2022, is set aside.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "I confirm the demand of erroneously claimed and granted refund claim of Rs. 29,61,78,426/-",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "As Nikhil Bhandari reports in Juris Hour, the ruling means the Revenue can pursue recovery under Section 74 even though its appeals against the refund orders under Section 107 failed as time-barred.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the Revenue can initiate proceedings under Section 74 of the Central Goods and Services Tax (CGST) Act, 2017, for recovery of an allegedly erroneous refund",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Writing in CAclubindia, Abhishek Raja describes Jeans Knit as a garment exporter operating a 100% export-oriented unit that obtained six refunds totalling ₹33.88 crore for July to December 2017.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Jeans Knit, a garment exporter operating a 100% export-oriented unit, obtained six refunds totalling ₹33.88 crore for July to December 2017.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The sanctioning authority granted the refunds as claimed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "sanctioning the refund as claimed.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court began from the Supreme Court's decision in Asian Paints, which, as Mariya Paliwala reports in Juris Hour, treated the appeal and recovery mechanisms of the Central Excise law as operating in different fields.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "explaining that the appellate mechanism and the recovery mechanism under the earlier Central Excise legislation operated in different fields.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Paliwala notes that the Court applied that principle to Sections 73, 74 and 107 of the CGST Act, and that Section 74, unlike a departmental appeal, needs no prior direction from the Commissioner.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The principle was applied to Sections 73, 74 and 107 of the CGST Act.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Section 74 does not require a prior direction or review order from the Commissioner under Section 107(2).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court added that since a refund can be granted only on the officer's satisfaction, treating unreviewed refund orders as final would make the words 'erroneously refunded' in Sections 73 and 74 otiose.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "would be otiose because the proper officer's satisfaction is a sine qua non",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The statute bears out the separation: Section 74 turns on whether it appears to the proper officer that tax was erroneously refunded by reason of fraud, wilful misstatement or suppression, while a departmental appeal must be directed within six months of the order.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Where it appears to the proper officer that any tax has not been paid or short paid or erroneously refunded",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "by reason of fraud, or any wilful-misstatement or suppression of facts to evade tax",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "direct any officer subordinate to him to apply to the Appellate Authority within six months from the date of communication of the said decision or order",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Court then drew the limit that gives the judgment its value, holding that Section 74 does not provide for the review of a refund order.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Section 74 of the CGST Act does not provide for the review of a refund order.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Juris Hour, Nikhil Bhandari reports the Court's view that where an officer issues a notice in Form GST RFD-08, considers the reply and specifically decides an issue, the taxpayer cannot be made to face fresh adjudication on that point.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Court observed that if a proper officer, after issuing a notice in Form GST RFD-08, considers the taxpayer’s reply and specifically decides a particular issue while sanctioning the refund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The only route past a final adjudication is an appeal under Section 107, and Section 73 or 74 cannot be invoked on a change of opinion or against the Appellate Authority's determination.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The only recourse for overcoming a final adjudication lies in Section 107",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "cannot be invoked on a change of opinion or contrary to the Appellate Authority's determination.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On the facts, as Paliwala reports, there had been no adjudication on whether Jeans Knit could claim refund of credit attributable to imported capital goods.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "There had been no adjudication on the question of whether the company was legally entitled to claim refund of ITC attributable to imported capital goods.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Abhishek Raja explains in CAclubindia that the show cause notice alleged wilful misstatement because the covering letters described the credit as arising from inputs and input services.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The show cause notice alleged wilful misstatement and suppression because the covering letters described the credit as arising from inputs and input services",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the refunds were granted as claimed and nothing had decided the capital-goods point, the reasoning left the Section 74 route open on that question.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "sanctioning the refund as claimed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "There had been no adjudication on the question of whether the company was legally entitled to claim refund of ITC attributable to imported capital goods.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Finally, the Court held that the doctrine of merger does not apply where an appeal is rejected on the ground of limitation, so the refund orders did not merge into any appellate decision.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the doctrine of merger does not apply where an appeal is rejected on the ground of limitation.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The ruling enters a contested field of excise-era and GST precedent.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "processing an application for refund under Rules 90 to 92 of the CGST Rules would foreclose",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "where the Orissa High Court found no textual distinction in Section 74(1) of the Odisha GST Act, 2017 between refunds granted with and without adjudication.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court respectfully disagreed with the view that processing a refund application under Rules 90 to 92 of the CGST Rules forecloses any later examination of the refund.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "processing an application for refund under Rules 90 to 92 of the CGST Rules would foreclose",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Juris Hour, Nikhil Bhandari puts the consequence plainly: Section 74 cannot be treated as a general power of review over refund-sanctioning orders.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Therefore, the statutory power under Section 74 cannot be treated as a general power of review over refund-sanctioning orders.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in CAclubindia, Abhishek Raja describes the result as the Asian Paints principle applied to the reverse sequence, where the appeal period expired first.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Karnataka applied that principle of independent remedies to the reverse sequence, where the appeal period had expired first.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Karnataka position is therefore a middle one: processing a refund is not a decision on everything, but what was decided stays decided.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "processing an application for refund under Rules 90 to 92 of the CGST Rules would foreclose",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "The only recourse for overcoming a final adjudication lies in Section 107",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The case also has its own history.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "DATED THIS THE 16TH DAY OF SEPTEMBER, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It is thus clear that any direction to file an appeal is circumscribed with the requirement that it be filed within the period of six months",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In September 2026 the Court dismissed the Revenue's related writ appeal, holding its appeals time-barred because a departmental appeal must be filed within six months, extendable by one month at most, and because for internal communication time runs from the date the order is issued.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "DATED THIS THE 16TH DAY OF SEPTEMBER, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It is thus clear that any direction to file an appeal is circumscribed with the requirement that it be filed within the period of six months",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Commissioner (Appeals) had no jurisdiction to condone the delay beyond the period of one month",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "in the context of intra-departmental communication must be construed as the date of issue of the order",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For the exporter, winning on limitation proved a smaller prize than it looked, because the restored order confirms a demand of about ₹29.62 crore, and a Section 74 demand carries a penalty equal to the tax.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "I confirm the demand of erroneously claimed and granted refund claim of Rs. 29,61,78,426/-",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "a penalty equivalent to the tax specified in the notice.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the impugned order, insofar as it allows W.P.No.16372/2022, is set aside.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The economics turn on time.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "or within five years from the date of erroneous refund.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "direct any officer subordinate to him to apply to the Appellate Authority within six months from the date of communication of the said decision or order",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A departmental appeal had to be directed within six months of the order's communication, with at most one month more, while a Section 74 order may issue within five years from the date of the erroneous refund, with notice at least six months before that limit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "direct any officer subordinate to him to apply to the Appellate Authority within six months from the date of communication of the said decision or order",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "allow it to be presented within a further period of one month.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "or within five years from the date of erroneous refund.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The proper officer shall issue the notice under sub-section (1) at least six months prior to the time limit specified in sub-section (10) for issuance of order.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The practical effect is that a refund sanctioned on an unexamined point can stay exposed for years after the Department's appeal window has closed.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "or within five years from the date of erroneous refund.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "direct any officer subordinate to him to apply to the Appellate Authority within six months from the date of communication of the said decision or order",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "There had been no adjudication on the question of whether the company was legally entitled to claim refund of ITC attributable to imported capital goods.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That risk sits with the claimant, and its size depends on what the refund file shows the officer actually decided.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Section 74 of the CGST Act does not provide for the review of a refund order.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "cannot be invoked on a change of opinion or contrary to the Appellate Authority's determination.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in CAclubindia, Abhishek Raja makes the same point, that the scope of the earlier adjudication matters as much as the existence of a sanction order.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The scope of the earlier adjudication therefore matters as much as the existence of a sanction order.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Three consequences follow from the reasoning.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Section 74 of the CGST Act does not provide for the review of a refund order.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The Court observed that if a proper officer, after issuing a notice in Form GST RFD-08, considers the taxpayer’s reply and specifically decides a particular issue while sanctioning the refund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "First, the refund file becomes evidence, because an RFD-08 notice and a considered reply may be what later shows that a point was decided.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Court observed that if a proper officer, after issuing a notice in Form GST RFD-08, considers the taxpayer’s reply and specifically decides a particular issue while sanctioning the refund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Second, the words used in a refund application carry weight, since a description of credit that the officer never tested can found a later notice.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The show cause notice alleged wilful misstatement and suppression because the covering letters described the credit as arising from inputs and input services",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "sanctioning the refund as claimed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Third, the Department gains a backstop but not a free hand, because Section 74 still requires fraud, wilful misstatement or suppression, carries a penalty equal to the tax, and has its own deadlines.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "by reason of fraud, or any wilful-misstatement or suppression of facts to evade tax",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "a penalty equivalent to the tax specified in the notice.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The proper officer shall issue the notice under sub-section (1) at least six months prior to the time limit specified in sub-section (10) for issuance of order.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Juris Hour, Nikhil Bhandari observes that the Court separated an issue actually examined during refund adjudication from an alleged misstatement that may have gone unnoticed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "This finding was significant because the High Court distinguished between an issue that had actually been examined during refund adjudication and an alleged misstatement that may have gone unnoticed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The strict appeal timelines of the September ruling therefore keep their force for points that were actually decided.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "It is thus clear that any direction to file an appeal is circumscribed with the requirement that it be filed within the period of six months",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "The only recourse for overcoming a final adjudication lies in Section 107",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The judgment settles that the Section 74 route is open; it does not settle that the conditions for using it are met.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Importantly, the Court did not finally adjudicate the taxpayer’s entitlement to refund of ITC on capital goods or determine the ultimate sustainability of the allegations of fraud and wilful misstatement.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Juris Hour, Mariya Paliwala notes that the Court did not finally decide the refund entitlement or whether the allegations of fraud and wilful misstatement are sustainable.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Importantly, the Court did not finally adjudicate the taxpayer’s entitlement to refund of ITC on capital goods or determine the ultimate sustainability of the allegations of fraud and wilful misstatement.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That matters because the Act defines suppression by reference to facts a taxpayer is required to declare, so whether an inaccurate description of the category of credit meets that definition is a separate question the judgment did not reach.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "non-declaration of facts or information which a taxable person is required to declare in the return, statement, report or any other document furnished under this Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The show cause notice alleged wilful misstatement and suppression because the covering letters described the credit as arising from inputs and input services",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Importantly, the Court did not finally adjudicate the taxpayer’s entitlement to refund of ITC on capital goods or determine the ultimate sustainability of the allegations of fraud and wilful misstatement.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A second gap concerns proof: where refunds were granted as claimed, the judgment does not say how a taxpayer is to show that an officer who simply allowed the claim considered a point the papers did not flag.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "sanctioning the refund as claimed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "processing an application for refund under Rules 90 to 92 of the CGST Rules would foreclose",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Abhishek Raja, writing in CAclubindia, identifies the same difficulty, noting that whether an officer's approval of a computation proves the issue was decided remains open.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Whether the officer's approval of the resulting computation also proves that the issue was decided remains open.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The strongest reading for the taxpayer is that the Department lost its appeal because it was late, and Section 74 should not let it do indirectly what the limitation in Section 107 stops it doing directly.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "It is thus clear that any direction to file an appeal is circumscribed with the requirement that it be filed within the period of six months",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Commissioner (Appeals) had no jurisdiction to condone the delay beyond the period of one month",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On that view a refund order not appealed in time would be final on every point, which is close to the view, rejected by the Court, that processing a refund forecloses later examination.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "processing an application for refund under Rules 90 to 92 of the CGST Rules would foreclose",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court's answer, as Paliwala reports, was that the two mechanisms operate in different fields and Section 74 needs no direction from the Commissioner, so a time-barred appeal does not decide whether Section 74's own conditions are met.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "explaining that the appellate mechanism and the recovery mechanism under the earlier Central Excise legislation operated in different fields.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Section 74 does not require a prior direction or review order from the Commissioner under Section 107(2).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It met the concern part of the way, holding that the only recourse for overcoming a final adjudication lies in Section 107.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The only recourse for overcoming a final adjudication lies in Section 107",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Abhishek Raja, writing in CAclubindia, regards the distinction as sound because it gives effect to the recovery power while preserving the appeal deadline for decided points.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The distinction is sound. It gives effect to the recovery power while preserving the appeal deadline for points already decided.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "He also sees tension with Ganesh Ores, where the Orissa High Court drew no textual line between refunds granted with and without adjudication; on that comparison the Karnataka view is the narrower of the two.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "where the Orissa High Court found no textual distinction in Section 74(1) of the Odisha GST Act, 2017 between refunds granted with and without adjudication.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A foreign group running an Indian export unit will ask when a sanctioned refund becomes safe from recovery.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "or within five years from the date of erroneous refund.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "direct any officer subordinate to him to apply to the Appellate Authority within six months from the date of communication of the said decision or order",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On this ruling, the answer depends less on the Department's appeal period than on whether the disputed point was examined, and on the five-year limit for a Section 74 order.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "or within five years from the date of erroneous refund.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Section 74 of the CGST Act does not provide for the review of a refund order.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "There had been no adjudication on the question of whether the company was legally entitled to claim refund of ITC attributable to imported capital goods.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same reader will note that a Section 74 demand carries a penalty equal to the tax, so the exposure on an erroneous refund, before interest, can be double the amount demanded.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a penalty equivalent to the tax specified in the notice.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "I confirm the demand of erroneously claimed and granted refund claim of Rs. 29,61,78,426/-",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court said it was not necessary to decide whether IGST was chargeable on the imported capital goods, so the underlying tax question remains unresolved by this judgment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not necessary for this Court to examine the question whether IGST was chargeable on the imported capital goods",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Any further proceedings on the restored order are not recorded in the judgment, and this analysis expresses no view on them.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the impugned order, insofar as it allows W.P.No.16372/2022, is set aside.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Importantly, the Court did not finally adjudicate the taxpayer’s entitlement to refund of ITC on capital goods or determine the ultimate sustainability of the allegations of fraud and wilful misstatement.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Juris Hour's Mariya Paliwala frames the test the judgment sets: whether the error arises from fresh material, an overlooked fact or an erroneous disclosure.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "depends upon whether the alleged error in granting the refund arises from fresh material, an overlooked fact, an erroneous disclosure",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "A Revenue appeal dismissed as time-barred does not by itself bar recovery of an erroneous refund under Section 74.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "the Revenue can initiate proceedings under Section 74 of the Central Goods and Services Tax (CGST) Act, 2017, for recovery of an allegedly erroneous refund",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Section 74 does not permit review of a refund order, and cannot be invoked on a change of opinion or against an appellate determination.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Section 74 of the CGST Act does not provide for the review of a refund order.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "cannot be invoked on a change of opinion or contrary to the Appellate Authority's determination.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "An appeal rejected on limitation causes no merger of the original refund order.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "the doctrine of merger does not apply where an appeal is rejected on the ground of limitation.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Whether fraud or wilful misstatement occurred was not finally decided.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "Importantly, the Court did not finally adjudicate the taxpayer’s entitlement to refund of ITC on capital goods or determine the ultimate sustainability of the allegations of fraud and wilful misstatement.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Under this ruling, the finality of a GST refund in Karnataka depends on what the sanctioning officer actually examined, so the content of refund applications and replies bears directly on later exposure.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "Section 74 of the CGST Act does not provide for the review of a refund order.",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "The Court observed that if a proper officer, after issuing a notice in Form GST RFD-08, considers the taxpayer’s reply and specifically decides a particular issue while sanctioning the refund",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "A Section 74 order may follow up to five years after an erroneous refund, with a penalty equal to the tax.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "or within five years from the date of erroneous refund.",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "a penalty equivalent to the tax specified in the notice.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Note how the Court reconciled two provisions said to operate in different fields by asking whether the disputed point had been adjudicated.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "explaining that the appellate mechanism and the recovery mechanism under the earlier Central Excise legislation operated in different fields.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "The only recourse for overcoming a final adjudication lies in Section 107",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Study the rule that an appeal rejected on limitation does not merge the original order into the appellate one.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the doctrine of merger does not apply where an appeal is rejected on the ground of limitation.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "Central Goods and Services Tax Act, 2017, Sections 2(59), 54, 73, 74 and 107",
+      "Integrated Goods and Services Tax Act, 2017, Section 16(3)",
+      "Central Goods and Services Tax Rules, 2017, Rules 89(4), 90 and 92",
+      "Central Excise Act, 1944, Sections 11A and 35E"
+    ],
+    "tags": [
+      "GST",
+      "refund",
+      "input tax credit",
+      "Section 74",
+      "limitation",
+      "doctrine of merger",
+      "exports",
+      "Karnataka High Court"
+    ],
+    "quiz": [
+      {
+        "q": "Why did the refund-sanctioning orders not merge with an appellate order?",
+        "options": [
+          "The refunds were provisional",
+          "The Revenue's appeals were rejected on limitation, so there was no adjudication on merits",
+          "The taxpayer withdrew its writ petition",
+          "Section 74A applied"
+        ],
+        "answer": 1,
+        "why": "Merger does not apply where an appeal is rejected on the ground of limitation.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "the doctrine of merger does not apply where an appeal is rejected on the ground of limitation.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "According to the Court, when is Section 74 unavailable to recover a refund?",
+        "options": [
+          "Whenever a Section 107 appeal was possible",
+          "When invoked on a change of opinion or contrary to the Appellate Authority's determination",
+          "Whenever the refund exceeds ₹1 crore",
+          "When the taxpayer is an export-oriented unit"
+        ],
+        "answer": 1,
+        "why": "Section 73 or 74 cannot be invoked on a change of opinion or contrary to the Appellate Authority's determination.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "cannot be invoked on a change of opinion or contrary to the Appellate Authority's determination.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "How did the show cause notice say the covering letters described the credit?",
+        "options": [
+          "As arising on capital goods",
+          "As arising from inputs and input services",
+          "As credit of compensation cess",
+          "As drawback"
+        ],
+        "answer": 1,
+        "why": "The notice alleged the covering letters described the credit as arising from inputs and input services.",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "The show cause notice alleged wilful misstatement and suppression because the covering letters described the credit as arising from inputs and input services",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Commissioner of Central Tax, Bengaluru North-West Commissionerate & Anr. v. M/s Jeans Knit Private Limited, W.A. No. 989 of 2026 (T-RES), judgment of 4 December 2026",
+        "url": "https://d162horukp7uyq.cloudfront.net/f2038d6041c7b63a30b0b94e6c50a1c2013682d71cdd1585311f04a37455799b.pdf",
+        "publisher": "High Court of Karnataka (copy hosted by Tulsian AI)",
+        "byline": "",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Central Goods and Services Tax Act, 2017 (updated up to 31.08.2021): Sections 74 and 107",
+        "url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf",
+        "publisher": "Central Board of Indirect Taxes and Customs",
+        "byline": "",
+        "date": ""
+      },
+      {
+        "title": "The Commissioner of Central Tax & Ors. v. M/s Jeans Knit Private Limited, W.A. No. 966 of 2026 (T-RES), judgment of 16 September 2026",
+        "url": "https://www.livelawbiz.com/pdf_upload/2026/10/06/jeans-knit-704595.pdf",
+        "publisher": "High Court of Karnataka (copy hosted by LiveLaw Biz)",
+        "byline": "",
+        "date": "2026-09-16"
+      },
+      {
+        "title": "Dept. Can Recover Erroneous GST Refund U/S 74 Even After Its Appeal U/s 107 Is Dismissed as Time-Barred: Karnataka High Court",
+        "url": "https://www.jurishour.in/gst/erroneous-gst-refund-appeal-time-barred/",
+        "publisher": "Juris Hour",
+        "byline": "Mariya Paliwala",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Dept. Can Invoke S. 74 to Recover Erroneous GST Refund Despite Dismissal of Appeals on Limitation: Karnataka High Court",
+        "url": "https://www.jurishour.in/gst/erroneous-gst-refund-dismissal-appeals-limitation/",
+        "publisher": "Juris Hour",
+        "byline": "Nikhil Bhandari",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "Time-barred appeal leaves Section 74 open on unadjudicated refund issues: Karnataka High Court",
+        "url": "https://www.caclubindia.com/articles/timebarred-appeal-leaves-section-74-open-on-unadjudicated-refund-issues-karnataka-high-court-56842.asp",
+        "publisher": "CAclubindia",
+        "byline": "Abhishek Raja",
+        "date": "2026-12-08"
+      }
+    ],
+    "significance": 6,
+    "slug": "time-barred-gst-refund-appeal-does-not-bar-section-74-recovery-karnata-20261204",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "134477298",
+      "alt": "A desk lamp lighting a stack of files in a dark office",
+      "focus": "60% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:29:04.271Z",
+      "flagsAcknowledged": [
+        "allegation"
+      ]
+    },
+    "publishAt": "2026-12-13T22:59:00+05:30"
   }
 ]
