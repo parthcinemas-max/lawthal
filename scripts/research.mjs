@@ -3,6 +3,9 @@
 // (a judgment, an enacted rule, a circular), or, on quiet days, a framework or trend behind recent ones.
 //
 //   node scripts/research.mjs [--sections gujarat,sez] [--per-section 2] [--no-context] [--dry-run]
+//   node scripts/research.mjs --catch-up [--per-section 2] [--budget-inr 2500] [--max-days 45]
+//     Catch-up: each section is researched for everything decided since its latest piece (at most
+//     --max-days back), and the approved pieces are marked to publish at once (schedule.mjs --catch-up).
 //
 // Run once a day (researchRunsPerDay). Each section asks for what is left of its daily target in
 // site.config.json (12 pieces a day at most, chosen for accuracy).
@@ -48,6 +51,9 @@ const args = Object.fromEntries(process.argv.slice(2).map((a) => {
 // minus what is already approved or published today. --per-section overrides it.
 const SCHED = CONFIG.schedule;
 const DRY_RUN = Boolean(args["dry-run"]);
+const CATCH_UP = Boolean(args["catch-up"]);
+if (args["budget-inr"]) process.env.LAWTHAL_RUN_BUDGET_INR = String(args["budget-inr"]);
+const MAX_DAYS = Number(args["max-days"] || 45);
 const wanted = args.sections ? String(args.sections).split(",") : CONFIG.sections.map((s) => s.id);
 // Beats take turns going first, so a tight budget is shared fairly across sections over the week.
 const rotation = Math.floor(Date.now() / (864e5 / CONFIG.schedule.researchRunsPerDay));
@@ -157,6 +163,16 @@ Write a dossier. For each piece: "PIECE n: <working title>", its format, the rel
 // A cheap first look (Claude Haiku 5.5) at the beat's listing pages. It lists anything that might reach
 // the significance bar, erring towards inclusion. Opus researches only those; with none, Opus is not called.
 // Returns null when the list cannot be read, so the caller falls back to full research (accuracy first).
+// The research window: normally the last 48 hours (7 days at most); in catch-up mode, everything since the
+// section's latest piece, so a gap left by quiet runs or downtime is filled in one pass.
+const sinceOf = new Map();
+function windowText(section) {
+  const since = sinceOf.get(section.id);
+  return since
+    ? `decided or issued between ${since} and ${TODAY} (inclusive)`
+    : "from the last 48 hours (extend to 7 days only if fewer significant items exist; never older)";
+}
+
 const Candidate = z.object({ headline: z.string(), date: z.string().optional(), url: z.string(), why: z.string().optional() });
 async function triage(section, existingTitles) {
   const pages = CONFIG.sourcePages?.[section.id] || [];
@@ -169,7 +185,7 @@ Read these listing pages with web_fetch:
 ${pages.map((u) => "- " + u).join("\n")}
 
 We publish deep analysis, not news, and only of matters that are decided or issued: final judgments and final orders, enacted Acts and rules, issued notifications and circulars. Leave out anything pending, interim or reserved for judgment, and drafts or consultation papers.
-List, most significant first, every such development from the last 48 hours (up to 7 days if the pages are older) that could plausibly rate ${bar} or more out of 10 for legal significance and practical impact for corporate counsel, investors and law students. ${bar >= 9 ? "9-10 means a landmark ruling (for example a Constitution Bench or a ruling that settles or changes the law on a commercial question) or a major regulatory shift." : ""}
+List, most significant first, every such development ${windowText(section)} that could plausibly rate ${bar} or more out of 10 for legal significance and practical impact for corporate counsel, investors and law students. ${bar >= 9 ? "9-10 means a landmark ruling (for example a Constitution Bench or a ruling that settles or changes the law on a commercial question) or a major regulatory shift." : ""}
 Err on the side of including: a missed landmark is worse than an extra candidate. Do not research them; just screen the listings.
 Skip anything already covered:
 ${existingTitles.slice(0, 150).map((t) => "- " + t).join("\n") || "- (nothing yet)"}
@@ -215,7 +231,7 @@ async function research(section, existingTitles, PER_SECTION, mode = "fresh", re
   const prompt = mode === "context" ? contextPrompt(section, existingTitles, PER_SECTION, recentStories, wantGlobal) : `Today is ${TODAY} (India). Beat: ${section.label}.
 ${section.beat}
 
-We publish deep analysis of current affairs, not news. Choose the ${PER_SECTION} most important and intellectually significant developments on this beat from the last 48 hours (extend to 7 days only if fewer than ${PER_SECTION} significant items exist; never older) and research each one deeply enough for a close analysis. Include only developments that rate at least ${CONFIG.schedule.minSignificance ?? 0} out of 10 for legal significance and practical impact (9-10 means a landmark ruling or a major regulatory shift); anything lower will be discarded, so leave it out. Returning nothing is acceptable. About a third of the site's slots run overnight in India for a global audience, so actively look for significant developments that matter to multinational companies, foreign investors, NRIs or the Indian diaspora (for example cross-border disputes, foreign-seated arbitration, FEMA, tax treaties, foreign investment, IFSC and SEZ rules), but never include a weak one for that reason. Rank by legal significance and practical impact, not by popularity.
+We publish deep analysis of current affairs, not news. Choose the ${PER_SECTION} most important and intellectually significant developments on this beat ${windowText(section)} and research each one deeply enough for a close analysis. Include only developments that rate at least ${CONFIG.schedule.minSignificance ?? 0} out of 10 for legal significance and practical impact (9-10 means a landmark ruling or a major regulatory shift); anything lower will be discarded, so leave it out. Returning nothing is acceptable. About a third of the site's slots run overnight in India for a global audience, so actively look for significant developments that matter to multinational companies, foreign investors, NRIs or the Indian diaspora (for example cross-border disputes, foreign-seated arbitration, FEMA, tax treaties, foreign investment, IFSC and SEZ rules), but never include a weak one for that reason. Rank by legal significance and practical impact, not by popularity.
 
 Only decided or issued matters: final judgments and final orders, enacted Acts and rules, issued notifications and circulars. Never take up a pending, interim or reserved matter, a draft or a consultation paper.
 
@@ -312,7 +328,7 @@ const formatOf = (schema) => { const { type, schema: js } = zodOutputFormat(sche
 function writeParams(section, dossier, feedback = "", mode = "fresh") {
   return {
     model: M.write,
-    max_tokens: 32000,
+    max_tokens: 64000,   // 32,000 ran out mid-piece (adaptive thinking plus 1,000+ words with evidence)
     thinking: { type: "adaptive" },
     output_config: { effort: AI.effort.write, format: formatOf(ArticleBatch) },
     system: [{ type: "text", text: `You are the senior legal editor of ${CONFIG.name}.\n${STYLE}`, cache_control: { type: "ephemeral" } }],
@@ -347,7 +363,7 @@ const VERIFY_RULES = `Check each draft against the dossier, sentence by sentence
 function verifyParams(dossier, drafts) {
   return {
     model: M.verify,
-    max_tokens: 32000,
+    max_tokens: 128000,  // the verdict carries a full corrected copy of every draft
     thinking: { type: "adaptive" },
     output_config: { effort: AI.effort.verify, format: formatOf(Verdict) },
     system: [{ type: "text", text: `You are the fact-checker and chief sub-editor of ${CONFIG.name}. You are sceptical. ${STYLE}` }],
@@ -463,10 +479,11 @@ const guard = async (label, fn) => {
 // Stage 0-1 for one section: triage (fresh developments only), then Opus research. Returns a job or null.
 async function gather(section, mode, quota, extra = {}) {
   ensureBudget(`${section.label} ${mode}`);
-  const recent = existing.filter((a) => a.section === section.id && Date.parse(a.published) > Date.now() - 10 * 864e5);
+  const recent = existing.filter((a) => a.section === section.id && (CATCH_UP || Date.parse(a.published) > Date.now() - 10 * 864e5));
   const titles = recent.map((a) => a.title);
   let candidates = null;
-  if (mode === "fresh" && M.triage) {
+  // Listing pages show only the latest items, so a catch-up over weeks goes straight to research (with search).
+  if (mode === "fresh" && M.triage && !CATCH_UP) {
     candidates = await triage(section, titles);
     if (candidates && !candidates.length) { log(`${section.label}: triage found nothing that could reach the bar; Opus not called`); return null; }
     if (candidates) { candidates = candidates.slice(0, Math.min(AI.maxCandidatesPerSection ?? 4, quota + 1)); log(`${section.label}: triage flagged ${candidates.length} candidate(s)`); }
@@ -501,6 +518,7 @@ function gate(job, v) {
   if (pic) rec.image = { id: pic.id, alt: pic.alt, focus: pic.focus || "50% 50%", ...(pic.cutout ? { cutout: true } : {}) };
   if (rec.image && complianceFlags(rec).some((f) => f.id === "symbol-image")) { log(`  withheld "${rec.title}": image may show a national symbol or currency`); return null; }
   rec.status = "approved";
+  if (CATCH_UP) rec.catchUp = true;
   rec.review = { editor: "Automated standards check (AI)", at: new Date().toISOString(), flagsAcknowledged: flags.map((f) => f.id) };
   const final = validateArticle(rec);
   if (final.length) { log(`  withheld "${rec.title}": ${final.join("; ")}`); return null; }
@@ -517,7 +535,23 @@ const jobs = [];
 const dayNo = Math.floor(Date.parse(TODAY) / 864e5);
 const order = sections.map((_, i) => sections[(i + dayNo) % sections.length]);
 let asked = 0;
+if (CATCH_UP) {
+  for (const s of sections) {
+    const latest = existing.filter((a) => a.section === s.id && ["published", "approved"].includes(a.status))
+      .map((a) => a.eventDate).sort().at(-1);
+    const floor = new Date(Date.parse(TODAY) - MAX_DAYS * 864e5).toISOString().slice(0, 10);
+    const next = latest ? new Date(Date.parse(latest) + 864e5).toISOString().slice(0, 10) : floor;
+    sinceOf.set(s.id, next > floor ? next : floor);
+  }
+}
 for (const section of order) {
+  if (CATCH_UP) {
+    const quota = Number(args["per-section"] || 2);
+    log(`${section.label} [catch-up]: looking for up to ${quota} developments decided since ${sinceOf.get(section.id)}`);
+    const job = await guard(section.label, () => gather(section, "fresh", quota));
+    if (job) jobs.push(job);
+    continue;
+  }
   const left = SCHED.postsPerDay - countToday(() => true) - asked;
   if (left <= 0) { log(`Daily total of ${SCHED.postsPerDay} reached; ${section.label} waits for its turn`); continue; }
   const target = SCHED.sectionTargets[section.id] ?? 1;
@@ -533,7 +567,7 @@ for (const section of order) {
 // Pass 2: context pieces (explainers, trends, exam briefs), only on thin days and only for a limited number
 // of sections a day (most behind first), because every attempt costs an Opus research call.
 const freshJobs = jobs.length;
-if (!args["no-context"] && countToday(() => true) + freshJobs * 2 < SCHED.postsPerDay / 2) {
+if (!CATCH_UP && !args["no-context"] && countToday(() => true) + freshJobs * 2 < SCHED.postsPerDay / 2) {
   const nightSlots = Math.round(SCHED.postsPerDay * 8 / 24);
   const wantGlobal = countToday((a) => a.audience === "global") < nightSlots;
   const behind = sections

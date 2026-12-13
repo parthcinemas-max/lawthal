@@ -6,7 +6,19 @@ on:
     - cron: "7 15 * * *"     # research, verify, approve and schedule once a day (20:37 IST)
     - cron: "*/15 * * * *"   # rebuild every 15 minutes so new slots go live
   push: { branches: [main] }
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      catch_up:
+        description: "Catch up: research everything decided since each section's latest piece and publish it at once"
+        type: boolean
+        default: false
+      budget_inr:
+        description: "Spending limit for a catch-up run, in rupees (within the monthly cap)"
+        default: "2500"
+      per_section:
+        description: "Most pieces per section in a catch-up run"
+        default: "2"
+
 permissions: { contents: write, pages: write, id-token: write }
 jobs:
   # Research can take a few hours (writing and fact-checking run through the Batch API),
@@ -24,8 +36,13 @@ jobs:
       - name: Research, fact-check and schedule
         env: { ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}" }
         run: |
-          node scripts/research.mjs
-          node scripts/schedule.mjs
+          if [ "${{ inputs.catch_up }}" = "true" ]; then
+            node scripts/research.mjs --catch-up --budget-inr "${{ inputs.budget_inr }}" --per-section "${{ inputs.per_section }}"
+            node scripts/schedule.mjs --catch-up
+          else
+            node scripts/research.mjs
+            node scripts/schedule.mjs
+          fi
           git config user.name "newsroom-bot"
           git config user.email "newsroom-bot@users.noreply.github.com"
           git add content && git commit -m "Newsroom: new approved stories" || true

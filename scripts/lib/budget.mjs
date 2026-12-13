@@ -54,7 +54,10 @@ export function status() {
   const daysInMonth = new Date(Date.UTC(y, mo, 0)).getUTCDate();
   const daysLeft = daysInMonth - dd + 1;
   const spentBefore = m.usd - today.usd;
-  const allowance = Math.max(0, (budgetUsd() * AI.safetyMargin - spentBefore) / daysLeft);
+  let allowance = Math.max(0, (budgetUsd() * AI.safetyMargin - spentBefore) / daysLeft);
+  // A one-off run (such as a catch-up) may be given its own allowance, still within the monthly cap.
+  const runInr = Number(process.env.LAWTHAL_RUN_BUDGET_INR || 0);
+  if (runInr > 0) allowance = Math.min(Math.max(allowance, today.usd + runInr / AI.inrPerUsd), Math.max(0, budgetUsd() * AI.safetyMargin - spentBefore));
   return {
     month, monthUsd: m.usd, budgetUsd: budgetUsd(), todayUsd: today.usd, allowanceUsd: allowance,
     remainingTodayUsd: Math.max(0, allowance - today.usd),

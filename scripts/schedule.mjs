@@ -39,6 +39,14 @@ for (const a of list) {
     console.log(`expired (waited over ${maxQueueAgeHours}h)  ${a.slug}`);
   }
 }
+// Catch-up pieces (research.mjs --catch-up) fill a gap in coverage, so they go live at once,
+// a minute apart and most significant first, instead of waiting for the daily grid.
+if (process.argv.includes("--catch-up")) {
+  const now = Date.now();
+  list.filter((a) => a.status === "approved" && !a.publishAt && a.catchUp)
+    .sort((a, b) => (a.series?.id ?? "").localeCompare(b.series?.id ?? "") || (a.series?.part ?? 0) - (b.series?.part ?? 0) || (b.significance || 0) - (a.significance || 0))
+    .forEach((a, i) => { a.publishAt = toIst(new Date(now + i * 60000)); a.status = "published"; console.log(`${a.publishAt}  catch-up     ${a.slug}`); });
+}
 const taken = new Set(list.filter((a) => a.publishAt).map((a) => Date.parse(a.publishAt)));
 const queue = list.filter((a) => a.status === "approved" && !a.publishAt)
   .sort((a, b) => (a.series?.id ?? a.slug).localeCompare(b.series?.id ?? b.slug) || (a.series?.part ?? 0) - (b.series?.part ?? 0));
