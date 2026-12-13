@@ -78,7 +78,7 @@ for (const [name, fn] of Object.entries(SOURCES)) {
       if (/\s/.test(i.url)) i.url = encodeURI(i.url);
       i.id = id(i.source, i.url, i.title, i.date);
       const p = prev.get(i.id);
-      i.firstSeen = p?.firstSeen || (old.items.length ? now : "");   // the first ever run marks nothing as new
+      i.firstSeen = p ? (p.firstSeen || "") : (old.items.length ? now : "");   // the first ever run marks nothing as new
       items.push(i);
     }
     sources[name] = { ok: true, count: got.length };
