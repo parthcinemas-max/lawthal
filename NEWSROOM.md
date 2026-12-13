@@ -1,0 +1,54 @@
+# Lawthal newsroom: the daily Claude session
+
+Research and writing for Lawthal are done by Claude in a scheduled Claude session, on the publisher's Claude
+plan. **No paid API calls are made for research or writing.** The GitHub workflow only builds and deploys.
+
+The session runs once a day. It follows the same standard as the old API pipeline (`scripts/research.mjs`):
+the house style (`STYLE`) and the fact-check rules (`VERIFY_RULES`) in that file are the rules. Read both
+before starting, and `README.md` sections "The Lawthal lens" and "Evidence and bylines".
+
+## The run
+
+1. **Set up.** Clone the repository, run `npm ci`, and read `content/articles.json`, so that nothing already
+   covered is repeated. Note today's date in India (IST).
+
+2. **Screen.** For each section in `site.config.json` (Gujarat, Supreme Court, High Courts, GIFT City & IFSC,
+   SEZs; take them in a different order each day), read the listing pages in `sourcePages` and search the
+   web for **decided or issued** developments since the section's latest piece (at most 7 days back):
+   final judgments and orders, enacted Acts and rules, issued notifications and circulars. Never pending,
+   interim or reserved matters, drafts or consultation papers. Keep only what plausibly rates at least
+   `schedule.minSignificance` (8) out of 10 for legal significance and practical impact.
+
+3. **Research.** For each of up to `schedule.postsPerDay` (3) candidates, most significant first, read the
+   primary document itself (court website, Indian Kanoon, e-Gazette, IFSCA, RBI, SEBI, Department of
+   Commerce), the provisions it turns on, the earlier law it follows or changes, the commercial context, and
+   reputable commentary. Write a dossier to `content/dossiers/<date>-<section>-session.md`: numbered facts,
+   each with its **verbatim** quotation (5-30 words), URL, publication, byline as printed (or "no byline") and
+   date, then the analytical points under each lens. A development without a readable primary document,
+   or that cannot support 1,000 words of real analysis, is dropped.
+
+4. **Write.** Turn each dossier entry into a piece in the `content/articles.json` schema (look at an existing
+   piece for the shape): at least 1,000 words of analysis in at least seven Lawthal-lens sections, at most
+   1,800 words in all; every sentence a claim with a kind and evidence quoting the dossier exactly; key
+   points, "For corporates", "For students", a 3-question quiz with evidence, provisions, tags, sources with
+   publisher and byline. Choose `imageId` from `media/library.json` by the image rules in `README.md`.
+
+5. **Fact-check independently.** Give each draft and its dossier to a **separate agent** that has not seen
+   the writing, with `VERIFY_RULES` as its brief. It returns the corrected piece, `verified`,
+   `complianceOk`, a re-rated `significance` and its list of problems. Fix and re-check, or drop the piece.
+   Never mark a piece verified yourself.
+
+6. **Gate and schedule.** Put the checked pieces in a JSON array and run
+   `node scripts/newsroom-add.mjs <pieces.json> <dossier.md>`. Only pieces that pass every gate are saved.
+   Then run `node scripts/schedule.mjs` and `node scripts/validate.mjs`.
+
+7. **Publish.** Commit `content/` with the message `Newsroom (Claude session): <n> new pieces` and push to
+   `main`. The site rebuilds within 15 minutes.
+
+Accuracy before volume: a day with no piece is acceptable; a wrong fact is not. If nothing clears the bar,
+commit nothing.
+
+## Grievances
+
+Grievances are acknowledged and decided by `scripts/grievance.mjs` on GitHub Actions, not in this session.
+If a piece has `takedown` set, never republish or rewrite it in this session.

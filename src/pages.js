@@ -38,7 +38,8 @@ ${p.publisherName ? `<p>${cfg.name} is founded and published by ${p.publisherNam
     grievance: { title: "Grievance redressal", body: `
 <p>If you have a grievance about any content on ${cfg.name}, including a concern about accuracy, privacy, a reporting restriction or a court order, please contact our Grievance Officer.</p>
 <dl class="kv"><dt>Grievance Officer</dt><dd>${g.name}</dd><dt>Email</dt><dd>${g.email}</dd><dt>Telephone</dt><dd>${g.phone}</dd><dt>Address</dt><dd>${p.address}</dd></dl>
-<p>We acknowledge every grievance within 24 hours and aim to resolve it within 15 days, in line with the timelines under the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021. Where a court order or a lawful direction requires content to be removed or modified, we act on it promptly.</p>` },
+<p>We acknowledge every grievance within 24 hours and aim to resolve it within 15 days, in line with the timelines under the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021. Where a court order or a lawful direction requires content to be removed or modified, we act on it promptly.</p>
+<p>Every message to this address receives an automatic acknowledgement with a reference number. Grievances are decided by an AI system acting for the Grievance Officer, applying the Code of Ethics and this site's editorial policy; where a complaint is credible and the answer is uncertain, the piece is withdrawn as a precaution while it is reviewed. You may reply to any decision to ask for it to be reviewed by the publisher.</p>` },
     corrections: { title: "Corrections", body: `
 <p>We correct factual errors promptly and transparently. Corrected pieces carry a note stating what was changed and when. To report an error, write to ${p.contactEmail} with the piece's link and the source that shows the correct position.</p>` },
     privacy: { title: "Privacy", body: `

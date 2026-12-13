@@ -4,7 +4,13 @@ Daily **deep analysis** (not news) of decided developments in Gujarat's courts, 
 of India, GIFT City and its IFSC, and India's Special Economic Zones, for global corporates,
 competitive-exam aspirants and law students.
 
-## How it works
+## Who does the work (from 13 December 2026)
+
+- **Research and writing:** Claude, in a daily scheduled Claude session on the publisher's Claude plan, following `NEWSROOM.md`. No paid API calls. `scripts/research.mjs` (the old API pipeline) is kept for reference and for its house style and fact-check rules, but nothing runs it.
+- **Build and deploy:** `.github/workflows/publish.yml`, every 15 minutes and on every push.
+- **Grievances:** `.github/workflows/grievance.yml` runs `scripts/grievance.mjs` every 15 minutes: an acknowledgement within minutes, a decision within 15 days. Decisions use the API (a few rupees each, only when a grievance arrives).
+
+## How it works (the original API pipeline)
 
 ```
 research.mjs  ->  schedule.mjs  ->  build.mjs  ->  dist/  (static site)

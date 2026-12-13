@@ -1,0 +1,37 @@
+# Grievance desk (rule 10, IT Rules 2021): acknowledges every message to the grievance mailbox within
+# minutes and decides each grievance well inside 15 days. See scripts/grievance.mjs.
+# Needs repository secrets MAIL_PASSWORD (the mailbox password) and ANTHROPIC_API_KEY (decisions only).
+# Optional: NOTIFY_EMAIL (gets a copy of every decision).
+name: grievances
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+permissions: { contents: write, actions: write }
+concurrency: { group: grievances, cancel-in-progress: false }
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - name: Acknowledge and decide
+        env:
+          MAIL_USER: contact@lawthal.com
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+        run: node scripts/grievance.mjs
+      - name: Record takedowns
+        run: |
+          git config user.name "grievance-desk"
+          git config user.email "contact@lawthal.com"
+          if ! git diff --quiet content; then
+            git add content && git commit -m "Grievance desk: piece withdrawn"
+            git pull --rebase && git push
+            gh workflow run publish.yml
+          fi
+        env: { GH_TOKEN: "${{ github.token }}" }
