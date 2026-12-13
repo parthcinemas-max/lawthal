@@ -61615,5 +61615,2670 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:15:00+05:30"
+  },
+  {
+    "title": "FinTech sandboxes in GIFT IFSC: the law as at 13 December 2026",
+    "shortTitle": "GIFT IFSC FinTech sandboxes",
+    "dek": "IFSCA's 2026 Framework folds regulatory, innovation, inter-operable and cross-border sandboxes into one limited-use authorisation, with remote testing, an 18-month ceiling and an archived grant scheme.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA FinTech Sandbox Framework, Circular eF.No.: 505/IFSCA-FTec0FTEF/1/2023 dated March 16, 2026; IFSCA (FinTech Incentive) Scheme, 2022, Notification No. IFSCA/2021-22/GN/022 dated 2nd February, 2022",
+    "section": "gift-city",
+    "audience": "india",
+    "format": "Guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, section 12",
+      "IFSCA FinTech Sandbox Framework (Circular eF.No.: 505/IFSCA-FTec0FTEF/1/2023, 16 March 2026), clauses 2, 3, 5, 7, 9-16, 20-29, 32, 34, 40, 42-47 and Appendix 1",
+      "IFSCA FinTech Sandbox Framework, 2026 - Frequently Asked Questions",
+      "Inter-operable Regulatory Sandbox: Standard Operating Procedure (12 October 2022) and FAQs (17 September 2025)",
+      "IFSCA (FinTech Incentive) Scheme, 2022 (Notification No. IFSCA/2021-22/GN/022, 2 February 2022), paras 1, 2, 6 and 7; Guidelines (F. No. 389/IFSCA/FIP/2021-22, 12 September 2022), paras 8.4-8.5",
+      "IFSCA Fee Circular IFSCA-DTFA/1/2026 (2 March 2026), Part 5, row A(i), and Corrigendum IFSCA-DTFA/2/2026 (13 March 2026)"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "FinTech",
+      "regulatory sandbox",
+      "innovation sandbox",
+      "IoRS",
+      "FinTech Bridge",
+      "FinTech Incentive Scheme"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA FinTech Sandbox Framework (Circular eF.No.: 505/IFSCA-FTec0FTEF/1/2023)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a85390cf&fileName=IFSCA_FinTech_Sandbox_Framework_20260316_0338.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-16"
+      },
+      {
+        "title": "IFSCA FinTech Sandbox Framework, 2026 - Frequently Asked Questions (FAQs)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7dd09f22&fileName=FAQs_on_IFSCA_FinTech_Sandbox_Framework_20260807_0712.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-06-10"
+      },
+      {
+        "title": "Inter-operable Regulatory Sandbox: FAQs",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=21626bde60601ef44a0ed02201d36d8b&fileName=Inter_Operable_Regulatory_Sandbox____FAQs_20250917_1200.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-09-17"
+      },
+      {
+        "title": "Inter-operable Regulatory Sandbox: Standard Operating Procedure",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30e6192&fileName=standard-operating-procedure-for-inter-operable-regulatory-sandbox-iors-12102022043007.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2022-10-12"
+      },
+      {
+        "title": "International Financial Services Centres Authority (FinTech Incentive) Scheme, 2022 (Notification No. IFSCA/2021-22/GN/022)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30c6181&fileName=29-ifsca-fintech-incentive-scheme-202225042022010125.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2022-02-02"
+      },
+      {
+        "title": "Guidelines for implementation of the IFSCA (FinTech Incentive) Scheme, 2022 (F. No. 389/IFSCA/FIP/2021-22)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30e1e73&fileName=guidelines-of-ifsca-fintech-incentive-scheme_202212092022060813.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2022-09-12"
+      },
+      {
+        "title": "Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme (Circular IFSCA-DTFA/1/2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a810d93a&fileName=02_03_2026_IFSCA_Fee_Circular_FY_2026_27_20260302_0641.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-02"
+      },
+      {
+        "title": "Corrigendum to the Fee Circular dated March 02, 2026 (Circular IFSCA-DTFA/2/2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a84dfe0b&fileName=Corrigendum_to_the_Fee_Circular_dated_March_02__2026_20260313_0737.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-13"
+      },
+      {
+        "title": "Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or seeking guidance under the Informal Guidance Scheme (Circular IFSCA-DTFA/1/2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f318bf64&fileName=ifsca-fee-circular-08apr202508042025073502.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-08"
+      },
+      {
+        "title": "Framework for FinTech Entity in the International Financial Services Centres (IFSCs) (F.No. 521/IFSCA/FinTech/FE Framework/2022-23)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30c825a&fileName=fe-framework_27-04-202227042022122844.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2022-04-27"
+      },
+      {
+        "title": "FinTech",
+        "url": "https://ifsca.gov.in/Pages/Contents/FinTech",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The IFSCA FinTech Sandbox Framework, issued by circular on 16 March 2026, lets an applicant obtain a Limited Use Authorisation as a FinTech Sandbox Entity (FSE) to develop or test a financial technology idea, product or solution under IFSCA's oversight.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "obtaining Limited Use Authorisation as FinTech Sandbox Entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "comes into effect immediately from March 16, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It offers four routes: the IFSCA FinTech Regulatory Sandbox (FRS), the IFSCA FinTech Innovation Sandbox (FIS), the Inter-Operable Regulatory Sandbox (IoRS) and the Overseas Regulatory Referral Mechanism.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Regulatory Sandbox, Innovation Sandbox, Inter-Operable Regulatory Sandbox, and Overseas Regulatory Referral Mechanisms",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FRS is live testing with a limited set of real customers, while the FIS is testing in isolation from the live market.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "live testing environment with a limited set of real customers",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Testing in isolation from the live market",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Indian applicants include DPIIT-registered FinTech start-ups and entities regulated by a domestic financial sector regulator.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "DPIIT-registered FinTech start-ups, entities regulated by a Domestic Financial Sector Regulator",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign applicant must not be based, incorporated or operating in a jurisdiction that FATF has identified as a high-risk jurisdiction subject to a call for action.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "'High-Risk Jurisdiction subject to a Call for Action'",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Before applying, an applicant must consider whether the TechFin and Ancillary Services Regulations, 2025 suit its product.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Services Authority (TechFin and Ancillary Services) Regulations, 2025",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2026 Framework is a circular, not a regulation, and took effect on the day it was issued.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "comes into effect immediately from March 16, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It supersedes all earlier sandbox provisions, which IFSCA's FAQs identify as including the FinTech Entity Framework of 27 April 2022 and the Framework for Regulatory Sandbox of 2020.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "FinTech Entity Framework, 2022 and Framework for Regulatory Sandbox 2020 stand superseded",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An entity already holding a valid limited use authorisation under the 2022 framework stays under that framework until its authorisation expires.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "till the validity of their existing limited use authorisation",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The IoRS runs under a Standard Operating Procedure in which RBI's FinTech Department is the nodal point for receiving applications.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "FinTech Department of RBI shall act as nodal point for receiving applications under IoRS",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's IoRS FAQs of 17 September 2025 describe the mechanism as a single window for testing hybrid products that fall under more than one financial sector regulator.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "a common window for innovators to test hybrid financial products/ services",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Grants sat in a separate instrument, the IFSCA (FinTech Incentive) Scheme, 2022, notified on 2 February 2022 under section 12 of the IFSCA Act, with implementing guidelines issued on 12 September 2022.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Gandhinagar, the 2nd February, 2022 No. IFSCA/2021-22/GN/022.—In exercise of the power under section 12",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "F. No. 389/IFSCA/FIP/2021-22 September 12, 2022 Subject: Guidelines for implementation of the IFSCA (FinTech Incentive) Scheme, 2022",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The proposal must link to an activity IFSCA regulates, such as finance companies, aircraft or ship leasing and payment services.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Finance Company, Aircraft or Ship Leasing, Payment Services (PSs)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Applications run in two stages, and a Final Application can be filed only after a Preliminary Application has been accepted.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "without a prior accepted Preliminary Application",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On a Final Application, IFSCA may grant in-principle approval within 60 days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "'In-Principle Approval' within sixty (60) days",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Any relaxation of regulatory requirements is decided case by case: IFSCA may grant it, refuse it or grant it with modifications.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "grant, refuse, or grant with modifications such relaxations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the fee circular of 2 March 2026, an FE-Sandbox applicant pays an application fee of USD 100, a Limited Use Authorisation fee of USD 1,000 and USD 1,000 for an extension.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "i. FE - Sandbox $100 $1,000 $1,000 N.A. Nil Nil",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Rather than fixing capital or staffing thresholds, the Framework works through Boundary Conditions written into each authorisation letter, which may limit duration, customer type, transactions and geography.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "restrictions on duration, customer type, transaction, and geographic scope",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "FIS testing requires no physical presence in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Under FIS: Physical presence is not required",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the FRS, physical presence becomes mandatory where testing involves holding customer funds, or where IFSCA so directs.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "mandatory if testing involves holding customer funds",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "or as directed by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Testing Stage lasts at most 12 months, extendable by six months at IFSCA's discretion.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a maximum duration of twelve (12) months",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "further six (06) months at the discretion",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Before engaging users, an FRS entity must obtain their express written consent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "express written consent before engaging users",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "FIS entities are exempt from those user-consent and compensation provisions and from the currency and accounts clause.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the user consent and compensation disclosure requirements (clause 20) and the books of accounts and currency requirements (clause 28)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under the IoRS, Indian FinTechs with global ambitions and foreign FinTechs seeking entry into India apply with IFSCA as Principal Regulator.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "IFSCA shall serve as the Principal Regulator for all such applications",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "applications from foreign FinTechs seeking entry into India or Indian FinTechs with global ambitions are eligible to participate. For such cases, IFSCA, shall act as the PR.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For other hybrid products, the Principal Regulator is the regulator covering the product's dominant feature, assessed with greater weight on the number of relaxations sought.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the regulator under whose remit the dominant/ majority feature of the product falls",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The number of relaxations sought for the product during the testing process, with greater weightage given to the latter.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where SEBI is an Associate Regulator, an unregistered applicant may participate through an arrangement with a SEBI-registered entity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the unregistered applicant may get into a MoU or any other arrangement with a SEBI registered entity to participate in IoRS",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IoRS application is a single form sent to RBI, carries no application fee and is accepted on tap throughout the year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "submitting a single application form to the Coordination Group hosted by the FinTech Department, RBI",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "No, there is no application fee for applying to IoRS.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "applications are accepted on an ‘On-Tap’ basis throughout the year",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "During testing, an FSE files a monthly status report before the 10th of the following month and a final report within 30 days after the Testing Stage ends.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "before the 10th of every succeeding month",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Within thirty (30) days of expiry of the Testing Stage, the FSE must submit a final report",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It must keep records of its tests for seven years after exit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "maintain such records for a period of seven years",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The authorisation and every relaxation expire at the end of the Testing Stage.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall expire at the end of the Testing Stage",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA may revoke the authorisation on listed grounds, including an insolvency or liquidation order against the entity or its parent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "insolvency or liquidation process that has been passed against it or its parent",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An FRS entity must transact only in the foreign currencies listed in the First Schedule of the IFSCA (Banking) Regulations, 2020, though it may meet administrative expenses in rupees.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "transact only in the foreign currency as specified in the First Schedule",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "defray their administrative expenses in INR account",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because clause 28 does not apply to the FIS, an innovation-sandbox entity is not bound by these currency and accounting requirements.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the user consent and compensation disclosure requirements (clause 20) and the books of accounts and currency requirements (clause 28)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 16 March 2026 Framework replaced the 2022 FinTech Entity Framework and the 2020 regulatory sandbox circular with one instrument covering four sandbox routes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "FinTech Entity Framework, 2022 and Framework for Regulatory Sandbox 2020 stand superseded",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Regulatory Sandbox, Innovation Sandbox, Inter-Operable Regulatory Sandbox, and Overseas Regulatory Referral Mechanisms",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The record-keeping period rose from five years under the 2022 framework to seven years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "the FE shall maintain such records for a period of five years from the date of completion of testing/ exit from the sandbox",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "maintain such records for a period of seven years",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 12-month testing ceiling is unchanged; the 2022 text linked the six-month extension to the entity's request, while the 2026 text expressly places it at IFSCA's discretion.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "The duration of the sandbox testing stage shall be a maximum of twelve months which may be extended further by six months upon request of the FE.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "further six (06) months at the discretion",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The fee circular of 2 March 2026, applicable from FY 2026-27, cut the sandbox application fee from the USD 500 set in April 2025 to USD 100, leaving the authorisation and extension fees at USD 1,000 each.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "ii. FE - Sandbox $500 $1,000 $1,000 N.A. Nil Nil",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "i. FE - Sandbox $100 $1,000 $1,000 N.A. Nil Nil",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "It is reiterated that the Fee Circular dated March 02, 2026, shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A corrigendum of 13 March 2026 confirms that the April 2025 fee circular stands superseded, although the Framework still cites the April 2025 circular.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "the following circulars shall stand superseded: a. Circular IFSCA-DTFA/1/2025 dated April 08, 2025;",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in accordance with the IFSCA Fee Circular dated April 08, 2025",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IoRS FAQs of September 2025 confirm that IFSCA is Principal Regulator for foreign FinTechs seeking entry into India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "applications from foreign FinTechs seeking entry into India or Indian FinTechs with global ambitions are eligible to participate. For such cases, IFSCA, shall act as the PR.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FinTech Incentive Scheme was set to run for an initial three years, and IFSCA's FinTech page now lists it under 'Archives'.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall be operational for an initial period of three years from the date of commencement",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "Archives Sr. No . Title View 1 FinTech Entity Framework, 2022 2 IFSCA (FinTech Incentive) Scheme, 2022",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2026 Framework lowers the cost of a trial: testing can be remote unless customer money is held or IFSCA directs otherwise, and the application fee is now USD 100.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Under FIS: Physical presence is not required",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "mandatory if testing involves holding customer funds",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "or as directed by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "i. FE - Sandbox $100 $1,000 $1,000 N.A. Nil Nil",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The trade-off is certainty, because the operative limits sit in a bespoke authorisation letter and relaxations are case by case, so a business cannot know its testing perimeter until approval.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "restrictions on duration, customer type, transaction, and geographic scope",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "grant, refuse, or grant with modifications such relaxations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The sandbox is also a bounded stage, not a licence: the authorisation and every relaxation lapse when testing ends.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall expire at the end of the Testing Stage",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Of the four routes, only the IoRS part of the Framework spells out the step after a successful exit: seeking authorisation and regulatory dispensation before launch.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "for authorisation and seeking regulatory dispensation before launching",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a foreign FinTech, the IoRS makes IFSCA the Principal Regulator for a hybrid product that also touches domestic regulators, so IFSCA's own framework sets the testing period.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "applications from foreign FinTechs seeking entry into India or Indian FinTechs with global ambitions are eligible to participate. For such cases, IFSCA, shall act as the PR.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The testing phase duration will be as per the sandbox framework of the PR concerned.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The archived incentive scheme sits awkwardly with the new design, since its grants required the team to operate from the IFSC during the sandbox, while the FIS now needs no presence at all.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The FE or its project team or its implementation team shall operate from IFSC during the sandbox or accelerator period.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Under FIS: Physical presence is not required",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The texts read do not say whether grants remain available after the scheme's initial three-year period, or on what presence conditions any later grant would be made.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall be operational for an initial period of three years from the date of commencement",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "Archives Sr. No . Title View 1 FinTech Entity Framework, 2022 2 IFSCA (FinTech Incentive) Scheme, 2022",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The parent-insolvency revocation ground means group financial health travels into the sandbox, which matters for entities whose parent carries its own financial risk.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "insolvency or liquidation process that has been passed against it or its parent",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "The IFSCA FinTech Sandbox Framework of 16 March 2026 replaced the 2022 FinTech Entity Framework and the 2020 regulatory sandbox circular.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "comes into effect immediately from March 16, 2026",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "FinTech Entity Framework, 2022 and Framework for Regulatory Sandbox 2020 stand superseded",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Testing lasts up to 12 months, extendable by six months at IFSCA's discretion, and the authorisation and relaxations expire when it ends.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "a maximum duration of twelve (12) months",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "further six (06) months at the discretion",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "shall expire at the end of the Testing Stage",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Physical presence in GIFT IFSC is mandatory where FRS testing involves holding customer funds, or where IFSCA so directs; the FIS requires none.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "mandatory if testing involves holding customer funds",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "or as directed by the Authority",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "Under FIS: Physical presence is not required",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Foreign FinTechs seeking to test hybrid products in India use the IoRS with IFSCA as Principal Regulator.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "applications from foreign FinTechs seeking entry into India or Indian FinTechs with global ambitions are eligible to participate. For such cases, IFSCA, shall act as the PR.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The 2022 FinTech Incentive Scheme was set to run for an initial three years, and IFSCA now lists it under 'Archives'.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "shall be operational for an initial period of three years from the date of commencement",
+            "note": ""
+          },
+          {
+            "source": 10,
+            "quote": "Archives Sr. No . Title View 1 FinTech Entity Framework, 2022 2 IFSCA (FinTech Incentive) Scheme, 2022",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "The sandbox is built for a time-limited trial, not a permanent operation; the authorisation lapses at the end of testing.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "shall expire at the end of the Testing Stage",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Group structure matters, because an insolvency or liquidation order against the parent is a ground for revocation.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "insolvency or liquidation process that has been passed against it or its parent",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The FRS involves real customers and possible regulatory relaxations, while the FIS tests in isolation from the live market.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "live testing environment with a limited set of real customers",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "Testing in isolation from the live market",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "In the IoRS, the Principal Regulator is chosen by the product's dominant feature, weighted towards the number of relaxations sought.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "the regulator under whose remit the dominant/ majority feature of the product falls",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "The number of relaxations sought for the product during the testing process, with greater weightage given to the latter.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What is the maximum Testing Stage under the IFSCA FinTech Sandbox Framework, 2026, before any extension?",
+        "options": [
+          "Six months",
+          "Twelve months",
+          "Eighteen months",
+          "Twenty-four months"
+        ],
+        "answer": 1,
+        "why": "The FAQs state that the Testing Stage has a maximum duration of twelve months, extendable by six months at IFSCA's discretion.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "a maximum duration of twelve (12) months",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "further six (06) months at the discretion",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "When must an FRS entity establish physical presence in the IFSC?",
+        "options": [
+          "Always, from the date of application",
+          "Never",
+          "Where testing involves holding customer funds",
+          "Only after the Testing Stage ends"
+        ],
+        "answer": 2,
+        "why": "The FAQs state that physical presence is mandatory if FRS testing involves holding customer funds.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "mandatory if testing involves holding customer funds",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Who acts as Principal Regulator under the IoRS for a foreign FinTech seeking entry into India?",
+        "options": [
+          "RBI",
+          "SEBI",
+          "IFSCA",
+          "PFRDA"
+        ],
+        "answer": 2,
+        "why": "IFSCA's IoRS FAQs state that IFSCA acts as Principal Regulator for foreign FinTechs seeking entry into India.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "applications from foreign FinTechs seeking entry into India or Indian FinTechs with global ambitions are eligible to participate. For such cases, IFSCA, shall act as the PR.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "fintech-sandbox-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "513623228",
+      "alt": "Rows of servers in a data centre glowing with blue lights",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:29.037Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:13:00+05:30"
+  },
+  {
+    "title": "TechFin, ancillary and BATF service providers in GIFT City: the law as at 13 December 2026",
+    "shortTitle": "GIFT IFSC service providers",
+    "dek": "Two IFSCA regimes license the firms that support GIFT IFSC's financial sector. They now share fees and a reporting calendar but differ on legal form, resident clients and safeguards against diverting Indian business.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (TechFin and Ancillary Services) Regulations, 2025 (No. IFSCA/GN/2025/005, notified 8 July 2025, Gazette 10 July 2025), as amended by the (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/008, 5 May 2026); IFSCA (Book-keeping, Accounting, Taxation and Financial Crime Compliance Services) Regulations, 2024 (No. IFSCA/GN/2024/003, 4 June 2024; G.S.R. 394, 6 June 2024), as amended by the (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/002, 5 January 2026)",
+    "section": "gift-city",
+    "audience": "india",
+    "format": "Guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, section 3(1)(e)(xiv), section 12 and section 28(1)",
+      "IFSCA (TechFin and Ancillary Services) Regulations, 2025, regulations 3 to 13, 16, 18 and 20, and the First to Fourth Schedules",
+      "IFSCA (TechFin and Ancillary Services) (Amendment) Regulations, 2026: Chapter VA (regulations 10A to 10L) and the Fifth Schedule",
+      "IFSCA (Book-keeping, Accounting, Taxation and Financial Crime Compliance Services) Regulations, 2024, regulations 3 to 15, 18 and 19, and the First and Second Schedules",
+      "IFSCA (BATF) (Amendment) Regulations, 2026, omitting regulation 12",
+      "Ministry of Finance notification S.O. 291(E), 18 January 2024",
+      "IFSCA circulars of 28 June 2024, 3 July 2024, 31 July 2025, 2 and 13 March 2026, 21 May 2026 and 4 November 2026; guidance of 20 May 2026"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "TechFin",
+      "ancillary services",
+      "BATF",
+      "accounting",
+      "financial crime compliance",
+      "TCSP",
+      "guide"
+    ],
+    "sources": [
+      {
+        "title": "International Financial Services Centres Authority (TechFin and Ancillary Services) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=21626bde60601ef44a0ed022016f7de4&fileName=IFSCA_TAS__Regulations__2025_20250807_0557.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-07-10"
+      },
+      {
+        "title": "International Financial Services Centres Authority (TechFin and Ancillary Services) (Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=91427247c5628a865846d173bc325a3d&fileName=272322_20260512_0743.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-05-07"
+      },
+      {
+        "title": "Transition to IFSCA (TechFin and Ancillary Services) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=21626bde60601ef44a0ed02201607eb3&fileName=TAS_Circular_31072025_20250731_1222.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-07-31"
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs) under the IFSCA (TechFin and Ancillary Services) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=38fea9cc5969551d78bf00e6708f3312&fileName=Final_Draft_FAQs_under_TAS_regulations_dt_11_12_2025__2__20251218_0634.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-12-12"
+      },
+      {
+        "title": "Clarification on the fee structure applicable to existing Ancillary Service Providers and existing TechFin entity",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=91427247c5628a865846d173bc5fe460&fileName=Circular_Clarification_on_the_fee_structure_applicable_to_existing_Ancillary_Service_Providers_and_existing_TechFin_entit_20260521_0253.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-05-21"
+      },
+      {
+        "title": "Guidance on Availing of Voice broking services by IBUs from TechFin and Ancillary Service Providers registered with IFSCA",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=91427247c5628a865846d173bc5db18e&fileName=voice_broking_circular_approved__may_20__1__20260521_1041.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-05-20"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Book-keeping, Accounting, Taxation and Financial Crime Compliance Services) Regulations, 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31497c5&fileName=ifsca_batf-regulations-2024_gazette-notification10062024055855.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-06-06"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Book-keeping, Accounting, Taxation and Financial Crime Compliance Services) (Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=36ff47aaeb9222f627d166fe8622f80b&fileName=102_IFSCA__BATF___Amendment__Regulations_2026__1__20260112_0303.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-08"
+      },
+      {
+        "title": "Notification S.O. 291(E): book-keeping, accounting, taxation and financial crime compliance services notified as financial services",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f312bd9f&fileName=section-3-bat-notification24012024081629.pdf",
+        "publisher": "Ministry of Finance (Department of Economic Affairs)",
+        "byline": "",
+        "date": "2024-01-18"
+      },
+      {
+        "title": "Form and Manner for seeking registration and other requirements under IFSCA (Book-keeping, Accounting, Taxation and Financial Crime Compliance Services) Regulations, 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3156b7a&fileName=circular-dated-june-28-2024-under-ifsca-batfc-regulations-202428062024102041.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-06-28"
+      },
+      {
+        "title": "Fee structure for the entities undertaking or intending to undertake permissible activities under IFSCA (Book-keeping, Accounting, Taxation and Financial Crime Compliance Services) Regulations, 2024 in IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31574e7&fileName=circular-fees-for-batf-service-providers03072024074411.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-07-03"
+      },
+      {
+        "title": "FAQs for the IFSCA (Book-keeping, Accounting, Taxation and Financial Crime Compliance Services) Regulations, 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f315eb8f&fileName=frequently-asked-questions-02-12-202405122024015409.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-08-13"
+      },
+      {
+        "title": "Corrigendum to the Fee Circular dated March 02, 2026 (Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a84dfe0b&fileName=Corrigendum_to_the_Fee_Circular_dated_March_02__2026_20260313_0737.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-13"
+      },
+      {
+        "title": "Reporting Norms for the TechFin and Ancillary Service Providers, Global In-House Centres and Book-keeping, Accounting, Taxation and Financial Crime Compliance Service Providers",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=850da50e42b9c192894a42a7d2cd0aed&fileName=Reporting_Formats_for_TechFin_and_Ancillary_Services_Provider__BATF_Services_Providers_and_Global_In_house_Centres_in_IFSCs_20261104_0640.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-11-04"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Two sets of IFSCA regulations govern firms in GIFT IFSC that sell support services to the financial sector rather than financial products.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a regulatory framework for TechFins and Ancillary Services Providers",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "In exercise of the powers conferred by sub-clause (xiv) of clause (e) of sub-section (1) of section 3",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The TechFin and Ancillary Services (TAS) Regulations, 2025 provide a regulatory framework for TechFins and ancillary service providers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a regulatory framework for TechFins and Ancillary Services Providers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The book-keeping, accounting, taxation and financial crime compliance (BATF) regime covers four services that the Central Government notified as financial services in January 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "the Central Government hereby notifies the following as financial services, namely",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "New Delhi, the 18th January, 2024",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "collectively mean book-keeping, accounting, taxation and financial crime compliance services",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Taxation services, for instance, cover tax consultation, preparation and planning.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "means services of tax consultation, tax preparation or tax planning",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Both regimes are built for export: clients must in general be non-residents, a term each regime extends to entities inside the IFSC.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "only to an Intermediary or a Service Recipient, who is a Non-resident",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall also include financial institutions in an International Financial Service Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "shall also include units in International Financial Service Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The boundary between them is drawn by exclusion, since a TAS provider may not undertake activities regulated under any other IFSCA framework.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall not undertake any of the services specified in the Third Schedule",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Activities which are regulated under any regulations or framework issued by IFSCA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's TAS FAQs nonetheless place software platforms on which BATF services are performed inside TAS.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "software/technology platform on which accounting, bookkeeping, taxation, and financial crime compliance services are performed",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "are covered under IFSCA ( TechFin and Ancillary Services) Regulations, 2025",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The TAS Regulations were published in the Gazette of India on 10 July 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "No. 493] NEW DELHI, THURSDAY, JULY 10, 2025",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The TAS (Amendment) Regulations, 2026, published on 7 May 2026, added rules for Trust and Company Services Providers (TCSPs) serving leasing activities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "No. 307] NEW DELHI, THURSDAY, MAY 7, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "to undertake Trust and Company Services Provider services for leasing activities permitted by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA supplemented the TAS text with a transition circular of 31 July 2025, FAQs of 12 December 2025 and a fee clarification of 21 May 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "All the pending applications under the existing frameworks, as on the date of notification of TAS Regulations, shall be processed in accordance with the provisions of TAS Regulations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "These FAQs are not interpretation of law.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the fee structure specified for TAS Providers under the Fee Circular also applies to the existing ASP and existing TechFin entities continuing their operations pursuant to the transition provisions",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The BATF Regulations were published on 6 June 2024 and amended by the BATF (Amendment) Regulations, 2026, published on 8 January 2026 and in force on publication.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "were published in the Gazette of India, Extraordinary, vide number G.S.R. 394, dated 06th June, 2024",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "No. 22] NEW DELHI, THURSDAY, JANUARY 8, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "They shall come into force on the date of their publication in the Official Gazette.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The four services were notified as financial services by Ministry of Finance notification S.O. 291(E) of 18 January 2024, issued under section 3(1)(e)(xiv) of the IFSCA Act, 2019.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "the Central Government hereby notifies the following as financial services, namely",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "In exercise of the powers conferred by sub-clause (xiv) of clause (e) of sub-section (1) of section 3",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "New Delhi, the 18th January, 2024",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular of 28 June 2024 prescribes the application form.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "The application form for seeking registration under the BATF Regulations is annexed to this circular as Annexure-1",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Both regimes now share the Fee Circular of 2 March 2026, as corrected on 13 March 2026, and a common reporting circular of 4 November 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "It is reiterated that the Fee Circular dated March 02, 2026, shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "i. BATF Service Providers $1,000 Registration $2,500 Annual fee $2,500 Nil",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "i. $1,000 Registration $2,500 Annual fee $2,500 Nil",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "the International Financial Services Centres Authority (the ‘Authority’) hereby specifies the following reporting norms for the regulated entities under the aforementioned regulations",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "No entity may begin TechFin or ancillary operations in the IFSC without a certificate of registration under the TAS Regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "to obtain a Certificate of Registration (“CoR”), before commencing its operations in the IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Eligible applicants include IFSC companies and LLPs, branches of companies or LLPs incorporated in India or abroad, and partnership firms whose partners all belong to a professional body established by an Act of Parliament.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Companies or Limited Liability Partnerships (“LLPs”) incorporated in IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Branches of companies or LLPs incorporated outside IFSC (i.e. India or from foreign jurisdiction).",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "All partners are members of a professional body or institute established under an Act of Parliament",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "After in-principle approval the applicant has 180 days, unless extended, to meet the conditions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "within a period of one hundred eighty (180) days, unless extended by the Authority",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The BATF regime is narrower on form, admitting only a company or LLP set up in GIFT IFSC, so the branch route is not available.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "set up in IFSC either in the form of a Company or Limited Liability Partnership",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "in the form of a Company or LLP in GIFT-IFSC can undertake BATF services",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Branches of companies or LLPs incorporated outside IFSC (i.e. India or from foreign jurisdiction).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under both regimes the promoters must come from a jurisdiction not identified in FATF's public statement as a high-risk jurisdiction subject to a call for action.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "in its public statement as “High-Risk Jurisdictions subject to a call for action",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "shall be from a jurisdiction which has not been identified in the public statement",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A TCSP must be an IFSC company or LLP; an existing TAS provider needs separate approval and must declare that it will keep its TCSP work at arm's length.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The applicant shall be an entity incorporated as a company or limited liability partnership in the IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "shall seek separate approval from the Authority to undertake Trust and Company Services Provider Services",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "maintain an arm’s length relationship between its activities as Trust and Company Services Provider and other services",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under regulation 7 of the TAS Regulations, directors or partners and controlling shareholders, among others, must be fit and proper at all times.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "directors/ partners/ designated partners, and controlling shareholders are ‘fit and proper’ persons, at all times",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A TAS provider's principal officer and compliance officer must be full-time employees based in the IFSC, though a provider serving only its IFSC group entities may, with approval, dispense with the principal officer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Both PO and CO must be full-time employees and based out of IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a principal officer is optional subject to the approval of the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "BATF principal and compliance officers need qualifications such as CA or CS and five and three years' experience respectively.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "A professionally qualified Chartered Accountant (CA), Company Secretary (CS)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "not less than five (5) years and three (3) years, respectively",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A BATF principal officer offering financial crime compliance needs a specialist qualification in that field.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "who is providing Financial Crime Compliance Services, shall also hold relevant qualification",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The TAS First Schedule lists ancillary services that include voice broking for banking services.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(xxiv). Voice broking for banking services;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Second Schedule lists technology services such as cyber security and cyber risk management.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "cyber security architecture and cyber risk management services",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A TAS provider may serve residents only for the limited purpose of setting up their office.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "for the limited purpose of setting up of their office",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "BATF adds anti-diversion safeguards: the provider's IFSC business may not be set up by splitting up a business already existing in India, and contracts may not be transferred from Indian group entities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "applicant shall ensure that their business in IFSC is not set up either by-",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Splitting up of business already in existence in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Provided further that the units shall not offer the services by way of transferring or receiving of existing contracts or work arrangements from their group entities in India.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Staff moved from Indian group entities may not exceed 20% of the workforce, a test applied every year for ten consecutive years, and no assets may be transferred from Indian group entities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "do not exceed 20% of the total employees employed with the BATF Service Provider",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "every year for ten (10) consecutive financial years",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "There should not be any transfer of assets from any of the Group Entities in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The BATF FAQs add that sub-contracting work back to India is not envisaged.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "further outsourcing and sub-contracting of services to domestic India is not envisaged.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A TCSP must also hold professional indemnity cover.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall maintain professional indemnity insurance cover, commensurate with the scale and risk profile of its business",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The circular of 4 November 2026 sets one reporting calendar for TAS and BATF providers: a monthly return by the 10th, a quarterly compliance certificate by the 15th of the first month of the next quarter, and an annual return by 31 May.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "Monthly Reporting Format Latest by 10th of Succeeding Month",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "Quarterly Certificate of Compliance Latest by 15th of First Month of the Succeeding Quarter",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "Annual Reporting Format Latest by 31st May of Succeeding Year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Audited financial statements are due by 30 September, notice of material changes within 30 days, and an independent professional's compliance certificate by 31 May, all sent by email.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "Audited Annual Financial Statements of the Latest by 30th September",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "Material changes, if any, in the information furnished Within 30 days from the",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "Certificate of Compliance issued by an independent Latest by 31st May of the",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "These reports/certificates/disclosures shall be submitted to the Authority by way of an email at fsssd-dot@ifsca.gov.in.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 14(3) of the BATF Regulations separately requires a certificate from an independent third-party professional within 90 days of the financial year's close.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "shall submit a certificate, issued by an independent third party",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "within ninety (90) days from the closure of each Financial Year",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "From FY 2026-27 the Fee Circular sets the same fees for both regimes: USD 1,000 on application, USD 2,500 on registration and a flat annual fee of USD 2,500.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "It is reiterated that the Fee Circular dated March 02, 2026, shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "i. BATF Service Providers $1,000 Registration $2,500 Annual fee $2,500 Nil",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "i. $1,000 Registration $2,500 Annual fee $2,500 Nil",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A conditional fee is added according to annual turnover, from nil below USD 1 million to USD 10,000 above USD 50 million.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "Annual Turnover Amount < $1 Mn. Nil >= $1 Mn. & < $5 Mn. $2,500",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": ">=$5Mn. & < $25Mn. $5,000 >=$25Mn. & <$50Mn. $7,500 > $50 Mn. $10,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "the Regulated Entity shall pay the conditional recurring fee in addition to the flat recurring fee, wherever applicable",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The registration fee is payable within 15 days of IFSCA's intimation of in-principle approval, and in later years the flat fee falls due on 1 April and is payable by 30 April.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "the applicant shall, within 15 days of such intimation, pay the applicable fee before the grant of licence, registration, recognition or authorisation",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "the flat recurring fee shall become due on 01st of April and be paid by 30th of April",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Financial crime compliance needs its own activity-based registration under the BATF Regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "The entities which intend to undertake Financial Crime Compliance Services, must take separate activity-based registration under IFSCA (BATF) Regulations, 2024",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A TAS provider must keep manpower and infrastructure in the IFSC commensurate with its business.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "deploy adequate manpower and infrastructure in the IFSC, commensurate with its business operations",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Central Government's notification itself confines BATF services to non-residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Provided that the financial services shall be offered by units in an International Financial Service Centre regulated by the International Financial Services Centres Authority, to non-residents",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FEMA link lies in the client test: both regimes start from FEMA's person resident outside India and widen it to IFSC institutions or units.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a ‘person resident outside India’ as defined under the Foreign Exchange Management Act, 1999",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall also include financial institutions in an International Financial Service Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "A “non-resident” shall mean person resident outside India under Foreign Exchange Management Act, 1999",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "shall also include units in International Financial Service Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "BATF providers operate in specified foreign currencies and may keep an INR account only for administrative and statutory expenses.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "may undertake permissible activities in any of the following Specified Foreign Currencies",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "allowed to maintain INR account only for the purpose of administrative and statutory expenses",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Providers authorised under the earlier ancillary and FinTech frameworks had 12 months to obtain TAS registration, extendable to 24 months in all.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "may continue operations under the existing frameworks till the grant of CoR under the TAS Regulations, or 12 (twelve) months from the date of notification of the TAS Regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "but not exceeding twenty-four (24) months in aggregate",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The transition circular moved pending applications onto the new rules and let earlier in-principle approvals lapse if no certificate followed within 12 months.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "All the pending applications under the existing frameworks, as on the date of notification of TAS Regulations, shall be processed in accordance with the provisions of TAS Regulations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Provided that the validity of in-principle approval shall expire, if such entity fails to obtain the CoR within a period of 12 months",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs state that entities without a certificate by then have their approvals deemed invalid and must cease operating.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "will have their approvals or authorisations deemed invalid",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Such entities shall cease their operations under the old frameworks",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "In January 2026 the BATF amendment omitted regulation 12, the minimum office space of 60 sq. ft. per employee.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "In the principal regulations, regulation 12 shall stand omitted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "BATF Service Providers must ensure a minimum office space of 60 sq. ft. per employee in the IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In May 2026 IFSCA added the TCSP chapter, allowed IFSC banking units to use TAS-registered voice brokers, and applied the new fee schedule to existing ancillary and TechFin providers still in transition, with FY 2026-27 fees due by 31 May 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "No. 307] NEW DELHI, THURSDAY, MAY 7, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "to undertake Trust and Company Services Provider services for leasing activities permitted by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "IBUs are advised that they may, subject to satisfying the other conditions specified in Module 5, avail Voice broking services from entities registered as TechFin and Ancillary Service Providers",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the fee structure specified for TAS Providers under the Fee Circular also applies to the existing ASP and existing TechFin entities continuing their operations pursuant to the transition provisions",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "applicable fees for the Financial Year 2026-27 may be remitted to the Authority on or before May 31, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The common reporting norms followed on 4 November 2026, in force with immediate effect.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "the International Financial Services Centres Authority (the ‘Authority’) hereby specifies the following reporting norms for the regulated entities under the aforementioned regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "This Circular shall come into force with immediate effect.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The two regimes reflect different concerns: TAS is permissive on legal form and service range, while BATF is designed to stop existing Indian work migrating to the IFSC.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Branches of companies or LLPs incorporated outside IFSC (i.e. India or from foreign jurisdiction).",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "All partners are members of a professional body or institute established under an Act of Parliament",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "splitting up of business already in existence in India; or",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "do not exceed 20% of the total employees employed with the BATF Service Provider",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The BATF safeguards repeat provisos in the Central Government's own notification, which raises the question whether IFSCA's power to relax its regulations could reach conditions the notification itself imposes.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Provided further that the units shall not offer the services by way of transferring or receiving of existing contracts or work arrangements from their group entities in India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "relax the strict enforcement of any requirements of these regulations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A group offering both accounting and the software it runs on would straddle two registrations, and the BATF FAQs, addressing units that migrate from the ancillary framework, state that resource sharing between two IFSC units is not allowed after migration because of ring-fencing.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "software/technology platform on which accounting, bookkeeping, taxation, and financial crime compliance services are performed",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "are covered under IFSCA ( TechFin and Ancillary Services) Regulations, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "the agreement for resource sharing between two IFSC units is not allowed on account of ring-fencing",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "With identical fee schedules since FY 2026-27, cost no longer separates the regimes, though financial crime compliance still carries its own registration.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "i. BATF Service Providers $1,000 Registration $2,500 Annual fee $2,500 Nil",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "i. $1,000 Registration $2,500 Annual fee $2,500 Nil",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "The entities which intend to undertake Financial Crime Compliance Services, must take separate activity-based registration under IFSCA (BATF) Regulations, 2024",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Some guidance has not caught up: the BATF FAQs still state the omitted office-space rule and the 2024 per-activity registration fee of USD 5,000, and IFSCA's FAQs disclaim legal force.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "BATF Service Providers must ensure a minimum office space of 60 sq. ft. per employee in the IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "In the principal regulations, regulation 12 shall stand omitted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Registration Fee: USD 5,000 per activity",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "These FAQs are not interpretation of law.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "By December 2026 the 12-month TAS migration window has passed, so a provider authorised under the earlier frameworks and still without a certificate can rely only on an extension, which cannot exceed 24 months in aggregate.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "No. 493] NEW DELHI, THURSDAY, JULY 10, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "may continue operations under the existing frameworks till the grant of CoR under the TAS Regulations, or 12 (twelve) months from the date of notification of the TAS Regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "but not exceeding twenty-four (24) months in aggregate",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "will have their approvals or authorisations deemed invalid",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It is unclear how the 90-day deadline for the BATF certificate in regulation 14(3) sits with the circular's 31 May date for an independent certificate.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "within ninety (90) days from the closure of each Financial Year",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "Certificate of Compliance issued by an independent Latest by 31st May of the",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Resident clients mark another divide: TAS allows help to a resident setting up in the IFSC, while the BATF FAQs confine BATF services to non-residents, IFSC units included.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "for the limited purpose of setting up of their office",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "the Book-keeping, Accounting, Taxation and Financial Crime Compliance Services can only be provided to non-residents including the IFSC units.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The TCSP chapter goes further for leasing structures, allowing service to an IFSC special purpose vehicle even where a person resident in India benefits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "to a special purpose vehicle in the IFSC, where such special purpose vehicle is the primary service recipient",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for the benefit of, a person resident in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Firms choosing GIFT City therefore face a perimeter defined service by service, with the BATF transition for letter-of-continuation holders still running.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall not undertake any of the services specified in the Third Schedule",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Activities which are regulated under any regulations or framework issued by IFSCA",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "giving them 3 years time to migrate and seek registration under the BATF Regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "were published in the Gazette of India, Extraordinary, vide number G.S.R. 394, dated 06th June, 2024",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "TechFin and ancillary providers register under the TAS Regulations, 2025; book-keeping, accounting, taxation and financial crime compliance firms under the separate BATF Regulations, 2024.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "a regulatory framework for TechFins and Ancillary Services Providers",
+            "note": ""
+          },
+          {
+            "source": 8,
+            "quote": "the Central Government hereby notifies the following as financial services, namely",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "TAS accepts branches and professional partnership firms; BATF requires a company or LLP set up in the IFSC.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "Branches of companies or LLPs incorporated outside IFSC (i.e. India or from foreign jurisdiction).",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "All partners are members of a professional body or institute established under an Act of Parliament",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "set up in IFSC either in the form of a Company or Limited Liability Partnership",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Clients under both must generally be non-residents, and BATF bars diverting Indian business through workforce, asset and contract tests.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "only to an Intermediary or a Service Recipient, who is a Non-resident",
+            "note": ""
+          },
+          {
+            "source": 11,
+            "quote": "the Book-keeping, Accounting, Taxation and Financial Crime Compliance Services can only be provided to non-residents including the IFSC units.",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "do not exceed 20% of the total employees employed with the BATF Service Provider",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "There should not be any transfer of assets from any of the Group Entities in India",
+            "note": ""
+          },
+          {
+            "source": 8,
+            "quote": "Provided further that the units shall not offer the services by way of transferring or receiving of existing contracts or work arrangements from their group entities in India.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "From FY 2026-27 both pay USD 1,000 on application, USD 2,500 on registration and USD 2,500 a year plus a turnover-based fee.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 12,
+            "quote": "i. BATF Service Providers $1,000 Registration $2,500 Annual fee $2,500 Nil",
+            "note": ""
+          },
+          {
+            "source": 12,
+            "quote": "i. $1,000 Registration $2,500 Annual fee $2,500 Nil",
+            "note": ""
+          },
+          {
+            "source": 12,
+            "quote": "Annual Turnover Amount < $1 Mn. Nil >= $1 Mn. & < $5 Mn. $2,500",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A common reporting calendar has applied since 4 November 2026, and the BATF office-space rule was omitted in January 2026.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 13,
+            "quote": "the International Financial Services Centres Authority (the ‘Authority’) hereby specifies the following reporting norms for the regulated entities under the aforementioned regulations",
+            "note": ""
+          },
+          {
+            "source": 13,
+            "quote": "This Circular shall come into force with immediate effect.",
+            "note": ""
+          },
+          {
+            "source": 7,
+            "quote": "In the principal regulations, regulation 12 shall stand omitted.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "The choice between TAS and BATF follows the service offered, because TAS excludes activities regulated under other IFSCA frameworks.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "shall not undertake any of the services specified in the Third Schedule",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "Activities which are regulated under any regulations or framework issued by IFSCA",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Groups setting up BATF units face a ten-year limit on staff moved from Indian group entities and a bar on transferring contracts or assets.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 6,
+              "quote": "do not exceed 20% of the total employees employed with the BATF Service Provider",
+              "note": ""
+            },
+            {
+              "source": 6,
+              "quote": "every year for ten (10) consecutive financial years",
+              "note": ""
+            },
+            {
+              "source": 6,
+              "quote": "There should not be any transfer of assets from any of the Group Entities in India",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "Provided further that the units shall not offer the services by way of transferring or receiving of existing contracts or work arrangements from their group entities in India.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Existing ancillary and TechFin providers that missed the 12-month migration window depend on an extension from IFSCA.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "may continue operations under the existing frameworks till the grant of CoR under the TAS Regulations, or 12 (twelve) months from the date of notification of the TAS Regulations",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "but not exceeding twenty-four (24) months in aggregate",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "will have their approvals or authorisations deemed invalid",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The BATF regime shows a Central Government notification under section 3(1)(e)(xiv) of the IFSCA Act shaping the content of IFSCA's own regulations.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 8,
+              "quote": "In exercise of the powers conferred by sub-clause (xiv) of clause (e) of sub-section (1) of section 3",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "Provided further that the units shall not offer the services by way of transferring or receiving of existing contracts or work arrangements from their group entities in India.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Each regime defines a non-resident by reference to FEMA and then widens the term to IFSC institutions or units.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "a ‘person resident outside India’ as defined under the Foreign Exchange Management Act, 1999",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "shall also include financial institutions in an International Financial Service Centre",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "A “non-resident” shall mean person resident outside India under Foreign Exchange Management Act, 1999",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "shall also include units in International Financial Service Centre",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Which applicant can register under the TAS Regulations but not under the BATF Regulations?",
+        "options": [
+          "A company incorporated in GIFT IFSC",
+          "An LLP incorporated in GIFT IFSC",
+          "A branch of a company incorporated outside the IFSC",
+          "None; both regimes accept the same forms"
+        ],
+        "answer": 2,
+        "why": "The TAS FAQs list branches of companies or LLPs incorporated outside the IFSC as eligible, while the BATF Regulations require a company or LLP set up in the IFSC.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "Branches of companies or LLPs incorporated outside IFSC (i.e. India or from foreign jurisdiction).",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "set up in IFSC either in the form of a Company or Limited Liability Partnership",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What did the BATF (Amendment) Regulations, 2026 do?",
+        "options": [
+          "Raised the registration fee",
+          "Omitted regulation 12 on minimum office space",
+          "Allowed services to residents",
+          "Removed the 20% workforce limit"
+        ],
+        "answer": 1,
+        "why": "The amendment omitted regulation 12, which had required office space of at least 60 sq. ft. per employee.",
+        "evidence": [
+          {
+            "source": 7,
+            "quote": "In the principal regulations, regulation 12 shall stand omitted.",
+            "note": ""
+          },
+          {
+            "source": 11,
+            "quote": "BATF Service Providers must ensure a minimum office space of 60 sq. ft. per employee in the IFSC.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "By when must the monthly return be filed under the reporting circular of 4 November 2026?",
+        "options": [
+          "The 10th of the succeeding month",
+          "The 15th of the succeeding month",
+          "30 April",
+          "31 May"
+        ],
+        "answer": 0,
+        "why": "The circular sets the monthly reporting format as due by the 10th of the succeeding month.",
+        "evidence": [
+          {
+            "source": 13,
+            "quote": "Monthly Reporting Format Latest by 10th of Succeeding Month",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "techfin-ancillary-and-batf-services-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "1201915122",
+      "alt": "A white calculator and a magnifying glass on black",
+      "focus": "45% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:29.194Z",
+      "flagsAcknowledged": [
+        "pending-matter"
+      ]
+    },
+    "publishAt": "2026-12-13T23:14:00+05:30"
   }
 ]
