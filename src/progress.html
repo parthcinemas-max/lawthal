@@ -69,7 +69,10 @@ const DESKS=[
  ["F","Gujarat High Court & tribunals","2026-12-13T16:42:00Z"],
  ["G","GIFT City & IFSC","2026-12-13T16:46:00Z"],
  ["G2","GIFT City commentary (every official update)","2026-12-13T17:10:00Z"],
- ["H","SEZ commentary","2026-12-13T16:56:00Z"]];
+ ["H","SEZ commentary","2026-12-13T16:56:00Z"],
+ ["GA","GIFT City guides: funds & capital markets","2026-12-13T17:14:00Z"],
+ ["GB","GIFT City guides: banking, finance, insurance, bullion","2026-12-13T17:18:00Z"],
+ ["GC","GIFT City guides: tax, FEMA, set-up, compliance","2026-12-13T17:22:00Z"]];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const ist=d=>new Date(d).toLocaleString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
@@ -87,7 +90,7 @@ async function load(){
   const msgs=Array.isArray(commits)?commits.map(c=>c.commit.message.split("\n")[0]):[];
   const names=Array.isArray(logs)?logs.map(f=>f.name):[];
   $("desks").innerHTML=DESKS.map(([id,label,start,off])=>{
-   const n=msgs.filter(m=>new RegExp(`^(Archive desk|Desk) ${id}\\b`).test(m)).reduce((s,m)=>s+(+(m.match(/(\d+) new piece/)||[])[1]||0),0);
+   const n=msgs.filter(m=>new RegExp(`^(Archive desk|Guides desk|Desk) ${id}\\b`).test(m)).reduce((s,m)=>s+(+(m.match(/(\d+) new piece/)||[])[1]||0),0);
    const done=names.some(x=>x.includes(`desk-${id}.`));
    const st=off?["off","Stopped"]:done?["done","Finished"]:Date.now()>=Date.parse(start)?["run","Writing"]:["","Starts "+ist(start)];
    return `<div class="desk"><div><strong>Desk ${id}</strong> · ${esc(label)}<span>${n} piece${n==1?"":"s"} pushed</span></div><span class="pill ${st[0]}">${st[1]}</span></div>`}).join("");
