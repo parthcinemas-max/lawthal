@@ -64280,5 +64280,3812 @@
       ]
     },
     "publishAt": "2026-12-13T23:14:00+05:30"
+  },
+  {
+    "slug": "gift-city-guide-aml-cft-kyc-ifsc",
+    "title": "AML, CFT and KYC in GIFT IFSC: who is covered, key officers, due diligence and FIU-IND reporting",
+    "shortTitle": "AML and KYC in IFSC",
+    "dek": "How IFSCA's anti-money-laundering Guidelines, as updated to 3 August 2026, apply to regulated entities in GIFT City, who is exempt, and what changed in 2025-26.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (AML, CFT and KYC) Guidelines, 2022, as updated on 3 August 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "statutes": [
+      "Prevention of Money-laundering Act, 2002, Chapter IV",
+      "Prevention of Money-laundering (Maintenance of Records) Rules, 2005, rules 3, 7, 8, 9(14)",
+      "International Financial Services Centres Authority Act, 2019, sections 12 and 13",
+      "Unlawful Activities (Prevention) Act, 1967, section 51A",
+      "Income-tax Rules, 1962, rules 114F, 114G and 114H"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "AML",
+      "CFT",
+      "KYC",
+      "PMLA",
+      "FIU-IND",
+      "beneficial ownership",
+      "Designated Director",
+      "Principal Officer",
+      "wire transfers",
+      "sanctions screening"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022, updated as on 3 August 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7db21df2&fileName=Master_Guidelines_as_on_03_Aug_2026_20260804_0158.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-04"
+      },
+      {
+        "title": "IFSCA Circular F. No. IFSCA-DAC/7/2024-AMLCFT: Modifications under the IFSCA (AML, CFT and KYC) Guidelines, 2022 (3 August 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7db052c2&fileName=circular_with_CBWTR_amendment_20260804_1059.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-03"
+      },
+      {
+        "title": "FAQs on the IFSCA (AML, CFT and KYC) Guidelines, 2022",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=29709e474fe6b066fc0cb19f7daeac31&fileName=FREQUENTLY_ASKED_QUESTIONS_master_doc_20260803_0658.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-03"
+      },
+      {
+        "title": "IFSCA Circular F. No. IFSCA-BDev0FSSC/2/2023: Amendment to the exemption circular of 18 November 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=91427247c5628a865846d173bced4fa1&fileName=Amendment_to_Cirular_dated_18_November_2024_20260619_0519.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-06-19"
+      },
+      {
+        "title": "IFSCA Circular F. No. IFSCA-DAC/7/2024-AMLCFT: Modifications under the Guidelines (OTP based Aadhaar e-KYC)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a807dcb7&fileName=Circular_for_inclusion_of_OTP_based_aadhaar_verification_20260227_0357.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-02-26"
+      },
+      {
+        "title": "IFSCA Circular F. No. IFSCA-DAC/7/2024-AMLCFT: Modifications and clarifications under the Guidelines (2 January 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=38fea9cc5969551d78bf00e670f535eb&fileName=Approved_Amendatory_Circular_20260105_0657.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-02"
+      },
+      {
+        "title": "IFSCA Circular F. No. IFSCA-DAC/7/2024-AMLCFT: Modifications under the Guidelines (V-CIP)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a91496f4e&fileName=31_10_2025_Circular___Modifications_under_the_IFSCA__AML_CTF__KYC__Guidelines__2022_20251106_1230.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-31"
+      },
+      {
+        "title": "IFSCA Circular F. No. IFSCA-DAC/7/2024-AMLCFT/01: Modifications under the Guidelines (CKYCR)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=f4ac1b5b4a9f69ca6f378d84bb20f71e&fileName=circular_modification_of_ifsca_aml_ctf_kyc_guidelines_202205062025065419_20250610_1216.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-06-05"
+      },
+      {
+        "title": "IFSCA Circular e.F. No. IFSCA-DAC/8/2024-AMLCFT: Requirement of Certification on AML/CFT for Designated Director and Principal Officer",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a916ca9a6&fileName=AML_CTF_Circular_20251118_0443.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-11-17"
+      },
+      {
+        "title": "IFSCA Circular F. No. IFSCA/2/2025-AMLCFT/01: Registration on FIU-IND FINGate 2.0 portal",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f31821f5&fileName=25-02-2024-circular-timeline-for-fiu-reg-updation-of-lob26022025022316.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-02-25"
+      },
+      {
+        "title": "IFSCA Circular F. No. IFSCA-FCS/1/2023-Banking: Exempting certain entities/activities from the applicability of the Guidelines",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f316fdf7&fileName=18-11-2024-circular-exempting-certain-entitiesactivities-from-the-applicability-of-the-guidelines18112024114602.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-11-18"
+      },
+      {
+        "title": "IFSCA Circular eF.No. 4598/IFSCA-FSSD/3/2026-FSSD: Reporting Norms for TechFin and Ancillary Service Providers, Global In-House Centres and BATF Service Providers",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2cd0aed&fileName=Reporting_Formats_for_TechFin_and_Ancillary_Services_Provider__BATF_Services_Providers_and_Global_In_house_Centres_in_IFSCs_20261104_0640.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-11-04"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The International Financial Services Centres Authority (IFSCA) applies India's anti-money-laundering law inside GIFT IFSC through one code, the IFSCA (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022, notified on 28 October 2022.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Gazette Notification No. IFSCA/2022-23/GN/GL001 dated 28th October 2022",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Guidelines sit on top of the Prevention of Money-laundering Act, 2002 (PMLA) and the rules made under it (the PML Rules), whose obligations they give effect to.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "overall compliance with the obligations imposed under Chapter IV of the Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "Rule 9(14) of the Prevention of Money- Laundering (Maintenance of Records) Rules, 2005",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since January 2026 the text states that the Guidelines apply to every entity IFSCA has licensed, recognised, registered or authorised, subject to the exemptions described below.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall apply to every Regulated Entity which is licensed, recognised, registered or authorised by the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "The financial institutions exempted in Clause 2 above, however, shall undertake Business Risk Assessment and document the same.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "IFSCA amends the Guidelines by circular, using sections 12 and 13 of the IFSCA Act, 2019, read with rule 9(14) of the PML Rules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "In exercise of the powers conferred under Section 12 r/w Section 13 of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "Rule 9(14) of the Prevention of Money- Laundering (Maintenance of Records) Rules, 2005",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular dated 2 January 2026 folded earlier exemptions, modifications and guidance into the main text, and IFSCA publishes a consolidated copy updated as on 3 August 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "to give effect to the exemptions, modifications, guidance made under the principal Guidelines",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Updated as on August 03, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The exemptions began in a circular of 18 November 2024, whose banking-channel clause was amended on 19 June 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "A Financial Institution providing services only to the entities in its ‘Financial Group’",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "All Financial Institutions, including those exempted under clause 2 above, shall transact or receive the monetary consideration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two further circulars govern people and plumbing: one of 25 February 2025 on registration with the Financial Intelligence Unit-India (FIU-IND), and one of 17 November 2025 on certifying the key AML officers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "registration on FIU-IND portal is completed prior to commencement of business",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "“NISM-IFSCA-01: Certification Course on Anti-Money Laundering and Counter-Terrorist Financing in the IFSC”",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs, updated on 3 August 2026, explain the Guidelines but yield to the governing Acts, rules and Guidelines in case of any disparity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "between these FAQs and the provisions of relevant Acts/rules/regulations/ Guidelines, the later shall prevail.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Who must comply, and who is exempt",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Four categories are exempt: global in-house centres, international branch campuses and offshore education centres of foreign universities, financial crime compliance services providers, and a financial institution serving only entities in its own financial group.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "‘Global-in-House Centre’ registered under IFSCA (Global In-House Centres) Regulations, 2020;",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "‘International Branch Campus’ (“IBC”) or an ‘Offshore Educational Centre’ (“OEC”) of a Foreign University",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "A Financial Institution providing services only to the entities in its ‘Financial Group’",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "‘Financial Crime Compliance Services Provider’ registered under IFSCA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The group exemption holds only where those entities are in countries outside FATF's list of high-risk jurisdictions subject to a call for action.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "located in a country not identified in the public statement of FATF as ‘High-risk jurisdictions subject to call for action’",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Within the group exemption, a financial institution that transacts through third-party business or service providers must still carry out a business risk assessment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "Any financial institution undertaking transactions through third-party business / service providers in the course of their operations, shall undertake business risk assessment",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Every exempt financial institution must document a business risk assessment, and if it reveals AML or CTF risk, it must continue to comply with the PMLA, the PML Rules and the Guidelines.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "The financial institutions exempted in Clause 2 above, however, shall undertake Business Risk Assessment and document the same.",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "continue to comply with the provisions of the Prevention of Money Laundering Act 2002 and Rules made thereunder",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A drafting point stands out: the exemption names the Global In-House Centres Regulations, 2020, while IFSCA's reporting circular of 4 November 2026 cites Global In-House Centres Regulations, 2025.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "‘Global-in-House Centre’ registered under IFSCA (Global In-House Centres) Regulations, 2020;",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "regulation 12 of the IFSCA (Global In-House Centres) Regulations, 2025",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Until the cross-reference is updated, the text does not itself say how the exemption maps onto centres registered under the newer regulations.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "‘Global-in-House Centre’ registered under IFSCA (Global In-House Centres) Regulations, 2020;",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "regulation 12 of the IFSCA (Global In-House Centres) Regulations, 2025",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulated entities must register on FIU-IND's FINGate 2.0 portal before commencing business or, where business has to start urgently, within 30 days of commencement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "registration on FIU-IND portal is completed prior to commencement of business",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "the registration shall be completed within 30 days from the date of commencement of business.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "in case of an urgency to commence business, the registration shall be completed within 30 days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A new line of business must be added on the portal within thirty days, and failure on either count is treated as a breach of the conditions of registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "any addition or modification to their Line of Business is updated on the FIU-IND portal within a period of thirty days",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "non-compliance thereof shall be construed as breach of terms and conditions of registration",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: the Designated Director and the Principal Officer",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Designated Director answers for overall compliance with the obligations in Chapter IV of the PMLA, the PML Rules and the Guidelines.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "overall compliance with the obligations imposed under Chapter IV of the Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Principal Officer is the person who furnishes information to FIU-IND under rule 8 of the PML Rules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "furnishing information as required under rule 8 of the Rules.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "According to IFSCA's FAQs, the two must be different individuals and both must be natural persons.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Designated Director and Principal Officer shall be different individuals.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall be a natural person; no legal entity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs add that the head of an IFSC entity can be its Designated Director, and that the Designated Director and Principal Officer of an onshore Indian parent are not eligible to hold those roles in the IFSC entity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "includes a person who is heading the reporting entity.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "parent entity located in onshore India is not eligible",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since January 2026 the names, designations and addresses of both must be sent to FIU-IND and IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall be communicated to the FIU-IND and the Authority.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The circular of 17 November 2025 requires every Designated Director and Principal Officer to take the course NISM-IFSCA-01 and to hold the certification at all times while in post.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "“NISM-IFSCA-01: Certification Course on Anti-Money Laundering and Counter-Terrorist Financing in the IFSC”",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "all the Designated Directors and Principal Officers under the Guidelines shall mandatorily undergo the said certification course",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "they shall continue to hold the said certification at all times while discharging their responsibilities under the Guidelines.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The course launched on 18 November 2025, and the deadline is four months from that launch or from the officer's appointment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "is being launched on November 18, 2025.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "shall complete the course within four (4) months from the date of launch of the course, or from their date of their appointment as such",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that these two posts are personal, local and credentialled, so a group cannot simply reuse its onshore parent's Designated Director and Principal Officer.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "parent entity located in onshore India is not eligible",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "they shall continue to hold the said certification at all times while discharging their responsibilities under the Guidelines.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations: risk assessment and due diligence",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A regulated entity must review its ML/TF risk assessment at least every two years, or sooner on a material trigger event.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "at least once every two years or when a material trigger event",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since January 2026 a customer's risk category, and the reasons for it, must be kept from the customer to avoid tipping off.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall be kept confidential and shall not be revealed to the customer to avoid tipping off.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Verification may be deferred after onboarding in limited cases, but should not exceed 30 business days, and the relationship must be terminated if verification is still incomplete after 120 days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "it should not exceed 30 business days",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "verification remains uncompleted for 120 days",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A beneficial owner is anyone holding more than 10 per cent of a company or partnership, and for a trust the author, every trustee and any beneficiary with 10 per cent or more.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Company: Ownership threshold: >10% shares/capital/profits. Partnership Firm: Ownership threshold: >10% capital/profits.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Trust: Ownership threshold: Author (all); Trustees (all); Beneficiary with >=10% interest.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A person who exercises control is a beneficial owner even with little or no ownership.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "exercises control is a BO even if they hold no or below-threshold ownership.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs state that AML comfort letters from foreign funds or banks, without the underlying ownership details, are not enough to complete onboarding.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "reliance solely on AML comfort letters/ declarations issued by foreign funds, banks or regulated counterparties, without obtaining the requisite UBO KYC details, are not sufficient",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Enhanced due diligence for high-risk customers reaches source of wealth and source of funds.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "source of wealth and source of funds",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since January 2026, where the beneficial owner of an entity is an Indian national, the regulated entity must endeavour to ascertain the source of funds and apply enhanced due diligence, whatever the risk rating of that non-resident customer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "ascertain the source of funds, in cases where the Beneficial Owner of an entity is an Indian National.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "irrespective of the risk categorization assigned to such Non-Resident customer.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the Regulated Entity shall apply the enhanced due diligence measures",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Due diligence is refreshed annually for high-risk customers, every three years for medium-risk and every five years for low-risk customers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Annually- for high-risk customers; (ii) once in three years- for medium risk customer; and (iii) once in every five years- for low-risk customers.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For resident Indian customers already dealing with the group in India, longer cycles apply, but the stricter period governs where the two entities' risk ratings differ.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "resident Indian customer having an existing client relationship with the Financial Group in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the stricter of the two periodicity shall apply.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Reliance on a third party for due diligence is permitted, though never for ongoing monitoring, and records must be preserved for at least six years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "rely on a third party to conduct ongoing monitoring",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "preserve all necessary records, for at least six years",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Reporting, sanctions, wire transfers and tax reporting",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "According to the FAQs, reports to FIU-IND include receipts by non-profit organisations above ₹10 lakh and cross-border wire transfers above ₹5 lakh.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "receipts by non-profit organizations of value more than rupees ten lakh",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "cross-border wire transfers of the value of more than five lakh rupees",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A suspicious transaction report must be filed promptly once suspicion is concluded, with no minimum amount.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "submitted promptly on conclusion that any transaction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "no minimum monetary threshold amount for reporting suspicious transactions.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Filing a report is not, by itself, a ground to restrict an account.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall not restrict any transaction in any account merely on the basis of the STR filed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since August 2026 all reports go only through FINGate 2.0, and monthly cross-border wire transfer reports sit alongside the existing monthly reports.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The Regulated Entities shall file all reports online only at the FINgate 2.0 portal",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Cross Border Wire Transfer Reports (CBWTRs) and the",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulated entities may hold no account in the name of individuals or entities on the designated sanctions lists.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "do not have any account in the name of individuals/entities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs define \"without delay\", for communicating a customer's match against a sanctions list, as the same business day and never later than 24 hours.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "same business day but not later than 24 hours",
+                    "note": "FAQ 57, which concerns communicating the particulars of a customer matched against the sanctions list"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Cross-border transfers of up to USD 1,000 carry a basic set of originator and beneficiary details, and an ordering institution that cannot comply with the wire-transfer rules may not execute the transfer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "below or equal to USD 1000",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "it shall not execute the wire transfer.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Every financial institution, exempt or not, must route business receipts and payments only through an account with an IFSC Banking Unit or an SNRR account.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "emanating from the business transactions only through an account maintained with a Banking Unit in IFSC or an SNRR account.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "All Financial Institutions, including those exempted under clause 2 above, shall transact or receive the monetary consideration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On tax reporting, the Guidelines require regulated entities to adhere to Income-tax Rules 114F, 114G and 114H.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Income Tax Rules 114F, 114G and 114H",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulated entities must submit the KYC records of Indian nationals to the Central KYC Records Registry (CKYCR), a duty that does not apply to clients who are foreign nationals.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "a Regulated Entity shall submit KYC Records to the CKYCR, in case of the Indian nationals.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "such requirement shall not be applicable for a client who is a foreign national.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 5 June 2025 IFSCA aligned the Guidelines with PML Rules amendments notified by G.S.R. 419(E) of 19 July 2024, requiring updated customer information to reach the CKYCR within seven days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "In order to incorporate the amendments carried out under Gazette notification G.S.R. 419 (E) dated 19th July 2024",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "within seven days or within such period as may be notified by the Central Government, furnish the updated information to CKYCR",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 31 October 2025 video-based customer identification was opened to supervised group entities in India and to KYC registration agencies, with artificial-intelligence checks against deepfakes and a concurrent audit before accounts go live.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "or financial group entity in India supervised by a financial regulator or a KYC Registration Agency",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Appropriate artificial intelligence (AI) technology with randomness and anti-deep fake and anti-fraud checks must be used",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "All accounts opened through V-CIP shall be made operational only after being subject to concurrent audit",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The circular of 2 January 2026 added the confidentiality of risk ratings, the source-of-funds check for Indian beneficial owners, group-aligned refresh cycles and notification of officers' names.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall be kept confidential and shall not be revealed to the customer to avoid tipping off.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "ascertain the source of funds, in cases where the Beneficial Owner of an entity is an Indian National.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the stricter of the two periodicity shall apply.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall be communicated to the FIU-IND and the Authority.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also bars rejecting onboarding or KYC updates of persons with disabilities without application of mind.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall be rejected, in case of Persons with Disabilities (PwDs), without application of mind.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 26 February 2026 OTP-based Aadhaar e-KYC authentication was added to Part A of Annexure II, the video-based (V-CIP) process for onboarding Indian nationals.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "following new sub-point shall be inserted: “(e)OTP based Aadhaar e-KYC authentication”",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "After sub-point (d) to point (viii) of Clause 1.2.2 of Part -A of Annexure-II of the principal Guidelines",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "V-CIP PROCESS FOR ONBOARDING INDIAN NATIONALS",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 19 June 2026 the banking-channel rule, which had required an IFSC Banking Unit account, was widened to allow an SNRR account.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "only through an account maintained with a Banking Unit in IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "emanating from the business transactions only through an account maintained with a Banking Unit in IFSC or an SNRR account.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On 3 August 2026 IFSCA added rule 8 of the PML Rules to the reporting clause, made FINGate 2.0 the sole filing channel and introduced monthly cross-border wire transfer reports.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "after the words ‘rule-7’ and before the words ‘thereof’, the following shall be inserted",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Regulated Entities shall file all reports online only at the FINgate 2.0 portal",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Cross Border Wire Transfer Reports (CBWTRs) and the",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also restated the list of countries from which non-resident Indians may be onboarded by video, subject to none of them being identified by FATF as high-risk or under increased monitoring, or by the Central Government as high risk.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Provided that the aforementioned jurisdictions shall not be identified by FATF as High-Risk Jurisdictions subject to a Call for Action",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "or Jurisdictions under Increased Monitoring or by Central Government as high risk jurisdiction for money laundering, terrorist financing or proliferation financing.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The first cost of entry is people rather than paperwork, because two separate, certified natural persons must be found within the IFSC entity, and the onshore parent's Designated Director and Principal Officer cannot double up.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Designated Director and Principal Officer shall be different individuals.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "parent entity located in onshore India is not eligible",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "all the Designated Directors and Principal Officers under the Guidelines shall mandatorily undergo the said certification course",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "includes a person who is heading the reporting entity.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a small adviser or manager, that is a fixed overhead that does not shrink with the size of the business.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Designated Director and Principal Officer shall be different individuals.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "they shall continue to hold the said certification at all times while discharging their responsibilities under the Guidelines.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The exemptions are narrower than they look, since exempt financial institutions keep a documented risk assessment and remain bound by the banking-channel rule.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "The financial institutions exempted in Clause 2 above, however, shall undertake Business Risk Assessment and document the same.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "All Financial Institutions, including those exempted under clause 2 above, shall transact or receive the monetary consideration",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The June 2026 widening to SNRR accounts gives every financial institution in the IFSC, exempt or not, a second permitted channel beside an IFSC Banking Unit account.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "only through an account maintained with a Banking Unit in IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "emanating from the business transactions only through an account maintained with a Banking Unit in IFSC or an SNRR account.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "All Financial Institutions, including those exempted under clause 2 above, shall transact or receive the monetary consideration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The source-of-funds rule is aimed at Indian-owned structures: a non-resident entity whose beneficial owner is an Indian national attracts enhanced scrutiny regardless of its risk grade.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "ascertain the source of funds, in cases where the Beneficial Owner of an entity is an Indian National.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "irrespective of the risk categorization assigned to such Non-Resident customer.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For fund platforms, the beneficial-ownership FAQs close the comfort-letter route, placing look-through diligence squarely on the IFSC entity.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "reliance solely on AML comfort letters/ declarations issued by foreign funds, banks or regulated counterparties, without obtaining the requisite UBO KYC details, are not sufficient",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "exercises control is a BO even if they hold no or below-threshold ownership.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Taken together, the 2025-26 amendments push towards digital onboarding and tighter reporting at the same time, so efficiency gains arrive with more data flowing to FIU-IND.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "within seven days or within such period as may be notified by the Central Government, furnish the updated information to CKYCR",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "All accounts opened through V-CIP shall be made operational only after being subject to concurrent audit",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Cross Border Wire Transfer Reports (CBWTRs) and the",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "The IFSCA AML, CFT and KYC Guidelines, 2022 apply to every IFSCA-licensed, registered, recognised or authorised entity unless exempted.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "shall apply to every Regulated Entity which is licensed, recognised, registered or authorised by the Authority.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Global in-house centres, international branch campuses, financial crime compliance providers and certain intra-group financial institutions are exempt, subject to a documented risk assessment.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 10,
+            "quote": "‘Global-in-House Centre’ registered under IFSCA (Global In-House Centres) Regulations, 2020;",
+            "note": ""
+          },
+          {
+            "source": 10,
+            "quote": "The financial institutions exempted in Clause 2 above, however, shall undertake Business Risk Assessment and document the same.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Each regulated entity needs a Designated Director and a separate Principal Officer, both natural persons holding the NISM-IFSCA-01 certification.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Designated Director and Principal Officer shall be different individuals.",
+            "note": ""
+          },
+          {
+            "source": 8,
+            "quote": "all the Designated Directors and Principal Officers under the Guidelines shall mandatorily undergo the said certification course",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since August 2026 all reports to FIU-IND, including monthly cross-border wire transfer reports, go through FINGate 2.0 only.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "The Regulated Entities shall file all reports online only at the FINgate 2.0 portal",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "Cross Border Wire Transfer Reports (CBWTRs) and the",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For a group setting up in GIFT City, the AML build involves local certified key officers, FINGate registration before launch and a banking channel through an IFSC Banking Unit or SNRR account.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 8,
+              "quote": "they shall continue to hold the said certification at all times while discharging their responsibilities under the Guidelines.",
+              "note": ""
+            },
+            {
+              "source": 9,
+              "quote": "registration on FIU-IND portal is completed prior to commencement of business",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "emanating from the business transactions only through an account maintained with a Banking Unit in IFSC or an SNRR account.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Non-resident entity customers whose beneficial owners are Indian nationals face source-of-funds scrutiny irrespective of the risk grade assigned to them.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 5,
+              "quote": "ascertain the source of funds, in cases where the Beneficial Owner of an entity is an Indian National.",
+              "note": ""
+            },
+            {
+              "source": 5,
+              "quote": "irrespective of the risk categorization assigned to such Non-Resident customer.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The Guidelines show delegated regulation at work: IFSCA uses its own Act with rule 9(14) of the PML Rules to adapt the PMLA framework to an international centre.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "In exercise of the powers conferred under Section 12 r/w Section 13 of the International Financial Services Centres Authority Act, 2019",
+              "note": ""
+            },
+            {
+              "source": 10,
+              "quote": "Rule 9(14) of the Prevention of Money- Laundering (Maintenance of Records) Rules, 2005",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Beneficial ownership combines an ownership threshold with a control test, so a person can be a beneficial owner without holding shares.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "Company: Ownership threshold: >10% shares/capital/profits. Partnership Firm: Ownership threshold: >10% capital/profits.",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "exercises control is a BO even if they hold no or below-threshold ownership.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What is the beneficial-ownership threshold for a company customer under the IFSCA framework?",
+        "options": [
+          "More than 25 per cent",
+          "More than 10 per cent",
+          "More than 15 per cent",
+          "5 per cent or more"
+        ],
+        "answer": 1,
+        "why": "IFSCA's FAQs give the company threshold as more than 10 per cent of shares, capital or profits.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "Company: Ownership threshold: >10% shares/capital/profits. Partnership Firm: Ownership threshold: >10% capital/profits.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Can one person act as both Designated Director and Principal Officer of an IFSC regulated entity?",
+        "options": [
+          "Yes, in all cases",
+          "Yes, if the entity is a branch",
+          "No, they must be different individuals",
+          "Only with IFSCA approval"
+        ],
+        "answer": 2,
+        "why": "IFSCA's FAQs state that the Designated Director and Principal Officer must be different individuals.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Designated Director and Principal Officer shall be different individuals.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Since 19 June 2026, through which accounts may IFSC financial institutions route business receipts and payments?",
+        "options": [
+          "Any bank account in India",
+          "An IFSC Banking Unit account or an SNRR account",
+          "Only an IFSC Banking Unit account",
+          "Any account in a FATF member country"
+        ],
+        "answer": 1,
+        "why": "The June 2026 circular allows an account with an IFSC Banking Unit or an SNRR account.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "emanating from the business transactions only through an account maintained with a Banking Unit in IFSC or an SNRR account.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "relatedSlug": "",
+    "seriesKey": "",
+    "part": 1,
+    "totalParts": 1,
+    "published": "2026-12-13",
+    "image": {
+      "id": "1201915122",
+      "alt": "A white calculator and a magnifying glass on black",
+      "focus": "45% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:55:24.689Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:26:00+05:30"
+  },
+  {
+    "slug": "gift-city-guide-setting-up-an-ifsc-unit",
+    "title": "Setting up a unit in GIFT IFSC: the SEZ Letter of Approval, IFSCA registration and SWITS, step by step",
+    "shortTitle": "Setting up an IFSC unit",
+    "dek": "Every IFSC unit is also an SEZ unit. How the single window, the Unit Approval Committee, the Form GA Letter of Approval, IFSCA fees and October 2026's commencement rule fit together.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "SEZ Rules, 2006 with the IFSC amendments made by G.S.R. 114(E) of 3 February 2026, G.S.R. 609(E) of 9 July 2026 and G.S.R. 895(E) of 15 October 2026 (corrigendum G.S.R. 967(E), 2 November 2026); S.O. 940(E) of 28 February 2024; IFSCA Fee Circular of 2 March 2026 as updated on 13 March 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, sections 2, 3(1)(c), 12, 13 and 31",
+      "Special Economic Zones Act, 2005, sections 12(7), 13(2) and 15, as modified for IFSCs by S.O. 940(E) of 28 February 2024",
+      "Special Economic Zones Rules, 2006, rules 17, 18(2), 19, 22 and Forms FA, GA and H, as amended for IFSC units by G.S.R. 114(E), G.S.R. 609(E) and G.S.R. 895(E) of 2026",
+      "Central Goods and Services Tax Act, 2017, section 168(1)"
+    ],
+    "tags": [
+      "GIFT IFSC",
+      "IFSCA",
+      "SEZ",
+      "Letter of Approval",
+      "Administrator (IFSCA)",
+      "Unit Approval Committee",
+      "SWITS",
+      "IFSCA fees",
+      "GST registration",
+      "set-up"
+    ],
+    "sources": [
+      {
+        "title": "Notification S.O. 940(E): Section 31 notification pertaining to modifications under SEZ Act and rules",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3134149&fileName=s-31-notification-sez04032024060033.pdf&TitleName=Legal",
+        "publisher": "Ministry of Finance, Government of India",
+        "byline": "",
+        "date": "2024-02-28"
+      },
+      {
+        "title": "The International Financial Services Centres Authority Act, 2019",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f302d34c&fileName=59-ifsca-act-2019_mol-j09092020074609.pdf&TitleName=Legal",
+        "publisher": "Ministry of Law and Justice, Government of India",
+        "byline": "",
+        "date": "2019-12-19"
+      },
+      {
+        "title": "Notification G.S.R. 114(E): Special Economic Zones Rules, 2026 (rule 19(1A) and Form GA)",
+        "url": "https://sezindia.gov.in/sites/default/files/sez_rules_amendments/IFSC%20rule%20change%20from%20GA.pdf",
+        "publisher": "Ministry of Commerce and Industry, Department of Commerce",
+        "byline": "",
+        "date": "2026-02-03"
+      },
+      {
+        "title": "Notification G.S.R. 895(E): Special Economic Zones (Fourth Amendment) Rules, 2026",
+        "url": "https://sezindia.gov.in/sites/default/files/sez_rules_amendments/Rule%2021B%20dt.%2015th%20October%2C%202026_1.pdf",
+        "publisher": "Ministry of Commerce and Industry, Department of Commerce",
+        "byline": "",
+        "date": "2026-10-15"
+      },
+      {
+        "title": "Corrigendum G.S.R. 967(E) to Notification G.S.R. 895(E)",
+        "url": "https://sezindia.gov.in/sites/default/files/sez_rules_amendments/Corrigendum%20to%20the%20Notification%20number%20G.S.R.%20895%28E%29%2C%20dated%2015th%20October%2C2026%2C%20%28Fourth%20Amendment%20to%20the%20SEZ%20Rules%2C2026%29.pdf",
+        "publisher": "Ministry of Commerce and Industry, Department of Commerce",
+        "byline": "",
+        "date": "2026-11-02"
+      },
+      {
+        "title": "Notification G.S.R. 609(E): Special Economic Zones (Second Amendment) Rules, 2026",
+        "url": "https://sezindia.gov.in/sites/default/files/sez_rules_amendments/Second%20amendment%20rule%202026.pdf",
+        "publisher": "Ministry of Commerce and Industry, Department of Commerce",
+        "byline": "",
+        "date": "2026-07-09"
+      },
+      {
+        "title": "Circular: Single Window IT System inter-alia for registration and approval from IFSCA, SEZ authorities, GSTN, RBI, SEBI and IRDAI",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f31664c5&fileName=single-window-it-system-inter-alia-for-registration-and-approval-from-ifsca-sez-authorities-gstn-rbi-sebi-and-irdai08102024051216.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-09-30"
+      },
+      {
+        "title": "Setting up a Unit in GIFT IFSC: Workflow for Setting up in IFSC on the SWIT portal, V1.0",
+        "url": "https://ifsca.gov.in/Common/PreviewPdfFront?id=29709e474fe6b066fc0cb19f7d375e22&fileName=Workflow_for_Setting_up_in_IFSC_on_the_SWIT_portal_V1_0_20260707_0523.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-07-07"
+      },
+      {
+        "title": "SEZ Compliance FAQs Booklet v2.0",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999291d03&fileName=FAQ_Administrator__IFSCA__V2_20260820_0613.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority (Office of Administrator (IFSCA))",
+        "byline": "",
+        "date": "2026-08-20"
+      },
+      {
+        "title": "Circular IFSCA-DTFA/1/2026: Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a810d93a&fileName=02_03_2026_IFSCA_Fee_Circular_FY_2026_27_20260302_0641.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-02"
+      },
+      {
+        "title": "Circular IFSCA-DTFA/2/2026: Corrigendum to the Fee Circular dated March 02, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a84dfe0b&fileName=Corrigendum_to_the_Fee_Circular_dated_March_02__2026_20260313_0737.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-13"
+      },
+      {
+        "title": "Circular IFSCA-DTFA/1/2025-DTFA: Interest on late payment of fee by entities undertaking permissible activities in IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f31824c5&fileName=circular-interest-on-late-payment-of-fee26022025055936.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-02-26"
+      },
+      {
+        "title": "CBIC Circular No. 257/03/2026-GST: Guidelines for the handling applications for GST registration",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2ca34ff&fileName=Circular_No_257_03_2026__1__20261104_1149.pdf&TitleName=Legal",
+        "publisher": "Central Board of Indirect Taxes and Customs",
+        "byline": "",
+        "date": "2026-10-26"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the set-up process is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The International Financial Services Centres Authority Act, 2019 applies to International Financial Services Centres (IFSCs) set up under section 18 of the Special Economic Zones Act, 2005.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall apply to the International Financial Services Centres set up under section 18 of the Special Economic Zones Act, 2005.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Act defines a financial institution as a unit set up in an IFSC that renders financial services, and IFSCA's SEZ compliance FAQs state that every unit IFSCA approves, licenses or registers is also a special economic zone (SEZ) unit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "means a unit set up in an International Financial Services Centre and which is engaged in rendering financial services",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "every IFSC unit approved/licenced/registered/authorized by IFSCA under the IFSCA Act is an SEZ unit also",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Setting up in GIFT IFSC therefore needs two approvals: a Letter of Approval (LoA) under the SEZ law, which comes first, and a licence, registration, recognition or authorisation from IFSCA under the regulations for the proposed activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "obtain the Letter of Approval (LOA) under the SEZ Act, before obtaining the IFSCA approval",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "any person intending to set up a Unit, requiring recognition, registration, license or authorisation by the International Financial Services Centres Authority, shall submit a proposal to the “Administrator (IFSCA)”",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This guide follows the common path; IFSCA itself calls its workflow indicative, and the conditions of each licensing regime are left to the regulations concerned.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "The above is an indicative process and remains subject to applicable regulations.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Section 12 of the IFSCA Act makes IFSCA responsible for developing and regulating financial products, services and institutions in IFSCs, and section 13 gives it the powers of the financial sector regulators, including their rules on how to apply for registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "develop and regulate the financial products, financial services and financial institutions",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "exercised by the Authority in so far as it relates to the regulation of the financial products",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the manner of filing an application for recognition or registration or withdrawal",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 31 lets the Central Government, by a notification first laid in draft before Parliament for thirty days, apply other Central laws to IFSCs with modifications.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in an International Financial Services Centre with such exceptions, modifications and adaptations, as may be specified in the notification",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "shall be laid in draft before each House of Parliament, while it is in session, for a total period of thirty days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under that power the Ministry of Finance issued S.O. 940(E) on 28 February 2024, modifying the SEZ Act and the SEZ Rules, 2006 for units needing IFSCA approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "In exercise of the powers conferred by sub-section (1) of section 31 of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "any person intending to set up a Unit, requiring recognition, registration, license or authorisation by the International Financial Services Centres Authority, shall submit a proposal to the “Administrator (IFSCA)”",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be made to the Administrator (IFSCA) in Form FA, and Form F shall not be applicable to such Unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The SEZ Rules were then amended for IFSC units by G.S.R. 114(E) of 3 February 2026, which created Form GA, and by the Fourth Amendment Rules (G.S.R. 895(E), 15 October 2026), corrected by G.S.R. 967(E) of 2 November 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Administrator (IFSCA) shall issue a Letter of Approval in Form GA, for setting up of the Unit in an International Financial Services Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "grant of the first recognition, registration, license or authorisation, by whatever name called, in its final form,",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "In the said notification at Page 3, in line 15, for \"Authority Regulations\" read \"Authority (Fund Management) Regulations\"",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Applications run through the Single Window IT System (SWITS) under IFSCA's circular of 30 September 2024, and fees follow the circular of 2 March 2026 as updated on 13 March 2026, applicable from FY 2026-27.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "from October 01, 2024, all the applicants, except those mentioned under clause 6 (i.e. Exceptions), shall submit/file their applications exclusively through SWITS",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "This Circular is issued in exercise of the powers conferred u/s 12 of the IFSCA Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "It is reiterated that the Fee Circular dated March 02, 2026, shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Step by step: from office space to the Letter of Approval",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's workflow starts with two steps: finding office space with a co-developer under a letter of intent, and reserving a company or LLP name with the Ministry of Corporate Affairs.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Identification of Office Space with co-developer and executing Letter of Intent (LOI)",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "Name Reservation with MCA for incorporating LLP/Company",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The co-developer then issues a provisional letter of allotment (PLOA), and the entity is incorporated and obtains PAN and TAN; a branch of an existing company skips name reservation and incorporation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Issuance of Provisional Letter of Allotment (PLOA) & NOC by Co-developer",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "Incorporation of LLP/Company with MCA and issuance of PAN and TAN",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "Not applicable for the setup of a Branch of a Company",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The applicant next files one SWITS application addressed jointly to the Administrator (IFSCA) and to IFSCA as regulator.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Application on IFSCA's SWIT Portal (Joint application to Administrator (IFSCA) and to IFSCA authority)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since 1 October 2024 IFSCA applications, SEZ approvals, GST registration and other regulators' no-objection certificates must go exclusively through SWITS, save for activities not yet enabled on it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "from October 01, 2024, all the applicants, except those mentioned under clause 6 (i.e. Exceptions), shall submit/file their applications exclusively through SWITS",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "approvals from SEZ Authorities and registration from GSTN",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "No objection Certificate (NoC)/requisite approval from appropriate regulators",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The SWITS Common Application Form merges earlier forms and includes Form FA, the LoA application.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "contains a Common Application Form (CAF), created by merging several existing forms including business-specific Annexure Forms",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "The Application Form (Form-FA) for seeking Letter of Approval (LoA) from the Administrator (IFSCA)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the modified rule 17 an IFSC unit applies in Form FA instead of Form F, with a payment of ₹5,000 to the Pay and Accounts Officer of the Kandla SEZ.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall be made to the Administrator (IFSCA) in Form FA, and Form F shall not be applicable to such Unit",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "submitted along with relevant payment details for a sum of rupees five thousand made to the Pay and Accounts Officer of the Kandla Special Economic Zone",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Processing then moves to the SEZ Online portal, and the applicant appears before the Unit Approval Committee (UAC), online or in person.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "application for LOA approval is done in the SEZ Online portal only",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "for Approval from UAC (Online & Offline Options are available)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "After UAC approval the Administrator (IFSCA) issues the LoA in Form GA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Administrator (IFSCA) shall issue a Letter of Approval in Form GA, for setting up of the Unit in an International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions of the Letter of Approval and the licence",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A Form GA LoA is valid for one year from issue, within which the project must be implemented and services commenced, unless the period is extended.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "This Letter of Approval is valid for a period of one year from its date of issue.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "You shall implement the project and commence services within one-year period or within such period as may be extended.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The unit must accept the LoA terms within forty-five days, and the approval takes effect only once the approvals of IFSCA or other regulators are received.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "You shall confirm acceptance of the above or LOA terms and conditions to the Administrator (IFSCA) within forty-five days of issue of this Letter of Approval.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "This approval will come into effect only after all approvals from International Financial Services Centre Authority or Regulatory authorities are received by the unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The unit may provide only the services listed as authorised operations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "provide only the services specified in the Authorized Operations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It executes a bond-cum-legal undertaking (BLUT) under the SEZ Rules, which the Specified Officer of Customs and the Administrator (IFSCA) approve jointly.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "you shall execute the Bond-cum-Legal Undertaking as prescribed under the Special Economic Zone Rules, 2006.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "approved jointly by the Specified Officer of Customs and the Administrator (IFSCA)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A copy of the registered lease deed must be filed within six months of the LoA, failing which the UAC may withdraw the LoA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "File copy of the same with IFSCA via SWIT within 6 months from issuance of LOA",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "the Unit Approval Committee may take action to withdraw the LOA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IFSCA approval itself is granted under the regulations for the activity; where an in-principle approval is given, the licence or registration fee is payable within 15 days of its intimation and before the final grant.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "the applicant shall, within 15 days of such intimation, pay the applicable fee before the grant of licence, registration, recognition or authorisation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The regulatory track ends with a certificate of registration issued through SWITS.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Obtain Final Approval from IFSCA (Certificate of Registration/CoR) through SWIT",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Fees, GST registration and accounts",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "IFSCA does not entertain an application without its fee, and after the grant a flat recurring fee is charged pro rata for the rest of the financial year, with a turnover-based fee for some entities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "An application without applicable fees shall not be entertained by the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "calculated on a pro rata basis for every remaining month of that financial year",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "the Regulated Entity shall pay the conditional recurring fee, based on turnover",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fees are payable in US dollars, though an Indian applicant not yet registered with IFSCA may pay the application and registration fees in rupees.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "shall be paid in USD only to the following bank account of the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "An applicant from India (other than an entity already registered with the Authority)",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "the option to remit only the application fee and registration fee",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fees once paid are not refunded, and late payment attracts simple interest of 0.75% for every month or part of a month.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "Fee once paid shall not be refunded, including in circumstances where",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "such dues or fees shall increase by a simple interest of 0.75% for every month or part thereof",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For GST, the CBIC issued guidelines for registration applicants on 26 October 2026 under section 168(1) of the CGST Act, 2017.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "conferred by section 168 (1) of the CGST Act, 2017",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An SEZ unit must declare that status and give its approval order's number, date, validity and approving authority.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "applying for registration as SEZ Unit or as a SEZ Developer, need to clearly exercise the option of “Yes”",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "period of validity and the designation of the approving authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A separate GST registration is mandatory for an SEZ unit; an existing non-SEZ registration cannot cover it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "A separate GST registration is mandatory for an SEZ Unit",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "The SEZ Unit cannot be covered under the existing non-SEZ GSTIN.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The proper officer is to process an application within seven working days where the applicant has opted for Aadhaar authentication and completed it, or otherwise within thirty days after physical verification of the place of business, and the application is deemed approved if the officer does not act in time.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "has opted for authentication of Adhaar number, as specified in sub-rule (4A) of rule 8 of CGST Rules, 2017",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "within a period of seven working days from the date of submission of the application",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "within thirty days of the submission of the application for registration, after physical verification",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "shall be deemed to have been approved if no action is taken by the proper officer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the foreign-exchange side, the workflow lists a foreign currency account in an IBU, an SNRR account in a domestic bank branch, and ODI capital and fund infusion where required after IFSCA's in-principle approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Opening Foreign Currency Account in IBU",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "and SNRR Account in Domestic Bank Branch",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "ODI-Capital and Funds Infusion (when required after IFSCA In-Principle approval)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing SEZ obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Every unit holding an LoA files a monthly performance report on the SEZ Online portal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "must submit the MPR every month without fail",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under rule 22(3) it also files an annual performance report in Form I; Condition 7 of Form H sets the deadline, which G.S.R. 609(E) of 9 July 2026 changed from one hundred and eighty days to nine months after the close of the financial year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "the unit must submit Annual Performance Report (APR) in the Form-I",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "within 09 months following the close of Financial Year, in Form-I",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "in Form H, in Condition 7, for the words “one hundred eighty days”, the words “nine months” shall be substituted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The LoA is valid for five years from commencement, after which renewal is decided on IFSCA's recommendation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "This Letter of Approval shall be valid for a period of five years from the date of commencement of business or operation.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the renewal of Letter of Approval shall be decided based on the recommendations of the International Financial Services Centres Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's SEZ compliance FAQs state that an IFSC unit is liable to penal action under the Foreign Trade (Development and Regulation) Act, 1992, and a unit that exits must vacate its premises.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "liable for penal action under the provisions of the Foreign Trade (Development and Regulation) Act, 1992",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "unit must vacate the premises",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "From 1 March 2025 IFSCA replaced a 20% late fee plus 15% monthly interest with simple interest of 0.75% a month, a rule the 2026 fee circular keeps.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "twenty percent (20%) of outstanding fee or outstanding dues payable, plus fifteen percent (15%) interest per month",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "with effect from March 01, 2025, S. No. 1 of Schedule II to the aforementioned Circular shall be substituted with the following",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Interest for the period April 01 – July 15, 2025 (B): USD 30 [(0.75% of A) X 4 months]",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "such dues or fees shall increase by a simple interest of 0.75% for every month or part thereof",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The March 2026 corrigendum made the new fee circular replace earlier circulars from its date of commencement rather than its date of issue.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "the phrase ‘date of issuance’ in clause 15.1 of the Fee circular shall be replaced with the phrase ‘date of commencement’",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since 15 October 2026, the grant of an IFSC unit's first final IFSCA recognition, registration, licence or authorisation counts as commencement of service activity, on the date of grant.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "grant of the first recognition, registration, license or authorisation, by whatever name called, in its final form,",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall be considered as commencement of service activity and the date of commencement shall be the date of grant of such recognition, registration, license or authorisation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That date stands even if the IFSCA approval later ceases to be valid.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "based on which the commencement of the Unit was so determined, ceases to be valid",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The same rules make renewal of an IFSC unit's LoA turn on IFSCA's recommendation on employment generated, violations of applicable statutes and defaults in statutory payments.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the renewal of Letter of Approval shall be decided based on the recommendations of the International Financial Services Centres Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "(i) employment generated; (ii) instance of violation of applicable statutes related to the functioning of the Unit; and (iii) cases of default, if any, of statutory payments.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They also let a fund rely on its fund management entity's lease deed and take funds in an IFSC outside rule 22(3).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Lease Deed executed by the fund management entity of the said fund shall be considered as Lease Deed",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "nothing contained in this sub-rule shall apply to a fund setup in an International Financial Service Centre",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The effect of the 2024 notification is that both tracks run from inside IFSCA: an IFSCA officer exercises the Development Commissioner's powers and chairs the Approval Committee, and one SWITS form serves both.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall be discharged by an officer nominated by the International Financial Services Centres Authority to be designated as “Administrator (IFSCA)”",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Chairperson of the Approval Committee under clause (a) of sub-section (2) of section 13 shall be the “Administrator (IFSCA)”",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "The Application Form (Form-FA) for seeking Letter of Approval (LoA) from the Administrator (IFSCA)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The window is single only at the front door, since LoA processing continues on SEZ Online, the BLUT needs a Customs officer's approval, and some activities are not yet on SWITS.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "application for LOA approval is done in the SEZ Online portal only",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "approved jointly by the Specified Officer of Customs and the Administrator (IFSCA)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "The activities for which online applications on SWITS has not yet been enabled are as follows",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The sequence carries a timing risk: the LoA comes first and its one-year clock runs from issue, yet it takes effect only when the IFSCA approval arrives.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "obtain the Letter of Approval (LOA) under the SEZ Act, before obtaining the IFSCA approval",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "This Letter of Approval is valid for a period of one year from its date of issue.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "This approval will come into effect only after all approvals from International Financial Services Centre Authority or Regulatory authorities are received by the unit",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The October 2026 amendment removes an uncertainty, because commencement had not been defined in the SEZ law and IFSCA's workflow tied it to a first invoice or transaction.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "is as such not defined under the SEZ Act/Rules",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "Issuance of first invoice/ Execution of first transaction",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall be considered as commencement of service activity and the date of commencement shall be the date of grant of such recognition, registration, license or authorisation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The July 2026 workflow and the August 2026 FAQ predate that amendment, so their references to first invoices and to NIL annual reports by funds now have to be read against the amended rules.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Issuance of first invoice/ Execution of first transaction",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Fund must file NIL APR for every Financial Year.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "nothing contained in this sub-rule shall apply to a fund setup in an International Financial Service Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The CBIC circular describes the SEZ approval letter as one issued by the Development Commissioner and does not mention the Administrator (IFSCA), who issues Form GA approvals for IFSC units.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "issued by the Development Commissioner of the SEZ",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Administrator (IFSCA) shall issue a Letter of Approval in Form GA, for setting up of the Unit in an International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a business weighing GIFT City, the costs the instruments fix are largely sunk and paid up front: dollar fees that must accompany the application and are not refunded, and the ₹5,000 Form FA payment.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "An application without applicable fees shall not be entertained by the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Fee once paid shall not be refunded, including in circumstances where",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "submitted along with relevant payment details for a sum of rupees five thousand made to the Pay and Accounts Officer of the Kandla Special Economic Zone",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "An IFSC unit needs both a Letter of Approval under the SEZ law, issued by the Administrator (IFSCA) in Form GA, and an approval from IFSCA under the regulations for its activity.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Administrator (IFSCA) shall issue a Letter of Approval in Form GA, for setting up of the Unit in an International Financial Services Centre",
+            "note": ""
+          },
+          {
+            "source": 8,
+            "quote": "obtain the Letter of Approval (LOA) under the SEZ Act, before obtaining the IFSCA approval",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 1 October 2024 most applications, including the LoA application and GST registration, go through IFSCA's single window, SWITS.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "from October 01, 2024, all the applicants, except those mentioned under clause 6 (i.e. Exceptions), shall submit/file their applications exclusively through SWITS",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "approvals from SEZ Authorities and registration from GSTN",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 15 October 2026, the grant of an IFSC unit's first final IFSCA approval counts as its commencement of service activity under the SEZ Rules.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "grant of the first recognition, registration, license or authorisation, by whatever name called, in its final form,",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "shall be considered as commencement of service activity and the date of commencement shall be the date of grant of such recognition, registration, license or authorisation",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "IFSCA fees are payable in US dollars, are not refunded once paid, and carry simple interest of 0.75% a month if late.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 9,
+            "quote": "shall be paid in USD only to the following bank account of the Authority",
+            "note": ""
+          },
+          {
+            "source": 9,
+            "quote": "Fee once paid shall not be refunded, including in circumstances where",
+            "note": ""
+          },
+          {
+            "source": 9,
+            "quote": "such dues or fees shall increase by a simple interest of 0.75% for every month or part thereof",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For a group planning an IFSC entity, the one-year LoA validity and the six-month lease deed deadline run from the LoA's issue, so the regulatory approval timetable bears directly on SEZ deadlines.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "This Letter of Approval is valid for a period of one year from its date of issue.",
+              "note": ""
+            },
+            {
+              "source": 7,
+              "quote": "File copy of the same with IFSCA via SWIT within 6 months from issuance of LOA",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "This approval will come into effect only after all approvals from International Financial Services Centre Authority or Regulatory authorities are received by the unit",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The October 2026 rule ties commencement to the date of the first final IFSCA approval, which gives a fixed date for the five-year LoA period that follows.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "shall be considered as commencement of service activity and the date of commencement shall be the date of grant of such recognition, registration, license or authorisation",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "This Letter of Approval shall be valid for a period of five years from the date of commencement of business or operation.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "GIFT IFSC shows section 31 of the IFSCA Act at work: an executive notification modified the SEZ Act itself for IFSC units, subject to laying in draft before Parliament.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "in an International Financial Services Centre with such exceptions, modifications and adaptations, as may be specified in the notification",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "shall be laid in draft before each House of Parliament, while it is in session, for a total period of thirty days",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "In exercise of the powers conferred by sub-section (1) of section 31 of the International Financial Services Centres Authority Act, 2019",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The set-up process also shows layered sources of law, from statute and rules to circulars, an FAQ booklet that disclaims being legal advice, and an indicative workflow.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 8,
+              "quote": "shall not be considered as legal advice",
+              "note": ""
+            },
+            {
+              "source": 7,
+              "quote": "The above is an indicative process and remains subject to applicable regulations.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Who issues the SEZ Letter of Approval to a unit setting up in an IFSC?",
+        "options": [
+          "The Development Commissioner of GIFT SEZ",
+          "The Administrator (IFSCA), in Form GA",
+          "The Board of Approval of the Ministry of Commerce",
+          "The CBIC"
+        ],
+        "answer": 1,
+        "why": "Rule 19(1A) of the SEZ Rules, inserted in February 2026, requires the Administrator (IFSCA) to issue the Letter of Approval in Form GA.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Administrator (IFSCA) shall issue a Letter of Approval in Form GA, for setting up of the Unit in an International Financial Services Centre",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under the SEZ Rules as amended on 15 October 2026, what counts as commencement of service activity for an IFSC unit?",
+        "options": [
+          "Issue of its first invoice",
+          "Execution of its lease deed",
+          "Grant of its first final IFSCA recognition, registration, licence or authorisation",
+          "Approval of its bond-cum-legal undertaking"
+        ],
+        "answer": 2,
+        "why": "The new fourth proviso to rule 19(4) treats the grant of the first final IFSCA approval as commencement, on the date of grant.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "shall be considered as commencement of service activity and the date of commencement shall be the date of grant of such recognition, registration, license or authorisation",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "At what rate does interest run on IFSCA fees paid late under the 2026 fee circular?",
+        "options": [
+          "15% a month on a 20% late fee",
+          "0.75% simple interest for every month or part of a month",
+          "1% a month compounded",
+          "No interest; only a flat penalty"
+        ],
+        "answer": 1,
+        "why": "The fee circular provides that unpaid dues increase by simple interest of 0.75% for every month or part thereof.",
+        "evidence": [
+          {
+            "source": 9,
+            "quote": "such dues or fees shall increase by a simple interest of 0.75% for every month or part thereof",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "relatedSlug": "",
+    "seriesKey": "",
+    "part": 1,
+    "totalParts": 1,
+    "published": "2026-12-13",
+    "image": {
+      "id": "134477298",
+      "alt": "A desk lamp lighting a stack of files in a dark office",
+      "focus": "60% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:55:24.825Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:27:00+05:30"
+  },
+  {
+    "slug": "gift-city-guide-ifsc-unit-income-tax-deduction",
+    "title": "GIFT City guide: the IFSC unit tax holiday under section 147 of the Income-tax Act, 2025",
+    "shortTitle": "IFSC unit tax holiday",
+    "dek": "The 100% deduction for IFSC units, formerly section 80LA, is now section 147 of the 2025 Act, extended in 2026 to twenty years out of twenty-five, with MAT at 9% and a 15% post-holiday rate.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "Parliament of India; Central Board of Direct Taxes",
+    "bench": "",
+    "citation": "Income-tax Act, 2025 (30 of 2025), sections 147, 200, 206 and 218, as amended by the Finance Act, 2026 (4 of 2026); CBDT Notification S.O. 3609(E) dated 3 July 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "statutes": [
+      "Income-tax Act, 2025, sections 1, 147, 200, 206, 218 and 536",
+      "Finance Act, 2026, sections 47, 59 and 60",
+      "Income-tax Act, 1961, section 80LA (predecessor provision)"
+    ],
+    "tags": [
+      "GIFT City",
+      "IFSC",
+      "income tax",
+      "section 147",
+      "section 80LA",
+      "tax holiday",
+      "minimum alternate tax",
+      "Income-tax Act 2025",
+      "Finance Act 2026"
+    ],
+    "sources": [
+      {
+        "title": "The Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, Extraordinary",
+        "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+        "publisher": "Ministry of Law and Justice (Legislative Department), Government of India",
+        "byline": "",
+        "date": "2025-08-21"
+      },
+      {
+        "title": "The Finance Act, 2026 (No. 4 of 2026), Gazette of India, Extraordinary",
+        "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
+        "publisher": "Ministry of Law and Justice (Legislative Department), Government of India",
+        "byline": "",
+        "date": "2026-03-30"
+      },
+      {
+        "title": "The Finance Bill, 2026 (Bill No. 3 of 2026) as introduced, with Notes on Clauses",
+        "url": "https://www.indiabudget.gov.in/doc/Finance_Bill.pdf",
+        "publisher": "Ministry of Finance, Government of India",
+        "byline": "",
+        "date": "2026-02-01"
+      },
+      {
+        "title": "CBDT Notification S.O. 3609(E): no TDS on aircraft lease rent paid to an IFSC unit claiming the section 147 deduction",
+        "url": "https://egazette.gov.in/WriteReadData/2026/274064.pdf",
+        "publisher": "Central Board of Direct Taxes, Ministry of Finance",
+        "byline": "",
+        "date": "2026-07-03"
+      }
+    ],
+    "significance": 6,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The best-known direct-tax incentive for GIFT City is a deduction of the whole of certain income earned by a unit of an International Financial Services Centre (IFSC).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a deduction equal to 100% of such income",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "approved business activities of any Unit of an International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since 1 April 2026 that deduction has been section 147 of the Income-tax Act, 2025, which came into force on that date and repealed the Income-tax Act, 1961.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "it shall come into force on the 1st April, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "The Income-tax Act, 1961 is hereby repealed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its predecessor was section 80LA of the 1961 Act, which the amended section 147 still mentions by name.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Irrespective of anything contained in section 80LA of the Income-tax Act, 1961, the deduction shall be allowed",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The deduction is for income from the approved business activities of a unit of an IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "approved business activities of any Unit of an International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a company deciding where to book international financial-services income, the effect is that the deduction is a matter of tax law with its own conditions, although it builds on the permission or registration the unit obtains under the IFSCA Act.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "approved business activities of any Unit of an International Financial Services Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "or permission or registration under the International Financial Services Centres Authority Act, 2019 was obtained",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The base text is the Income-tax Act, 2025 (No. 30 of 2025), whose own commencement provision sets 1 April 2026 as its start date.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "it shall come into force on the 1st April, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Finance Act, 2026 (No. 4 of 2026), which received the President's assent on 30 March 2026, then rewrote the period of the deduction and added new conditions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "received the assent of the President on the 30th March, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "According to the Notes on Clauses to the Finance Bill, 2026, these changes apply to tax year 2026-27 and later years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "These amendments will take effect from 1st April, 2026 and will, accordingly, apply in relation to the tax year 2026-2027 and subsequent years.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Three provisions of the 2025 Act matter most: section 147, which grants the deduction, section 206, which contains the minimum alternate tax (MAT) and the alternate minimum tax (AMT), and section 200, the optional 22% rate for domestic companies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a deduction equal to 100% of such income",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The rate of minimum alternate tax is 15% for corporates other than units located in an International Financial Services Centre.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "any deduction under any section (other than section 149) included in Chapter VIII-C",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at the rate of 22%, at the option of a person being a domestic company",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Finance Act, 2026 also introduced a new section 218, which taxes income of the kind covered by section 147 at a special rate.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Income referred to in section 147(3) 15%",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A notification of the Central Board of Direct Taxes, S.O. 3609(E) of 3 July 2026, made under sections 400(1) and 147, adjusts tax deduction at source for aircraft-leasing units claiming the deduction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "In exercise of the powers conferred by section 400(1) read with section 147 of the Income-tax Act, 2025 (30 of 2025)",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "giving details of twenty consecutive tax years for which the lessor opts for claiming deduction under section 147 of the said Act",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the deduction applies",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The deduction equals 100% of the qualifying income.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a deduction equal to 100% of such income",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an IFSC unit, qualifying income is income from its approved business activities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "approved business activities of any Unit of an International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also covers income from transferring a leased aircraft or ship, but only if the unit started business by 31 March 2030; this is the sunset date in the current text.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "if such unit commenced its business operations by 31st March, 2030.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The period is counted from a 'relevant tax year', which for an IFSC unit is the tax year in which it obtained its permission or registration, including registration under the International Financial Services Centres Authority Act, 2019.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "or permission or registration under the International Financial Services Centres Authority Act, 2019 was obtained",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "From that year the unit may choose twenty consecutive tax years out of a window of twenty-five, in place of the ten-out-of-fifteen block in the Act as first enacted.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "ten consecutive tax years out of fifteen years",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the choice is the assessee's, the effect is that a unit expecting low profits in its early years could start its block later within the window.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The deduction is allowed only if the return of income is accompanied by an accountant's report certifying that the claim is correct and by a copy of the unit's permission, such as its permission or registration under the International Financial Services Centres Authority Act, 2019.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "submits along with the return of income",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "from an accountant certifying the correctness of claim of deduction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "permission or registration obtained under the International Financial Services Centres Authority Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The unit's IFSCA registration is therefore central twice over: it marks the unit as eligible and it can fix the start of the twenty-five-year window.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "or permission or registration under the International Financial Services Centres Authority Act, 2019 was obtained",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For any unit that begins operations on or after 1 April 2026, the Finance Act, 2026 adds a further condition.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "commencing operations on or after the 1st April, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The deduction is available only if the unit was not formed by splitting up, reconstructing, reorganising or transferring a business already carried on in India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "such unit is not formed by splitting up or reconstruction or reorganisation or transfer of a business already in existence in India",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "This condition is written into the tax statute itself, so a unit that meets IFSCA's registration requirements can still lose the deduction if it was formed by moving an existing Indian business.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "such unit is not formed by splitting up or reconstruction or reorganisation or transfer of a business already in existence in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "or permission or registration under the International Financial Services Centres Authority Act, 2019 was obtained",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Units that began operations before 1 April 2026 are outside the new sub-section, since it applies only to units commencing on or after that date.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "commencing operations on or after the 1st April, 2026",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The accountant's report is filed with the return of income, so it accompanies each year's claim.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "submits along with the return of income",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "from an accountant certifying the correctness of claim of deduction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Aircraft-leasing units have one more step under S.O. 3609(E): the lessor gives the lessee a declaration in Form No. 1(N) setting out the twenty consecutive tax years for which it claims the deduction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "furnish a statement-cum-declaration in Form No. 1(N) annexed to this notification",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "giving details of twenty consecutive tax years for which the lessor opts for claiming deduction under section 147 of the said Act",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Subject to that declaration, no tax is deducted at source on lease rent or supplemental lease rent paid to the IFSC lessor for the lease of an aircraft.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "no deduction of tax shall be made under section 393(1)[Table S.No. 2] of the said Act on payment in the nature of lease rent or supplemental lease rent",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "to a person being a Unit located in International Financial Services Centre (hereinafter referred to as the lessor) for lease of an aircraft",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Outside the declared years, the lessee must deduct tax on lease rent as usual.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the lessee shall be liable to deduct tax on payment of lease rent for any other year.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The notification is deemed to have come into force on 1 April 2026, the same date as the new Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "This notification shall be deemed to have come into force on the 1st day of April, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "it shall come into force on the 1st April, 2026",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Minimum tax and the post-holiday rate",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under section 206, where MAT applies, a company that is a unit in an IFSC and earns its income solely in convertible foreign exchange pays it at 9% of book profit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "deriving its income solely in convertible foreign exchange, at the rate of 9%",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Before the amendment, the Notes on Clauses to the Finance Bill record, the MAT rate was 15% for companies other than IFSC units.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The rate of minimum alternate tax is 15% for corporates other than units located in an International Financial Services Centre.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Finance Act, 2026 cut that general rate to 14% by amending only section 206(1)(b)(ii), leaving the 9% rate for IFSC units in place, and deleted the clauses that let companies earn a credit for MAT paid.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in clause (b), in sub-clause (ii), for the figures and symbol “15%”, the figures and symbol “14%” shall be substituted",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "clauses (m), (n), (o) and (p) shall be omitted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Notes on Clauses describe MAT as becoming a final tax in the old regime, with credit set-off allowed only in the new regime for domestic companies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "minimum alternate tax is to be made a final tax in the old regime and shall be liable to a tax rate of 14%",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "set-off of minimum alternate tax credit is to be allowed only in the new tax regime for domestic companies",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For assessees other than companies, AMT applies to those that have claimed a deduction under Chapter VIII-C, and the rate for an IFSC unit earning solely in convertible foreign exchange is also 9%.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "any deduction under any section (other than section 149) included in Chapter VIII-C",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "deriving its income solely in convertible foreign exchange, at the rate of 9%",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 200(4) allows a domestic company with an IFSC unit that opts for the 22% rate to keep the section 147 deduction for that unit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "at the rate of 22%, at the option of a person being a domestic company",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the deduction as referred to in section 147 shall be available to such Unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "As amended by the Finance Act, 2026, section 206(1)(q) provides that the MAT provisions of sub-section (1) do not apply to a person who has exercised that option.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in clause (q), in the opening portion, for the word “section”, the word “sub-section” shall be substituted",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "who has exercised the option under section 200(5)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The new section 218 sets a 15% rate for income of the kind described in section 147(3), which is the income on which the deduction is calculated.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Income referred to in section 147(3) 15%",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Notes on Clauses say section 218 was introduced to tax this income in the non-holiday period.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "so as to give effect to the proposal related to taxation of income of Offshore Banking Units and Units of International Financial Services Centre in non-holiday period",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Income-tax Act, 2025 replaced the 1961 Act from 1 April 2026; as first enacted, its section 147 gave a 100% deduction for ten consecutive tax years out of fifteen.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "it shall come into force on the 1st April, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "The Income-tax Act, 1961 is hereby repealed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a deduction equal to 100% of such income",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "ten consecutive tax years out of fifteen years",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Finance Act, 2026 increased the block to twenty out of twenty-five years for IFSC units, in force from tax year 2026-27.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "These amendments will take effect from 1st April, 2026 and will, accordingly, apply in relation to the tax year 2026-2027 and subsequent years.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The opening words of the new sub-section apply the longer period irrespective of anything in section 80LA of the 1961 Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Irrespective of anything contained in section 80LA of the Income-tax Act, 1961, the deduction shall be allowed",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The same Act added the condition against splitting up or reconstruction for units starting operations from 1 April 2026, introduced section 218 with its 15% rate, and removed MAT credit from section 206(1).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "such unit is not formed by splitting up or reconstruction or reorganisation or transfer of a business already in existence in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Income referred to in section 147(3) 15%",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "clauses (m), (n), (o) and (p) shall be omitted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In July 2026, S.O. 3609(E) gave aircraft lessors in the IFSC relief from tax deduction at source, tied to the twenty declared years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "no deduction of tax shall be made under section 393(1)[Table S.No. 2] of the said Act on payment in the nature of lease rent or supplemental lease rent",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "giving details of twenty consecutive tax years for which the lessor opts for claiming deduction under section 147 of the said Act",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Taken together, the texts give an IFSC unit's corporate tax a clear three-part shape: a holiday of up to twenty years, then a 15% rate on the same income, with a 9% minimum tax in the background for units earning solely in convertible foreign exchange.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Income referred to in section 147(3) 15%",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "deriving its income solely in convertible foreign exchange, at the rate of 9%",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the Notes on Clauses link section 218's 15% rate to the non-holiday period, a business case for GIFT City can now be modelled over a longer horizon than the single holiday period.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "so as to give effect to the proposal related to taxation of income of Offshore Banking Units and Units of International Financial Services Centre in non-holiday period",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Income referred to in section 147(3) 15%",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Because the twenty-five-year window runs from the relevant tax year, which can be the year of IFSCA registration, and the new sub-section applies irrespective of section 80LA, the text indicates that a unit registered before 2026 measures its extended window from that earlier year.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "or permission or registration under the International Financial Services Centres Authority Act, 2019 was obtained",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Irrespective of anything contained in section 80LA of the Income-tax Act, 1961, the deduction shall be allowed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The texts reviewed do not show how an IFSC unit that is already part-way through its block under section 80LA chooses its years under the new formula; that question is left for practice.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Irrespective of anything contained in section 80LA of the Income-tax Act, 1961, the deduction shall be allowed",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Section 200(4) matters for groups: a domestic company with an IFSC unit can take the 22% rate, keep the unit's deduction and fall outside MAT under section 206(1), a combination that, on this reading, removes the 9% minimum tax during the holiday.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "at the rate of 22%, at the option of a person being a domestic company",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the deduction as referred to in section 147 shall be available to such Unit",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "in clause (q), in the opening portion, for the word “section”, the word “sub-section” shall be substituted",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "who has exercised the option under section 200(5)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "deriving its income solely in convertible foreign exchange, at the rate of 9%",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "With MAT credit gone from the old regime, a unit that does pay MAT no longer builds up a credit to use later, which makes the choice of regime more significant than before.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "clauses (m), (n), (o) and (p) shall be omitted",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "minimum alternate tax is to be made a final tax in the old regime and shall be liable to a tax rate of 14%",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The rule against splitting up and reconstruction makes how a unit is formed a tax issue as well as a regulatory one, so a new unit set up from 1 April 2026 needs to show it is a new business rather than an existing Indian one moved into the IFSC.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "such unit is not formed by splitting up or reconstruction or reorganisation or transfer of a business already in existence in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "commencing operations on or after the 1st April, 2026",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "From 1 April 2026 the IFSC unit deduction is section 147 of the Income-tax Act, 2025, which replaced section 80LA of the 1961 Act.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "it shall come into force on the 1st April, 2026",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "Irrespective of anything contained in section 80LA of the Income-tax Act, 1961, the deduction shall be allowed",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Finance Act, 2026 extended the holiday to twenty consecutive tax years out of twenty-five, counted from the relevant tax year, which can be the year of IFSCA registration.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "or permission or registration under the International Financial Services Centres Authority Act, 2019 was obtained",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Units starting operations on or after 1 April 2026 qualify only if they were not formed by splitting up or reconstructing an existing Indian business.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "commencing operations on or after the 1st April, 2026",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "such unit is not formed by splitting up or reconstruction or reorganisation or transfer of a business already in existence in India",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Where MAT or AMT applies, IFSC units earning solely in convertible foreign exchange pay it at 9%, and a new section 218 taxes section 147(3) income at 15%.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "deriving its income solely in convertible foreign exchange, at the rate of 9%",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "Income referred to in section 147(3) 15%",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For a group comparing structures, the effect is that holiday length, the 15% post-holiday rate and the choice between MAT at 9% and the section 200 option can now all be read directly from the 2025 Act as amended.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "Income referred to in section 147(3) 15%",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "the deduction as referred to in section 147 shall be available to such Unit",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Aircraft lessors benefit twice over, since the declared twenty-year block both sets the deduction period and removes tax deduction at source on lease rent paid to them.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "giving details of twenty consecutive tax years for which the lessor opts for claiming deduction under section 147 of the said Act",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "no deduction of tax shall be made under section 393(1)[Table S.No. 2] of the said Act on payment in the nature of lease rent or supplemental lease rent",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Section 147 of the Income-tax Act, 2025 is the successor to section 80LA of the 1961 Act, and the Finance Act, 2026 amends it by name.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "Irrespective of anything contained in section 80LA of the Income-tax Act, 1961, the deduction shall be allowed",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Students can trace how one incentive is now spread across four provisions of the 2025 Act: sections 147, 200(4), 206 and 218.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "a deduction equal to 100% of such income",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "the deduction as referred to in section 147 shall be available to such Unit",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "deriving its income solely in convertible foreign exchange, at the rate of 9%",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Under section 147(2) as amended by the Finance Act, 2026, for how long may an IFSC unit claim the deduction?",
+        "options": [
+          "Ten consecutive tax years out of fifteen",
+          "Fifteen consecutive tax years out of twenty",
+          "Twenty consecutive tax years out of twenty-five",
+          "Without limit until 31 March 2030"
+        ],
+        "answer": 2,
+        "why": "The amended sub-section allows twenty consecutive tax years out of twenty-five, at the assessee's option.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "for twenty consecutive tax years out of twenty-five years beginning from the relevant tax year, at the option of an assessee",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "At what rate is MAT charged on a company that is an IFSC unit earning its income solely in convertible foreign exchange?",
+        "options": [
+          "9%",
+          "14%",
+          "15%",
+          "18.5%"
+        ],
+        "answer": 0,
+        "why": "Section 206 charges such a unit at 9% of book profit.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "deriving its income solely in convertible foreign exchange, at the rate of 9%",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "The rate of minimum alternate tax is 15% for corporates other than units located in an International Financial Services Centre.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which new condition applies to IFSC units commencing operations on or after 1 April 2026?",
+        "options": [
+          "They must be listed on an IFSC exchange",
+          "They must not be formed by splitting up or reconstruction of a business already in existence in India",
+          "They must commence business by 31 March 2027",
+          "They must opt for the 22% rate under section 200"
+        ],
+        "answer": 1,
+        "why": "New section 147(5) makes the deduction available only if the unit is not formed by splitting up, reconstruction, reorganisation or transfer of an existing Indian business.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "such unit is not formed by splitting up or reconstruction or reorganisation or transfer of a business already in existence in India",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "relatedSlug": "",
+    "seriesKey": "",
+    "part": 1,
+    "totalParts": 1,
+    "published": "2026-12-13",
+    "image": {
+      "id": "1201915122",
+      "alt": "A white calculator and a magnifying glass on black",
+      "focus": "45% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:55:24.973Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:25:00+05:30"
   }
 ]
