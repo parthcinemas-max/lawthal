@@ -50,7 +50,7 @@ export const slugify = (s) =>
 const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d));
 
 // Analysis formats. Every piece the pipeline writes is analysis; "kind" is kept for older records.
-export const FORMATS = ["Deep dive", "Explainer", "Trend", "Exam brief", "Global brief"];
+export const FORMATS = ["Deep dive", "Explainer", "Trend", "Exam brief", "Global brief", "Guide"];
 
 // Returns a list of problems; an empty list means the article may be published.
 export function validateArticle(a) {
@@ -80,7 +80,7 @@ export function validateArticle(a) {
     if (MIN_WORDS && newStandard(a) && b < MIN_WORDS) e.push(`analysis is ${b} words; the minimum is ${MIN_WORDS}`);
   }
   if (!["pending-review", "approved", "published", "rejected", "expired"].includes(a.status)) e.push(`invalid status "${a.status}"`);
-  if (a.kind && !["news", "analysis"].includes(a.kind)) e.push(`kind must be "news" or "analysis"`);
+  if (a.kind && !["news", "analysis", "guide"].includes(a.kind)) e.push(`kind must be "news", "analysis" or "guide"`);
   if (a.format && !FORMATS.includes(a.format)) e.push(`format must be one of ${FORMATS.join(", ")}`);
   if (!["india", "global"].includes(a.audience)) e.push(`audience must be "india" or "global"`);
   if (a.publishAt && Number.isNaN(Date.parse(a.publishAt))) e.push(`publishAt is not a date-time`);

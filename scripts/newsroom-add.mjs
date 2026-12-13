@@ -38,7 +38,7 @@ for (const p of pieces) {
   const rec = { ...p };
   rec.slug = rec.slug ? slugify(rec.slug) : slugify(rec.title).slice(0, 70) + "-" + rec.eventDate.replaceAll("-", "");
   rec.published = TODAY;
-  rec.kind = "analysis";
+  rec.kind = rec.format === "Guide" ? "guide" : "analysis";   // guides to the law in force (Request 11)
   delete rec.status; delete rec.publishAt; delete rec.review;
   const { verified, complianceOk, imageId } = rec;
   delete rec.verified; delete rec.complianceOk; delete rec.imageId;
