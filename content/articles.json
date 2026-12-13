@@ -48615,5 +48615,1240 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:10:00+05:30"
+  },
+  {
+    "title": "Depository receipts in GIFT IFSC: eligibility, offers and listing duties (law as at 13 December 2026)",
+    "shortTitle": "Depository receipts in GIFT IFSC",
+    "dek": "How Indian and foreign companies can list depository receipts on GIFT IFSC exchanges under the IFSCA Listing Regulations, with the Indian GDR rules and SEBI framework alongside.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Listing) Regulations, 2024 (IFSCA/GN/2024/006), Chapter VIII and Chapter XII Part D, as amended up to 14 October 2025",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "relatedSlug": "",
+    "slug": "gift-ifsc-guide-depository-receipts",
+    "statutes": [
+      "IFSCA (Listing) Regulations, 2024, regulations 3(1)(l), 58 to 67, 107 to 115 and 131",
+      "IFSCA (Listing) (Amendment) Regulations, 2025, regulations 5 and 7",
+      "IFSCA (Issuance and Listing of Securities) Regulations, 2021, regulations 95, 96 and 184 (superseded)",
+      "Companies Act, 2013, section 41",
+      "Companies (Issue of Global Depository Receipts) Rules, 2014, rules 2, 5, 7 and 9, as amended in 2020",
+      "SEBI circulars SEBI/HO/MRD/DOP1/CIR/P/2019/106 and SEBI/HO/MRD2/DCAP/CIR/P/2019/146"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "depository receipts",
+      "GDR",
+      "listing",
+      "Listing Regulations 2024",
+      "capital markets",
+      "SEBI",
+      "Companies Act 2013",
+      "foreign issuers"
+    ],
+    "sources": [
+      {
+        "title": "International Financial Services Centres Authority (Listing) Regulations, 2024 (IFSCA/GN/2024/006), as amended up to 14 October 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a912979f0&fileName=IFSCA__Listing__Regulaions_2024_as_amended_up_to_October_14_2025_20251028_0106.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-28"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Listing) (Amendment) Regulations, 2025 (F. No. IFSCA/GN/2025/011)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a91157a70&fileName=IFSCA__Listing___Amendment__Regulations__2025_20251017_0533.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-13"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Issuance and Listing of Securities) Regulations, 2021 (No. IFSCA/2021-22/GN/REG015)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f30999a0&fileName=ifsca-issuance-and-listing-of-securities-regulations-202120072021054301.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2021-07-16"
+      },
+      {
+        "title": "Circular F. No. 87/IFSCA/DRs/2020-21: Depository Receipts in the International Financial Services Centre (IFSC)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f30641b4&fileName=depository_receipts_in_the_international_financial_services_centre28102020033349.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2020-10-28"
+      },
+      {
+        "title": "SEBI Circular SEBI/HO/MRD/DOP1/CIR/P/2019/106: Framework for issue of Depository Receipts",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f302bcad&fileName=33-sebi-_-framework-for-issue-of-depository-receipts13102020024733.pdf&TitleName=Legal",
+        "publisher": "Securities and Exchange Board of India",
+        "byline": "",
+        "date": "2019-10-10"
+      },
+      {
+        "title": "SEBI Circular SEBI/HO/MRD2/DCAP/CIR/P/2019/146: Framework for issue of Depository Receipts (Permissible Jurisdictions and International Exchanges)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3059410&fileName=84-framework-for-issue-of-depository-receipts-17092020075250.pdf&TitleName=Legal",
+        "publisher": "Securities and Exchange Board of India",
+        "byline": "",
+        "date": "2019-11-28"
+      },
+      {
+        "title": "Companies (Issue of Global Depository Receipts) Amendment Rules, 2020 (Ministry of Corporate Affairs notification, File No. 1/21/2013-CL-V-part)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3030723&fileName=54-notification_mca_gdr_ifsc_feb-16-202010092020093345.pdf&TitleName=Legal",
+        "publisher": "Ministry of Corporate Affairs, Government of India",
+        "byline": "",
+        "date": "2020-02-13"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The IFSCA (Listing) Regulations, 2024 define a depository receipt (DR) as a negotiable instrument that represents underlying securities issued by an issuer in another jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a negotiable financial instrument representing underlying securities of an issuer in another jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In practice, an investor on a GIFT IFSC exchange holds and trades the receipt, while the shares or other securities it represents remain in the issuer's home market.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a negotiable financial instrument representing underlying securities of an issuer in another jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Chapter VIII of the Regulations is addressed to issuers incorporated outside an IFSC, so an entity incorporated in GIFT IFSC itself does not use this route.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "An issuer incorporated outside an IFSC shall be eligible",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 58 does not name issuer categories, but its 2021 predecessor did: companies incorporated in India outside the IFSC and companies from a Foreign Jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A company incorporated in India (outside IFSC) or a Foreign Jurisdiction shall be eligible to make an issue of depository receipts",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "An issuer incorporated outside an IFSC shall be eligible",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The regime therefore serves two groups: Indian companies that want an offshore-style receipt programme without leaving India, and foreign companies seeking access to investors who trade in GIFT IFSC.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A company incorporated in India (outside IFSC) or a Foreign Jurisdiction shall be eligible to make an issue of depository receipts",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "International Financial Services Centre in India - India International Exchange, NSE International Exchange",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The principal text is Chapter VIII (regulations 58 to 67) and Part D of Chapter XII (regulations 107 to 115) of the IFSCA (Listing) Regulations, 2024, as amended up to 14 October 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "An issuer incorporated outside an IFSC shall be eligible",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "voting rights of the depository receipts holders shall be exercised in accordance with the depository agreement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The consolidated text reflects the IFSCA (Listing) (Amendment) Regulations, 2025, made at Gandhinagar on 13 October 2025, which came into force on publication in the Gazette.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Gandhinagar, the 13th October, 2025 International Financial Services Centres Authority (Listing) (Amendment) Regulations, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "They shall come into force on the date of their publication in the Official Gazette.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It was published in the Gazette of India on 14 October 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "No. 674] NEW DELHI, TUESDAY, OCTOBER 14, 2025/ASVINA 22, 1947",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For an Indian issuer, home-jurisdiction law includes section 41 of the Companies Act, 2013, the Companies (Issue of Global Depository Receipts) Rules, 2014 and the Depository Receipts Scheme, 2014, all cited by SEBI's 2019 framework.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Reference is drawn to Section 41 of the Companies Act, 2013, Companies (Issue of Global Depository Receipts) Rules, 2014 (‘GDR Rules’), the Depository Receipts Scheme, 2014 (‘DR Scheme’)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The texts reviewed refer to the Depository Receipts Scheme, 2014 and borrow its definitions, but none of them reproduces the Scheme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Reference is drawn to Section 41 of the Companies Act, 2013, Companies (Issue of Global Depository Receipts) Rules, 2014 (‘GDR Rules’), the Depository Receipts Scheme, 2014 (‘DR Scheme’)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "\"overseas depository\" or \"overseas depository bank\" shall mean 'foreign depository' as defined in the Scheme.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "SEBI set out its framework for issue of DRs in a circular of 10 October 2019, and a second circular of 28 November 2019 listed the permissible jurisdictions notified by the Central Government that day, with the international exchanges in each.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "only ‘a company incorporated in India and listed on a Recognized Stock Exchange in India’ (‘Listed Company’) may issue Permissible Securities",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the Central Government vide notification dated November 28, 2019, has notified the list of Permissible Jurisdictions",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "International Financial Services Centre in India - India International Exchange, NSE International Exchange",
+                    "note": "Annexure A lists jurisdictions with their exchanges."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Guidelines for issue of capital in IFSCs, including DRs, had earlier been issued by SEBI, and IFSCA then set out its own DR listing framework by a circular of 28 October 2020.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The guidelines for issue of capital, including depository receipts (DRs), in IFSCs were issued by Securities and Exchange Board of India (SEBI)",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "It has been decided to enact the regulatory framework for listing of DRs in the IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 184(2) of the IFSCA (Issuance and Listing of Securities) Regulations, 2021, made at Gandhinagar on 16 July 2021, declared that circular superseded from their commencement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The IFSCA circular F. No. 87/IFSCA/DRs/2020-21 dated October 28,2020 shall stand superseded from the date of commencement of these regulations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Gandhinagar, the 16th July, 2021",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 131(1) of the 2024 Listing Regulations in turn supersedes those 2021 Regulations; it does not mention the 2020 circular, which had already been superseded.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Regulations, 2021 shall stand superseded.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "These regulations may be called the International Financial Services Centres Authority (Issuance and Listing of Securities) Regulations, 2021.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The IFSCA circular F. No. 87/IFSCA/DRs/2020-21 dated October 28,2020 shall stand superseded from the date of commencement of these regulations.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and listing routes",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under regulation 58, an issuer incorporated outside an IFSC may issue DRs only if the applicable laws of its home jurisdiction authorise it to do so.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "An issuer incorporated outside an IFSC shall be eligible",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "authorised to issue depository receipts as per the applicable laws of its home jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The underlying securities must also be in dematerialised form, fully paid and free from all encumbrances.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in dematerialised form, fully paid and free from all encumbrances",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The first condition makes home law the real gatekeeper: IFSCA does not grant the power to issue receipts, it checks that the issuer already has it.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "authorised to issue depository receipts as per the applicable laws of its home jurisdiction",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For Indian companies, SEBI's 2019 framework allows only a company incorporated in India and listed on a recognised stock exchange in India to issue the underlying securities for a DR programme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "only ‘a company incorporated in India and listed on a Recognized Stock Exchange in India’ (‘Listed Company’) may issue Permissible Securities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That framework defines a DR as a foreign-currency instrument, listed on an international exchange and issued by a foreign depository in a permissible jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "DR means a foreign currency denominated instrument, listed on an international exchange, issued by a foreign depository in a permissible jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The list annexed to SEBI's November 2019 circular includes the IFSC in India, with India International Exchange and NSE International Exchange as the named exchanges.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "International Financial Services Centre in India - India International Exchange, NSE International Exchange",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Listing Regulations offer two routes: a public offer under Part B of Chapter VIII, or, under regulation 67, a secondary listing without a public offer for an issuer whose DRs are already listed outside the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "having its depository receipts listed in a jurisdiction outside IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be of size not less than USD seven hundred thousand",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The second route lets an existing programme add a GIFT IFSC listing without going through the Part B offer process, on a listing application in the form the exchange specifies.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "having its depository receipts listed in a jurisdiction outside IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions for a public offer",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 59 sets a minimum issue size of USD seven hundred thousand, or any other amount IFSCA specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall be of size not less than USD seven hundred thousand",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 63 requires the initial public offer of DRs to remain open for at least one working day and no more than ten.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "at least one working day and not more than ten working days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2020 circular had required at least three working days, so the minimum window is now shorter.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The initial public offer of DRs shall be kept open for at least three working days",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at least one working day and not more than ten working days",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Since the 2025 amendment, regulation 65 requires allotment, payments and refunds to be completed within eight working days of the issue closing, in place of five.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "In regulation 65 of the principal regulations, for the word “five”, the word “eight” shall be substituted.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2020 circular had also used five working days for allotment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "within 5 working days from the date of closing of the issue.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The timetable has thus moved at both ends: a shorter minimum offer window and a longer period for allotment.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The initial public offer of DRs shall be kept open for at least three working days",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at least one working day and not more than ten working days",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "In regulation 65 of the principal regulations, for the word “five”, the word “eight” shall be substituted.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Part D of Chapter XII sets the continuing duties of a company whose DRs are listed on a recognised stock exchange in GIFT IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "voting rights of the depository receipts holders shall be exercised in accordance with the depository agreement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Audited financial statements for the full year must be disclosed after board approval and not later than three months from the end of the financial year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not later than three months of the end of financial year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since the 2025 amendment, regulation 107(2) requires the company to disclose its financial statements for the first half of each financial year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "In regulation 107 of the principal regulations, for sub-regulation (2) the following sub-regulation shall be substituted",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Listed Entity shall disclose its financial statements for first half of the financial year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Material or price-sensitive events must be disclosed to the exchange immediately.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall immediately make disclosure to the recognised stock exchange(s)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The company must obtain the exchange's prior approval before changing its depository bank.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "prior approval of the recognised stock exchange(s) before changing its depository bank",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 109 requires a quarterly shareholding pattern to be filed within fifteen working days of each quarter's end.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "within fifteen working days from the end of each quarter",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2020 circular had allowed twenty-one days for the same filing.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "on a quarterly basis, within twenty one days from the end of each quarter.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 114 provides that DR holders' voting rights are exercised in accordance with the depository agreement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "voting rights of the depository receipts holders shall be exercised in accordance with the depository agreement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For Indian listed companies, SEBI's 2019 framework adds that the voting rights must be exercised through the foreign depository only on the DR holder's own instruction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall be exercised by the DR holder through the Foreign Depository pursuant to voting instruction only from such DR holder.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The result is that a DR holder's say in shareholder meetings depends on contract, so the terms of the depository agreement matter as much as the regulations.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "voting rights of the depository receipts holders shall be exercised in accordance with the depository agreement",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "shall be exercised by the DR holder through the Foreign Depository pursuant to voting instruction only from such DR holder.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "FEMA and Indian-law conditions for Indian issuers",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "SEBI's 2019 framework limits who may hold DRs over an Indian listed company's securities: the holder may not be a person resident in India or a Non-Resident Indian.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "(a) who is not a person resident in India; (b) who is not a Non-Resident Indian (NRI)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Securities issued or transferred for DRs, together with other non-resident holdings, may not exceed the FEMA limit on foreign holding.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall not exceed the limit on foreign holding of such Permissible Securities under the applicable regulations of FEMA",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The copy hosted by IFSCA and reviewed here is the signed notification dated 13 February 2020, marked for publication in the Gazette with its G.S.R. number left blank.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "These rules may be called the Companies (Issue of Global Depository Receipts) Amendment Rules, 2020.",
+                    "note": "Date and blank G.S.R. number read from the page image of the hosted copy (dossier note on S7)."
+                  }
+                ]
+              },
+              {
+                "text": "The Companies (Issue of Global Depository Receipts) Amendment Rules, 2020 replaced the GDR Rules' references to the 1993 scheme with references to the Depository Receipts Scheme, 2014.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "These rules may be called the Companies (Issue of Global Depository Receipts) Amendment Rules, 2020.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Foreign Currency Convertible Bonds and Ordinary Shares (Through Depository Receipt Mechanism) Scheme, 1993",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "the words and figures \"Depository Receipts Scheme, 2014\" shall be substituted;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They defined an overseas depository as a foreign depository as defined in that Scheme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "\"overseas depository\" or \"overseas depository bank\" shall mean 'foreign depository' as defined in the Scheme.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They substituted rule 5(1) so that DRs may be issued by public offering, private placement or any other manner prevalent in the concerned jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The depository receipts can be issued by way of public offering or private placement or in any other manner prevalent in the concerned jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They also deleted the word 'abroad' from rule 5(3) and rule 9(1).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "in sub-rule (3), the word \"abroad\" shall be omitted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "In the said rules, in rule 9, in sub-rule (1), the word",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A new proviso to rule 7 allows DR proceeds to be placed with an IFSC Banking Unit and used in line with Reserve Bank of India instructions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "proceeds of issue of depository receipts may be remitted in an",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Banking Unit (IBU) and utilised in accordance with the instructions issued",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read together, the deletions and the IFSC Banking Unit proviso remove wording that tied Indian GDRs to foreign markets, though the notification itself states no purpose.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "in sub-rule (3), the word \"abroad\" shall be omitted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "proceeds of issue of depository receipts may be remitted in an",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The IFSCA (Listing) (Amendment) Regulations, 2025 took effect on publication on 14 October 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "They shall come into force on the date of their publication in the Official Gazette.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "No. 674] NEW DELHI, TUESDAY, OCTOBER 14, 2025/ASVINA 22, 1947",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For DRs, they extended the allotment period in regulation 65 from five to eight working days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "In regulation 65 of the principal regulations, for the word “five”, the word “eight” shall be substituted.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They also substituted regulation 107(2), moving DR issuers to half-yearly financial statements.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "In regulation 107 of the principal regulations, for sub-regulation (2) the following sub-regulation shall be substituted",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Listed Entity shall disclose its financial statements for first half of the financial year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The texts reviewed for this guide include no later amendment to the Listing Regulations, so the consolidated text as amended up to 14 October 2025 is treated here as current.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Gandhinagar, the 13th October, 2025 International Financial Services Centres Authority (Listing) (Amendment) Regulations, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Regulations, 2021 shall stand superseded.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The current eligibility test is shorter than its predecessor: the 2021 Regulations required the underlying securities to be listed, or to be listed, in the home jurisdiction before the DRs listed in GIFT IFSC.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "listed or will be listed in the home jurisdiction of the issuer before listing of depository receipts on stock exchange(s).",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in dematerialised form, fully paid and free from all encumbrances",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 58 does not repeat that requirement, and the texts reviewed do not say whether the omission was meant to admit DRs over unlisted securities.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in dematerialised form, fully paid and free from all encumbrances",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "listed or will be listed in the home jurisdiction of the issuer before listing of depository receipts on stock exchange(s).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an Indian company, that question meets SEBI's 2019 rule, which still confines DR issuance to companies listed in India.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "only ‘a company incorporated in India and listed on a Recognized Stock Exchange in India’ (‘Listed Company’) may issue Permissible Securities",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in dematerialised form, fully paid and free from all encumbrances",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For a foreign issuer whose DRs already trade elsewhere, regulation 67 avoids a public offer altogether; where an offer is made, regulation 59 sets the floor at USD seven hundred thousand.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "having its depository receipts listed in a jurisdiction outside IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be of size not less than USD seven hundred thousand",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an Indian issuer, GIFT IFSC sits inside SEBI's list of permissible jurisdictions, and the 2020 amendment lets the proceeds stay in an IFSC Banking Unit.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "International Financial Services Centre in India - India International Exchange, NSE International Exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "proceeds of issue of depository receipts may be remitted in an",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The texts reviewed do not say whether SEBI has since revised or consolidated its 2019 framework, so its current standing remains to be confirmed from SEBI's own records.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Reference is drawn to Section 41 of the Companies Act, 2013, Companies (Issue of Global Depository Receipts) Rules, 2014 (‘GDR Rules’), the Depository Receipts Scheme, 2014 (‘DR Scheme’)",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the Central Government vide notification dated November 28, 2019, has notified the list of Permissible Jurisdictions",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "A DR in GIFT IFSC is a negotiable instrument representing an issuer's securities held in another jurisdiction.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "a negotiable financial instrument representing underlying securities of an issuer in another jurisdiction",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Regulation 58 admits issuers incorporated outside an IFSC whose home law authorises them to issue DRs over fully paid, dematerialised, unencumbered securities.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "An issuer incorporated outside an IFSC shall be eligible",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "authorised to issue depository receipts as per the applicable laws of its home jurisdiction",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "in dematerialised form, fully paid and free from all encumbrances",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A public offer must be at least USD seven hundred thousand; an issuer already listed abroad can list its DRs without a public offer.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall be of size not less than USD seven hundred thousand",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "having its depository receipts listed in a jurisdiction outside IFSC",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 14 October 2025, allotment runs to eight working days and DR issuers report half-yearly financial statements.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "In regulation 65 of the principal regulations, for the word “five”, the word “eight” shall be substituted.",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "The Listed Entity shall disclose its financial statements for first half of the financial year",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "DR holders vote in accordance with the depository agreement.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "voting rights of the depository receipts holders shall be exercised in accordance with the depository agreement",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For a foreign group whose DRs are listed outside the IFSC, the effect is that a GIFT IFSC listing can be added through regulation 67 rather than a fresh public offer.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "having its depository receipts listed in a jurisdiction outside IFSC",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "For an Indian listed company, eligibility turns on the GDR Rules, the Depository Receipts Scheme, 2014 and SEBI's 2019 framework as much as on IFSCA's rules.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "Reference is drawn to Section 41 of the Companies Act, 2013, Companies (Issue of Global Depository Receipts) Rules, 2014 (‘GDR Rules’), the Depository Receipts Scheme, 2014 (‘DR Scheme’)",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "authorised to issue depository receipts as per the applicable laws of its home jurisdiction",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The depository agreement fixes how DR holders vote, so its terms carry practical weight for both issuer and investor.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "voting rights of the depository receipts holders shall be exercised in accordance with the depository agreement",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "shall be exercised by the DR holder through the Foreign Depository pursuant to voting instruction only from such DR holder.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Trace the line from the 2020 IFSCA circular to the 2021 Regulations and then to the 2024 Listing Regulations, and note what each superseded.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "The IFSCA circular F. No. 87/IFSCA/DRs/2020-21 dated October 28,2020 shall stand superseded from the date of commencement of these regulations.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "Regulations, 2021 shall stand superseded.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare the definitions of a DR in the 2024 Regulations and in SEBI's 2019 framework, which looks at the instrument from India outward.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "a negotiable financial instrument representing underlying securities of an issuer in another jurisdiction",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "DR means a foreign currency denominated instrument, listed on an international exchange, issued by a foreign depository in a permissible jurisdiction",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note how the 2020 GDR amendment removed the word ‘abroad’ from rules 5(3) and 9(1), making room for issues in the IFSC.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 6,
+              "quote": "in sub-rule (3), the word \"abroad\" shall be omitted.",
+              "note": ""
+            },
+            {
+              "source": 6,
+              "quote": "In the said rules, in rule 9, in sub-rule (1), the word",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Under regulation 58 of the IFSCA (Listing) Regulations, 2024, what must an issuer show about its home law?",
+        "options": [
+          "That its home regulator has approved the GIFT IFSC exchange",
+          "That it is authorised to issue depository receipts under its home law",
+          "That its underlying shares are listed on a G20 exchange",
+          "Nothing; home law is irrelevant"
+        ],
+        "answer": 1,
+        "why": "Regulation 58(i) requires the issuer to be authorised to issue DRs under the applicable laws of its home jurisdiction.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "authorised to issue depository receipts as per the applicable laws of its home jurisdiction",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which instrument superseded IFSCA's DR circular of 28 October 2020?",
+        "options": [
+          "The IFSCA (Listing) Regulations, 2024",
+          "The IFSCA (Issuance and Listing of Securities) Regulations, 2021",
+          "SEBI's circular of 28 November 2019",
+          "The Companies (Issue of Global Depository Receipts) Amendment Rules, 2020"
+        ],
+        "answer": 1,
+        "why": "Regulation 184(2) of the 2021 Regulations declared the 2020 circular superseded from their commencement.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The IFSCA circular F. No. 87/IFSCA/DRs/2020-21 dated October 28,2020 shall stand superseded from the date of commencement of these regulations.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "After the 2025 amendment, within how many working days of the issue closing must DRs be allotted?",
+        "options": [
+          "Three",
+          "Five",
+          "Eight",
+          "Ten"
+        ],
+        "answer": 2,
+        "why": "The 2025 amendment substituted 'eight' for 'five' in regulation 65.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "In regulation 65 of the principal regulations, for the word “five”, the word “eight” shall be substituted.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "image": {
+      "id": "421136593",
+      "alt": "Black globe with country outlines, low-key light",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:41:51.457Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:11:00+05:30"
   }
 ]
