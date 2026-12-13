@@ -49850,5 +49850,3947 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:11:00+05:30"
+  },
+  {
+    "title": "The bullion market in GIFT IFSC: the law as at 13 December 2026",
+    "shortTitle": "GIFT IFSC bullion market",
+    "dek": "How the 2025 Bullion Market Regulations, the import circulars and the new Good Delivery Guidelines govern IIBX, its members, vault managers and the jewellers, TRQ holders and SEZ units that import through it.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "International Financial Services Centres Authority (Bullion Market) Regulations, 2025 (F. No. IFSCA/GN/2025/001, 4 February 2025); International Financial Services Centres Authority (Good Delivery) Guidelines, 2026 (15 October 2026); Circular IFSCA-PMTS/10/2023-Precious Metals/2026/6, Import of gold or silver through IIBX (10 October 2025, updated as on 22 September 2026); Circular IFSCA-PMTS/10/2023-Precious Metals/2026/7, Review of SCC framework for trading on IIBX (27 October 2026)",
+    "section": "gift-city",
+    "audience": "india",
+    "format": "Guide",
+    "statutes": [
+      "International Financial Services Centres Authority (Bullion Market) Regulations, 2025, Regulations 17, 31, 36, 53, 58, 64 and 79",
+      "International Financial Services Centres Authority (Good Delivery) Guidelines, 2026, Paras 1 to 3, 5 and 6, and Annexure A",
+      "IFSCA Consolidated Circular, Import of gold or silver through IIBX (10 October 2025, updated as on 22 September 2026), Clauses 1 to 8A, 10, 11, 18, 20, 21, 21A and 23",
+      "IFSCA Circulars dated 15 June 2026 and 22 September 2026 amending the Consolidated Circular (Clauses 2, 3, 8A, 3A and 18B)",
+      "IFSCA Circular dated 2 January 2026, Enabling eligible SEZ Units and Advance Authorisation holders to import gold or silver through IIBX",
+      "IFSCA Circular dated 27 October 2026, Review of SCC framework for trading on IIBX",
+      "IFSCA Circular dated 12 November 2026, Format for reporting of non-compliance(s) under Regulation 31(2)",
+      "IFSCA Circulars dated 11 September 2025 (Market Access through Authorized Persons) and 22 September 2025 (Eligibility Criteria of Bullion Trading Member)",
+      "IFSCA Operating Guidelines on Bullion Exchange, Bullion Clearing Corporation, Bullion Depository and Vault Manager (25 August 2021), Annexure II",
+      "IFSCA Circular dated 1 May 2024 on Qualified Suppliers (QS-IFSC)"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "bullion",
+      "IIBX",
+      "gold",
+      "silver",
+      "good delivery",
+      "qualified jewellers",
+      "vault manager",
+      "guide"
+    ],
+    "sources": [
+      {
+        "title": "International Financial Services Centres Authority (Bullion Market) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f317f1f5&fileName=ifsca-bullion-market-regulations-202517022025112637.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-02-04"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Good Delivery) Guidelines, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=850da50e42b9c192894a42a7d26d1fd8&fileName=International_Financial_Services_Centres_Authority__Good_Delivery__Guidelines__2026__1__20261016_0119.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-10-15"
+      },
+      {
+        "title": "Review of SCC framework for trading on IIBX",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=850da50e42b9c192894a42a7d2a7f073&fileName=Circular_Review_of_SCC_Framework_for_Trading_on_IIBX_27th_October_2026_20261028_0519.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-10-27"
+      },
+      {
+        "title": "Import of gold or silver by Qualified Jewellers and valid India-UAE CEPA TRQ holders through IIBX (Consolidated Circular dated 10th October 2025, updated as on 22nd September 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=b64bc220b28b988fb41d045999c84e43&fileName=Consolidated_Circular___Import_of_Gold_or_Silver___September_2026_20260922_1015.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-22"
+      },
+      {
+        "title": "Amendment to the circular on “Import of gold or silver by Qualified Jewellers and valid India-UAE CEPA TRQ holders through IIBX”",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=b64bc220b28b988fb41d045999c83ea6&fileName=Amendment_to_IFSCA_Consolidated_Circular___Import_of_Gold_or_Silver_through_IIBX___September_2026_20260922_1012.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-22"
+      },
+      {
+        "title": "Enabling eligible SEZ Units and Advance Authorisation holders to import gold or silver through IIBX",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=38fea9cc5969551d78bf00e670ea2759&fileName=Enabling_SEZ_units_and_Advance_Authorisation_holders_to_import_gold_or_silver_through_IIBX__1__20260103_0810.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-02"
+      },
+      {
+        "title": "Format for reporting of non-compliance(s) under the IFSCA (Bullion Market) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=850da50e42b9c192894a42a7d2dee585&fileName=Circular_on_Format_for_reporting_of_non_compliance_s__12th_November_2026_20261112_0500.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-11-12"
+      },
+      {
+        "title": "Market Access through Authorized Persons on Bullion Exchange",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=21626bde60601ef44a0ed02201c39076&fileName=Circular___Market_Access_through_Authorised_Persons_on_Bullion_Exchange_20250911_0128.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-09-11"
+      },
+      {
+        "title": "Amendment to the IFSCA Operating Guidelines on Bullion Exchange, Bullion Clearing Corporation, Bullion Depository and Vault Manager – Eligibility Criteria of Bullion Trading Member",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=21626bde60601ef44a0ed02201e28587&fileName=Circular___Eligibility_criteria_for_Bullion_Trading_Members___Amendment_to_Bullion_Operating_Guidelines_pdf_20250922_0858.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-09-22"
+      },
+      {
+        "title": "Operating Guidelines on Bullion Exchange, Bullion Clearing Corporation, Bullion Depository and Vault Manager",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30a4a1a&fileName=circular-on-consolidated-operating-guidelines-exchange-cc-depositories-and-vm_approved26082021021026.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2021-08-25"
+      },
+      {
+        "title": "‘Qualified Suppliers’ for supply of bullion on India International Bullion Exchange IFSC Limited (IIBX)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f313fc2a&fileName=circular-qualified-supplier-for-supply-of-bullion-on-iibx01052024064543.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-05-01"
+      },
+      {
+        "title": "Notification No. 329/IFSCA/Bullion MIIs/2021-22: grant of recognition to India International Bullion Exchange IFSC Limited as Bullion Exchange and Bullion Clearing Corporation",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30ca977&fileName=iibx-recognition29042022033945.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2021-12-10"
+      },
+      {
+        "title": "Amendment to the IFSCA circular on “Import of gold or silver by Qualified Jewellers and valid India-UAE CEPA TRQ holders through IIBX” (15 June 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=91427247c5628a865846d173bcd1fa09&fileName=Amendment_to_IFSCA_Consolidated_Circular___Import_of_Gold_or_Silver_through_IIBX_Revised_20260616_1002.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-06-15"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The bullion market in GIFT IFSC rests on the IFSCA (Bullion Market) Regulations, 2025, a framework for recognising bullion exchanges and clearing corporations and registering bullion depositories and vault managers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "recognition of bullion exchanges and bullion clearing corporations, and registration of bullion depositories and vault managers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA first recognised India International Bullion Exchange IFSC Limited (IIBX) as both bullion exchange and bullion clearing corporation for one year from 9 December 2021.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "having considered the application by India International Bullion Exchange IFSC Limited, Gujarat for grant of recognition",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "recognition to it as Bullion Exchange and Bullion Clearing Corporation for one year, commencing on the 9th day of December 2021 to 8th day of December 2022",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The instrument traded is the bullion depository receipt, which the regulations make a document of title to bullion.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Bullion depository receipts shall be a document of title to bullion",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Receipts are created against metal that meets the good delivery standards IIBX prescribes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "adhering to the good delivery standards prescribed by IIBX for the creation of Bullion Depository Receipts (BDRs).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the buying side, IFSCA-notified Qualified Jewellers and other eligible entities import gold or silver through IIBX, and India-UAE CEPA tariff rate quota (TRQ) holders buy UAE Good Delivery (UAEGD) gold.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Qualified Jewellers notified as such shall be eligible to import through the IIBX only those items for which they have been specifically authorised by the DGFT.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "relax the eligibility criteria for import of gold or silver through IIBX by the following:",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "for import of UAE Good Delivery (UAEGD) Gold",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "(‘buying’ only) UAEGD gold for import under the India-UAE CEPA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the supply side, eligible overseas entities, and since May 2024 eligible IFSC units, may act as Qualified Suppliers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "eligible overseas entities have been enabled to become a Qualified Supplier on the IIBX",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "it is hereby decided to permit eligible units set up in the IFSC to supply bullion at IIBX",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2025 regulations were notified at Gandhinagar on 4 February 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Gandhinagar, the 4th February, 2025",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 79(1) repeals the IFSCA (Bullion Exchange) Regulations, 2020.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the International Financial Services Centres Authority (Bullion Exchange) Regulations, 2020 shall stand repealed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 79(5) treats circulars issued under the 2020 regulations as issued under the new ones until specifically superseded.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "deemed to have been issued under these regulations unless and until they are specifically superseded",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2021 Operating Guidelines on the exchange, clearing corporation, depository and vault manager therefore remain part of the rulebook, and IFSCA amended them in September 2025.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "deemed to have been issued under these regulations unless and until they are specifically superseded",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Trading members shall have at least 1 employee having experience of minimum 3 years and sound knowledge in precious metals industry.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The rules for importers sit in a consolidated circular on import of gold or silver through IIBX, updated as on 22 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "(Updated as on 22nd September 2026)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IFSCA (Good Delivery) Guidelines, 2026, issued on 15 October 2026, took effect immediately.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "These Guidelines shall come into force with immediate effect.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Trading members, clearing members, participants, depositors and vault managers may take part in the bullion market only under a certificate of registration from IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "No bullion trading member, bullion clearing member, participant, depositor, vault manager or such other intermediary",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "except in accordance with the conditions of a certificate of registration obtained from the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The promoters of a vault manager must have been in the vaulting business for at least three years, and a trading member needs at least one employee with two years' experience in securities, foreign exchange or precious metals.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "The promoters of the Vault Manager should be persons with a good business reputation and credibility",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "must be in the Vaulting business for at least 3 years as on the date of their application",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Trading members shall have at least one employee who possesses not less than two years of experience in dealing in securities or foreign exchange or precious metals.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A Qualified Jeweller must deal in goods under ITC(HS) codes 7106, 7108, 7113, 7114 and 7118, with at least 60 or 90 per cent of turnover from them over the prescribed periods.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "goods falling under ITC(HS) codes 7106, 7108, 7113, 7114 and 7118",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "at least 60% of annual turnover",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "at least 90% of annual turnover",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Entities other than SEZ jewellery exporters also need a net worth of INR 15 crore.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "a minimum net worth of INR 15 crore",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "An entity, other than an SEZ unit holding a valid Letter of Approval",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An SEZ jewellery exporter instead shows 35 per cent of turnover from specified Chapter 71 goods and at least INR 5 crore of annual exports under code 7113.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "at least 35% of its annual turnover in each",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "at least INR 5 crore of its annual export turnover",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Alternatively, holders of a DGFT Advance Authorisation, a GJEPC Registration-cum-Membership Certificate or a DGFT authorisation for specific ITC(HS) codes may apply.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "entities holding a valid Advance Authorisation issued by the DGFT;",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "entities holding a valid Registration-cum-Membership Certificate (RCMC) issued by The Gem & Jewellery Export Promotion Council (GJEPC)",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "entities holding Authorisation by the DGFT for import of items under specific relevant ITC (HS) codes.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A bullion exchange and a bullion clearing corporation must each keep a net worth of at least USD 10 million at all times.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall have a minimum net worth of USD 10 million at all times.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The clearing corporation's Settlement Guarantee Fund must hold the higher of the monthly stress-test figure and USD 1 million.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "monthly stress test value or USD 1 million, whichever is higher.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the 2021 Operating Guidelines a vault manager needs a net worth of USD 7 million, a USD 75,000 security deposit with the depository and full insurance of the bullion it stores.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "The applicant shall fulfil the minimum net worth of USD 7 million which shall be maintained at all times.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "The Vault Manager shall be required to furnish a refundable security deposit of USD 75000 with the bullion depository prior to making application to the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "The Vault Manager shall at all times ensure to fully cover under insurance, the value of physical bullion stored in its vaults",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For lost or damaged bullion, a vault manager that took all reasonable care pays its value at deposit; a negligent one pays its value on the date of loss.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "value of bullion at the time of its deposit",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "value of the bullion, on the date of such damage or loss",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The second measure puts price risk on a negligent vault manager in a rising market, which gives the insurance requirement real weight.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "value of the bullion, on the date of such damage or loss",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "The Vault Manager shall at all times ensure to fully cover under insurance, the value of physical bullion stored in its vaults",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Qualified Jewellers and TRQ holders may buy depository receipts only for import and may never enter a sell order.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall not in any manner be permitted to enter a sell order.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Jewellers notified through the clause 3A routes may import only items their DGFT authorisation covers and, under an Advance Authorisation, only for export.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Qualified Jewellers notified as such shall be eligible to import through the IIBX only those items for which they have been specifically authorised by the DGFT.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "it shall undertake imports through IIBX only for the purposes of export of items mentioned in Advance Authorisation, wherever applicable.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An IFSC-based Qualified Supplier must source directly from an LBMA-accredited or UAE Good Delivery-accredited refiner, or from an entity that has been a member of one of the listed associations or exchanges for five continuous years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "Bullion supplied at IIBX shall be sourced by such QS-IFSC directly from an LBMA-accredited refiner or a UAE Good Delivery – accredited refiner",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "an entity which is a member of at least one of the below mentioned associations/exchanges/jurisdictions, for a cumulative and contiguous period of five years",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The compliance officer of an exchange or clearing corporation reports non-compliance to IFSCA quarterly, within 45 calendar days of the quarter's end.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "the format in which such non-compliance(s) shall be reported by the Compliance Officer on a quarterly basis is provided at Annexure to this Circular.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Such report in the specified format shall be submitted to the IFSCA within 45 calendar days from the end of each quarter.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular of 12 November 2026 prescribes the format and requires a nil report when there is nothing to disclose.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "the format in which such non-compliance(s) shall be reported by the Compliance Officer on a quarterly basis is provided at Annexure to this Circular.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "a Nil Report shall be submitted to the Authority within the prescribed timeline.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Eligibility is continuous: IIBX suspends a Qualified Jeweller that stops meeting the criteria.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "IIBX shall suspend the participation of such Qualified Jeweller from transacting on IIBX",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Metal imported by a qualifying SEZ unit must go, after customs clearance, straight to its premises inside an SEZ.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "directly delivered to premises, located within an SEZ, of such Qualified Jeweller",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A vault manager, for its part, files a net worth certificate with the bullion depository every six months.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "shall submit a net worth certificate and/or certificate from its statutory auditors to the Bullion Depository once in every six months",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Importers remit foreign currency through their authorised dealer bank in India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "remit foreign currency through their AD bank in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Any advance not used within eleven calendar days of remittance must go back to the authorised dealer bank from which it came.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "eleven (calendar) days from the date of remittance",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "compulsorily remitted back to the AD bank in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "TRQ holders must also comply with the RBI's Master Direction on import of goods and services.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "‘Master Direction – Import of Goods and Services’ and other relevant Circulars/Guidelines/Notifications issued by the RBI",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2025 regulations replaced the 2020 framework and added the quarterly non-compliance report.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the International Financial Services Centres Authority (Bullion Exchange) Regulations, 2020 shall stand repealed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "introduced additional requirement of quarterly reporting in a manner specified by the Authority.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In September 2025 IFSCA extended to the bullion exchange its framework for market access through authorised persons in India and abroad.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "it is hereby decided to extend, mutatis mutandis, the applicability of the abovementioned Market Access Circulars to the Bullion Exchange and Bullion Trading Members.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "to provide market access to investors through Authorized Persons based in India as well as in foreign jurisdictions",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same month it replaced the requirement of an employee with three years in the precious metals industry with the broader two-year test.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Trading members shall have at least 1 employee having experience of minimum 3 years and sound knowledge in precious metals industry.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Trading members shall have at least one employee who possesses not less than two years of experience in dealing in securities or foreign exchange or precious metals.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "In January 2026 IFSCA opened the Qualified Jeweller route to SEZ jewellery exporters and Advance Authorisation holders.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Enabling eligible SEZ Units and Advance Authorisation holders to import gold or silver through IIBX",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "relax the eligibility criteria for import of gold or silver through IIBX by the following:",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "Special Economic Zone (SEZ) units, holding valid Letter of Approval and having export of jewellery as one of their authorised operations; and",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In June 2026 it removed the net worth requirement for those SEZ units and added holders of a GJEPC membership certificate.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "as a Qualified Jeweller by removing the minimum net worth requirement specified in the Circular.",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "by including a holder of valid Registration-cum-Membership Certificate (RCMC) issued by The Gem & Jewellery Export Promotion Council (GJEPC).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Following DGFT restrictions, the route for importing silver bars under code 71069221 through IIBX without notification as a Qualified Jeweller is now limited to qualifying SEZ units, and two other silver codes need a DGFT import authorisation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "restricted the import of ITC(HS) Codes 71069110, 71069120 and 71069221.",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "shall be eligible to import silver bars under the ITC(HS) Code 71069221 through the IIBX, without the requirement of being notified as a Qualified Jeweller.",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "shall be permitted only against a valid Import Authorisation issued by the DGFT.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In September 2026 entities with a DGFT authorisation for specific ITC(HS) codes were added.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "entities holding Authorisation by the DGFT for import of items under specific relevant ITC (HS) codes.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Good Delivery Guidelines set gold standards for refiners in India, including SEZs and IFSCs, and abroad that seek accreditation from the bullion exchange.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "These Guidelines lay down the framework for Good Delivery standards in relation to Gold for:",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "refiners established and/or operating in India, including in Special Economic Zones (SEZs) and International Financial Services Centres (IFSCs), or outside India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An accredited refiner must follow a five-step framework and must suspend procurement at once where due diligence establishes support to non-state armed groups, money laundering, terrorist financing or serious human rights abuses.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "every Accredited Refiner shall, at all times, adhere to the 5-Step Framework",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "support to non-state armed groups, money laundering, terrorist financing, or serious human rights abuses",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the Accredited Refiner shall immediately suspend procurement and shall disengage from the Supplier in accordance with applicable law.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its initial audit is on a limited-assurance basis within the first two years of accreditation and a reasonable-assurance basis within the first five.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "'Limited Assurance' within the first 2 years and ‘Reasonable Assurance’ basis within the first 5 years",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Last, from 27 October 2026 no participant, including a nominated bank, may trade on IIBX except as a client of a bullion trading member, with existing direct-access clients allowed until 13 November 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "no participant, including nominated bank, shall, henceforth, trade on IIBX unless it is a client of a Bullion Trading Member.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "may continue to trade directly on IIBX until 13th November 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The regime is layered: regulations, a surviving 2021 rulebook and a consolidated circular amended several times in 2026.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "deemed to have been issued under these regulations unless and until they are specifically superseded",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "relax the eligibility criteria for import of gold or silver through IIBX by the following:",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "with a view to provide easier and transparent access to bullion for the purpose of export of jewellery",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "(Updated as on 22nd September 2026)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The consolidated circular, for example, still offers Qualified Jewellers a special category route that the October circular has since closed; read together, the later circular governs.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "participate as a client of a Bullion Trading Member or as a ‘Special Category’ client",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "no participant, including nominated bank, shall, henceforth, trade on IIBX unless it is a client of a Bullion Trading Member.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Every participant now reaches the screen through a trading member, which puts an intermediary between buyer and exchange, though IFSCA has also eased who can become one and widened distribution through authorised persons.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "no participant, including nominated bank, shall, henceforth, trade on IIBX unless it is a client of a Bullion Trading Member.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Trading members shall have at least one employee who possesses not less than two years of experience in dealing in securities or foreign exchange or precious metals.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Trading members shall have at least 1 employee having experience of minimum 3 years and sound knowledge in precious metals industry.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "with an objective to expand the depth and reach of the bullion market in IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The 2026 relaxations lean towards exporters: the June circular states its aim as easier access to bullion for the export of jewellery, and imports under an Advance Authorisation may be made only for export.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "with a view to provide easier and transparent access to bullion for the purpose of export of jewellery",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "it shall undertake imports through IIBX only for the purposes of export of items mentioned in Advance Authorisation, wherever applicable.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On this reading, the import route is designed as an input channel for jewellery exporters, with continuing eligibility tests and suspension as the price of access.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "with a view to provide easier and transparent access to bullion for the purpose of export of jewellery",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "IIBX shall suspend the participation of such Qualified Jeweller from transacting on IIBX",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Good Delivery Guidelines aim at India becoming a price influencer, and gold refined to them may be delivered on IFSC exchanges or over the counter.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "India emerging as a price influencer in the global bullion market.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "eligible for delivery on the exchanges in IFSC or in the over-the-counter (OTC) market",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Yet the eligibility criteria for refiners are left to the exchange in consultation with IFSCA, so how open accreditation will be cannot be read from the Guidelines themselves.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "eligibility criteria specified by the Bullion Exchange in consultation with the Authority.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "The IFSCA (Bullion Market) Regulations, 2025 repealed the 2020 regulations but kept earlier circulars in force until superseded.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "the International Financial Services Centres Authority (Bullion Exchange) Regulations, 2020 shall stand repealed.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "deemed to have been issued under these regulations unless and until they are specifically superseded",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Exchanges and clearing corporations need USD 10 million net worth at all times; the Settlement Guarantee Fund floor is USD 1 million.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall have a minimum net worth of USD 10 million at all times.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "monthly stress test value or USD 1 million, whichever is higher.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since the October 2026 review, every participant, banks included, trades on IIBX only as a client of a bullion trading member.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "no participant, including nominated bank, shall, henceforth, trade on IIBX unless it is a client of a Bullion Trading Member.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Qualified Jewellers and TRQ holders may only buy for import, and unused advances go back after eleven calendar days.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "shall not in any manner be permitted to enter a sell order.",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "eleven (calendar) days from the date of remittance",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Good Delivery Guidelines, 2026 let the exchange accredit gold refiners in India and abroad against a five-step framework.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "refiners established and/or operating in India, including in Special Economic Zones (SEZs) and International Financial Services Centres (IFSCs), or outside India",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "every Accredited Refiner shall, at all times, adhere to the 5-Step Framework",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "An importer's notification route decides which goods it may bring in through IIBX and for what purpose.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "Qualified Jewellers notified as such shall be eligible to import through the IIBX only those items for which they have been specifically authorised by the DGFT.",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "it shall undertake imports through IIBX only for the purposes of export of items mentioned in Advance Authorisation, wherever applicable.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Vault managers carry the price risk of negligent losses, which makes insurance terms a central commercial question.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "value of the bullion, on the date of such damage or loss",
+              "note": ""
+            },
+            {
+              "source": 9,
+              "quote": "The Vault Manager shall at all times ensure to fully cover under insurance, the value of physical bullion stored in its vaults",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The 2025 regulations show how a savings clause keeps an older circular rulebook in force after repeal.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the International Financial Services Centres Authority (Bullion Exchange) Regulations, 2020 shall stand repealed.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "deemed to have been issued under these regulations unless and until they are specifically superseded",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Regulation 53 offers a clear contrast between two compensation measures and the standard of care each attaches to.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "value of bullion at the time of its deposit",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "value of the bullion, on the date of such damage or loss",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Under the 2025 regulations, what minimum net worth must a bullion exchange maintain?",
+        "options": [
+          "USD 1 million",
+          "USD 7 million",
+          "USD 10 million",
+          "INR 15 crore"
+        ],
+        "answer": 2,
+        "why": "Regulation 17 sets USD 10 million at all times.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall have a minimum net worth of USD 10 million at all times.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "After the circular of 27 October 2026, how may a nominated bank trade on IIBX?",
+        "options": [
+          "Directly, as a special category client",
+          "Only as a client of a bullion trading member",
+          "Only through a Qualified Supplier",
+          "It may not trade at all"
+        ],
+        "answer": 1,
+        "why": "The circular bars any participant, including a nominated bank, from trading except as a client of a bullion trading member.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "no participant, including nominated bank, shall, henceforth, trade on IIBX unless it is a client of a Bullion Trading Member.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Within what period must an unused advance remittance go back to the authorised dealer bank?",
+        "options": [
+          "Five days",
+          "Eleven calendar days",
+          "Forty-five days",
+          "Six months"
+        ],
+        "answer": 1,
+        "why": "Clause 23 of the consolidated circular fixes eleven calendar days from remittance.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "eleven (calendar) days from the date of remittance",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "bullion-market-iibx-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "199126132",
+      "alt": "Gold bars stacked in a stepped pyramid",
+      "focus": "50% 60%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:08.430Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:13:00+05:30"
+  },
+  {
+    "title": "Payment services and payment systems in GIFT City: the law as at 13 December 2026",
+    "shortTitle": "GIFT IFSC payments law",
+    "dek": "How IFSCA authorises payment service providers and payment system operators, what capital and safeguarding it demands, and what changed in 2025-26.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Payment Services) Regulations, 2024 (IFSCA/GN/2024/001, 29 January 2024), as amended by IFSCA/GN/2024/002 (2 April 2024); IFSCA (Payment and Settlement Systems) Regulations, 2024 (F. No. IFSCA/GN/2024/009, 14 October 2024); IFSCA (Payments Regulatory Board) Regulations, 2025 (IFSCA/GN/2025/008, 12 September 2025)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Payment Services) Regulations, 2024, regulations 3, 5, 6, 10, 23, 31 and Schedules I, IV, V and VI (as amended up to 2 April 2024)",
+      "IFSCA (Payment Services) (Amendment) Regulations, 2024, regulation 2 (escrow service definition)",
+      "IFSCA (Payment and Settlement Systems) Regulations, 2024, regulations 4, 5, 8, 11 and 14",
+      "IFSCA (Payments Regulatory Board) Regulations, 2025, regulations 4, 9 and 12",
+      "Payment and Settlement Systems Act, 2007, sections 5, 7, 10, 34B and 38",
+      "IFSCA circulars of 6 February 2024, 8 October 2024, 2 April 2025, 6 June 2025, 3 October 2025, 2 March 2026, 10 April 2026 and 27 October 2026"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "payment services",
+      "payment systems",
+      "e-money",
+      "cross-border remittance",
+      "PSP",
+      "PSO"
+    ],
+    "sources": [
+      {
+        "title": "International Financial Services Centres Authority (Payment Services) Regulations, 2024 [As amended upto 2nd April, 2024] (consolidated text)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f313ef5b&fileName=ps-regulations-final-consolidated-final23042024043055.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-04-23"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Payment Services) (Amendment) Regulations, 2024 (IFSCA/GN/2024/002, Gandhinagar, 2 April 2024; Gazette of India, Extraordinary, No. 242, 8 April 2024)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f313e48d&fileName=67-ifsca-payment-services-amendment-regulations-202415042024035943.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-04-02"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Payment and Settlement Systems) Regulations, 2024 (F. No. IFSCA/GN/2024/009, Gandhinagar, 14 October 2024)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f316ab34&fileName=ifsca-payment-and-settlement-systems-regulations-2024-notified22102024045607.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-10-14"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Payments Regulatory Board) Regulations, 2025 (IFSCA/GN/2025/008, Gandhinagar, 12 September 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=21626bde60601ef44a0ed02201d58362&fileName=IFSCA__PRB__Regulations__2025_20250918_0102.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-09-12"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Board for Regulation and Supervision of Payment and Settlement Systems) Regulations, 2024 (IFSCA/GN/2024/005, Gandhinagar, 12 July 2024) [repealed by source 3]",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f315c712&fileName=ifsca-board-for-regulation-and-supervision-of-payment-and-settlement-systems-regulations-202422072024051723.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-07-12"
+      },
+      {
+        "title": "Circular: Financial Soundness Criteria applicable to existing PSO(s) and the Applicant(s) desirous of commencing Payment System (e.F.No. IFSCA-FMPP0BR/12/2023-Banking-Part(2), 27 October 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=850da50e42b9c192894a42a7d29fc85d&fileName=Financial_Soundness_Criteria_applicable_to_existing_PSO_s__and_the_Applicant_s__desirous_of_commencing_Payment_System_20261027_0207.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-10-27"
+      },
+      {
+        "title": "Circular: Requirements for Payment Service Providers entering into Rupee Drawing Arrangement (RDA) (e.F.No. IFSCA-FMPP0BR/3/2023-Banking 2026-27/01, 10 April 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a8bb6026&fileName=Requirements_for_Payment_Service_Providers_entering_into_RDA_20260410_0757.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-10"
+      },
+      {
+        "title": "Circular: Participation of Payment Service Providers (\"PSPs\") in international payment systems (E.File.No. IFSCA-FMPP0BR/3/2023-Banking, 6 June 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=f4ac1b5b4a9f69ca6f378d84bb20f7af&fileName=circular_participation_of_psps_in_international_payment_systems06062025063350_20250610_1218.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-06-06"
+      },
+      {
+        "title": "Circular: Format and manner of seeking authorisation as Payment Service Provider (PSP) (IFSCA-FMPP0BR/3/2023-Banking, 6 February 2024)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f312ffce&fileName=format106022024025516.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-02-06"
+      },
+      {
+        "title": "Circular: Fee structure for Payment System Operators/ Applicants desirous to setup a PSO in IFSC (IFSCA-FMPP0BR/12/2023-Banking-Part(2) – PSO/001, 2 April 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f318932e&fileName=pso-fee-structure-circular-final02042025062003.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-02"
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs) on the IFSCA (Payment Services) Regulations, 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31333e4&fileName=faqs-on-ifsca-payment-services-regulations-202428022024113304.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-02-28"
+      },
+      {
+        "title": "Circular: Format for providing information by a Payment Service Provider (PSP) (IFSCA-FMPP0BR/3/2023-Banking, 8 October 2024)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31677ab&fileName=format-for-providing-information-by-a-payment-service-provider08102024044805.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-10-08"
+      },
+      {
+        "title": "Payment and Settlement Systems (IFSCA web page, Markets > Payment and Settlement Systems, viewed 13 December 2026)",
+        "url": "https://ifsca.gov.in/Pages/Contents/Payment_Service_Providers",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Circular: Foreign Currency Settlement System - Notification of Bye-laws, Rules and Regulations (E.File.no.IFSCA-FMPP0BR/6/2024-Banking, 3 October 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=2a38901cd710ed10d1660d1c3010ed77&fileName=Circular__Notification_of_Rules_Byelaws_and_Regulations_of_FCSS_20251003_0326.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-03"
+      },
+      {
+        "title": "Payment Services and Payment Systems (IFSCA brochure, \"Payments and settlements brochure\", PDF created 21 July 2025; linked from the IFSCA payments web page)",
+        "url": "https://ifsca.gov.in/Document/Developments/Payments_and_settlements%20brochure_final.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-07-21"
+      },
+      {
+        "title": "Circular: Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme (IFSCA-DTFA/1/2026, 2 March 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a810d93a&fileName=02_03_2026_IFSCA_Fee_Circular_FY_2026_27_20260302_0641.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-02"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "GIFT IFSC regulates payments on two tracks: payment service providers (PSPs), which deal with users at the front end, and payment system operators (PSOs), which run the back-end infrastructure.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "PSPs operate in the “Front End”, while PSO operates in the “Back End”.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A PSP needs a certificate of authorisation from the International Financial Services Centres Authority (IFSCA) to provide payment services in or from the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall require certificate of authorisation under these regulations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs treat a person as doing so when it has a place of business in the IFSC and provides a listed service from there.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "should have a place of business in IFSC",
+                    "note": "FAQ Q6"
+                  }
+                ]
+              },
+              {
+                "text": "Under the FAQs, a parent company may apply in order to set up a PSP subsidiary, and the IFSC company holding the authorisation is a person resident outside India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "Parent company wishing to set up a subsidiary to offer payment services may apply for In-principle Approval.",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "holding the PSP authorisation shall be a person resident outside India",
+                    "note": "FAQ Q15"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSC banking units and IFSC banking companies are exempt from PSP authorisation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "An IFSC Banking Company (IBC) or an IFSC Banking Unit (IBU) licensed",
+                    "note": "Schedule IV, persons exempted from authorisation under regulation 4(1)"
+                  }
+                ]
+              },
+              {
+                "text": "A PSO is instead authorised under the Payment and Settlement Systems Act, 2007, on an application under section 5(1) of that Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "submit an application under sub-section (1) of Section 5 of the Act",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The principal instrument is the IFSCA (Payment Services) Regulations, 2024, notified as IFSCA/GN/2024/001 on 29 January 2024; IFSCA's consolidated text is stated to be as amended up to 2 April 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Notification No. IFSCA/GN/2024/001, dated 29th January, 2024",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "As amended upto 2nd April, 2024",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The amending regulations of 2 April 2024 (IFSCA/GN/2024/002) substituted the escrow service definition, which now covers money held for one or more parties completing a transaction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "These regulations may be called the International Financial Services Centres Authority (Payment Services) (Amendment) Regulations, 2024.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "In regulation 2 of the Principal Regulations for clause (l) of sub-regulation (1) the following clause shall be substituted",
+                    "note": "Regulation 2"
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for and on behalf of one or more parties that are in the process of completing a transaction;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Payment systems are governed by the IFSCA (Payment and Settlement Systems) Regulations, 2024 (F. No. IFSCA/GN/2024/009, 14 October 2024), which cover their authorisation and operation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "F. No. IFSCA/GN/2024/009.—In exercise of the powers",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "lay down the process of authorisation and operations of Payment Systems",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Those regulations disapplied the Reserve Bank of India's Payment and Settlement Systems Regulations, 2008 in the IFSC, while RBI instructions issued under them survive until IFSCA supersedes or modifies them.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the Payment and Settlement Systems Regulations, 2008, issued by the Reserve Bank of India, shall not apply",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "deemed to have been issued under these regulations unless and until they are superseded",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Payments Regulatory Board, constituted under section 3(2) of the 2007 Act, is organised by the IFSCA (Payments Regulatory Board) Regulations, 2025 (IFSCA/GN/2025/008).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "“Board” means the Payments Regulatory Board constituted under sub-section (2) of section 3 of the Act;",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "IFSCA/GN/2025/008.— In exercise of the powers conferred by sub-section (1) of section 28",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Circulars supply the detail on application formats and returns.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "An applicant shall submit the application form (Schedule I) and additional information/submissions (Schedule II) to the Authority in physical form.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "would be treated as a failure to comply with a condition of the authorisation as a PSP",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A PSP must be incorporated as a company with its registered office in the IFSC, but under the FAQs the company need not exist when the application is filed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "incorporated as a Company with its registered office in IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "not required to be set up at the time of application.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's payments web page now routes applications through the Single Window IT System (SWIT), although the February 2024 format circular speaks of physical filing.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "Any applicant desirous of applying under the relevant framework shall necessarily apply through the Single Window IT System (SWIT)",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "An applicant shall submit the application form (Schedule I) and additional information/submissions (Schedule II) to the Authority in physical form.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Once granted, the authorisation is perpetual in nature.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "The authorisation is perpetual in nature",
+                    "note": "FAQ Q3"
+                  }
+                ]
+              },
+              {
+                "text": "There is no separate application for the 'significant' tier: the FAQs describe it as a designation IFSCA grants, which cannot be applied for.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "SPSP is a designation granted by the Authority and cannot be applied for.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A would-be PSO applies under section 5(1) of the 2007 Act with a non-refundable fee of USD 1,000, and an in-principle approval does not entitle it to authorisation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "submit an application under sub-section (1) of Section 5 of the Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall be accompanied by a non-refundable application fee of USD 1000.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall not automatically entitle the applicant for authorisation.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since 27 October 2026 a PSO applicant must also file a statutory auditor's certificate of compliance with IFSCA's financial soundness criteria.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall, along with the application, submit a certificate issued by its statutory auditor certifying compliance with the financial soundness criteria",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Five activities are payment services: account issuance (including e-money accounts), e-money issuance, escrow, cross-border money transfer and merchant acquisition.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "account issuance service (including e-money account issuance service); b) e-money issuance service; c) escrow service; d) cross border money transfer service; e) merchant acquisition service.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On IFSCA's reading, cross-border money transfer covers transfers between the IFSC and other countries, India included, in either direction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "a recipient in other country or territory (including India) or vice-versa",
+                    "note": "FAQ Q8, scope of cross-border money transfer service"
+                  }
+                ]
+              },
+              {
+                "text": "On the FAQs' reading, merchant acquisition covers payment aggregation but not payment gateway services.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "covers the service of payment aggregation",
+                    "note": "FAQ Q7"
+                  },
+                  {
+                    "source": 10,
+                    "quote": "does not include the service of providing payment gateway",
+                    "note": "FAQ Q7, merchant acquisition service"
+                  }
+                ]
+              },
+              {
+                "text": "E-money is not a deposit, and the FAQs confine e-wallets to eleven foreign currencies, among them the US dollar, the euro and the Singapore dollar, excluding rupees, cryptocurrencies and stablecoins.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "does not include deposit from any person.",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "USD, EUR, JPY, GBP, CAD,AUD, CHF, HKD, SGD, AED and RUB.",
+                    "note": "FAQ Q13, currencies an e-wallet issued by a PSP may hold"
+                  },
+                  {
+                    "source": 10,
+                    "quote": "cannot hold Indian Rupee (INR) in any form or manner.",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "cannot store cryptocurrencies like Bitcoin etc. and/or stablecoins.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A regular PSP needs net worth of USD 100,000 at commencement and USD 200,000 by the end of its third financial year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "For Regular Payment Service Provider - $100,000 on the date of CoO* which shall increase to $200,000 by the end of the 3rd FY of operations.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A significant PSP needs USD 250,000 within ninety days of designation, rising later to USD 500,000.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "USD 250,000 (or equivalent in a Specified Foreign Currency) within ninety days",
+                    "note": "Schedule V para 2"
+                  },
+                  {
+                    "source": 0,
+                    "quote": "minimum net-worth of USD 500,000",
+                    "note": "Schedule V para 2"
+                  }
+                ]
+              },
+              {
+                "text": "Designation turns on transaction-value thresholds, such as USD 2 million for any one service.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "$2 million (or its equivalent in a Specified Foreign Currency), for any one",
+                    "note": "Schedule I Part C, monthly average over a calendar year"
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA keeps lending out of the model, explaining that PSP operation is best isolated from credit risk.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "best isolated from the Credit risk",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For cross-border transfers and merchant acquisition, customer funds must be safeguarded no later than the next business day after receipt.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "no later than the next business day",
+                    "note": "Schedule VI para (2), cross-border money transfer and merchant acquisition"
+                  }
+                ]
+              },
+              {
+                "text": "Each payment service needs its own escrow account.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Separate escrow accounts shall be opened",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A PSP issuing e-money may not let e-wallet balances be withdrawn in cash, a bar the FAQs tie to IFSCA's policy against cash transactions in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "e-money stored in e-wallets to be withdrawn in the form of cash",
+                    "note": "Schedule VI para (10)(e): a PSP providing e-money issuance service shall not"
+                  },
+                  {
+                    "source": 10,
+                    "quote": "not permitting cash transactions in IFSC",
+                    "note": "FAQ Q22"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA may demand a security deposit, but the FAQs state that it cannot insure customers against all losses.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "require a Payment Service Provider to maintain security deposit",
+                    "note": "Regulation 10(4)"
+                  },
+                  {
+                    "source": 10,
+                    "quote": "nor can it insure customers against all losses.",
+                    "note": "FAQ Q17, on the security deposit under regulation 10(4)"
+                  }
+                ]
+              },
+              {
+                "text": "Returns include a quarterly auditor's certificate on escrow balances within 15 days and an annual auditor's net-worth certificate within six months of the year end.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "Auditor’s Certificate on Maintenance of Balance in Escrow Account/s (To be submitted by the PSP within 15 days of end of a quarter )",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Auditor’s certificate of Net worth of PSP (To be submitted by the PSP within six months of end of a financial year )",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Late or incorrect returns count as a breach of an authorisation condition.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "would be treated as a failure to comply with a condition of the authorisation as a PSP",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "PSOs must comply, to the extent applicable, with the Principles for Financial Market Infrastructures, and must publish their balance sheet, profit and loss account and auditor's report.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall comply, on an ongoing basis and to the extent applicable, with the Principles for Financial Market Infrastructure issued by Committee on Payments and Market Infrastructures (CPMI)",
+                    "note": "Regulation 8"
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The System Provider shall also publish a copy of its balance sheet, profit and loss account and Auditor's report submitted to the Authority",
+                    "note": "Regulation 11(2)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The FAQs state that the IFSC company holding a PSP authorisation is a person resident outside India, and point an Indian parent to FEMA rules on foreign subsidiaries before it applies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "holding the PSP authorisation shall be a person resident outside India",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "advised to consider the provisions of FEMA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The bar on rupee balances in e-wallets is consistent with that non-resident status.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "cannot hold Indian Rupee (INR) in any form or manner.",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "holding the PSP authorisation shall be a person resident outside India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The April 2026 circular on the Rupee Drawing Arrangement links PSP participation to RBI's Master Direction on vostro accounts of non-resident exchange houses.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Master Direction titled “Opening and Maintenance of Rupee/Foreign Currency Vostro Accounts of Non-resident Exchange Houses” dated January1,2016, issued by the Reserve Bank of India.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "IFSCA set PSO fees by a circular of 2 April 2025, and its consolidated fee circular of 2 March 2026, applicable for 2026-27 onwards, carries the same figures: a card payment network pays USD 1,000 to apply, USD 15,000 on authorisation and USD 15,000 a year, and a trade repository USD 5,000 on authorisation and USD 5,000 a year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "The following fee structure is applicable to all PSO/ applicants desirous to setup a PSO in IFSC, as applicable:",
+                    "note": ""
+                  },
+                  {
+                    "source": 15,
+                    "quote": "and shall be applicable for FY 2026-27 and onwards.",
+                    "note": "Para 16"
+                  },
+                  {
+                    "source": 15,
+                    "quote": "(d). Card Payment Networks $1,000 $15,000 $15,000",
+                    "note": "Table C(d): application fee, authorisation fee, annual fee"
+                  },
+                  {
+                    "source": 15,
+                    "quote": "(b). Trade Repository $1,000 $5,000 $5,000",
+                    "note": "Table C(b): application fee, authorisation fee, annual fee"
+                  }
+                ]
+              },
+              {
+                "text": "The 2026 circular also prices PSP services: a regular PSP offering cross-border money transfer pays USD 1,000 to apply and USD 5,000 a year for that service, and a significant PSP pays an annual USD 10,000 for each activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 15,
+                    "quote": "(d). Cross border money transfer service $1,000 $5,000",
+                    "note": "Table B(i)(d), regular PSP: application fee, annual fee"
+                  },
+                  {
+                    "source": 15,
+                    "quote": "For PSP designated as Significant Payment Service Provider (SPSP), the Annual fee shall be $10,000 for each activity undertaken",
+                    "note": "Table B(ii)"
+                  }
+                ]
+              },
+              {
+                "text": "On 6 June 2025 IFSCA made PSP membership of international payment systems subject to its prior approval, and required authorisation under section 7(1) of the 2007 Act for any such system that lets PSPs pay each other in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "PSPs may participate as/be members of international payment systems for making or receiving payments to/from banks/financial institutions outside IFSC after obtaining prior approval of the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "An international payment system that permits PSPs to make or receive payments among themselves or among other financial institutions in IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "would require authorisation from the Authority under sub-section 1 of section 7 of the PSS Act.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Existing PSPs had 30 days to report compliance.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "intimate the Department of Banking Supervision about its compliance with the same within 30 days from the date of this circular",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Payments Regulatory Board Regulations, notified on 12 September 2025, repealed the 2024 Board regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the International Financial Services Centres Authority (Board for Regulation and Supervision of Payment and Settlement Systems) Regulations, 2024, shall stand repealed.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Nominated Members who are not public servants serve four years without renomination, and the Board ordinarily meets at least twice a year, with a quorum of three Members that includes the Chairperson.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall hold office for a period of four years and shall not be eligible for re-nomination.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "unless he/she is a public servant",
+                    "note": "Regulation 4(2)"
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The Board shall ordinarily meet at least twice in a year",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The quorum for holding a meeting of the Board shall be three Members and shall include the Chairperson",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "By a circular of 3 October 2025, IFSCA recorded that it had authorised CCIL IFSC Limited to run a Foreign Currency Settlement System in GIFT IFSC, and notified that system's bye-laws.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "The Authority has authorised CCIL IFSC Limited (“CIL”) under the provisions of Section 7 of the Payment and Settlement Systems Act, 2007",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "to operate a payment system for settlement of transactions in foreign currency to be called the ‘Foreign Currency Settlement System’ in GIFT IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "the Authority hereby notifies the Bye-Laws, Rules and Regulations prepared by CIL as the regulation, guideline, instruction or direction governing the operations",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On 10 April 2026 IFSCA required prior permission for a PSP to join the Rupee Drawing Arrangement as a non-resident exchange house under RBI's 2016 Master Direction, with an overview of how it complies with IFSCA's anti-money laundering, counter-terrorist financing and KYC guidelines.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "prior permission from the Authority shall also be required for a PSP proposing to participate in Rupee Drawing Arrangement (RDA) scheme, as a non-resident Exchange House",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Master Direction titled “Opening and Maintenance of Rupee/Foreign Currency Vostro Accounts of Non-resident Exchange Houses” dated January1,2016, issued by the Reserve Bank of India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "ensure compliance with the requirements specified under International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
+                    "note": "Para 3"
+                  }
+                ]
+              },
+              {
+                "text": "On 27 October 2026 it set PSO financial soundness criteria: net worth of a year's operating costs for trade repositories, USD 0.2 million for LEI issuers, USD 1 million for TReDS and 'sound financial status' for large-value systems and card networks.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The entity shall at all times, maintain net-worth equivalent to at least one year’s operating costs, calculated on half yearly basis.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The entity shall have a minimum net-worth of USD 0.2 million.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The entity shall have a minimum net-worth of USD 1 million.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The entity shall have sound financial status.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Existing PSOs have six months to comply and must then file an auditor's certificate by 30 September each year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall be complied with by an existing PSO within 6 months from the date of the issuance of this circular",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "certifying compliance with the said criteria for the preceding financial year, on or before the thirtieth day of September of each year;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The PSP regime prices entry low and lets capital rise with time and scale: USD 100,000 at commencement, USD 200,000 by the third year, and higher floors once IFSCA designates a PSP as significant.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "For Regular Payment Service Provider - $100,000 on the date of CoO* which shall increase to $200,000 by the end of the 3rd FY of operations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "USD 250,000 (or equivalent in a Specified Foreign Currency) within ninety days",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "SPSP is a designation granted by the Authority and cannot be applied for.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On these texts, the weight of customer protection falls on safeguarding and separate escrow accounts rather than on capital or the security deposit.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "no later than the next business day",
+                    "note": "Schedule VI para (2), cross-border money transfer and merchant acquisition"
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Separate escrow accounts shall be opened",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "nor can it insure customers against all losses.",
+                    "note": "FAQ Q17, on the security deposit under regulation 10(4)"
+                  }
+                ]
+              },
+              {
+                "text": "For a remittance business, the authorisation is necessary but not sufficient: membership of international payment systems and the rupee drawing arrangement each need separate prior approval.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "PSPs may participate as/be members of international payment systems for making or receiving payments to/from banks/financial institutions outside IFSC after obtaining prior approval of the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "prior permission from the Authority shall also be required for a PSP proposing to participate in Rupee Drawing Arrangement (RDA) scheme, as a non-resident Exchange House",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where an IFSC PSP takes part in a rupee scheme, it does so as a non-resident exchange house under RBI's framework, while its own e-wallets hold no rupees.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "prior permission from the Authority shall also be required for a PSP proposing to participate in Rupee Drawing Arrangement (RDA) scheme, as a non-resident Exchange House",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Master Direction titled “Opening and Maintenance of Rupee/Foreign Currency Vostro Accounts of Non-resident Exchange Houses” dated January1,2016, issued by the Reserve Bank of India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "cannot hold Indian Rupee (INR) in any form or manner.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Some questions remain open on the texts.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "may establish a framework for prompt corrective action",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The entity shall have sound financial status.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 6(4) allows IFSCA to establish a prompt corrective action framework for net-worth shortfalls, but none appears among the payments regulations listed on IFSCA's payments page.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "may establish a framework for prompt corrective action",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "Consolidated IFSCA (Payment Services) Regulations, 2024. 2 IFSCA (Payment and Settlement Systems) Regulations, 2024 3 IFSCA (Payments Regulatory Board) Regulations, 2025",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "'Sound financial status' for large-value systems and card networks gives no figure, leaving the test to IFSCA's judgment.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The entity shall have sound financial status.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2025 Board regulations still bear a 2024 short title, and the 2024 payment systems regulations define the Board by its earlier name, with the repeal clause redirecting references only in circulars, guidelines and notifications.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "These regulations may be called the International Financial Services Centres Authority (Payments Regulatory Board) Regulations, 2024.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the committee of the Authority known as the Board for Regulation and Supervision of Payment and Settlement Systems",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "any reference in other Circulars/Guidelines/Notifications issued by the Authority containing reference to the said repealed regulations, shall mean reference to these regulations.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Any person providing payment services in or from the IFSC needs IFSCA authorisation as a PSP, held by a company registered in the IFSC.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall require certificate of authorisation under these regulations",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "incorporated as a Company with its registered office in IFSC",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A regular PSP starts with USD 100,000 of net worth, and a significant PSP, a status IFSCA designates, needs USD 250,000 within ninety days.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 14,
+            "quote": "For Regular Payment Service Provider - $100,000 on the date of CoO* which shall increase to $200,000 by the end of the 3rd FY of operations.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "USD 250,000 (or equivalent in a Specified Foreign Currency) within ninety days",
+            "note": ""
+          },
+          {
+            "source": 10,
+            "quote": "SPSP is a designation granted by the Authority and cannot be applied for.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Customer money is protected chiefly by safeguarding and service-wise escrow accounts; the FAQs say a security deposit cannot insure against all losses.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "no later than the next business day",
+            "note": "Schedule VI para (2), cross-border money transfer and merchant acquisition"
+          },
+          {
+            "source": 0,
+            "quote": "Separate escrow accounts shall be opened",
+            "note": ""
+          },
+          {
+            "source": 10,
+            "quote": "nor can it insure customers against all losses.",
+            "note": "FAQ Q17, on the security deposit under regulation 10(4)"
+          }
+        ]
+      },
+      {
+        "text": "E-wallets may hold eleven foreign currencies but no rupees, cryptocurrencies or stablecoins, and cannot be cashed out.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 10,
+            "quote": "USD, EUR, JPY, GBP, CAD,AUD, CHF, HKD, SGD, AED and RUB.",
+            "note": "FAQ Q13, currencies an e-wallet issued by a PSP may hold"
+          },
+          {
+            "source": 10,
+            "quote": "cannot hold Indian Rupee (INR) in any form or manner.",
+            "note": ""
+          },
+          {
+            "source": 10,
+            "quote": "cannot store cryptocurrencies like Bitcoin etc. and/or stablecoins.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "e-money stored in e-wallets to be withdrawn in the form of cash",
+            "note": "Schedule VI para (10)(e): a PSP providing e-money issuance service shall not"
+          }
+        ]
+      },
+      {
+        "text": "Since 2025 PSPs need prior approval to join international payment systems and, since April 2026, the rupee drawing arrangement.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 7,
+            "quote": "PSPs may participate as/be members of international payment systems for making or receiving payments to/from banks/financial institutions outside IFSC after obtaining prior approval of the Authority.",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "prior permission from the Authority shall also be required for a PSP proposing to participate in Rupee Drawing Arrangement (RDA) scheme, as a non-resident Exchange House",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "PSOs gained a fee schedule in April 2025 and financial soundness criteria in October 2026.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 9,
+            "quote": "The following fee structure is applicable to all PSO/ applicants desirous to setup a PSO in IFSC, as applicable:",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "shall be complied with by an existing PSO within 6 months from the date of the issuance of this circular",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A payments group weighing GIFT City is looking at modest entry capital but continuing safeguarding, escrow and quarterly certification duties.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 14,
+              "quote": "For Regular Payment Service Provider - $100,000 on the date of CoO* which shall increase to $200,000 by the end of the 3rd FY of operations.",
+              "note": ""
+            },
+            {
+              "source": 11,
+              "quote": "Auditor’s Certificate on Maintenance of Balance in Escrow Account/s (To be submitted by the PSP within 15 days of end of a quarter )",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "Separate escrow accounts shall be opened",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Cross-border models depend on approvals beyond the PSP authorisation, for international payment system membership and the rupee drawing arrangement.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 7,
+              "quote": "PSPs may participate as/be members of international payment systems for making or receiving payments to/from banks/financial institutions outside IFSC after obtaining prior approval of the Authority.",
+              "note": ""
+            },
+            {
+              "source": 6,
+              "quote": "prior permission from the Authority shall also be required for a PSP proposing to participate in Rupee Drawing Arrangement (RDA) scheme, as a non-resident Exchange House",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Existing PSOs face a six-month window from 27 October 2026 to meet the new financial soundness criteria.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 5,
+              "quote": "shall be complied with by an existing PSO within 6 months from the date of the issuance of this circular",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Contrast PSP authorisation under the Payment Services Regulations with PSO authorisation on an application under section 5(1) of the Payment and Settlement Systems Act, 2007.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "shall require certificate of authorisation under these regulations",
+              "note": "Regulation 3"
+            },
+            {
+              "source": 2,
+              "quote": "submit an application under sub-section (1) of Section 5 of the Act",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note how much of the regime's working detail sits in IFSCA's FAQs, such as the exclusion of payment gateways.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 10,
+              "quote": "does not include the service of providing payment gateway",
+              "note": "FAQ Q7, merchant acquisition service"
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum net worth must a regular PSP have on commencing operations?",
+        "options": [
+          "USD 50,000",
+          "USD 100,000",
+          "USD 250,000",
+          "USD 500,000"
+        ],
+        "answer": 1,
+        "why": "A regular PSP must have net worth of USD 100,000 on the date it commences operations.",
+        "evidence": [
+          {
+            "source": 14,
+            "quote": "For Regular Payment Service Provider - $100,000 on the date of CoO* which shall increase to $200,000 by the end of the 3rd FY of operations.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which of these may an e-wallet issued by a GIFT IFSC PSP hold?",
+        "options": [
+          "Indian rupees",
+          "Bitcoin",
+          "Stablecoins",
+          "Singapore dollars"
+        ],
+        "answer": 3,
+        "why": "The FAQs list SGD among the permitted currencies and exclude rupees, cryptocurrencies and stablecoins.",
+        "evidence": [
+          {
+            "source": 10,
+            "quote": "USD, EUR, JPY, GBP, CAD,AUD, CHF, HKD, SGD, AED and RUB.",
+            "note": ""
+          },
+          {
+            "source": 10,
+            "quote": "cannot hold Indian Rupee (INR) in any form or manner.",
+            "note": ""
+          },
+          {
+            "source": 10,
+            "quote": "cannot store cryptocurrencies like Bitcoin etc. and/or stablecoins.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What did IFSCA's circular of 10 April 2026 require?",
+        "options": [
+          "A new PSP application fee",
+          "Prior permission for a PSP to join the Rupee Drawing Arrangement as a non-resident exchange house",
+          "Closure of e-wallets holding rupees",
+          "A cap on personal e-wallets"
+        ],
+        "answer": 1,
+        "why": "The circular requires prior permission for a PSP to participate in the RDA scheme as a non-resident exchange house.",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "prior permission from the Authority shall also be required for a PSP proposing to participate in Rupee Drawing Arrangement (RDA) scheme, as a non-resident Exchange House",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "payment-services-and-payment-systems-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "513623228",
+      "alt": "Rows of servers in a data centre glowing with blue lights",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:08.613Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:14:00+05:30"
+  },
+  {
+    "title": "IFSC Insurance Offices in GIFT City: the law as at 13 December 2026",
+    "shortTitle": "GIFT IFSC insurance offices",
+    "dek": "How insurers and reinsurers, including branches of foreign reinsurers, register in GIFT IFSC: capital, solvency, permitted business, reinsurance rules and the 2026 changes.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Registration of Insurance Business) Regulations, 2021 (Notification No. IFSCA/2020-21/GN/REG016, as amended up to 12 June 2026); IFSCA (Re-insurance) Regulations, 2023 (F. No. IFSCA/2022-23/GN/REG036, 11 April 2023); IFSCA (Assets, Liabilities, and Solvency Margin of General, Health and Re-insurance business) Regulations, 2023 (IFSCA/2022-23/GN/REG038, 19 April 2023)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Registration of Insurance Business) Regulations, 2021, as amended up to 12 June 2026, Regulations 3(1)(b), 4, 5(2), 10, 17(1), 17(2), 17(3), 17(4), 17(6), 17(7), 17(8) and 17(14)",
+      "IFSCA (Registration of Insurance Business) (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/003, 5 January 2026)",
+      "IFSCA (Managing General Agents) Regulations, 2026 (IFSCA/GN/2026/010, 8 June 2026), Regulation 39(1)",
+      "IFSCA (Re-insurance) Regulations, 2023, Regulations 3(1)(k), 4, 6, 7 and 12",
+      "IFSCA (Assets, Liabilities, and Solvency Margin of General, Health and Re-insurance business) Regulations, 2023, Regulation 2 and Schedule III",
+      "IFSCA (Investment by International Financial Service Centre Insurance Office) Regulations, 2022, as amended up to 17 October 2024, Regulations 2, 5 and 7",
+      "IFSCA (Manner of Payment and Receipt of Premium) Regulations, 2022, as amended by the (Amendment) Regulations, 2026 (IFSCA/GN/2026/014, 26 August 2026), Regulation 3(1)(f)",
+      "IFSCA (Operations of IFSC Insurance Offices) Guidelines, 2021 (27 October 2021), Chapters 2, 3 and 6",
+      "IFSCA Fee Circular IFSCA-DTFA/1/2026 (2 March 2026), Part 4A",
+      "Insurance Act, 1938, Sections 6(1), 6(3) and 2(13BC), as applied by the above"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "insurance",
+      "reinsurance",
+      "IIO",
+      "solvency",
+      "assigned capital",
+      "foreign reinsurer branch",
+      "Lloyd's"
+    ],
+    "sources": [
+      {
+        "title": "International Financial Services Centres Authority (Registration of Insurance Business) Regulations, 2021 (As amended up to 12-Jun-2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7d51a903&fileName=2026_06_12_Consolidated_IIO_Regulations_20260710_0639.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-07-10"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Registration of Insurance Business) (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/003)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=36ff47aaeb9222f627d166fe8625652b&fileName=2026_01_08_IIO_AMD_Regulation__1__20260112_0604.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-01-05"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Managing General Agents) Regulations, 2026 (IFSCA/GN/2026/010)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=91427247c5628a865846d173bcd55c88&fileName=IFSCA__Managing_General_Agents__Regulations__2026_20260616_0531.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-06-08"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Re-insurance) Regulations, 2023 (F. No. IFSCA/2022-23/GN/REG036)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3100181&fileName=ifsca-re-insurance-regulations-202319042023010600.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2023-04-11"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Assets, Liabilities, and Solvency Margin of General, Health and Re-insurance business) Regulations, 2023 (IFSCA/2022-23/GN/REG038)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3102c13&fileName=53-ifsca-assets-liabilities-and-solvency-margin-of-general-health-and-re-insurance-business-regulations-202327042023104402.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2023-04-19"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Investment by International Financial Service Centre Insurance Office) Regulations, 2022 (As amended up to 17-Oct-2024)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f316fa52&fileName=consolidated-ifsca-investment-by-iio-regulations-202212112024105321.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-11-05"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Manner of Payment and Receipt of Premium) (Amendment) Regulations, 2026 (IFSCA/GN/2026/014)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=b64bc220b28b988fb41d045999a52c5c&fileName=114_IFSCA__Manner_of_payment_and_Receipt_of_Premium___Amendment__Regulations__2026_20260916_1247.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-26"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Manner of Payment and Receipt of Premium) Regulations, 2022 (IFSCA/2022-23/GN/REG032)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30f2112&fileName=ifsca-64vb-regulations-202217012023110051.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2023-01-12"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Operations of International Financial Services Centres Insurance Offices) Guidelines, 2021 (Reference No. 03/IFSCA/Insurance/2021-22)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30ac123&fileName=2021-10-27-ifsca-iio-guidelines-202127102021023457.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2021-10-27"
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs) on IFSC Insurance Office (updated as on May 30, 2024)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3147238&fileName=2024-05-30-updated-faqs-for-iios30052024045454.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-05-30"
+      },
+      {
+        "title": "Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme (Circular IFSCA-DTFA/1/2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a810d93a&fileName=02_03_2026_IFSCA_Fee_Circular_FY_2026_27_20260302_0641.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-02"
+      },
+      {
+        "title": "IFSC Insurance Office (IIO)",
+        "url": "https://ifsca.gov.in/Pages/Contents/IFSC_Insurance_Office_IIO",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An IFSC Insurance Office, or IIO, is the vehicle through which an insurer or reinsurer writes business from GIFT IFSC, and no person may commence insurance or re-insurance business in an IFSC without registration from IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "No person shall commence the business of insurance or re-insurance in an IFSC without obtaining registration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The regulations expressly name foreign insurers, foreign reinsurers and the Society of Lloyd's, acting for its members, among the eligible applicants.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(ii) a Foreign Insurer or Foreign Re-insurer; (iii) a Society of Lloyd’s on behalf of Members of Lloyd’s;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An applicant may establish itself in incorporated form or in unincorporated form, meaning a place of business or a branch.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "(1) In an incorporated form (2) In an unincorporated form (i.e. place of business or branch form)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "In the unincorporated route the IIO is an office of its parent, and much of its prudential regulation, including solvency and the classes of business it may write, is borrowed from the home regulator.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "solvency margin for its IIO, as stipulated by its home country regulatory or supervisory authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "permitted to the Applicant by its home country regulatory or supervisory authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Managing general agents now have their own regulations, which removed the MGA provisions from the IIO Regulations; this guide does not cover them.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Gandhinagar, the 8th June, 2026 INTERNATIONAL FINANCIAL SERVICES CENTRES AUTHORITY (MANAGING GENERAL AGENTS) REGULATIONS, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "all the provisions related to Managing General Agent (MGA) wherever they occur in the International Financial Services Centres Authority (Registration of Insurance Business) Regulations, 2021, shall stand omitted.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The core text is the IFSCA (Registration of Insurance Business) Regulations, 2021, which IFSCA has consolidated as amended up to 12 June 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(As amended up to 12-Jun-2026)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They are read with the IFSCA (Re-insurance) Regulations, 2023, which require every IIO to document a reinsurance strategy and programme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Every IIO shall develop and document its Re-insurance Strategy and Re-insurance Programme (RSRP)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Capital and solvency for general, health and reinsurance business are governed by a separate set of 2023 regulations on assets, liabilities and solvency margin.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "for an IIO set up in an unincorporated form, solvency margin and related requirements under these regulations shall not be applicable",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The control level of solvency is hereby specified as a minimum solvency ratio of 150%.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Investment of assets falls under the Investment by IIO Regulations, 2022, consolidated to 17 October 2024, and premium collection under the Manner of Payment and Receipt of Premium Regulations, 2022.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "An IIO incorporated in an IFSC shall undertake investment of assets in accordance with the provisions of these regulations;",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "may mutually agree for payment of premium in instalments, time schedule and manner of payment of such instalments",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Operational matters sit in IFSCA's Operations of IFSC Insurance Offices Guidelines of 27 October 2021, which cover claims settlement, outsourcing and governance.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The IIO shall settle the claims through its bank account maintained with any IFSC Banking Unit in freely convertible foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "comply with Corporate Governance norms as specified by its home country regulatory or supervisory authority.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's IIO web page also lists a 2023 regulation on management control, administrative control and market conduct, and the March 2026 fee circular.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "IFSCA (Management Control, Administrative Control and Market Conduct of insurance business) Regulations, 2023",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's IIO FAQs, last updated on 30 May 2024, predate every 2026 change described below.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "IFSC Insurance Office (updated as on May 30, 2024)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A foreign insurer or reinsurer seeking a branch must be registered or certified in a jurisdiction with which India has signed a double taxation avoidance agreement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "registered or certified in a national regulatory environment with whom the Government of India has signed Double Taxation Avoidance Agreement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs summarise a further condition: a credit rating showing at least good financial security characteristics from an internationally renowned agency for each of the last three years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "at least good financial security characteristics from any of the internationally renowned credit rating agencies for the last three years",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign company that will write reinsurance through a branch must also meet the net owned fund requirement of section 6(3) of the Insurance Act, 1938, which the May 2024 FAQs put at ₹1,000 crore.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "comply with Net Owned Funds requirement prescribed under sub-section (3) of section 6 of the Insurance Act, 1938",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "the NOF requirement is specified as rupees one thousand crore",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "An IIO must commence business within twelve months of registration; IFSCA's Chairperson may extend that period, but not beyond eighteen months from the grant of the certificate of registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "within twelve (12) months from the date of grant of Certificate of Registration",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "beyond eighteen (18) months from the date of grant of certificate of registration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under IFSCA's fee circular of 2 March 2026 a registered IIO pays an annual fee of USD 12,500 or 1/20th of 1% of its gross premium written, and the circular's own illustration treats USD 12,500 as the minimum.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "$12,500, or 1/20th of 1% of total gross premium written",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "For FY 2025-26, the IIO shall pay minimum annual fee of USD 12,500 to be paid on or before 30th April 2025.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Capital depends on the form chosen.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "minimum assigned capital in any freely convertible foreign currency equivalent to USD 1.5 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "INR 200 crore (if carrying on the business of re-insurance)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A branch or place of business must maintain minimum assigned capital equivalent to USD 1.5 million in a freely convertible foreign currency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "minimum assigned capital in any freely convertible foreign currency equivalent to USD 1.5 million",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "According to the FAQs, that assigned capital is earmarked and held by the applicant in its home country or country of incorporation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "earmarked and held by the Applicant in the home country",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An incorporated IIO instead meets the paid-up capital requirement of section 6(1) of the Insurance Act, which the May 2024 FAQs give as ₹200 crore for a reinsurer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "INR 200 crore (if carrying on the business of re-insurance)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For a branch, the solvency margin is whatever its home regulator stipulates, and IFSCA's 2023 solvency regulations for general, health and reinsurance business expressly do not apply to it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "solvency margin for its IIO, as stipulated by its home country regulatory or supervisory authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "for an IIO set up in an unincorporated form, solvency margin and related requirements under these regulations shall not be applicable",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A branch must nonetheless file returns in the reporting formats those regulations prescribe.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Provided however that the reporting formats specified under these regulations shall continue to be applicable for such IIOs.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An incorporated IIO writing general, health or reinsurance business must keep a solvency ratio of at least 150 per cent, the specified control level of solvency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The control level of solvency is hereby specified as a minimum solvency ratio of 150%.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its required solvency margin is the higher of a premium measure, 20 per cent of the greater of half of gross premiums and net premiums, and a claims measure built the same way at 30 per cent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Twenty Percent (20%) of the amount which is the higher of the Gross Premiums multiplied by a factor of 0.5 and the Net Premium,",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Thirty Percent (30%) of the amount which is the higher of the Gross Incurred Claims multiplied by a factor of 0.5 and the Net Incurred Claims.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "RSM means Required Solvency Margin and shall be the higher of the amounts of total of RSM 1 and total of RSM 2 for the IIO.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The officers an IIO must appoint must be in its direct employment and resident in India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "officers of an IIO be in direct employment of the IIO and resident in India.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On-the-ground substance is therefore a requirement whichever form is chosen.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "officers of an IIO be in direct employment of the IIO and resident in India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "(a) Regulatory Compliance; (b) Decision making in Underwriting and Claims; (c) Investment and related functions; and (d) Enterprise wide risk management;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A branch may write only those classes of business that its home regulator permits the applicant to write.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "permitted to the Applicant by its home country regulatory or supervisory authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "According to IFSCA's FAQs, an IIO accepting reinsurance from Indian insurers sits in Category 2 of the order of preference, level with foreign reinsurer branches, if it invests all retained premium from Indian cedants in India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "Category – 2 of OoP at par with Foreign Re-insurer Branch (FRB).",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "invest 100% of retained premium, emanating from insurers in India in the DTA.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Every IIO must maximise its retention in line with its financial strength and quality of risk while ensuring its reinsurance arrangements are not fronting.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall maximise the retention commensurate with its financial strength and quality of risk while ensuring that the re-insurance arrangements are not fronting",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fronting is defined as ceding or retro-ceding most or all of an assumed risk.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "‘fronting’ means a process of transferring risk in which an IIO cedes or retro-cedes most or all of the assumed risk",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A reinsurance IIO may not retrocede more than half of its reinsurance business.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The IIO permitted to transact re-insurance business, shall not retrocede more than fifty (50) per cent. of its reinsurance business.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Before placing business with a foreign insurer or reinsurer, an IIO must ensure, among other conditions, that the counterparty has transacted reinsurance for the past three continuous years and that its home country has a tax treaty with India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "engaged in transacting re-insurance business during the immediate past three continuous years",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the home country of such foreign insurer or foreign re-insurer has signed Double Taxation Avoidance Agreement (DTAA) with India.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "An incorporated IIO follows IFSCA's investment regulations, while an unincorporated IIO may choose its parent's norms instead.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "An IIO incorporated in an IFSC shall undertake investment of assets in accordance with the provisions of these regulations;",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "may either chose to follow norms related to investment of assets as applicable to its parent entity or as specified under these regulations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Investments must be rated investment grade under the IAIS Insurance Capital Standards rating categories, and assets at least equal to liabilities must stay earmarked and invested.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Investment Grade under Insurance Capital Standards – Rating Categories (ICS-RC) by international rating agencies recognized by the International Association of Insurance Supervisors (IAIS)",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "earmark, invest and at all times keep earmarked and invested, assets of value not less than that of its liabilities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Claims are settled in freely convertible foreign currency through a bank account with an IFSC Banking Unit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The IIO shall settle the claims through its bank account maintained with any IFSC Banking Unit in freely convertible foreign currency",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Four functions may not be outsourced: regulatory compliance, underwriting and claims decisions, investment, and enterprise-wide risk management.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "(a) Regulatory Compliance; (b) Decision making in Underwriting and Claims; (c) Investment and related functions; and (d) Enterprise wide risk management;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A public company registered as an IIO needs IFSCA's prior approval for any change in shareholding above five per cent of its paid-up equity capital.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A public company granted registration as an IIO shall seek prior approval of the Authority for any change in the shareholding exceeding five per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A branch follows its home regulator's corporate governance norms.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "comply with Corporate Governance norms as specified by its home country regulatory or supervisory authority.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under the 2021 Guidelines a person resident in India may hold an IIO life or health policy only if aggregate remittances, including premium, stay within the limits RBI prescribes under the Liberalised Remittance Scheme.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "may take or hold a life insurance or health insurance policy issued by the IFSC Insurance office (IIO)",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "does not exceed the limits prescribed by RBI under the Liberalised Remittance Scheme (LRS) from time to time",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Premium on such policies must be collected directly in freely convertible foreign currency or from NRE or FCNR accounts.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Provided that the premium is directly collected from the proposer or the insured in freely convertible foreign currency, or out of NRE / FCNR accounts",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Tax treaties enter the regime as an eligibility filter: both the registration conditions and the reinsurance-placement rules turn on a double taxation avoidance agreement between India and the relevant home jurisdiction.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "registered or certified in a national regulatory environment with whom the Government of India has signed Double Taxation Avoidance Agreement",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the home country of such foreign insurer or foreign re-insurer has signed Double Taxation Avoidance Agreement (DTAA) with India.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 5 January 2026 IFSCA amended the IIO Regulations to redefine the service companies of Lloyd's IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Gandhinagar, the 5th January, 2026 International Financial Services Centres Authority (Registration of Insurance Business) (Amendment) Regulations, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "‘Service Companies of Lloyd’s IFSC’ means Service Companies registered in India and promoted by:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Such service companies may now be promoted by group entities of managing agents or members of Lloyd's, where Lloyd's permits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "(b) Such group entities of Managing Agents or Members of Lloyd’s, as may be permitted by Lloyd’s; or",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IFSCA (Managing General Agents) Regulations, 2026, notified on 8 June 2026, removed every MGA provision from the IIO Regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Gandhinagar, the 8th June, 2026 INTERNATIONAL FINANCIAL SERVICES CENTRES AUTHORITY (MANAGING GENERAL AGENTS) REGULATIONS, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "all the provisions related to Managing General Agent (MGA) wherever they occur in the International Financial Services Centres Authority (Registration of Insurance Business) Regulations, 2021, shall stand omitted.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On 26 August 2026 IFSCA amended the premium regulations so that 'premium' takes the meaning in section 2(13BC) of the Insurance Act, 1938.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Gandhinagar, the 26th August, 2026 International Financial Services Centres Authority (Manner of Payment and Receipt of Premium) (Amendment) Regulations, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "‘premium’ shall have the same meaning as assigned to it under sub-section (13BC) of section 2 of the Insurance Act, 1938",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For reinsurance, premium now expressly means the consideration paid or payable under a contract of re-insurance; the earlier definition referred only to a contract of insurance.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "For the purposes of re-insurance business, premium refers to the consideration paid or payable under a contract of re-insurance to cover the risk;",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "‘premium’ refers to the consideration paid or payable under a contract of insurance to cover the risk;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's IIO web page lists the fee circular of 2 March 2026, which sets the current IIO annual fee.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "$12,500, or 1/20th of 1% of total gross premium written",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The central choice is between two capital and solvency regimes.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "minimum assigned capital in any freely convertible foreign currency equivalent to USD 1.5 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The control level of solvency is hereby specified as a minimum solvency ratio of 150%.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A branch enters with USD 1.5 million of assigned capital kept at home and its home regulator's solvency rules, while a subsidiary brings Insurance Act capital and IFSCA's 150 per cent control level.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "minimum assigned capital in any freely convertible foreign currency equivalent to USD 1.5 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "solvency margin for its IIO, as stipulated by its home country regulatory or supervisory authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The control level of solvency is hereby specified as a minimum solvency ratio of 150%.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "INR 200 crore (if carrying on the business of re-insurance)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The branch is cheaper to capitalise locally, but its financial strength is the parent's, which is consistent with the eligibility tests on the parent's credit rating and home jurisdiction.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "earmarked and held by the Applicant in the home country",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "at least good financial security characteristics from any of the internationally renowned credit rating agencies for the last three years",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "registered or certified in a national regulatory environment with whom the Government of India has signed Double Taxation Avoidance Agreement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For reinsurance branches, the net owned fund threshold, which the FAQs put at ₹1,000 crore, limits that route to groups of substantial size.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "comply with Net Owned Funds requirement prescribed under sub-section (3) of section 6 of the Insurance Act, 1938",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "the NOF requirement is specified as rupees one thousand crore",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Access to reinsurance from Indian cedants carries its own price: on the FAQs' account, Category 2 status requires investing all retained Indian premium in India.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "Category – 2 of OoP at par with Foreign Re-insurer Branch (FRB).",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "invest 100% of retained premium, emanating from insurers in India in the DTA.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The retrocession cap, the bar on fronting, resident officers and the ban on outsourcing underwriting and claims decisions all point one way: the combined effect is that a GIFT IIO must carry risk and take key decisions locally rather than act as a pass-through.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The IIO permitted to transact re-insurance business, shall not retrocede more than fifty (50) per cent. of its reinsurance business.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall maximise the retention commensurate with its financial strength and quality of risk while ensuring that the re-insurance arrangements are not fronting",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "officers of an IIO be in direct employment of the IIO and resident in India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "(a) Regulatory Compliance; (b) Decision making in Underwriting and Claims; (c) Investment and related functions; and (d) Enterprise wide risk management;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Two gaps remain visible.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "A Managing General Agent who has a valid binding agreement with a specific Foreign",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the Insurance Regulatory and Development Authority (Re-insurance) Regulations, 2018 and,circulars or guidelines issued thereunder shall cease to apply in International Financial Services Centres.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs still list a managing general agent as an eligible IIO applicant, although the MGA provisions left the IIO Regulations in June 2026.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "A Managing General Agent who has a valid binding agreement with a specific Foreign",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "all the provisions related to Managing General Agent (MGA) wherever they occur in the International Financial Services Centres Authority (Registration of Insurance Business) Regulations, 2021, shall stand omitted.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "And while the 2023 Re-insurance Regulations switched off IRDAI's 2018 reinsurance regulations inside IFSCs, an IIO's access to Indian business still turns, on the FAQs' account, on an order-of-preference category used for Indian cedants, so its position depends on two regulators' texts at once.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the Insurance Regulatory and Development Authority (Re-insurance) Regulations, 2018 and,circulars or guidelines issued thereunder shall cease to apply in International Financial Services Centres.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "Category – 2 of OoP at par with Foreign Re-insurer Branch (FRB).",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "A branch of a foreign insurer or reinsurer must maintain assigned capital equivalent to at least USD 1.5 million, held by the applicant in its home country.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "minimum assigned capital in any freely convertible foreign currency equivalent to USD 1.5 million",
+            "note": ""
+          },
+          {
+            "source": 9,
+            "quote": "earmarked and held by the Applicant in the home country",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Branch solvency follows the home regulator; incorporated IIOs writing general, health or reinsurance business face a 150 per cent solvency control level.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "solvency margin for its IIO, as stipulated by its home country regulatory or supervisory authority",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "The control level of solvency is hereby specified as a minimum solvency ratio of 150%.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A foreign company writing reinsurance through a branch must meet the Insurance Act's net owned fund requirement, which IFSCA's May 2024 FAQs put at ₹1,000 crore.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "comply with Net Owned Funds requirement prescribed under sub-section (3) of section 6 of the Insurance Act, 1938",
+            "note": ""
+          },
+          {
+            "source": 9,
+            "quote": "the NOF requirement is specified as rupees one thousand crore",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Reinsurance IIOs may retrocede no more than 50 per cent of their reinsurance business and must avoid fronting.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "The IIO permitted to transact re-insurance business, shall not retrocede more than fifty (50) per cent. of its reinsurance business.",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "shall maximise the retention commensurate with its financial strength and quality of risk while ensuring that the re-insurance arrangements are not fronting",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "2026 brought a Lloyd's service-company amendment, the removal of MGA provisions into separate regulations, and a new definition of premium.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "‘Service Companies of Lloyd’s IFSC’ means Service Companies registered in India and promoted by:",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "all the provisions related to Managing General Agent (MGA) wherever they occur in the International Financial Services Centres Authority (Registration of Insurance Business) Regulations, 2021, shall stand omitted.",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "‘premium’ shall have the same meaning as assigned to it under sub-section (13BC) of section 2 of the Insurance Act, 1938",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Choosing between branch and subsidiary is largely a choice between the home regulator's and IFSCA's capital and solvency regimes.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "solvency margin for its IIO, as stipulated by its home country regulatory or supervisory authority",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "for an IIO set up in an unincorporated form, solvency margin and related requirements under these regulations shall not be applicable",
+              "note": ""
+            },
+            {
+              "source": 9,
+              "quote": "INR 200 crore (if carrying on the business of re-insurance)",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Because underwriting and claims decisions cannot be outsourced and officers must be resident in India, local staffing is part of the cost of entry.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 8,
+              "quote": "(a) Regulatory Compliance; (b) Decision making in Underwriting and Claims; (c) Investment and related functions; and (d) Enterprise wide risk management;",
+              "note": ""
+            },
+            {
+              "source": 9,
+              "quote": "officers of an IIO be in direct employment of the IIO and resident in India.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The IIO regime borrows capital rules from the Insurance Act, 1938, such as the section 6(3) net owned fund requirement for reinsurance branches.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "comply with Net Owned Funds requirement prescribed under sub-section (3) of section 6 of the Insurance Act, 1938",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The 2023 definition of fronting and the 50 per cent retrocession cap in the 2021 Guidelines work together to keep risk on an IIO's own books.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "‘fronting’ means a process of transferring risk in which an IIO cedes or retro-cedes most or all of the assumed risk",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "The IIO permitted to transact re-insurance business, shall not retrocede more than fifty (50) per cent. of its reinsurance business.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum assigned capital must an IIO set up as a branch or place of business maintain?",
+        "options": [
+          "USD 0.2 million",
+          "USD 1.5 million",
+          "₹200 crore",
+          "USD 12,500"
+        ],
+        "answer": 1,
+        "why": "Regulation 17(2) sets minimum assigned capital equivalent to USD 1.5 million in a freely convertible foreign currency.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "minimum assigned capital in any freely convertible foreign currency equivalent to USD 1.5 million",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What control level of solvency applies to an incorporated IIO writing general, health or reinsurance business?",
+        "options": [
+          "100 per cent",
+          "120 per cent",
+          "150 per cent",
+          "200 per cent"
+        ],
+        "answer": 2,
+        "why": "Schedule III of the 2023 solvency regulations specifies a minimum solvency ratio of 150%.",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "The control level of solvency is hereby specified as a minimum solvency ratio of 150%.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What share of its reinsurance business may a reinsurance IIO retrocede at most?",
+        "options": [
+          "25 per cent",
+          "50 per cent",
+          "75 per cent",
+          "All of it"
+        ],
+        "answer": 1,
+        "why": "Chapter 3 of the 2021 Guidelines bars retroceding more than fifty per cent of reinsurance business.",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "The IIO permitted to transact re-insurance business, shall not retrocede more than fifty (50) per cent. of its reinsurance business.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "ifsc-insurance-offices-and-reinsurance-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "130596395",
+      "alt": "A gold-nibbed fountain pen on black",
+      "focus": "55% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:08.809Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:15:00+05:30"
   }
 ]
