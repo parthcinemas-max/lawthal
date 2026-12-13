@@ -25,7 +25,11 @@ Mark a request done (with the slug, or the reason it was dropped) when finished.
    IFSCA circular IFSCA-CMIR/63/2026-CMIR (11 Dec, ODI in capital market intermediaries); IFSCA CERT-In
    advisories circular (25 Nov); Naval Overseas v. ITO (Gujarat HC, 10 Dec); Mukesh Malhotra v. Ramniwas
    Rawat (SC, 9 Dec); Accelarated Freeze Drying v. CIT (SC, 8 Dec, slump sale); IOCL v. Madan Ram (Calcutta HC,
-   11 Dec); Pr. CIT v. Teras Ispat (Delhi HC, 7 Dec). Publish those that reach 6 and pass every other gate
+   11 Dec); Pr. CIT v. Teras Ispat (Delhi HC, 7 Dec). Also every item rated 6 to 7.5 in content/newsroom-log/2026-12-13-2132-catchup.md, starting with the MCA
+   G.S.R. 968(E) overseas-listing rules (already researched and verified, re-rated 7) and the Supreme Court items
+   rated 7-7.5 there (Kanhaiya Lal, Seclink/Dharavi tender, Dhanalakshmi Srinivasan Trust, Muhammed Ayoob v. BPCL,
+   Sucheta Dalal, IOCL v. Karnataka) and the High Court items rated 7 (Jiostar v. CCI, Karrvin Power v. RBI, DGFT v.
+   Alstom, Kit Cat v. Mars etc.). Publish those that reach 6 and pass every other gate
    (official primary source, verified, compliance). Still drop anything pending, interim or reserved.
 : use `--catch-up` with both `node scripts/newsroom-add.mjs` and
 `node scripts/schedule.mjs`.
