@@ -2466,6 +2466,4401 @@
     "publishAt": "2026-12-13T21:31:00+05:30"
   },
   {
+    "title": "Delhi High Court: free corporate guarantees attract GST, but the 1% deemed value is only a default",
+    "shortTitle": "Corporate guarantee GST",
+    "dek": "The Court taxed fee-free group guarantees as a supply of creditworthiness, then let proven open market value displace the 1% rule. How that value is proved now decides the bill.",
+    "eventDate": "2026-11-17",
+    "dateLabel": "Judgment",
+    "court": "Delhi High Court",
+    "bench": "Justice Anil Kshetarpal and Justice Bharat Parashar",
+    "citation": "Sterlite Power Transmission Limited & Ors. v. Union of India & Ors., W.P.(C) 2966/2024 and connected matters (judgment of 17 November 2026)",
+    "section": "high-courts",
+    "audience": "india",
+    "format": "Deep dive",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 17 November 2026 a Division Bench of the Delhi High Court, Justices Anil Kshetarpal and Bharat Parashar, decided a batch of writ petitions against the Union of India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Judgment reserved on: 27.10.2026 Judgment pronounced on: 17.11.2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Division Bench of Justices Anil Kshetarpal and Bharat Parashar clarified that the 1% valuation would operate as a rebuttable presumption rather than an inflexible minimum.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Mint, Krishna Yadav reports that the petitioners included Sterlite Power Transmission and Azure Power India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "hearing petitions by companies including Sterlite Power Transmission Ltd and Azure Power India Pvt. Ltd.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court held that a guarantee given by a parent or group company to a lender for a related entity's borrowing is a taxable supply of services even where the deed forbids any fee.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the absence of consideration, or clauses in guarantee deeds prohibiting the payment of fees or commission, did not defeat the levy of GST",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "As Kapil Dhyani reports for LiveLawBiz, it kept Rule 28(2) of the 2017 GST Rules but read it down, so that the deemed value of 1% of the guaranteed amount is a default the taxpayer may displace, not a floor.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Division Bench of Justices Anil Kshetarpal and Bharat Parashar clarified that the 1% valuation would operate as a rebuttable presumption rather than an inflexible minimum.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The burden lies on the supplier, and the proper officer is entitled to test the material.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Bench also settled timing: the supply is made when the guarantee is issued, and the levy is divided into three periods by date of execution.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "GST applies when the guarantee is issued, not afresh every year simply because it remains in force.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Guarantees given before 1 July 2017 are not liable to GST unless subsequently renewed, extended or enhanced.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Those issued between 1 July 2017 and 25 October 2023 may attract GST, but the 1% valuation rule does not apply to them.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The rule applies to guarantees executed, renewed, extended or enhanced from 26 October 2023.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Mint, Krishna Yadav notes that the tax authorities may now reassess liability and issue fresh notices or demands in line with the ruling.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Tax authorities can now reassess the companies’ liability and issue fresh notices or demands in accordance with the ruling",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court located the supply in what passes from parent to subsidiary rather than in the promise made to the lender: in its words, what the guarantor provides is its own creditworthiness.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "What the guarantor/holding company provides is its own creditworthiness.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "According to Kapil Dhyani's LiveLawBiz report, the Court treated a corporate guarantee as having the same essential nature as a bank guarantee, the assumption of another person's financial risk, whether or not a commission is charged.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "although banks ordinarily charged commission for providing guarantees, the essential nature of the activity remained the assumption of another person's financial risk",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The absence of a fee was answered by contrasting the two regimes: the Court held that the GST statute consciously departs from service tax, where consideration was built into the definition of a service, so no-fee clauses in the deeds did not defeat the levy.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the Act of 2017 consciously departs from that position",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "observing that the ruling concerned the definition of service under the earlier legislation and did not govern the GST regime",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the absence of consideration, or clauses in guarantee deeds prohibiting the payment of fees or commission, did not defeat the levy of GST",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "To find the recipient, the Court looked to whom the service is rendered, which points to the subsidiary whose borrowing is secured, not to the lender that holds the promise.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the recipient of such service is the subsidiary or related company on whose behalf the guarantee is furnished, rather than the bank or financial institution",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The shareholder-activity argument failed because, as LiveLawBiz's Kapil Dhyani reports the reasoning, the motive for a transaction does not fix its legal character.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "merely a shareholder activity undertaken to protect the holding company's investment",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the motive behind a transaction did not determine its legal character for GST purposes",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On valuation, the decisive step concerned the nature of the 1% figure: in the Court's words, it had been meant as an option for the taxpayer, and the Rule had turned it into a compulsory minimum.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Respondents have taken a figure meant to be an option for the taxpayer and turned it into a compulsory minimum.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "LiveLawBiz's Kapil Dhyani records that the Court named the evidence that can establish a lower value, namely Ind AS 109 fair value, transfer pricing benchmarks accepted in assessments and credit-rating differentials.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "fair value recognised under Ind AS 109, transfer pricing benchmarks accepted in assessments and pricing based on credit rating differentials",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also held that the right comparison is open market value, so a nil or low fee agreed inside the group cannot by itself displace the 1%.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not the price agreed within the group, but the open market value",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the consideration mutually agreed upon between related companies, or the absence of any consideration, could not by itself be relied upon to displace the deemed valuation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the supply is single, tax is computed when it is made for the whole tenure of the guarantee, though the Revenue is at liberty to collect it in annual instalments over that tenure.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the tax is to be computed at the time of supply for the entire tenure",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Respondents will be at liberty to collect the same in annual instalments over such tenure.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The starting point is the service tax regime, where the Edelweiss decision turned on consideration forming part of the definition of a service, a premise the Delhi Bench held inapplicable to GST.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "observing that the ruling concerned the definition of service under the earlier legislation and did not govern the GST regime",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Act of 2017 consciously departs from that position",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under GST, the Bombay High Court in D.P. Jain, decided on 6 May 2026, held that guarantees given without fee, commission or other consideration do not attract tax.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "W.P. No. 2087/2025, decided on 06.05.2026 by the High Court of Bombay",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "corporate guarantees furnished without fee, commission or other consideration do not attract GST",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Delhi Bench declined to follow it, observing that such a holding leaves Rule 28(2) with nothing to work on.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "leaves the Rule with nothing to operate upon",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Gujarat High Court had decided the same questions in Torrent Power on 14 August 2026, and the Delhi Bench recorded that it differs from that judgment on five aspects.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Arising out of impugned final judgment and order dated 14-08-2026 in SCA No.12175/2024 passed by the High Court of Gujarat",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "this Court respectfully differs therefrom on five aspects.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The differences that matter most in practice are what may displace the 1% and when tax arises: Delhi accepts only open market value and rejects a taxable event that recurs each year.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "this Court respectfully differs therefrom on five aspects.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "not the price agreed within the group, but the open market value",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "GST applies when the guarantee is issued, not afresh every year simply because it remains in force.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Gujarat judgment is now before the Supreme Court, where the special leave petition is pending; on 16 November 2026, a day before the Delhi ruling, that Court issued notice and stayed the impugned demands in that case.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Petition(s) for Special Leave to Appeal (C) No(s).38244/2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Date : 16-11-2026 This matter was called on for hearing today.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Issue notice, returnable within four weeks.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "There shall be stay of the impugned demand(s) until further orders.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The real cost of the ruling turns on whether the borrowing subsidiary can take full input tax credit, because in that case the invoice value is accepted and the tax can be recovered through credit.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the value declared in the invoice is accepted where the recipient is eligible for full input tax credit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where the subsidiary cannot recover the tax, the deemed value becomes a cash cost inside the group, which is why proof of a lower open market value now carries money.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the value declared in the invoice is accepted where the recipient is eligible for full input tax credit",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The burden lies on the supplier, and the proper officer is entitled to test the material.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Writing in Mint, Krishna Yadav notes that the effect is likely to fall on power, infrastructure, renewable energy, telecom and road businesses, where parents commonly guarantee group loans.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "likely to affect companies in power, infrastructure, renewable energy, telecom and roads, where parent companies frequently guarantee loans",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For those groups the upfront computation over the full tenure front-loads tax on long project loans, and relief by instalments depends on the Revenue choosing to provide it.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the tax is to be computed at the time of supply for the entire tenure",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Respondents will be at liberty to collect the same in annual instalments over such tenure.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court's bank analogy cuts against treating a parent's guarantee as costless, while Kapil Dhyani's LiveLawBiz report records that banks charge between 0.5% and 3% for guarantees, a band wide enough that market evidence may not point to a single figure.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "although banks ordinarily charged commission for providing guarantees, the essential nature of the activity remained the assumption of another person's financial risk",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "banks charge between 0.5% and 3% for guarantees",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Because the Court identified the subsidiary, not the lending bank, as the recipient, the tax cost of the guarantee sits within the group.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the recipient of such service is the subsidiary or related company on whose behalf the guarantee is furnished, rather than the bank or financial institution",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Valuation files become the contested ground: the supplier carries the burden of proving a lower value, and the proper officer may test the material.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The burden lies on the supplier, and the proper officer is entitled to test the material.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fair value work that groups already do under Ind AS 109 is likely to be drawn into GST adjudication, since the Court listed it as admissible evidence.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "fair value recognised under Ind AS 109, transfer pricing benchmarks accepted in assessments and pricing based on credit rating differentials",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Dates gain weight, because renewals, extensions and enhancements count afresh; an adviser quoted in Mint put it as every such step now being a taxable event.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The rule applies to guarantees executed, renewed, extended or enhanced from 26 October 2023.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Every execution, renewal, extension and enhancement is now a taxable event",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "One consequence is that renewing, extending or enhancing an older guarantee on or after 26 October 2023 brings it within the 1% rule.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The rule applies to guarantees executed, renewed, extended or enhanced from 26 October 2023.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The judgment excludes the price agreed inside the group, yet it admits transfer pricing benchmarks accepted in assessments, which are themselves fixed in the course of assessing dealings between related parties.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the consideration mutually agreed upon between related companies, or the absence of any consideration, could not by itself be relied upon to displace the deemed valuation",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "fair value recognised under Ind AS 109, transfer pricing benchmarks accepted in assessments and pricing based on credit rating differentials",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where an income tax benchmark ends and a self-serving group price begins is therefore a line officers will have to draw case by case.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not the price agreed within the group, but the open market value",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "fair value recognised under Ind AS 109, transfer pricing benchmarks accepted in assessments and pricing based on credit rating differentials",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The middle period is the harder gap: guarantees issued between July 2017 and October 2023 are taxable, but the 1% may not be used for them.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Those issued between 1 July 2017 and 25 October 2023 may attract GST, but the 1% valuation rule does not apply to them.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court answered the claim that no machinery existed by saying a difficulty in valuation is not the absence of a method, but it did not say what value applies when guarantee-specific evidence is thin.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a difficulty in valuation does not mean that there is no method of valuation.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Those issued between 1 July 2017 and 25 October 2023 may attract GST, but the 1% valuation rule does not apply to them.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment expressly leaves the proof of open market value and full-credit eligibility to the facts of each case.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the eligibility of the recipient to full input tax credit; the establishment of open market value",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The strongest opposing reading, which LiveLawBiz's Kapil Dhyani reports the petitioners advanced, treats a parent's guarantee as shareholder support for its own investment rather than a supply; separately, the Bombay High Court in D.P. Jain held that fee-free guarantees do not attract GST.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "merely a shareholder activity undertaken to protect the holding company's investment",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "corporate guarantees furnished without fee, commission or other consideration do not attract GST",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Delhi Bench answered that motive does not change the legal character of the act, and that the Bombay reading would leave the valuation Rule idle.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the motive behind a transaction did not determine its legal character for GST purposes",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "leaves the Rule with nothing to operate upon",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A second reading, pressed by the petitioners, treats the guarantee as an actionable claim outside GST; as LiveLawBiz's Kapil Dhyani reports, the Court held that the subsidiary receives credit support, not a claim.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the subsidiary received credit support rather than an actionable claim, while a corporate guarantee did not qualify as a security",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Reliance on the GST Council's recommendation did not place the Rule beyond review: in Kapil Dhyani's LiveLawBiz account, the Court held that such recommendations cannot exclude judicial review on grounds of arbitrariness or statutory validity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "they could not exclude judicial review on grounds of arbitrariness or statutory validity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Nor would the Court apply Rule 28(2) to guarantees issued before 26 October 2023, holding that it cannot do what the delegate has not done.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The Court cannot do what the delegate has not done",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Those issued between 1 July 2017 and 25 October 2023 may attract GST, but the 1% valuation rule does not apply to them.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a multinational group, the valuation evidence the Court accepts is familiar: fair value under accounting standards, transfer pricing benchmarks and rating-based pricing.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "fair value recognised under Ind AS 109, transfer pricing benchmarks accepted in assessments and pricing based on credit rating differentials",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court's treatment of a corporate guarantee as the same in nature as a bank guarantee may read to a foreign treasury as an indirect tax on intra-group credit support.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "although banks ordinarily charged commission for providing guarantees, the essential nature of the activity remained the assumption of another person's financial risk",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign reader would ask how the reasoning applies where an overseas parent guarantees an Indian subsidiary's loan, a pattern the judgment, framed around guarantees for related persons' borrowings, does not separately analyse.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the recipient of such service is the subsidiary or related company on whose behalf the guarantee is furnished, rather than the bank or financial institution",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Supreme Court's order in the Gujarat case made notice returnable within four weeks and stayed the impugned demands until further orders.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Issue notice, returnable within four weeks.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "There shall be stay of the impugned demand(s) until further orders.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That order arises from the Gujarat judgment of 14 August 2026 and does not concern the Delhi batch.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Arising out of impugned final judgment and order dated 14-08-2026 in SCA No.12175/2024 passed by the High Court of Gujarat",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Revenue has liberty, not an obligation, to collect the tax in annual instalments, so whether and how it does so is the next administrative step to watch.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the Respondents will be at liberty to collect the same in annual instalments over such tenure.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Meanwhile the authorities may reassess liability, with open market value and credit eligibility left to the facts of each case.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Tax authorities can now reassess the companies’ liability and issue fresh notices or demands in accordance with the ruling",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the eligibility of the recipient to full input tax credit; the establishment of open market value",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "A parent or group company's guarantee for a related entity's bank loan is a taxable supply even with no fee.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "the absence of consideration, or clauses in guarantee deeds prohibiting the payment of fees or commission, did not defeat the levy of GST",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Rule 28(2) stands, but its 1% deemed value is a rebuttable default that proven open market value can displace; an intra-group fee or none cannot.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Division Bench of Justices Anil Kshetarpal and Bharat Parashar clarified that the 1% valuation would operate as a rebuttable presumption rather than an inflexible minimum.",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "the consideration mutually agreed upon between related companies, or the absence of any consideration, could not by itself be relied upon to displace the deemed valuation",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The supply is made once, on issue, with tax computed for the whole tenure; renewals, extensions and enhancements are fresh supplies.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "GST applies when the guarantee is issued, not afresh every year simply because it remains in force.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "the tax is to be computed at the time of supply for the entire tenure",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "The rule applies to guarantees executed, renewed, extended or enhanced from 26 October 2023.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Guarantees from before July 2017 are outside GST unless renewed; those from July 2017 to October 2023 are taxable without the 1% rule.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "Guarantees given before 1 July 2017 are not liable to GST unless subsequently renewed, extended or enhanced.",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "Those issued between 1 July 2017 and 25 October 2023 may attract GST, but the 1% valuation rule does not apply to them.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "The tax cost of group guarantees now depends on two facts the Court left to each case: whether the subsidiary can take full credit and what open market value the evidence supports.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the eligibility of the recipient to full input tax credit; the establishment of open market value",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Long-tenure guarantees carry tax computed upfront, with instalments available only if the Revenue provides for them.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the tax is to be computed at the time of supply for the entire tenure",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "the Respondents will be at liberty to collect the same in annual instalments over such tenure.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Trace the line from Edelweiss under service tax, where consideration was part of the definition of a service, to the GST statute's conscious departure from that position.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "observing that the ruling concerned the definition of service under the earlier legislation and did not govern the GST regime",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "the Act of 2017 consciously departs from that position",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare the Delhi and Gujarat High Courts on what displaces the 1% and on whether the taxable event recurs each year.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "this Court respectfully differs therefrom on five aspects.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "not the price agreed within the group, but the open market value",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "GST applies when the guarantee is issued, not afresh every year simply because it remains in force.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "Central Goods and Services Tax Act, 2017, Sections 2(102), 13(2), 15, 34, 74, 148, 164(3) and 168",
+      "Central Goods and Services Tax Act, 2017, Schedule I, Entry 2; Schedule III, Entry 6",
+      "Central Goods and Services Tax Rules, 2017, Rules 28(2) and 31",
+      "Constitution of India, Articles 14 and 19(1)(g)"
+    ],
+    "tags": [
+      "GST",
+      "corporate guarantee",
+      "valuation",
+      "Rule 28(2)",
+      "related parties",
+      "Delhi High Court"
+    ],
+    "quiz": [
+      {
+        "q": "Who did the Delhi High Court hold is the recipient of the service when a parent guarantees its subsidiary's bank loan?",
+        "options": [
+          "The lending bank",
+          "The subsidiary on whose behalf the guarantee is given",
+          "The parent's shareholders",
+          "No one, because nothing is supplied"
+        ],
+        "answer": 1,
+        "why": "The Court looked to whom the service is rendered rather than to privity of contract, which points to the subsidiary, not the bank.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "the recipient of such service is the subsidiary or related company on whose behalf the guarantee is furnished, rather than the bank or financial institution",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What may displace the deemed value of 1% under Rule 28(2), as read down?",
+        "options": [
+          "Any fee agreed within the group",
+          "The absence of any fee",
+          "A lower open market value proved by the supplier",
+          "A board resolution"
+        ],
+        "answer": 2,
+        "why": "Only a proven open market value displaces the default; an agreed intra-group fee, or none, does not by itself do so.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "not the price agreed within the group, but the open market value",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "the consideration mutually agreed upon between related companies, or the absence of any consideration, could not by itself be relied upon to displace the deemed valuation",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "How are guarantees executed between 1 July 2017 and 25 October 2023 treated?",
+        "options": [
+          "Not taxable",
+          "Taxable, valued at 1% a year",
+          "Taxable, but without the 1% rule",
+          "Taxable only on invocation"
+        ],
+        "answer": 2,
+        "why": "They attract GST, but the 1% valuation rule does not apply to them.",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "Those issued between 1 July 2017 and 25 October 2023 may attract GST, but the 1% valuation rule does not apply to them.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sterlite Power Transmission Limited & Ors. v. Union of India & Ors., W.P.(C) 2966/2024 and connected matters (judgment of 17 November 2026)",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/75017112026CW29662024_163530.pdf",
+        "publisher": "Delhi High Court",
+        "byline": "",
+        "date": "2026-11-17"
+      },
+      {
+        "title": "Torrent Power Ltd. v. Union of India & Ors., SLP (C) No. 38244/2026, record of proceedings (16 November 2026)",
+        "url": "https://indiankanoon.org/doc/86093343/",
+        "publisher": "Supreme Court of India (via Indian Kanoon)",
+        "byline": "",
+        "date": "2026-11-16"
+      },
+      {
+        "title": "Delhi High Court Reads Down GST Rule On Corporate Guarantees, Allows Valuation Lower Than 1% Minimum",
+        "url": "https://www.livelawbiz.com/gst/high-court/delhi-high-court-reads-down-gst-rule-on-corporate-guarantees-allows-valuation-lower-than-1-minimum-558814",
+        "publisher": "LiveLawBiz",
+        "byline": "Kapil Dhyani",
+        "date": "2026-11-17"
+      },
+      {
+        "title": "Parent Company's Guarantee For Subsidiary's Loan Is Taxable Under GST Even Without Consideration: Delhi HC",
+        "url": "https://www.livelawbiz.com/gst/high-court/parent-companys-guarantee-for-subsidiarys-loan-constitutes-taxable-service-even-without-consideration-delhi-high-court-558817",
+        "publisher": "LiveLawBiz",
+        "byline": "Kapil Dhyani",
+        "date": "2026-11-17"
+      },
+      {
+        "title": "GST applies to free corporate guarantees, 1% valuation isn't mandatory: Delhi HC",
+        "url": "https://www.livemint.com/news/india/gst-applies-to-free-corporate-guarantees-1-valuation-isnt-mandatory-delhi-hc-11794919902139.html",
+        "publisher": "Mint",
+        "byline": "Krishna Yadav",
+        "date": "2026-11-17"
+      }
+    ],
+    "significance": 8,
+    "slug": "delhi-hc-gst-corporate-guarantee-rule-28-2-read-down-20261117",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "130596395",
+      "alt": "A gold-nibbed fountain pen on black",
+      "focus": "55% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T16:02:02.064Z",
+      "flagsAcknowledged": [
+        "pending-matter"
+      ]
+    },
+    "publishAt": "2026-12-13T21:32:00+05:30"
+  },
+  {
+    "title": "Bombay High Court: only the RBI can sanction prosecution of a private bank's MD and CEO",
+    "shortTitle": "The Kochhar sanction",
+    "dek": "Quashing ICICI Bank's board sanction to prosecute Chanda Kochhar, the Court held that the RBI is the competent authority and that the board had not applied its mind. The CBI's allegations remain untested.",
+    "eventDate": "2026-11-18",
+    "dateLabel": "Judgment",
+    "court": "Bombay High Court",
+    "bench": "Justice Milind N. Jadhav",
+    "citation": "Chanda Kochhar v. Central Bureau of Investigation and Anr., Writ Petition No. 6636 of 2024, 2026:BHC-AS:45634-DB (judgment of 18 November 2026)",
+    "section": "high-courts",
+    "audience": "india",
+    "format": "Deep dive",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 18 November 2026, Justice Milind N. Jadhav of the Bombay High Court quashed the order dated 15 May 2023 by which ICICI Bank's board had sanctioned the prosecution of Chanda Kochhar, the bank's former managing director and chief executive, under the Prevention of Corruption Act, 1988.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the sanction order dated 15.05.2023 is unsustainable in law being a nullity",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court accordingly quashed the sanction order dated May 15, 2023, and the consequential actions taken by the Special Court for CBI at Greater Bombay.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court also set aside the actions that the Special Court for CBI at Greater Bombay had taken on the strength of that sanction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The court accordingly quashed the sanction order dated May 15, 2023, and the consequential actions taken by the Special Court for CBI at Greater Bombay.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It refused the CBI's request to stay the judgment for eight weeks so that the agency could challenge it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The court also rejected the Central Bureau of Investigation’s (CBI) request for an eight-week stay on the judgment to allow it to challenge the ruling.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The prosecution arises from the Videocon loan case, in which the CBI alleges that Ms Kochhar facilitated loans to the Videocon group between June 2009 and October 2011.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The CBI had alleged that Kochhar, while heading ICICI Bank, facilitated loans to the Videocon group between June 2009 and October 2011",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The agency also claims that ICICI Bank suffered a wrongful loss of ₹1,033.39 crore.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "It claimed that the transactions caused a wrongful loss of ₹1,033.39 crore to ICICI Bank.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Ms Kochhar has denied the allegations, and the trial had not begun when the High Court ruled; the judgment does not decide whether the allegations are true.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Kochhar had denied the allegations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "In his 57-page order, the judge made it clear that though trial in the instant case, has not commenced",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Section 19(1)(c) of the PC Act bars a court from taking cognizance of the specified offences without the previous sanction of the authority competent to remove the accused from office.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "alleged to have been committed by a public servant, except with the previous sanction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "(c) in the case of any other person, of the authority competent to remove him from his office",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court read that test against the Banking Regulation Act, 1949, under which the termination of a bank managing director's appointment needs the Reserve Bank's previous approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "termination of appointment is made with the previous approval of the Reserve Bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "noted that a CEO or the Managing Director of a bank can be removed only after prior approval from the RBI",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 36AA lets the Reserve Bank remove a banking company's chairman, director, chief executive or other officer by a written order recording reasons, and Section 36AC gives removals made under Section 36AA overriding effect.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the Reserve Bank may, for reasons to be recorded in writing, by order, remove from office",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Any appointment or removal of a director, chief executive officer or other officer or employee in pursuance of section 36AA or section 36AB shall have effect notwithstanding",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "From these provisions the Court concluded that the power of removal lies with the RBI alone, rejecting the CBI's reliance on the Companies Act and ICICI Bank's articles of association.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Thus the power of removal vests with RBI and RBI only.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the Banking Regulation Act, 1949, overrides contrary provisions of the Companies Act and a banking company's Articles of Association in matters concerning the appointment and removal of its officers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Business Standard, Bhavini Mishra summarises the result as the Banking Regulation Act taking precedence over a bank's internal arrangements on the removal of senior management.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the Banking Regulation Act takes precedence over the Companies Act and a bank’s internal arrangements on matters concerning the appointment and removal of senior management",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The CBI argued that the validity of a sanction is a matter for trial, but the Court distinguished an irregular sanction from the absence of a valid one and treated the latter as a jurisdictional question for the threshold.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The court rejected this argument, distinguishing between an irregularity in an existing sanction and the absence of a legally valid sanction.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "This is a pure jurisdictional fact.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the competence of the authority granting approval was a jurisdictional question that could be decided at the threshold",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "As ThePrint's Aditya Edara reports, the Court drew on Abdul Wahab Ansari and Nanjappa for the proposition that a special court cannot proceed under the PC Act without a valid sanction from the competent authority.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The court relied on Supreme Court judgments in Abdul Wahab Ansari v. State of Bihar (2000) and Nanjappa v. State of Karnataka (2015)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "to hold that a special court cannot take up a case under the PC Act without a valid sanction from the competent authority",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On an independent ground, the Court found that the board had not applied its mind, because only the CBI's letter and report had been circulated to it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "only the letter addressed by Respondent No.1 and its Report",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court further found that the Board had not been provided with the entire material collected during the investigation.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Applying CBI v. Ashok Kumar Aggarwal, it held that the sanctioning authority must have the whole investigation record, including material that may favour the accused.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "which held that the entire relevant investigation record, including material that could favour the accused, must be placed before the sanctioning authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Kirit Singhania of LiveLaw Biz reports the finding that the sanction was granted mechanically and without reasons.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "It held that the sanction had been granted mechanically, without demonstrating application of mind or recording reasons.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The decisive interpretive step comes from the Constitution Bench in K. Veeraswami v. Union of India, which read the competent authority to include one without whose order or affirmation removal cannot happen.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an authority without whose order or affirmation the public servant cannot be removed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That reading allows a body whose order or affirmation is indispensable to a removal to count as the sanctioning authority; applying it, the Court held that the CBI ought to have approached the RBI for sanction.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an authority without whose order or affirmation the public servant cannot be removed",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "ought to have approached the Reserve Bank of India to seek grant of sanction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On timing, the judgment had to deal with Parkash Singh Badal, as quoted by the Court, which treats a complaint of non-application of mind as a question to be raised during trial.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the latter is a question which has to be raised during trial",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court met that limit by characterising the board's lack of power as an absence of sanction, the category that Abdul Wahab Ansari and Nanjappa allow to be raised at the outset.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The court rejected this argument, distinguishing between an irregularity in an existing sanction and the absence of a legally valid sanction.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "The court relied on Supreme Court judgments in Abdul Wahab Ansari v. State of Bihar (2000) and Nanjappa v. State of Karnataka (2015)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "to hold that a special court cannot take up a case under the PC Act without a valid sanction from the competent authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the non-application ground, the Court relied on State of Karnataka v. Ameerjan, which it described as holding that Badal does not save a sanction that is a nullity for total non-application of mind.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "cannot save a sanction which is a nullity by reason of total non-application of mind",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The practical effect is that the non-application ground, which Badal would ordinarily leave to trial, was decided at the threshold together with the competence ground.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the latter is a question which has to be raised during trial",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "cannot save a sanction which is a nullity by reason of total non-application of mind",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the sanction order dated 15.05.2023 is unsustainable in law being a nullity",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For private sector banks, the ruling moves the gatekeeping of corruption prosecutions of their chief executives from the boardroom to the banking regulator.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Thus the power of removal vests with RBI and RBI only.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "ICICI Bank’s board could not, therefore, exercise statutory powers vested in the RBI.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On this reading a bank's board has no role in granting PC Act sanction for its managing director, whatever its articles of association say.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "ICICI Bank’s board could not, therefore, exercise statutory powers vested in the RBI.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the Banking Regulation Act, 1949, overrides contrary provisions of the Companies Act and a banking company's Articles of Association in matters concerning the appointment and removal of its officers",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment also shows how a bank's commercial stance can travel into criminal proceedings: the Court noted that the documents it examined stated that the bank had suffered no financial loss, while the CBI alleges a loss above ₹1,000 crore.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "both the above documents state that there is no financial loss caused to the Bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "It claimed that the transactions caused a wrongful loss of ₹1,033.39 crore to ICICI Bank.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "According to LiveLaw Biz, the Court also noted the bank's position that its rules and policies had not been breached when the loans were disbursed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the bank's position was that its rules and policies had not been contravened in the disbursement of the loans",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The record a lender creates about a loan's performance can therefore bear on later criminal proceedings against its officers, in either direction.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "both the above documents state that there is no financial loss caused to the Bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the bank's position was that its rules and policies had not been contravened in the disbursement of the loans",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An investigating agency that wants to prosecute the chief executive of a private bank under the PC Act would, on this ruling, have to approach the RBI.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Thus the power of removal vests with RBI and RBI only.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "ICICI Bank’s board could not, therefore, exercise statutory powers vested in the RBI.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That draws the regulator into a function that Section 36AA frames in supervisory terms: the public interest, depositors' interests and the proper management of the bank.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in the public interest or for preventing the affairs of a banking company being conducted in a manner detrimental to the interests of the depositors",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the Reserve Bank may, for reasons to be recorded in writing, by order, remove from office",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The insistence on the underlying investigation record, rather than an agency's report, applies to any sanctioning authority, whether a bank board or the regulator.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "which held that the entire relevant investigation record, including material that could favour the accused, must be placed before the sanctioning authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "only the letter addressed by Respondent No.1 and its Report",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The judgment does not explain how the RBI is to exercise a sanction power over a person who has already left office.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "who has ceased to hold the office during which the offence is alleged to have been committed",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Thus the power of removal vests with RBI and RBI only.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The PC Act extends \"public servant\" to those who have ceased to hold office, and Section 19(2) refers to the authority that would have been competent at the time of the alleged offence, which on this ruling would be the RBI.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "who has ceased to hold the office during which the offence is alleged to have been committed",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "which would have been competent to remove the public servant from his office at the time when the offence was alleged to have been committed",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Thus the power of removal vests with RBI and RBI only.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 36AA ties removal to the public interest or depositors' interests and requires a hearing, so whether those conditions shape a sanction decision is open.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in the public interest or for preventing the affairs of a banking company being conducted in a manner detrimental to the interests of the depositors",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "has been given a reasonable opportunity of making a representation to the Reserve Bank against the proposed order",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "LiveLaw's Narsi Benwal reports that the Court counted the loss of Ms Kochhar's right to make a representation to the RBI as part of the defect, which suggests the Court saw the RBI's process, not merely its signature, as the safeguard.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "her valuable statutory right to have been given a reasonable opportunity of making a representation to the RBI against the proposed order has been lost altogether",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "has been given a reasonable opportunity of making a representation to the Reserve Bank against the proposed order",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The order also does not address in terms the Indian Penal Code offences named in the same special case; it deals with the sanction and the actions taken on it.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "for offences under the Indian Penal Code and PC Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the sanction order dated 15.05.2023 is unsustainable in law being a nullity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment also proceeds on the footing that sanction was required at all, without analysing how a private bank's chief executive is a public servant; Section 46A of the Banking Regulation Act deems bank officers public servants for Chapter IX of the Indian Penal Code.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "admittedly requires grant of sanction from the Competent Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Chairman, director, etc., to be public servants for the purposes of Chapter IX of the Indian Penal Code",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A strong textual argument against the ruling lies in the PC Act itself, whose Explanation treats the competency of the sanctioning authority as an error.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "error includes competency of the authority to grant sanction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read with Section 19(3), that would make an incompetent sanction fatal only where a failure of justice is shown.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "error includes competency of the authority to grant sanction",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "unless in the opinion of that court, a failure of justice has in fact been occasioned thereby",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court's answer was that Section 19(3) addresses courts sitting in appeal, confirmation or revision, and that a sanction from a body with no power is an absence rather than an error.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Section 19(3) of PC Act only applies itself to the Court which sits in appeal",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "The court rejected this argument, distinguishing between an irregularity in an existing sanction and the absence of a legally valid sanction.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "This is a pure jurisdictional fact.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Separately, on the non-application ground, the Court found that the defects had led to a total failure of justice.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "leading to a total failure of justice",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A second counter-reading concerns the Banking Regulation Act: Section 2 says the Act operates in addition to, not in derogation of, other law, and the override in Section 36AC is expressed for appointments and removals made under Section 36AA or 36AB.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The provisions of this Act shall be in addition to, and not, save as hereinafter expressly provided, in derogation of the",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Any appointment or removal of a director, chief executive officer or other officer or employee in pursuance of section 36AA or section 36AB shall have effect notwithstanding",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On that reading the board keeps its ordinary power to end a managing director's appointment, subject to the RBI's prior approval, and the RBI's removal power is an additional supervisory tool, which is close to what the CBI argued.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "termination of appointment is made with the previous approval of the Reserve Bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "It further contended that the RBI’s powers were regulatory in nature and did not take away the board’s existing powers.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court instead held that the power of removal lies with the RBI alone and, on the Veeraswami reading of the competent authority, that only the RBI could sanction.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an authority without whose order or affirmation the public servant cannot be removed",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Thus the power of removal vests with RBI and RBI only.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "To a foreign investor or overseas bank executive, the notable feature is that a banking regulator, rather than the company's board or a government department, is the gate to a corruption prosecution of a private bank's chief.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Thus the power of removal vests with RBI and RBI only.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "ICICI Bank’s board could not, therefore, exercise statutory powers vested in the RBI.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Such a reader would ask whether the RBI has a process for sanction requests, and how it would reconcile that role with its supervisory power of removal under Section 36AA.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the Reserve Bank may, for reasons to be recorded in writing, by order, remove from office",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "in the public interest or for preventing the affairs of a banking company being conducted in a manner detrimental to the interests of the depositors",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The reader would also ask how far Indian anti-corruption law reaches into private institutions, since the Court accepted that sanction was required for a private bank's managing director.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "admittedly requires grant of sanction from the Competent Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Chairman, director, etc., to be public servants for the purposes of Chapter IX of the Indian Penal Code",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The CBI asked the Court to stay its judgment for eight weeks so that it could challenge the ruling, and the Court declined.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The court also rejected the Central Bureau of Investigation’s (CBI) request for an eight-week stay on the judgment to allow it to challenge the ruling.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment records no further step beyond that request.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The court also rejected the Central Bureau of Investigation’s (CBI) request for an eight-week stay on the judgment to allow it to challenge the ruling.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The special case was pending before the Special CBI Court for offences under both the Indian Penal Code and the PC Act, and the judgment sets aside the Special Court's actions as consequences of the sanction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "for offences under the Indian Penal Code and PC Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The court accordingly quashed the sanction order dated May 15, 2023, and the consequential actions taken by the Special Court for CBI at Greater Bombay.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In future cases, a request to sanction the prosecution of a private bank's managing director would on this ruling lie to the RBI, whose procedure for such requests the judgment does not address.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Thus the power of removal vests with RBI and RBI only.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "has been given a reasonable opportunity of making a representation to the Reserve Bank against the proposed order",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "On the Bombay High Court's reading of the Banking Regulation Act, the RBI, not the board, is the authority competent to sanction PC Act prosecution of a private bank's managing director and chief executive.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Thus the power of removal vests with RBI and RBI only.",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "noted that a CEO or the Managing Director of a bank can be removed only after prior approval from the RBI",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A sanction from an authority with no power is treated as no sanction, a jurisdictional defect decided at the threshold.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "The court rejected this argument, distinguishing between an irregularity in an existing sanction and the absence of a legally valid sanction.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "This is a pure jurisdictional fact.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Court held that a board shown only the investigating agency's letter and report had not applied its mind to the case.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "only the letter addressed by Respondent No.1 and its Report",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "It held that the sanction had been granted mechanically, without demonstrating application of mind or recording reasons.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The criminal allegations remain untested; the ruling decides only the validity of the sanction and what followed from it.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "Kochhar had denied the allegations.",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "In his 57-page order, the judge made it clear that though trial in the instant case, has not commenced",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "the sanction order dated 15.05.2023 is unsustainable in law being a nullity",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Private bank boards that receive requests to sanction the prosecution of their chief executives under the PC Act have, on this ruling, no power to grant them.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "Thus the power of removal vests with RBI and RBI only.",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "ICICI Bank’s board could not, therefore, exercise statutory powers vested in the RBI.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "A bank's own statements on whether a loan caused it loss can later weigh in a court's assessment of a sanction against its officers.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "both the above documents state that there is no financial loss caused to the Bank",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "the bank's position was that its rules and policies had not been contravened in the disbursement of the loans",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The case applies the Veeraswami test, which treats as the competent authority the body without whose order or affirmation removal cannot occur.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "an authority without whose order or affirmation the public servant cannot be removed",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The ruling illustrates the line between absence of sanction, which can be raised at the threshold, and non-application of mind, which Parkash Singh Badal ordinarily left to trial.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "the latter is a question which has to be raised during trial",
+              "note": ""
+            },
+            {
+              "source": 6,
+              "quote": "The court rejected this argument, distinguishing between an irregularity in an existing sanction and the absence of a legally valid sanction.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "Prevention of Corruption Act, 1988, s. 19 (and s. 17A)",
+      "Banking Regulation Act, 1949, ss. 2, 5A, 35B, 36AA, 36AC, 46A",
+      "Companies Act, 2013"
+    ],
+    "tags": [
+      "prevention of corruption",
+      "sanction for prosecution",
+      "banking regulation",
+      "RBI",
+      "ICICI Bank",
+      "Bombay High Court",
+      "corporate governance"
+    ],
+    "quiz": [
+      {
+        "q": "Which authority did the Court hold competent to sanction the prosecution of ICICI Bank's former MD and CEO under the PC Act?",
+        "options": [
+          "The Reserve Bank of India",
+          "ICICI Bank's board of directors",
+          "The Central Government",
+          "The Special Court"
+        ],
+        "answer": 0,
+        "why": "The Court held that the power of removal, and so the power to sanction, lies with the RBI alone.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Thus the power of removal vests with RBI and RBI only.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which provision of the Banking Regulation Act requires the RBI's previous approval for terminating a bank MD's appointment?",
+        "options": [
+          "Section 35B(1)(b)",
+          "Section 36AD",
+          "Section 5(h)",
+          "Section 46A"
+        ],
+        "answer": 0,
+        "why": "Section 35B(1)(b) makes such a termination effective only with the Reserve Bank's previous approval.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "termination of appointment is made with the previous approval of the Reserve Bank",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What did the Court do with the CBI's request to stay the judgment for eight weeks?",
+        "options": [
+          "It declined the request",
+          "It granted eight weeks",
+          "It granted four weeks",
+          "It referred the request to a Division Bench"
+        ],
+        "answer": 0,
+        "why": "After pronouncement the Court refused to stay its judgment.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "The court also rejected the Central Bureau of Investigation’s (CBI) request for an eight-week stay on the judgment to allow it to challenge the ruling.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Chanda Kochhar v. Central Bureau of Investigation and Anr., Writ Petition No. 6636 of 2024 (judgment, 18 November 2026)",
+        "url": "https://www.livelaw.in/pdf_upload/2026/11/18/chanda-kochhar-vs-central-bureau-of-investigation-712145.pdf",
+        "publisher": "Bombay High Court (copy hosted by LiveLaw)",
+        "byline": "",
+        "date": "2026-11-18"
+      },
+      {
+        "title": "The Banking Regulation Act, 1949 (ss. 2, 35B, 36AA, 36AC, 46A)",
+        "url": "https://indiacode.gov.in/server/api/core/bitstreams/264432b5-2ee6-498b-b41f-4c961bd9738b/content",
+        "publisher": "India Code",
+        "byline": "",
+        "date": ""
+      },
+      {
+        "title": "The Prevention of Corruption Act, 1988 (s. 19)",
+        "url": "https://indiacode.gov.in/server/api/core/bitstreams/54dfd58e-7946-4041-b25d-5e0c85ba9aca/content",
+        "publisher": "India Code",
+        "byline": "",
+        "date": ""
+      },
+      {
+        "title": "Bombay HC quashes sanction to prosecute Chanda Kochhar in Videocon case",
+        "url": "https://www.business-standard.com/companies/news/bombay-hc-quashes-sanction-to-prosecute-chanda-kochhar-in-videocon-case-126111801188_1.html",
+        "publisher": "Business Standard",
+        "byline": "Bhavini Mishra",
+        "date": "2026-11-18"
+      },
+      {
+        "title": "Bank's Board Cannot Grant PC Act Prosecution Sanction; Only RBI Is Competent Authority: Bombay High Court",
+        "url": "https://www.livelawbiz.com/banking-nbfc/banks-board-cannot-grant-pc-act-prosecution-sanction-only-rbi-is-competent-authority-bombay-high-court-559041",
+        "publisher": "LiveLaw Biz",
+        "byline": "Kirit Singhania",
+        "date": "2026-11-19"
+      },
+      {
+        "title": "RBI The Competent Authority, Not ICICI Bank's Board: Bombay High Court While Quashing Sanction To Prosecute Chanda Kochhar",
+        "url": "https://www.livelaw.in/high-court/bombay-high-court/rbi-the-competent-authority-not-icici-banks-board-bombay-high-court-while-quashing-sanction-to-prosecute-chanda-kochhar-558950",
+        "publisher": "LiveLaw",
+        "byline": "Narsi Benwal",
+        "date": "2026-11-18"
+      },
+      {
+        "title": "Why ICICI Bank board's sanction against ex-CEO Chanda Kochhar failed legal test in Videocon loan case",
+        "url": "https://theprint.in/judiciary/why-icici-bank-boards-sanction-against-ex-ceo-chanda-kochhar-failed-legal-test-in-videocon-loan-case/3104074",
+        "publisher": "ThePrint",
+        "byline": "Aditya Edara",
+        "date": "2026-11-20"
+      }
+    ],
+    "significance": 8,
+    "slug": "bombay-hc-rbi-sanction-private-bank-ceo-pc-act-kochhar-20261118",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "124846258",
+      "alt": "Brass scales of justice on a wooden table against a black background",
+      "focus": "50% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T16:02:02.311Z",
+      "flagsAcknowledged": [
+        "pending-matter",
+        "allegation"
+      ]
+    },
+    "publishAt": "2026-12-13T21:33:00+05:30"
+  },
+  {
+    "title": "Delhi High Court: Mauritius fund's gains on Indian mutual fund units taxable only in Mauritius",
+    "shortTitle": "Mauritius fund units",
+    "dek": "A Division Bench held that units of equity-oriented funds are not shares under Article 13(3A) of the India-Mauritius treaty, rejecting a look-through reading. Writing in Taxmann, CA Sanjeev Madan notes that entitlement under the treaty's new Principal Purpose Test is a separate question.",
+    "eventDate": "2026-11-18",
+    "dateLabel": "Judgment",
+    "court": "Delhi High Court",
+    "bench": "Justice Subramonium Prasad and Justice Renu Bhatnagar",
+    "citation": "Commissioner of Income Tax, International Taxation-1, New Delhi v. Emerging India Focus Funds, ITA 720/2025 (judgment of 18 November 2026)",
+    "section": "high-courts",
+    "audience": "global",
+    "format": "Global brief",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 18 November 2026 a Division Bench of the Delhi High Court, Justices Subramonium Prasad and Renu Bhatnagar, upheld a tribunal order in favour of Emerging India Focus Funds and, as Kapil Dhyani reports for LiveLaw Business, dismissed the Revenue's appeal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "decided on 18 November 2026, a Mauritius tax resident, SEBI registered investor pooled international capital and held units in SEBI registered Indian Mutual Funds",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The division bench of Justices Subramonium Prasad and Renu Bhatnagar upheld an ITAT order in favour of Emerging India Focus Funds",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "As such, the Court dismissed the Department's appeal.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The question was whether gains on the sale of units of equity-oriented mutual funds could be taxed in India under Article 13(3A) of the India-Mauritius Double Taxation Avoidance Agreement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The dispute concerned whether capital gains arising from the sale of equity-oriented mutual fund units could be taxed in India under Article 13(3A)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court held that they could not: the gains fall under the residuary Article 13(4) and are taxable only in Mauritius, where the fund is resident.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "thereby being liable for tax only in Mauritius and not in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be taxable only in the Contracting State of which the alienator is a resident",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The fund is a Mauritius tax resident registered with SEBI and, as CA Sanjeev Madan records in Taxmann, it held units in SEBI-registered Indian mutual funds.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "decided on 18 November 2026, a Mauritius tax resident, SEBI registered investor pooled international capital and held units in SEBI registered Indian Mutual Funds",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For assessment year 2022-23 it reported capital gains of ₹593.48 crore from selling equity-oriented fund units and claimed treaty relief on them, treating them as not taxable in India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "made capital gains of ₹593.48 crore from the sale of equity-oriented MF units in assessment year 2022-23",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "It claimed Article 13(4) relief on approx. INR 593.49 crore realized in FY 2021-22.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Assessing Officer treated 65 per cent of those gains, about ₹385.76 crore, as gains on shares taxable under Article 13(3A), and the Dispute Resolution Panel went further and treated the whole gain as taxable.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "treated 65% of the gains, amounting to ₹385.76 crore, as taxable in India under Article 13(3A)",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Dispute Resolution Panel (DRP) held that the entire capital gains should be taxable",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Income Tax Appellate Tribunal set those findings aside in June 2025, and the High Court has now confirmed the tribunal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "the Income Tax Appellate Tribunal (ITAT), in June 2025, set aside the panel's findings",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "As such, the Court dismissed the Department's appeal.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court relied on the SEBI (Mutual Funds) Regulations, 1996, under which a unit is the holder's interest in a scheme, each unit being an undivided share in the scheme's assets.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "each unit representing one undivided share in the assets of a scheme",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "From that definition it reasoned that a unit holder is not a shareholder of the companies in which the fund invests and has none of a shareholder's rights or liabilities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "a mutual fund unit holder cannot be treated as a shareholder of the companies in which the fund invests",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The unit holder does not have any rights and liabilities of the shareholder",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It observed that the two states, aware that mutual funds are a defined category, left the word out of Article 13(3A).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "both countries omitted the use of the word mutual under Article 13(3A)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On Section 10(38) of the Income Tax Act, the Court concluded that shares and units of equity-oriented funds are to be treated separately.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "therefore, both are to be treated separately",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Court then applied Apollo Tyres Ltd. v. CIT, where the Supreme Court refused to treat UTI units as shares even though statute treated UTI as a company.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "units of the Unit Trust of India could not be construed as shares merely because certain statutory provisions treated the trust as a company",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It rejected the Revenue's call for a purposive reading and held that the treaty's provisions must be read very strictly.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The provisions, therefore, have to be read very strictly",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "rejected the department's argument for a purposive interpretation of the treaty and held that its provisions must be interpreted strictly",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It added that each treaty India has signed contains different provisions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Each Agreement entered into by the Republic of India with other countries will have different provisions",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Each step turns on legal form: what was sold was a unit, a unit is not a share, and the residuary clause takes everything that is not a share.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the Assessee is not a shareholder in any of the companies",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be taxable only in the Contracting State of which the alienator is a resident",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The tribunal order the Court upheld traces Article 13(3A) to a Protocol signed between India and Mauritius on 10 May 2016.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the Protocol, which was signed between India and Mauritius on May 10, 2016",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Before that Protocol, the tribunal recorded, gains on Indian shares held by Mauritius entities were taxed in neither country.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "gains from the alienation of shares held by Mauritius entities in Indian companies were not taxed in either India or Mauritius",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also drew on earlier authority: the Bombay High Court in CIT v. Hertz Chemicals had found no provision treating mutual fund units or bonds as shares.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "there is no specific provision which would show that units in the mutual fund and/or bonds to be shares",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A Mumbai Bench of the tribunal, applying the India-Ireland treaty, had held that even a rights entitlement to equity shares is not a share.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "rights entitlement to equity shares of a company does not fall in definition of ‘shares’",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Apollo Tyres supplies the common thread: absent a specific deeming of units as shares, the two remain distinct.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "In the absence of any such specific deeming in regard to the units as shares",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The High Court's contribution is to place a Division Bench ruling on a treaty question behind a classification that had rested on that Supreme Court decision, a Bombay High Court ruling and tribunal rulings.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "In the absence of any such specific deeming in regard to the units as shares",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "there is no specific provision which would show that units in the mutual fund and/or bonds to be shares",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "According to the fund's grounds of appeal, as the tribunal recorded them, the final assessment order made an addition of about ₹297.13 crore and levied about ₹11.03 crore of interest under Section 234B.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "making an addition of INR 297,13,00,571 in the final assessment order",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "levying interest under section 234B of the Act amounting to INR 11,03,18,474",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Taxmann, CA Sanjeev Madan notes that about ₹282.68 crore of the gains related to units acquired on or after 1 April 2017, which means the dispute was not confined to grandfathered holdings.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "INR 282.68 crore attributable to units acquired on or after 1 April 2017",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Economic Times, in an ET Bureau report, describes the ruling as likely relief for Mauritius-based foreign institutional investors.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The ruling is likely to provide relief to Mauritius-based foreign institutional investors",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On this ruling, the same Indian equity exposure may be taxed in India when held as shares acquired on or after 1 April 2017, but not when held through units of an Indian equity-oriented fund.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Gains from the alienation of shares acquired on or after 1st April 2017",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "such gains are taxable only in Mauritius, while gains from the sale of shares are taxable in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The cost falls on Indian revenue, which loses source taxation of gains that the Assessing Officer attributed, at 65 per cent, to Indian equity.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "treated 65% of the gains, amounting to ₹385.76 crore, as taxable in India under Article 13(3A)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "thereby being liable for tax only in Mauritius and not in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For Indian asset managers, the effect is that the fund wrapper, not the portfolio beneath it, governs the treaty outcome for Mauritius-resident investors.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "cannot be equated merely because the underlying assets of a mutual fund comprise equity shares",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the Assessee is not a shareholder in any of the companies",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The case also shows how hard a look-through is to administer: from the same facts the Assessing Officer taxed a fixed 65 per cent and the Panel taxed the entire gain.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "treated 65% of the gains, amounting to ₹385.76 crore, as taxable in India under Article 13(3A)",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Dispute Resolution Panel (DRP) held that the entire capital gains should be taxable",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where two revenue authorities reach different fractions, the absence of any treaty measure for indirect exposure becomes plain.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Gains from the alienation of shares acquired on or after 1st April 2017",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Dispute Resolution Panel (DRP) held that the entire capital gains should be taxable",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The tribunal had already held that grouping shares and units together for exemptions or rates in domestic law does not decide their treaty character.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "They may be treated along with equity shares for giving exemption or rate of taxation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The High Court's reading confirms that split, so domestic parity between the two instruments gives the Revenue no foothold under Article 13.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "They may be treated along with equity shares for giving exemption or rate of taxation",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "therefore, both are to be treated separately",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the Court relied on the regulatory definition of a unit, the classification sits on SEBI's framework, under which mutual funds are trusts issuing units.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "each unit representing one undivided share in the assets of a scheme",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "mutual funds are established as trusts that raise money by issuing units for investment in securities and other assets",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court framed its question partly through Section 10(38), asking whether the sale would be saved from tax under that provision.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "would be saved from the tax under Section 10(38) of the IT Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Yet the text it reproduced withdraws that exemption for transfers made on or after 1 April 2018, and Madan's account in Taxmann places these gains in the financial year 2021-22.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "made on or after the 1st day of April, 2018",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "It claimed Article 13(4) relief on approx. INR 593.49 crore realized in FY 2021-22.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 10(38) therefore served as evidence of how Indian law classifies the two instruments rather than as an operative exemption.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "therefore, both are to be treated separately",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "made on or after the 1st day of April, 2018",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Madan also notes that the High Court did not separately decide how units bought before and after 1 April 2017 should be treated.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The High Court did not separately determine the grandfathering treatment of pre-2017 and post-2017 acquisition.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The larger open point is entitlement: the judgment decides which paragraph of Article 13 applies, not whether the fund is entitled to treaty benefits.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The dispute concerned whether capital gains arising from the sale of equity-oriented mutual fund units could be taxed in India under Article 13(3A)",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Article 13 identifies the initial allocation right and Article 27B may deny benefit in particular arrangement.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Revenue's case was that because equity-oriented funds invest mainly in equity shares, their units should be treated on par with shares.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The Department argued that since equity-oriented mutual funds primarily invest in equity shares, their units should be treated on par with shares for taxation purposes.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That reading draws support from the tribunal's own history: the 2016 Protocol was meant to tackle treaty abuse and round tripping after gains on Indian shares had escaped tax in both states.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "to tackle the long pending issues of treaty abuse and round tripping of funds",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "gains from the alienation of shares held by Mauritius entities in Indian companies were not taxed in either India or Mauritius",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Madan frames the policy question as whether similar Indian equity exposure should be taxed differently merely because the instrument differs, and he observes that the judgment did not establish that the omission was unintended.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "whether substantially similar Indian equity exposure should produce different source-country tax outcomes merely because the investment instrument differs",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "This may reveal a drafting gap, although the judgement did not establish that the omission was unintended.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court declined that reading because Article 13(3A) speaks only of shares in a company and a unit carries no shareholding, so strict allocation left no room to substitute economic exposure for legal form.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "which permits taxation of capital gains arising from the transfer of shares acquired on or after April 1, 2017, in the country where the company is resident",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "The provisions, therefore, have to be read very strictly",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The unit holder does not have any rights and liabilities of the shareholder",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "One passage sits uneasily with the operative text: paragraph 21, as LiveLaw Business quotes it, describes the states' intention as taxing share gains in Mauritius only and not in India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the true intention of the contracting nations was to gain taxes arising out of the transaction of shares in Mauritius only and not in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Article 13(3A) itself allocates the right to the state where the company is resident, and paragraph 21 also attributes the look-through finding to the tribunal, which had rejected it.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "which permits taxation of capital gains arising from the transfer of shares acquired on or after April 1, 2017, in the country where the company is resident",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the finding of the learned ITAT that one will have to look at the underlying sale of shares cannot be accepted",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the Income Tax Appellate Tribunal (ITAT), in June 2025, set aside the panel's findings",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "They may be treated along with equity shares for giving exemption or rate of taxation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The operative conclusion that unit gains fall under Article 13(4) is nonetheless clear, so these passages do not alter the result.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "thereby being liable for tax only in Mauritius and not in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "As such, the Court dismissed the Department's appeal.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a foreign fund, the ruling shows the Delhi High Court reading a treaty capital gains article by its terms and giving full effect to the residuary clause.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The provisions, therefore, have to be read very strictly",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be taxable only in the Contracting State of which the alienator is a resident",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Before the tribunal, the fund submitted that other Indian treaties differ, and that the India-UK treaty expressly makes all transfers taxable in India, including transfers of mutual fund units.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "expressly provides that all types of transfers are taxable in India including transfer of mutual fund units",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign reader will therefore ask which of India's treaties use 'shares' alone and which reach units, since the Court stressed that each treaty has different provisions.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Each Agreement entered into by the Republic of India with other countries will have different provisions",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "expressly provides that all types of transfers are taxable in India including transfer of mutual fund units",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Madan reports that a further Protocol, signed on 7 March 2024, entered into force on 10 August 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the Protocol signed on 7 March 2024, which entered into force on 10 August 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "He explains that it added a Principal Purpose Test as Article 27B, under which treaty benefits may be denied where obtaining them was one of the principal purposes of an arrangement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "treaty benefits may be denied if obtaining it was one of the principal purposes",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Article 13 identifies the initial allocation right and Article 27B may deny benefit in particular arrangement.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For overseas investors, the classification question this judgment answers therefore sits alongside a separate entitlement question that it did not consider.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Article 13 identifies the initial allocation right and Article 27B may deny benefit in particular arrangement.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The dispute concerned whether capital gains arising from the sale of equity-oriented mutual fund units could be taxed in India under Article 13(3A)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Whether Article 27B will be applied to Mauritius funds holding Indian mutual fund units remains open, and Madan treats classification and entitlement as distinct inquiries.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Article 13 identifies the initial allocation right and Article 27B may deny benefit in particular arrangement.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The grandfathering split between units bought before and after 1 April 2017 remains undetermined by the High Court, as Madan notes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The High Court did not separately determine the grandfathering treatment of pre-2017 and post-2017 acquisition.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Any change to the outcome for indirect equity exposure would have to come through the treaty text, because the Court has held that purposive reading cannot extend Article 13(3A).",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The provisions, therefore, have to be read very strictly",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "rejected the department's argument for a purposive interpretation of the treaty and held that its provisions must be interpreted strictly",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Gains from selling units of Indian equity-oriented mutual funds fall under Article 13(4) of the India-Mauritius treaty and are taxable only in Mauritius.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "thereby being liable for tax only in Mauritius and not in India",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A unit holder is not a shareholder of the companies in which the fund invests.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "a mutual fund unit holder cannot be treated as a shareholder of the companies in which the fund invests",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Court rejected a purposive, look-through reading of Article 13(3A) and read the treaty strictly.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "rejected the department's argument for a purposive interpretation of the treaty and held that its provisions must be interpreted strictly",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The ruling settles classification, not entitlement; as CA Sanjeev Madan notes in Taxmann, the Principal Purpose Test in Article 27B is a separate inquiry.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "Article 13 identifies the initial allocation right and Article 27B may deny benefit in particular arrangement.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For Mauritius-resident funds, whether Indian equity exposure is held as units or as shares acquired after 1 April 2017 now determines which treaty paragraph applies.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "Gains from the alienation of shares acquired on or after 1st April 2017",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "thereby being liable for tax only in Mauritius and not in India",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Treaty entitlement still turns on facts beyond classification, given the Principal Purpose Test that CA Sanjeev Madan describes in Taxmann.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "Article 13 identifies the initial allocation right and Article 27B may deny benefit in particular arrangement.",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "treaty benefits may be denied if obtaining it was one of the principal purposes",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Study Apollo Tyres Ltd. v. CIT on why a deeming provision confined to one purpose did not make UTI units shares.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "In the absence of any such specific deeming in regard to the units as shares",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare Article 13(3A), which lets the company's state of residence tax gains on shares acquired from 1 April 2017, with the residuary Article 13(4).",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "which permits taxation of capital gains arising from the transfer of shares acquired on or after April 1, 2017, in the country where the company is resident",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "shall be taxable only in the Contracting State of which the alienator is a resident",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "India-Mauritius Double Taxation Avoidance Agreement, Article 13(3A) and 13(4)",
+      "Income Tax Act, 1961, Section 10(38) and Section 260A",
+      "SEBI (Mutual Funds) Regulations, 1996, Regulations 2(q) and 2(z)",
+      "Securities Contracts (Regulation) Act, 1956, Section 2(h)"
+    ],
+    "tags": [
+      "international tax",
+      "India-Mauritius DTAA",
+      "capital gains",
+      "mutual funds",
+      "foreign investors",
+      "Delhi High Court"
+    ],
+    "quiz": [
+      {
+        "q": "Under which provision of the India-Mauritius treaty did the Court place gains from selling equity-oriented mutual fund units?",
+        "options": [
+          "Article 13(3A)",
+          "Article 13(4)",
+          "Article 13(3B)",
+          "Article 13(1)"
+        ],
+        "answer": 1,
+        "why": "The Court held that the gains fall under the residuary Article 13(4) and are taxable only in Mauritius.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "thereby being liable for tax only in Mauritius and not in India",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which Supreme Court decision did the Court rely on to hold that units are not shares?",
+        "options": [
+          "Azadi Bachao Andolan",
+          "Vodafone International Holdings",
+          "Apollo Tyres Ltd. v. CIT",
+          "Tiger Global"
+        ],
+        "answer": 2,
+        "why": "The Court applied Apollo Tyres, which held that UTI units could not be construed as shares.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "units of the Unit Trust of India could not be construed as shares merely because certain statutory provisions treated the trust as a company",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What share of the gains did the Assessing Officer treat as taxable in India?",
+        "options": [
+          "All of it",
+          "50 per cent",
+          "65 per cent",
+          "None"
+        ],
+        "answer": 2,
+        "why": "The Assessing Officer treated 65 per cent of the gains, about ₹385.76 crore, as taxable under Article 13(3A).",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "treated 65% of the gains, amounting to ₹385.76 crore, as taxable in India under Article 13(3A)",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Commissioner of Income Tax, International Taxation-1, New Delhi v. Emerging India Focus Funds, ITA 720/2025 (judgment of 18 November 2026)",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/SMP18112026ITA7202025_194136.pdf",
+        "publisher": "Delhi High Court",
+        "byline": "",
+        "date": "2026-11-18"
+      },
+      {
+        "title": "Emerging India Focus Funds v. ACIT, Circle Int. Tax 1(2)(2), Delhi, ITA No.1963/Del/2025 (order of 25 June 2025)",
+        "url": "https://itat.gov.in/public/files/upload/1750852951-qBrmKC-1-TO.pdf",
+        "publisher": "Income Tax Appellate Tribunal, Delhi Bench 'D'",
+        "byline": "",
+        "date": "2025-06-25"
+      },
+      {
+        "title": "Capital Gains From Mutual Fund Units Taxable Only In Mauritius Under India-Mauritius DTAA: Delhi High Court",
+        "url": "https://www.livelawbiz.com/income-tax/high-court/capital-gains-from-mutual-fund-units-taxable-only-in-mauritius-under-india-mauritius-dtaa-delhi-high-court-559058",
+        "publisher": "LiveLaw Business",
+        "byline": "Kapil Dhyani",
+        "date": "2026-11-19"
+      },
+      {
+        "title": "Mutual Fund Unit Holder Is Not Shareholder Of Company In Which Fund Invests: Delhi High Court",
+        "url": "https://www.livelawbiz.com/income-tax/high-court/mutual-fund-unit-holder-is-not-shareholder-of-company-in-which-fund-invests-delhi-high-court-559061",
+        "publisher": "LiveLaw Business",
+        "byline": "Kapil Dhyani",
+        "date": "2026-11-19"
+      },
+      {
+        "title": "Shares Taxed, Mutual Fund Units Exempt: Can the New Principal Purpose Test Bridge the Gap in the India-Mauritius DTAA?",
+        "url": "https://www.taxmann.com/research/direct-tax-laws/top-story/105010000000029499/shares-taxed-mutual-fund-units-exempt-can-the-new-principal-purpose-test-bridge-the-gap-in-the-india-mauritius-dtaa-experts-opinion",
+        "publisher": "Taxmann",
+        "byline": "CA Sanjeev Madan",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "No tax on capital gains from sale of MFs by Mauritius funds: HC",
+        "url": "https://economictimes.indiatimes.com/news/economy/finance/delhi-high-court-rules-capital-gains-from-mauritius-based-mf-sales-not-taxable-in-india/articleshow/136004163.cms",
+        "publisher": "The Economic Times",
+        "byline": "ET Bureau",
+        "date": "2026-11-20"
+      }
+    ],
+    "significance": 8,
+    "slug": "delhi-hc-mauritius-fund-mutual-fund-units-dtaa-article-13-20261118",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "421136593",
+      "alt": "Black globe with country outlines, low-key light",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T16:02:02.592Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T21:34:00+05:30"
+  },
+  {
+    "title": "Delhi High Court: the Centre may refuse anti-dumping duty despite a positive DGTR recommendation",
+    "shortTitle": "Refusing anti-dumping duty",
+    "dek": "Upholding Section 9A(1) and the polystyrene memorandum, the Court called the Centre's decision legislative, read Reliance Industries' contrary remark as obiter, and noted that the CESTAT appeal question is sub judice elsewhere.",
+    "eventDate": "2026-11-17",
+    "dateLabel": "Judgment",
+    "court": "Delhi High Court",
+    "bench": "Justice Anil Kshetarpal and Justice Harish Vaidyanathan Shankar",
+    "citation": "Supreme Petrochem Ltd. v. Union of India and Anr., W.P.(C) 10289/2020 (judgment of 17 November 2026)",
+    "section": "high-courts",
+    "audience": "india",
+    "format": "Deep dive",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "In a judgment of 17 November 2026, the Delhi High Court dismissed W.P.(C) 10289/2020, a writ petition by the polystyrene producer Supreme Petrochem Ltd. against the Union of India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "decided W.P.(C) 10289/2020 by judgment dated 17 November 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "they do not concern the similar product, i.e., Polystyrene",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A Division Bench of Justice Anil Kshetarpal and Justice Harish Vaidyanathan Shankar decided the case, as the judgment and TaxGuru's CA Sandeep Kanoi both record.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "A Division Bench comprising Justice Anil Kshetarpal and Justice Harish Vaidyanathan Shankar held",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The petition sought a declaration that Section 9A(1) of the Customs Tariff Act, 1975 and the linked Anti-Dumping Rules were unconstitutional, and the quashing of the Central Government's refusal to act on a recommendation of the Designated Authority.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "seeking a declaration that the statutory provisions were unconstitutional, quashing of the Office Memorandum and a direction requiring implementation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That recommendation, dated 12 June 2020, proposed definitive anti-dumping duty on polystyrene from Iran, Malaysia, Singapore, Chinese Taipei, the UAE and the USA, fixed country-wise and producer-wise.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Designated Authority had recommended anti-dumping duty on June 12, 2020",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "imports originating in or exported from Iran, Malaysia, Singapore, Chinese Taipei, the UAE and the USA",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "recommending definitive anti-dumping duty on a country-wise and producer-wise basis",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "By Office Memorandum No. 354/88/2020-TRU of 11 November 2020, the Government declined to impose any duty.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Office Memorandum No. 354/88/2020-TRU dated 11 November 2020, decided not to impose the recommended duty",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court upheld the validity of Section 9A(1) and rejected the Article 14 challenge, holding that the Centre is not bound to levy duty merely because the Authority recommends it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "upholding the constitutional validity of Section 9A(1) of the Customs Tariff Act, 1975",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The Court rejected the contention that this discretion was arbitrary, excessive or unguided under Article 14 of the Constitution",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the Central Government is not bound to impose anti-dumping duty merely because the Designated Authority has recommended it",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The practical result is that a positive finding of dumping and injury is a necessary step towards a duty, but not a guarantee of one.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the statutory framework gives the Government discretion even when the conditions for imposing anti-dumping duty are satisfied",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court's first step was textual: Article 9.1 of the WTO Anti-Dumping Agreement leaves the decision to impose duty to the importing Member even where every requirement is met.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "It expressly provides discretion to take decision on whether or not to impose ADD, to the authorities of the importing Member",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It read the word 'may' in Section 9A(1) as mirroring that choice, so the power is discretionary rather than mandatory.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "uses the expression \"may\", indicating that the power to impose anti-dumping duty is discretionary rather than mandatory",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It accepted that the two-tier Indian mechanism, in which the Government takes the ultimate decision, is consistent with India's obligations under the Agreement, as TaxGuru's summary also records.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the statutory mechanism permitting the Government to take the ultimate decision was consistent with India’s obligations under the WTO Anti-Dumping Agreement",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The second step concerned the character of the Government's decision, which the Court described as closer to policy formulation than to adjudication.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "closer to policy formulation than to adjudication",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It therefore held the second-stage exercise to be legislative or quasi-legislative, so that no further oral hearing was required after the Authority's investigation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "did not require a fresh oral hearing after the Designated Authority's investigation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The third step set the standard of review: the decision remains reviewable, but only on grounds such as whether it rests on relevant material with a rational nexus to the conclusion.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "such decisions remained subject to judicial review, including examination of whether they were based on relevant material",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "relevant material bearing a rational nexus to the conclusion reached",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On the facts, one of the three domestic producers had stopped operating after a fire, and the Government had obtained assessments from NITI Aayog and other agencies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "one of the three domestic polystyrene manufacturers had ceased operations following a fire",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The centre had also obtained assessments from NITI Aayog and other government agencies",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court treated downstream users' interests, alternative sources of supply and the risk of a duopoly if imports were shut out as matters different from those the Authority examined.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a duopoly if competing imports are excluded",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Each step narrows what a petitioner can test, so the decisive move is the classification in the second step, from which the hearing and review conclusions follow.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "did not require a fresh oral hearing after the Designated Authority's investigation",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "relevant material bearing a rational nexus to the conclusion reached",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The petitioner relied on the Supreme Court's decision in Reliance Industries to argue that the power is quasi-judicial, and the Bench found that reliance misplaced.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Reliance Industries Ltd. (Supra), to characterise the power under Impugned Provisions as quasi-judicial, is misplaced",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It treated the Supreme Court's remark as obiter to a different controversy, incapable of serving as the ratio on this question.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Being obiter to a wholly different controversy",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also declined to treat an earlier Supreme Court order cited by the petitioner on the appeal route as binding, because it arose from the summary dismissal of special leave petitions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "its precedential weight under Article 141 of the Constitution is doubtful",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This matters because the quasi-judicial label was the petitioner's main lever for demanding a second hearing, and the Bench has confined that character to the stage before the Authority.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Reliance Industries Ltd. (Supra), to characterise the power under Impugned Provisions as quasi-judicial, is misplaced",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Being obiter to a wholly different controversy",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Government's own position in the case adds an asymmetry: it argued that a negative finding by the Authority binds it, while a positive one does not.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "records a negative finding, CG cannot impose ADD",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the Government's own account, then, the Authority's findings operate as a veto over imposing duty, and the Court's holding confirms that they are not a mandate for it.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "records a negative finding, CG cannot impose ADD",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the Central Government is not bound to impose anti-dumping duty merely because the Designated Authority has recommended it",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For domestic producers, the ruling shifts risk: an investigation that ends in a positive finding can still yield no duty.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the Central Government is not bound to impose anti-dumping duty merely because the Designated Authority has recommended it",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "recommending definitive anti-dumping duty on a country-wise and producer-wise basis",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Downstream users gain standing in substance, since the Court described the Centre as balancing domestic industry against downstream users and the consuming public.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "is required to balance the interests of the domestic industry against those of the downstream user industry and the consuming public",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Taxscan, Kavi Priya reports that the Government's material covered domestic production, supply shortages and downstream industries.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "including assessments from NITI Aayog concerning domestic production, supply shortages and downstream industries",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Supply adequacy, rather than price injury alone, thus becomes a variable that can decide whether a duty is levied.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "including assessments from NITI Aayog concerning domestic production, supply shortages and downstream industries",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a duopoly if competing imports are excluded",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Exporters in the six origins escaped the recommended duty not because the dumping finding was displaced, but because the Government weighed a domestic supply shock and the needs of downstream users.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "imports originating in or exported from Iran, Malaysia, Singapore, Chinese Taipei, the UAE and the USA",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "one of the three domestic polystyrene manufacturers had ceased operations following a fire",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "is required to balance the interests of the domestic industry against those of the downstream user industry and the consuming public",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the Government's reasoning, the concentration of domestic capacity worked against the industry that sought protection, since a duty could have left two producers serving the market.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "domestic production was inadequate to meet demand, particularly after one of the three domestic manufacturers ceased operations",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a duopoly if competing imports are excluded",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Because neither the Act nor the Rules prescribe a procedure for departing from a positive recommendation, the public-interest stage operates without a scheduled hearing.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "prescribe any procedure governing such a departure",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that the evidence that decides the outcome may be assembled after the parties have finished presenting their cases to the Authority.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "prescribe any procedure governing such a departure",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "did not require a fresh oral hearing after the Designated Authority's investigation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court tested the decision against the material the Government placed before it, including the NITI Aayog assessments, rather than against a hearing record.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The centre had also obtained assessments from NITI Aayog and other government agencies",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "relevant material bearing a rational nexus to the conclusion reached",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For the courts, the rational-nexus standard keeps review alive but sets a low threshold that material from a policy body can meet.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "relevant material bearing a rational nexus to the conclusion reached",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The centre had also obtained assessments from NITI Aayog and other government agencies",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For trade policy, the Court described the Government, when it declines a positive recommendation, as acting as custodian of the public interest at large, as Kavi Priya notes in Taxscan.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "In declining to impose ADD despite a positive recommendation, the CG acts as custodian of the public interest at large",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This suggests that representations to the Government on downstream supply, rather than only submissions to the Authority on injury, are where outcomes may now turn.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "In declining to impose ADD despite a positive recommendation, the CG acts as custodian of the public interest at large",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "prescribe any procedure governing such a departure",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court itself acknowledged that the Government's reliance on declining domestic capacity may appear to sit uneasily with the Authority's finding that dumping caused that decline.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "sit uneasily with the CG now invoking a facet of that same decline",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It resolved the tension by calling the Centre's assessment forward-looking.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the assessment by the CG is forward-looking",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment does not decide whether a forward-looking concern may rest wholly on a weakness that the investigation attributed to the dumped imports themselves.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "sit uneasily with the CG now invoking a facet of that same decline",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the assessment by the CG is forward-looking",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Here the Court anchored the forward-looking assessment in a supervening event, the closure of one producer after a fire, so a case without such an event would test the distinction more sharply.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the assessment by the CG is forward-looking",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "one of the three domestic polystyrene manufacturers had ceased operations following a fire",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The petitioner's reading was that Section 9A, read with Articles 9.1 and 9.5, contemplates a single integrated exercise ending in the imposition of duty.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a single, integrated exercise culminating in the determination and imposition of ADD",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also argued that the Government's reasons had already been examined during the investigation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the reasons relied upon by the Government had already been examined during the investigation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On that reading, the Government's role is closer to implementation, and a refusal is a second adjudication that must meet natural-justice standards.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a single, integrated exercise culminating in the determination and imposition of ADD",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Reliance Industries Ltd. (Supra), to characterise the power under Impugned Provisions as quasi-judicial, is misplaced",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Bench rejected this because the treaty text leaves the decision with the importing Member and the statute uses permissive language.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "It expressly provides discretion to take decision on whether or not to impose ADD, to the authorities of the importing Member",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "uses the expression \"may\", indicating that the power to impose anti-dumping duty is discretionary rather than mandatory",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "As TaxGuru's CA Sandeep Kanoi summarises it, the judgment separates the Authority's technical determination from the broader public-interest assessment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The judgment clarifies the distinction between the technical determination undertaken by the Designated Authority and the broader public-interest assessment",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The strongest form of the counter-reading draws on the asymmetry the Government itself advanced, since a stage that is bound by negative findings looks less purely legislative.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "records a negative finding, CG cannot impose ADD",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "closer to policy formulation than to adjudication",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A foreign exporter will read the ruling as confirming that an Indian dumping finding does not automatically become a duty, consistent with Article 9.1.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "It expressly provides discretion to take decision on whether or not to impose ADD, to the authorities of the importing Member",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the statutory mechanism permitting the Government to take the ultimate decision was consistent with India’s obligations under the WTO Anti-Dumping Agreement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An overseas lawyer will ask what record the Government must keep when it declines a recommendation, given that the Court's review centred on whether the decision rested on relevant material with a rational nexus.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "relevant material bearing a rational nexus to the conclusion reached",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "such decisions remained subject to judicial review, including examination of whether they were based on relevant material",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A multinational with Indian downstream operations will note that its supply needs were weighed as part of the public interest.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "is required to balance the interests of the domestic industry against those of the downstream user industry and the consuming public",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "In declining to impose ADD despite a positive recommendation, the CG acts as custodian of the public interest at large",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court recorded that the question whether an appeal lies to the CESTAT under Section 9C against the Government's notification or order remains sub judice in a separate matter before it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "whether an appeal against the CG‘s notification or order lies under that provision, remains sub judice",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Three petitions reserved for judgment with this one were not decided, because they do not concern polystyrene; the Court directed that they be listed, with another matter, on the next date already fixed, 8 January 2027.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "they do not concern the similar product, i.e., Polystyrene",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the next date of hearing already fixed, i.e., 08.01.2027",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "The Centre is not bound to impose anti-dumping duty merely because the Designated Authority recommends it.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "the Central Government is not bound to impose anti-dumping duty merely because the Designated Authority has recommended it",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Centre's second-stage decision is legislative or quasi-legislative, so no second hearing is required.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "second stage exercise by the CG is legislative or quasi-legislative",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "did not require a fresh oral hearing after the Designated Authority's investigation",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Supreme Court's quasi-judicial remark in Reliance Industries was treated as obiter.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Being obiter to a wholly different controversy",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "Reliance Industries Ltd. (Supra), to characterise the power under Impugned Provisions as quasi-judicial, is misplaced",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Review survives, limited to grounds such as relevant material with a rational nexus to the conclusion.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "relevant material bearing a rational nexus to the conclusion reached",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For domestic producers, a positive finding of dumping and injury does not guarantee a duty, and supply adequacy can decide the outcome.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "the statutory framework gives the Government discretion even when the conditions for imposing anti-dumping duty are satisfied",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "including assessments from NITI Aayog concerning domestic production, supply shortages and downstream industries",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Downstream users' interests form part of the public-interest balance the Centre is expected to strike.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "is required to balance the interests of the domestic industry against those of the downstream user industry and the consuming public",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Study the split between the quasi-judicial investigation and the legislative or quasi-legislative decision of the Government.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "closer to policy formulation than to adjudication",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "did not require a fresh oral hearing after the Designated Authority's investigation",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note how the Court used the obiter-ratio distinction to confine a Supreme Court remark.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "Being obiter to a wholly different controversy",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "Customs Tariff Act, 1975, Section 9A(1)",
+      "Customs Tariff Act, 1975, Section 9C",
+      "Customs Tariff (Identification, Assessment and Collection of Anti-Dumping Duty on Dumped Articles and for Determination of Injury) Rules, 1995, Rules 4(1)(d), 17 and 18(1)",
+      "Constitution of India, Article 14"
+    ],
+    "tags": [
+      "anti-dumping",
+      "customs",
+      "trade remedies",
+      "DGTR",
+      "WTO",
+      "Delhi High Court"
+    ],
+    "quiz": [
+      {
+        "q": "How did the Court characterise the Centre's decision on a positive recommendation?",
+        "options": [
+          "Quasi-judicial",
+          "Purely administrative",
+          "Legislative or quasi-legislative",
+          "Judicial"
+        ],
+        "answer": 2,
+        "why": "The Court held the decision closer to policy formulation than adjudication, so no second hearing applied.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "second stage exercise by the CG is legislative or quasi-legislative",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "closer to policy formulation than to adjudication",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "did not require a fresh oral hearing after the Designated Authority's investigation",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What did the Court say about the Supreme Court's quasi-judicial remark in Reliance Industries?",
+        "options": [
+          "It was binding ratio",
+          "It was obiter",
+          "It was overruled",
+          "It was not cited"
+        ],
+        "answer": 1,
+        "why": "The Court treated the remark as obiter to a different controversy.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Being obiter to a wholly different controversy",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which supervening fact supported the Centre's refusal?",
+        "options": [
+          "A new WTO ruling",
+          "A domestic producer ceased operations after a fire",
+          "A price undertaking",
+          "A safeguard duty"
+        ],
+        "answer": 1,
+        "why": "One of the three domestic producers ceased operations following a fire.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "one of the three domestic polystyrene manufacturers had ceased operations following a fire",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Supreme Petrochem Ltd. v. Union of India and Anr., W.P.(C) 10289/2020 (judgment of 17 November 2026)",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/75017112026CW102892020_180416.pdf",
+        "publisher": "Delhi High Court",
+        "byline": "",
+        "date": "2026-11-17"
+      },
+      {
+        "title": "Centre Can Refuse Anti-Dumping Duty Despite DA's Recommendation On Public Interest Grounds: Delhi HC",
+        "url": "https://www.livelawbiz.com/customs/high-court/centre-can-refuse-anti-dumping-duty-despite-designated-authoritys-recommendation-in-public-interest-delhi-high-court-558823",
+        "publisher": "LiveLawBiz",
+        "byline": "Kapil Dhyani",
+        "date": "2026-11-17"
+      },
+      {
+        "title": "Anti-Dumping Duty Not Mandatory Even After Positive Findings of Dumping and Injury: Delhi HC",
+        "url": "https://www.taxscan.in/excise-customs/anti-dumping-duty-not-mandatory-even-after-positive-findings-of-dumping-and-injury-delhi-hc",
+        "publisher": "Taxscan",
+        "byline": "Kavi Priya",
+        "date": "2026-11-19"
+      },
+      {
+        "title": "Anti-Dumping Duty Not Mandatory Despite DGTR Recommendation: Delhi HC",
+        "url": "https://taxguru.in/custom-duty/anti-dumping-duty-not-mandatory-dgtr-recommendation-delhi-hc.html",
+        "publisher": "TaxGuru",
+        "byline": "CA Sandeep Kanoi",
+        "date": "2026-11-25"
+      }
+    ],
+    "significance": 8,
+    "slug": "delhi-hc-centre-may-refuse-anti-dumping-duty-dgtr-20261117",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "547302521",
+      "alt": "A cargo ship docked at night, its lights reflected in black water",
+      "focus": "50% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T16:02:02.810Z",
+      "flagsAcknowledged": [
+        "pending-matter"
+      ]
+    },
+    "publishAt": "2026-12-13T21:35:00+05:30"
+  },
+  {
     "slug": "sc-balance-sheet-entries-acknowledge-debt-ibc-limitation-20261125",
     "section": "supreme-court",
     "audience": "global",
