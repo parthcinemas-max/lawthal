@@ -53792,5 +53792,4148 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:15:00+05:30"
+  },
+  {
+    "title": "Finance companies and finance units in GIFT IFSC: the law as at 13 December 2026",
+    "shortTitle": "GIFT IFSC finance companies",
+    "dek": "Who can register, what core and non-core business means, the USD 0.2 million and USD 3 million floors, governance, approvals, the new website rule and the 2026 SPV amendment.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Finance Company) Regulations, 2021 (Notification No. IFSCA/2020-21/GN/REG010, 25 March 2021), as amended up to 7 May 2026, including by Notification No. IFSCA/2022-23/GN/REG026 (1 July 2022) and the IFSCA (Finance Company) (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/009, 5 May 2026)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "International Financial Services Centres Authority (Finance Company) Regulations, 2021, as amended up to 7 May 2026, regulations 2(1)(e), (f), (n) and (o), 3, 4, 5, 6, 8, 9 and 11, and the Schedule",
+      "International Financial Services Centres Authority (Finance Company) (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/009, 5 May 2026)",
+      "Guidelines on Corporate Governance and Disclosure Requirements for a Finance Company (Circular F. No 172/IFSCA/Finance Company Regulations/2021-22/9, 9 August 2021, updated as on 4 April 2025)",
+      "Circular F. No. 172/IFSCA/Finance Company Regulations/2025-26/01, 4 April 2025",
+      "Circular IFSCA-FCR0FCR/5/2025-Banking/01, 1 July 2025 (prior approval and intimation guidance)",
+      "Circular IFSCA-FCR/4/2026-Banking, 3 February 2026 (website requirement)",
+      "Circular F. No. 172/IFSCA/Finance Company Regulations/2023-24/02, 5 January 2024 (credit institution under the Credit Information Companies (Regulation) Act, 2005)",
+      "Foreign Exchange Management Act, 1999 (as applied by regulation 5(4))"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "finance company",
+      "finance unit",
+      "owned fund",
+      "corporate governance",
+      "prior approval",
+      "SPV"
+    ],
+    "sources": [
+      {
+        "title": "International Financial Services Centres Authority (Finance Company) Regulations, 2021 [As amended upto May 07, 2026]",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7d455d1b&fileName=Vetted_FC_consolidated_final_regulations_2026_after_acc_cge_8_7_2026_20260709_0450.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-07-09"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Finance Company) (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/009, 5 May 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=91427247c5628a865846d173bc32aeec&fileName=IFSCA__Finance_Company___Amendment__Regulations__2026__1__20260512_0750.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-05-05"
+      },
+      {
+        "title": "Guidelines on Corporate Governance and Disclosure Requirements for a Finance Company (updated as on April 04, 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3189eba&fileName=02-guidelines-on-corporate-governance-and-disclosure-requirements-for-a-finance-company04042025061002.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-04"
+      },
+      {
+        "title": "Amendment to the 'Guidelines on Corporate Governance and Disclosure Requirements for a Finance Company' (Circular F. No. 172/IFSCA/Finance Company Regulations/2025-26/01)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31899d7&fileName=03-amendatory-circular-cg-guidelines04042025060914.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-04"
+      },
+      {
+        "title": "Guidance on submission of requests pertaining to changes requiring prior approval/ intimation to the Authority (Circular IFSCA-FCR0FCR/5/2025-Banking/01)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=21626bde60601ef44a0ed022010a1a20&fileName=SOP_Circular_upload_20250701_0722.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-07-01"
+      },
+      {
+        "title": "Requirement for a Finance Company/ Finance Unit (FC/FU) to have a website/ webpage (Circular IFSCA-FCR/4/2026-Banking)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=36ff47aaeb9222f627d166fe86880803&fileName=Circular_on_website_webpage_requirement_20260203_0647.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-02-03"
+      },
+      {
+        "title": "FAQs on Registration of a Finance Company/ Finance Unit",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f314b6ee&fileName=draft-faqs-post-legal-consultation-11-6-2023-final-version11062024094558.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-06-11"
+      },
+      {
+        "title": "Inclusion of 'Finance Company' and 'Finance Unit' as 'Credit Institution' under clause (f) of section 2 of the Credit Information Companies (Regulation) Act, 2005 (Circular F. No. 172/IFSCA/Finance Company Regulations/2023-24/02)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31270c0&fileName=circular-on-inclusion-of-fc-as-credit-institution-05-01-202405012024062832.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-01-05"
+      },
+      {
+        "title": "Directions to all Regulated Entities (Circular IFSCA-LPRA/9/2024-Legal and Regulatory Affairs)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7dd68540&fileName=Circular___Directions_to_All_REs_20260810_0215.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-10"
+      },
+      {
+        "title": "Framework on capital relief and prudential requirements for factoring transactions (Circular e.F.No. IFSCA-FCR0ITFS/2/2024-Banking)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7d790767&fileName=Circular_on_capital_relief_and_prudential_norms_for_factoring_20260721_0114.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-07-21"
+      },
+      {
+        "title": "Corrigendum to the circular captioned \"Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme\" (IFSCA-DTFA/2/2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a84dfe0b&fileName=Corrigendum_to_the_Fee_Circular_dated_March_02__2026_20260313_0737.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-13"
+      },
+      {
+        "title": "Prudential Regulations and activity specific guidelines (Circular F. No 172/ IFSCA/Finance Company/Unit Regulations/2021-22/3)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3087282&fileName=circular-on-fc-prudential-regulation-and-activity-specific-regulation03052021072520.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2021-05-03"
+      },
+      {
+        "title": "Finance Company (Core)",
+        "url": "https://ifsca.gov.in/Pages/Contents/Finance_Company_(Core)",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Computation of Regulatory Capital (Circular F. No 172/ IFSCA/Finance Company/Unit Regulations/2021-22/2)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3086688&fileName=circular-on-fc-capital-requirement06052021092840.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2021-04-26"
+      },
+      {
+        "title": "Guidelines on Liquidity Risk Management for a Finance Company/Finance Unit (Circular F. No 172/ IFSCA/Finance Company/Unit Regulations/2021-22/7)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3090da8&fileName=circular-on-liquidity-risk-management-framework-24-06-202124062021081126.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2021-06-24"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Finance Company) Regulations, 2021- Clarification (Circular F. No 172/ IFSCA/Finance Company Regulations/2021-22/08)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f309ea0a&fileName=international-financial-services-centres-authority-finance-company-regulations-2021-clarification10082021100834.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2021-08-09"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A finance company in GIFT IFSC is a financial institution separately incorporated to carry on one or more of the activities permitted by regulation 5 of the IFSCA (Finance Company) Regulations, 2021; a finance unit is a financial institution set up as a branch to carry on those activities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "separately incorporated to deal in one or more of the permissible activities",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "set up as a branch permitted under these regulations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Neither may accept public deposits from residents or non-residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "It does not accept public deposit from resident and non-resident",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Business falls into two tiers, and the core tier includes lending in its various forms, factoring and forfaiting, derivatives and Global/Regional Corporate Treasury Centres.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "lending in the form of loans, commitments and guarantees, credit enhancement, securitisation, financial lease, and sale and purchase of portfolios",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "factoring and forfaiting of receivables, as specified in sub-clause (b) of clause (ii)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "(d) Buy or Sell derivatives; (e) Global/Regional Corporate Treasury Centres",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Non-core activities include operating leases of aircraft, ships and other equipment, and activities carried on without a customer interface.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Operating lease of any products, including aircraft lease, ship lease",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Any other activity without involving a customer interface",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs explain that the second of these lets a finance company act as a holding company serving only its parent's group entities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "A FC can serve as a holding company",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "only to the group entities of the parent",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The regime therefore serves two different users: lenders and lessors dealing with outside customers, and corporate groups wanting a vehicle that serves only their own entities.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "lending in the form of loans, commitments and guarantees, credit enhancement, securitisation, financial lease, and sale and purchase of portfolios",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "only to the group entities of the parent",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The principal instrument is the IFSCA (Finance Company) Regulations, 2021, notified as IFSCA/2020-21/GN/REG010 on 25 March 2021 and amended by IFSCA/2022-23/GN/REG026 on 1 July 2022.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "vide notification No. IFSCA/2020-21/GN/REG010 on 25th March 2021",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "vide notification No. IFSCA/2022-23/GN/REG026 on 1st July, 2022",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The latest amendment is the IFSCA (Finance Company) (Amendment) Regulations, 2026 of 5 May 2026, in force on its publication in the Gazette.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Gandhinagar, the 5th May, 2026 International Financial Services Centres Authority (Finance Company) (Amendment) Regulations, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "These regulations shall come into force on the date of their publication in the Official Gazette.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The working detail sits in circulars: the Guidelines on Corporate Governance and Disclosure Requirements (updated as on 4 April 2025), guidance of 1 July 2025 on prior approvals and intimations, and a website circular of 3 February 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall formulate a framework on the Corporate Governance and Disclosure Requirements",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "to align the said guidelines with the FC Regulations, as amended upto July 01, 2022",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Prior approval is required only for entities which are registered as a Finance Company and are permitted to undertake core activities.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall come into force from April 01, 2026",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Aircraft leasing is governed by IFSCA's Framework for Aircraft Lease of 18 May 2022.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "‘Framework for Aircraft Lease’ dated May 18, 2022",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Ship leasing is governed by IFSCA's Framework for Ship Leasing.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Relaxation from any of the provisions of ‘Framework for Ship Leasing’",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Global/Regional Corporate Treasury Centres have a separate framework that, among other things, sets a requirement to employ qualified personnel.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(d) Buy or Sell derivatives; (e) Global/Regional Corporate Treasury Centres",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "requirement of employment of certain number of qualified personnel",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Factoring is a core activity, and a circular of 21 July 2026 sets capital relief and prudential norms for factoring transactions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "factoring and forfaiting of receivables, as specified in sub-clause (b) of clause (ii)",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "to clarify the applicability of framework of capital relief to Finance Companies or Finance Units undertaking factoring transactions in the IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An entity may commence business as a finance company or unit only after IFSCA grants a certificate of registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "shall commence its business only after obtaining its Certificate of Registration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A finance unit is a branch, and for core activities the FAQs require its applicant to be regulated by a financial sector regulator in its home jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set up as a branch permitted under these regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "regulated by a financial sector regulator in its home jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Promoters and beneficial owners may not come from jurisdictions FATF has identified as high-risk and subject to a call for action.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "identified by FATF as High-Risk Jurisdictions subject to a Call for Action",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An entity already registered for an activity under another IFSCA framework needs no fresh registration under these regulations for that activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 15,
+                    "quote": "shall not be required to seek a fresh registration under the Finance Company Regulations for carrying out the same activity",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The FAQs cite a processing time of 90 days for core applications from a complete application and fee.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Finance Company (Core) and ITFS entities: 90 days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The choice of activities at the application stage thus fixes the timetable and, as the next section shows, the capital.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Finance Company (Core) and ITFS entities: 90 days",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the higher of the minimum capital or owned funds or net worth",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An entity must maintain the higher of the minimum owned fund in the Schedule and any amount an activity framework requires.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the higher of the minimum capital or owned funds or net worth",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For non-core activities only, the floor is the higher of USD 0.2 million or the framework amount; for core activities it is the higher of USD 3 million or the minimum regulatory capital for core activities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Higher of USD 0.2 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Higher of USD 3 million, minimum regulatory capital for core activities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A finance unit must keep its owned fund unimpaired at all times.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "minimum owned fund on unimpaired basis at all times",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Core business carries the prudential limits of regulation 4: a capital ratio of 8%, computed in line with Basel III, a liquidity coverage ratio, and an exposure ceiling of twenty-five per cent of eligible capital for a single counterparty or connected group.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "each FC/FU shall maintain a capital ratio of 8%.",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "computation of capital ratios shall be in alignment with the prescriptions under BASEL III",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "a FU may be allowed to maintain LCR at the parent entity level with specific approval of the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "shall not exceed twenty-five percent",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A finance unit may, with IFSCA's specific approval, maintain the liquidity coverage ratio at the level of its parent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "a FU may be allowed to maintain LCR at the parent entity level with specific approval of the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs state that the prudential requirements apply only to core activities, that non-core entities are exempt from regulations 4 and 8, and that treasury centres are exempt from the prudential regulations, in each case subject to a Board-approved prudential policy and fit and proper criteria.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "only for undertaking permissible core activities",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "exempted from the requirements of regulation 4 and 8",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "(GRCTC) is exempt from the requirements of the Prudential regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Board approved prudential policy; and (ii) Fit and Proper criteria",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Each non-core activity must be run through a separately identifiable department, and the entity needs a Board-approved grievance redressal and customer compensation policy.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "carry out each such activity through separately identifiable department (SID)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Board approved grievance redressal and customer compensation policy",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "In the texts reviewed for this guide, staffing is handled through the application, change requests and disclosure rather than a headcount in the regulations.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "the number of officials proposed to be posted in FC/FU",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Experience of the Key Managerial Persons (KMP) in handling the proposed activity (ies).",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "Name, designation and contact details of key managerial personnel in IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs list among the business plan's key elements the number of officials proposed to be posted in the entity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "the number of officials proposed to be posted in FC/FU",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "When an entity adds an activity, IFSCA asks for its key managerial persons' experience of that activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Experience of the Key Managerial Persons (KMP) in handling the proposed activity (ies).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Client-facing entities must publish the names and contact details of their key managerial personnel in IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "all FCs / FUs providing services to clients other than their group entities, shall maintain a dedicated website/ web-page",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "Name, designation and contact details of key managerial personnel in IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Substance therefore turns on the business plan an entity files and the people it names, read against its registration conditions.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "the number of officials proposed to be posted in FC/FU",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "Name, designation and contact details of key managerial personnel in IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "including suspension, withdrawal or cancellation of registration",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Every finance company must adopt a governance and disclosure framework consistent with IFSCA's guidelines, in addition to the Companies Act, 2013.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall formulate a framework on the Corporate Governance and Disclosure Requirements",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "in addition to the Corporate Governance and Disclosure Requirements mandated under the Companies Act, 2013",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Part I of the guidelines applies to all finance companies other than treasury centres, and the detailed Part II to those undertaking core activities, again excluding treasury centres.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "except for a Finance Company registered for undertaking the activity of Global/Regional Corporate Treasury Centre.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Undertaking one or more core activities with or without non-core activities, except for Global/Regional Corporate Treasury Centres.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Directors face due diligence on appointment and periodically, and their annual declarations, certified by the auditor, reach IFSCA within 30 days of the financial year's end.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "both at the time of their appointment and at reasonably regular frequency",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "certified by the auditor of the Finance Company for onward submission to the Authority not later than 30 days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Part II requires a Compliance Officer from senior management reporting directly to the Board, a related party transactions policy, and disclosure of the concentration of non-performing assets in the annual financial statements.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "appoint a Compliance Officer who shall be a member of the senior management with direct reporting to the Board",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "a Board approved policy which addresses all aspects of related party transactions",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Concentration of Non-Performing Assets (NPAs) including total exposure to top five NPAs",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A change in control of at least twenty per cent of share capital, or of business decisions under an agreement, needs IFSCA's prior approval, and a change in a finance unit's parent is intimated within 15 days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "change in control of at least twenty per-cent. of total share capital",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "or of business decisions under an agreement, shall be subject to prior approval",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "shall be intimated to the Authority within a period of 15 days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The July 2025 guidance confines prior approval to finance companies permitted to undertake core activities; non-core companies, treasury centres and finance units only intimate.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Prior approval is required only for entities which are registered as a Finance Company and are permitted to undertake core activities.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Adding an activity is a substantive change, and where the new activity falls under another IFSCA framework the entity first seeks a no-objection certificate.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "considered as substantive change in the information submitted by the entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Prior to Broad banding of activity for issuance of No-objection certificate (NoC)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Every finance company and unit reports on its operations to IFSCA in the manner IFSCA specifies, in US dollars unless otherwise specified.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall furnish information relating to its operations to the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be in US Dollar, unless otherwise specified by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Entities doing lending or factoring are credit institutions under the Credit Information Companies (Regulation) Act, 2005, by IFSCA's circular of 5 January 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "specifies ‘Finance Company’ and ‘Finance Unit’, undertaking following permissible activities in IFSC, as ‘credit institution’",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "factoring and forfaiting of receivables, as specified in sub-clause (b) of clause (ii)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Registration is not renewed annually, but the entity must continue to meet the fit and proper requirement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "No, however, the entity shall continue to meet the fit and proper requirement",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since 1 April 2026, an entity serving clients outside its group must keep a website showing its certificate of registration and permitted activities and its grievance procedure.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall come into force from April 01, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "Certificate of Registration clearly reflecting the Registration number and permitted activities",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "Grievance redressal procedure and contact details of the Grievance redressal officer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Breach of a registration condition can lead to suspension, withdrawal or cancellation of registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "including suspension, withdrawal or cancellation of registration",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Any dealing with residents is subject to the Foreign Exchange Management Act, 1999, and the balance sheet is kept only in US dollars.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "subject to the provisions of Foreign Exchange Management Act, 1999",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall maintain its balance sheet only in United States Dollars (USD)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 4 April 2025 IFSCA aligned the governance guidelines with the 2022 amendments and carved treasury centres out of them.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "to align the said guidelines with the FC Regulations, as amended upto July 01, 2022",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "except for a Finance Company registered for undertaking the activity of Global/Regional Corporate Treasury Centre.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A fee circular of 2 March 2026 applies from FY 2026-27 and supersedes the April 2025 fee circulars.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "the Fee Circular dated March 02, 2026, shall be applicable for FY 2026-27 and onwards",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "the following circulars shall stand superseded",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "a. Circular IFSCA-DTFA/1/2025 dated April 08, 2025; b. Circular IFSCA-DTFA/2/2025 dated April 23, 2025;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2026 Amendment Regulations created the special purpose vehicle: a finance company incorporated or administered by a Trust and Company Service Provider authorised under the TechFin and Ancillary Services Regulations, 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a Finance Company incorporated or administered or both, by a Trust and Company Service Provider",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "authorised under the International Financial Services Centres Authority (TechFin and Ancillary Services) Regulations, 2025",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An SPV's leasing or financing is a new non-core activity, with a minimum owned fund equal to the Companies Act amount or such other amount as IFSCA specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "leasing or financing activity undertaken by an SPV, as permitted by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "equivalent to the amount prescribed under the Companies Act, 2013, or such other amount",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 10 August 2026 IFSCA directed all regulated entities not to do business without a valid letter of approval under the Special Economic Zones Act, 2005 and the applicable IFSCA registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Letter of Approval (hereinafter referred to as “LoA”) issued under the Special Economic Zones Act, 2005",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "do not undertake any business activities without holding valid and subsisting LoA and applicable Regulatory Instrument(s).",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "in supersession of the Circular titled “Direction for all Regulated Entities”, dated April 03, 2025",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The regime's central design choice is proportionality by activity: a group-only or service business faces a USD 0.2 million floor and lighter rules, while a lender facing outside customers carries USD 3 million, prudential ratios and the full governance code.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Higher of USD 0.2 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Higher of USD 3 million, minimum regulatory capital for core activities",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "exempted from the requirements of regulation 4 and 8",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Undertaking one or more core activities with or without non-core activities, except for Global/Regional Corporate Treasury Centres.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The finance unit is the lighter route for a regulated foreign institution, since parent-level changes are intimated rather than approved, but its eligibility for core business rests on home-country regulation.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "regulated by a financial sector regulator in its home jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The SPV amendment points the same way, letting a service provider administer a leasing or financing vehicle with a Companies Act capital floor.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a Finance Company incorporated or administered or both, by a Trust and Company Service Provider",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "equivalent to the amount prescribed under the Companies Act, 2013, or such other amount",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Some supporting texts lag the consolidated regulations.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "intending to undertake the activities as mentioned in the point 5 and point 6 of the Schedule therein",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "as per the IFSCA Fee Circular dated May 17, 2023",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2021 prudential and liquidity circulars still refer to points 5 and 6 of the Schedule, although the 2026 amendment inserts its entry after serial number 3 and the governance guidelines now refer to serial number 2.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "intending to undertake the activities as mentioned in the point 5 and point 6 of the Schedule therein",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "intending to undertake activities as mentioned in point 5 and point 6 of the Schedule therein",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "after serial number 3, the following serial no. shall be inserted",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Undertaking one or more core activities with or without non-core activities, except for Global/Regional Corporate Treasury Centres.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs still cite a May 2023 fee circular, while the March 2026 fee circular now governs.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "as per the IFSCA Fee Circular dated May 17, 2023",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "the Fee Circular dated March 02, 2026, shall be applicable for FY 2026-27 and onwards",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The SPV route depends on a manner IFSCA is to specify, and none of the texts reviewed for this guide specifies it.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in such manner as may be specified by the Authority, for undertaking permissible activities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For fact-specific questions, IFSCA's page points enquirers to its Informal Guidance Scheme, 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "the guidance for such queries may be sought under the IFSCA (Informal Guidance) Scheme, 2024",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "A finance company or unit in GIFT IFSC needs IFSCA registration before it starts business and may not accept public deposits.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "shall commence its business only after obtaining its Certificate of Registration",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "It does not accept public deposit from resident and non-resident",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The minimum owned fund is USD 0.2 million for non-core-only business and USD 3 million for core business, or more where an activity framework requires.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "Higher of USD 0.2 million",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "Higher of USD 3 million, minimum regulatory capital for core activities",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Prudential ratios apply only to core activities; non-core entities instead need a Board-approved prudential policy and must meet fit and proper criteria.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "only for undertaking permissible core activities",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "Board approved prudential policy; and (ii) Fit and Proper criteria",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Prior approval for a change in control of twenty per cent or more applies to finance companies doing core business; others intimate the change.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "change in control of at least twenty per-cent. of total share capital",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "Prior approval is required only for entities which are registered as a Finance Company and are permitted to undertake core activities.",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 2026, client-facing entities must keep a website, and an SPV administered by a Trust and Company Service Provider can register for leasing or financing.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "all FCs / FUs providing services to clients other than their group entities, shall maintain a dedicated website/ web-page",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "leasing or financing activity undertaken by an SPV, as permitted by the Authority",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "The activity chosen at registration sets the capital floor, the prudential load and the approval regime, so it shapes the cost of the entity from the start.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 6,
+              "quote": "Higher of USD 3 million, minimum regulatory capital for core activities",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "Prior approval is required only for entities which are registered as a Finance Company and are permitted to undertake core activities.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "A group-only structure carries a lighter regime, but adding a client-facing activity brings a website, a grievance redressal policy and, for core business, the detailed governance code.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 5,
+              "quote": "all FCs / FUs providing services to clients other than their group entities, shall maintain a dedicated website/ web-page",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "Board approved grievance redressal and customer compensation policy",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "Undertaking one or more core activities with or without non-core activities, except for Global/Regional Corporate Treasury Centres.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Compare the regulations' definition of a finance unit with the further conditions the FAQs attach to a unit that undertakes core activities.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "set up as a branch permitted under these regulations",
+              "note": ""
+            },
+            {
+              "source": 6,
+              "quote": "regulated by a financial sector regulator in its home jurisdiction",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note how much of the regime, including the form of reporting, the regulations leave to be specified by IFSCA.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "shall furnish information relating to its operations to the Authority",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "shall be in US Dollar, unless otherwise specified by the Authority",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What is the minimum owned fund for a finance company undertaking core activities (other than a treasury centre)?",
+        "options": [
+          "USD 0.2 million",
+          "The higher of USD 3 million or the minimum regulatory capital for core activities",
+          "USD 5 million",
+          "The amount prescribed under the Companies Act, 2013"
+        ],
+        "answer": 1,
+        "why": "The Schedule, as set out in the FAQs, fixes the higher of USD 3 million or the minimum regulatory capital for core activities.",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "Higher of USD 3 million, minimum regulatory capital for core activities",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Within what period must a change in the parent of a finance unit be intimated to IFSCA?",
+        "options": [
+          "7 days",
+          "15 days",
+          "30 days",
+          "90 days"
+        ],
+        "answer": 1,
+        "why": "Regulation 8(2), as quoted in the July 2025 guidance, requires intimation within 15 days of the event.",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "shall be intimated to the Authority within a period of 15 days",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "From when must a finance company or unit serving clients outside its group maintain a website?",
+        "options": [
+          "3 February 2026",
+          "1 April 2026",
+          "7 May 2026",
+          "4 April 2025"
+        ],
+        "answer": 1,
+        "why": "The website circular comes into force from 1 April 2026.",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "shall come into force from April 01, 2026",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "finance-companies-and-finance-units-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "1201915122",
+      "alt": "A white calculator and a magnifying glass on black",
+      "focus": "45% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:17.402Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:13:00+05:30"
+  },
+  {
+    "title": "Ship leasing in GIFT City: the law as at 13 December 2026",
+    "shortTitle": "Ship leasing in GIFT IFSC",
+    "dek": "Who may lease ships from GIFT IFSC, what they may do, the USD 200,000 and USD 3 million capital tiers, the limits on Indian-resident tonnage, shared offices and staff, and the changes of 2025-26.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Finance Company) Regulations, 2021 (Notification No. IFSCA/2020-21/GN/REG010, 25 March 2021), as amended up to 7 May 2026; Framework for Ship Leasing, Circular F. No. 496/IFSCA/FC/SLF/2022-23/001 dated 16 August 2022, updated as on 20 May 2026",
+    "section": "gift-city",
+    "audience": "india",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA Notification F. No. IFSCA/2021-22/GN/021 (7 January 2022), specifying ship lease as a financial product under section 3(1)(d) of the IFSCA Act, 2019",
+      "IFSCA (Finance Company) Regulations, 2021, as amended up to 7 May 2026: regulations 2(1)(i), 2(1)(m), 3(1), 3(5)(i), 3(7), 4, 5(1)(iii)(g), 5(3), 5(4), 6(3), 8(2), 11",
+      "IFSCA (Finance Company) (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/009, 5 May 2026): regulations 2(1)(n), 2(1)(o), 5(1)(iii)(ma)",
+      "Framework for Ship Leasing (F. No. 496/IFSCA/FC/SLF/2022-23/001, updated as on 20 May 2026): clauses 3.B to 3.Q, including O.1 and O.2",
+      "Circular F. No 496/IFSCA/FC/SLF/2024-25/01 (2 April 2024); F. No 496/IFSCA/FC/SLF/2024-25/02 (8 May 2024) and FAQs (23 July 2024); F. No. 496/IFSCA/FC/SLF/2024-25/003 (4 October 2024); F. No. 496/IFSCA/FC/SLF/2025-26/01 (7 April 2025); F. No. IFSCA-FCR0SL/25/2025-Banking/2026-27/01 (22 April 2026)",
+      "Special Economic Zones Rules, 2006, rule 21B (as amended by G.S.R. 194(E), 14 March 2024)",
+      "IFSCA Circular IFSCA-FCR/4/2026-Banking (3 February 2026); IFSCA fee circular IFSCA-DTFA/1/2026 (2 March 2026)",
+      "CBDT Notification No. 57/2023, S.O. 3451(E) (1 August 2023), under section 197A(1F) of the Income-tax Act, 1961"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "ship leasing",
+      "finance company",
+      "owned fund",
+      "substance",
+      "FEMA",
+      "guide"
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 7 January 2022 IFSCA specified 'ship lease' as a financial product under section 3(1)(d) of the IFSCA Act, 2019, covering operating leases and hybrids of operating and financial leases of ships, ocean vessels and their engines or parts.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "‘ship lease’ which shall include operating lease, and hybrid of operating and financial lease, of a ship or ocean vessel, engines of ship or ocean vessel",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "or any other part thereof, as a financial product under clause (d) of sub-section (1) of section 3 of the said Act.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The detailed rules are in the Framework for Ship Leasing, a circular of 16 August 2022, most recently updated as on 20 May 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "F. No. 496/IFSCA/FC/SLF/2022-23/001 August 16, 2022 (Updated as on May 20, 2026)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A lessor is an entity registered with IFSCA as a finance company or finance unit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall mean an entity registered with IFSCA as a Finance Company or Finance Unit",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "An operating lease of a ship is a permitted non-core activity under the Finance Company Regulations, while a financial lease, or a hybrid of financial and operating lease, is a permitted core activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an operating lease transactions for ship lease is classified as a ‘permitted non-core activity’",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a financial lease transaction for ship lease including a hybrid of financial lease and operating lease transaction for ship lease is classified as a ‘permitted core activity’",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That split shapes the whole regime, because capital, prudential rules and annual fees all differ between the two tiers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 200,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 3 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be subject to the requirements under Regulation 4 (applicable prudential regulations)",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Ship Operating Lessors $1,000 Registration $12,500 Annual $5,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Ship Financial Lessors $1,000 Registration $12,500 Annual $12,500",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The regime is open to Indian groups expanding into global shipping, but it limits moving Indian-resident tonnage into GIFT to serve only Indian residents.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "seeking to expand its shipping business by undertaking global operations or by bidding for foreign contracts",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "transfer, in any form, of the ownership and / or leasehold right of a ship or ocean vessel from a person resident in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "to an entity set up in the International Financial Services Centre (‘IFSC’), for the purpose of providing services solely to person resident in India.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The parent instrument is the IFSCA (Finance Company) Regulations, 2021, which IFSCA has published as amended up to 7 May 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "As amended upto May 07, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Framework is the operative rulebook, and IFSCA amends it by circular.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "F. No. 496/IFSCA/FC/SLF/2022-23/001 August 16, 2022 (Updated as on May 20, 2026)",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the Explanation contained in clause 3.D.(ii) of the Framework stands omitted.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular of 2 April 2024 clarified the chartering activities in clause 3.E(ii), and a circular of 8 May 2024 restricted transfers of ships from persons resident in India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "a lessor may undertake the activities specified at paragraph (ii) of sub-clause E of clause 3 of the SL Framework,",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "transfer, in any form, of the ownership and / or leasehold right of a ship or ocean vessel from a person resident in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Guidelines of 4 October 2024 govern shared office space or manpower, and a circular of 7 April 2025 amended both the currency clause and the May 2024 restriction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "may utilise office space or manpower or both, of another unit set up in International Financial Services Centre authorised to undertake aircraft or ship leasing activity",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "The lessor shall raise invoice for the permissible activities under the framework in any foreign currency specified in the first schedule to the IFSCA (Banking Regulations), 2020",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "for the purpose of providing services solely to person resident in India in any single financial year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's FAQs of 23 July 2024 illustrate the May 2024 restriction but state that they are not an interpretation of law.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "These FAQs are not the interpretation of law but intend to provide a clarity on the concepts related to the said ‘SL Circular’.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The latest change to the Framework is a circular of 22 April 2026 omitting an Explanation to clause 3.D(ii).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "F. No. IFSCA-FCR0SL/25/2025-Banking/2026-27/01 April 22, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the Explanation contained in clause 3.D.(ii) of the Framework stands omitted.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The applicant entity or its promoters must be from a jurisdiction compliant with the Financial Action Task Force standards.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The applicant entity and/or its promoters shall be from a FATF compliant jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 3(1) bars an entity from commencing business as a finance company or unit until it holds a certificate of registration from IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "only after obtaining a certificate of registration from the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An entity already registered as an operating lessor of ships must seek permission before taking on financial or hybrid leasing.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "for undertaking operating lease for ship shall also have to seek permission",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under IFSCA's fee circular of 2 March 2026, applicable from FY 2026-27, an operating lessor pays USD 1,000 on application, USD 12,500 on registration and USD 5,000 a year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "and shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Ship Operating Lessors $1,000 Registration $12,500 Annual $5,000",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A financial lessor pays the same entry fees and USD 12,500 a year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "Ship Financial Lessors $1,000 Registration $12,500 Annual $12,500",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Beyond leasing itself, an operating lessor may undertake voyage charters, contracts of affreightment and employment in shipping pools.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Voyage Charters, Contract of Affreightments, employment in shipping pools",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The April 2024 clarification allows those chartering activities only where the lessor holds absolute or leasehold rights over the vessel.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "a lessor may undertake the activities specified at paragraph (ii) of sub-clause E of clause 3 of the SL Framework,",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "only if such lessor has absolute or lease hold right over the ship/ocean vessel.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that a GIFT lessor cannot act as a pure chartering intermediary without an interest in the ship.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "only if such lessor has absolute or lease hold right over the ship/ocean vessel.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Voyage Charters, Contract of Affreightments, employment in shipping pools",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "An operating lessor must maintain owned funds of at least USD 200,000 and a financial lessor at least USD 3 million.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 200,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 3 million",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Owned fund excludes revaluation reserves and is reduced by accumulated losses, intangible assets and deferred revenue expenditure.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "excluding reserves created by revaluation of asset, as reduced by accumulated loss balance, book value of intangible assets and deferred revenue expenditure, if any;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where activities are combined, regulation 3(5)(i) requires the higher of the applicable minimums.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "shall maintain the higher of the minimum capital or owned funds or net worth",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Financial lessors are subject to regulation 4, which sets a minimum capital ratio of eight per cent of risk-weighted assets and caps exposure to a single counterparty or group of connected counterparties at twenty-five per cent of eligible capital without IFSCA's approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall be subject to the requirements under Regulation 4 (applicable prudential regulations)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "shall maintain a minimum capital ratio at eight per cent. of its regulatory capital to its risk-weighted assets",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "a single counterparty or group of connected counterparties shall not exceed twenty-five per cent. of its available eligible capital base without the approval of the Authority",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On substance, every lessor must deploy resources commensurate with its business operations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The lessor shall deploy resources commensurate with its business operations.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Rule 21B of the Special Economic Zones Rules, 2006 lets an IFSC ship lessor that IFSCA allows not to keep a separate office use the office space or manpower of another IFSC unit authorised to undertake aircraft or ship leasing, as IFSCA approves.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "if allowed by the International Financial Services Centre Authority not to maintain separate office",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "may utilise office space or manpower or both, of another unit set up in International Financial Services Centre authorised to undertake aircraft or ship leasing activity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under IFSCA's October 2024 guidelines, the proposed entity must be a group entity of the registered lessor or of its parent, and the lessor applies with a one-time fee of USD 2,500.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The proposed entity shall qualify to be a ‘group entity’ of either the applicant entity or that of its parent entity.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the applicant entity shall submit duly filled application as per Annex A along with the one-time fee of USD 2500.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The application must precede the new entity's incorporation, and the new entity must apply for registration within six months of the approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The application as mentioned in clause 3(i) above shall be made before the incorporation of the proposed entity in the IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "its application for registration as a ship lessor shall be received by the Authority within a period of six months from the date of receipt of approval",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A lessor may not take a transfer of ownership or leasehold rights in a ship from a person resident in India in order to serve only Indian residents in any single financial year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "transfer, in any form, of the ownership and / or leasehold right of a ship or ocean vessel from a person resident in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "for the purpose of providing services solely to person resident in India in any single financial year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It may, however, acquire a new ship or enter into a new leasehold contract with a person resident outside India to serve Indian residents, and the restriction does not apply to a new ship acquired from an Indian shipyard.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the said applicant or lessor, may acquire a new ship or ocean vessel or enter into a new leasehold right contract with person resident outside India",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "shall not apply where the ship or ocean vessel being transferred is a new ship or ocean vessel acquired from a shipyard in India.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs add that a vessel serving both foreign and Indian residents is permitted.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "However, if the ship/ocean vessel in question caters to both Foreign and Indian residents, the same is permitted.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They also say existing Indian contracts cannot be shifted to GIFT, though once such a contract ends, new contracts that meet the restriction may be served from GIFT.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "No, the existing business or contract cannot be shifted by setting up as a lessor in IFSC.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "post conclusion of the existing contract, new contracts which comply with the requirement as stated in response to Q1 above may be catered to",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A lessor must invoice in a foreign currency listed in the IFSCA (Banking) Regulations, 2020 and receive payment in its foreign currency account with an IFSC Banking Unit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The lessor shall raise invoice for the permissible activities under the framework in any foreign currency specified in the first schedule to the IFSCA (Banking Regulations), 2020",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "receive payment against such invoice in its foreign currency account held with an IFSC Banking Unit.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 6(3) requires its balance sheet to be kept only in US dollars.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "shall maintain its balance sheet only in United States Dollars (USD).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A lessor must furnish prescribed information to IFSCA within 15 days of finalising its annual financial statements.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "within 15 days from the finalisation of annual financial statements:",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "From 1 April 2026, a finance company serving clients outside its group must keep a website listing, among other things, its key managerial personnel in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "all FCs / FUs providing services to clients other than their group entities, shall maintain a dedicated website/ web-page.",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "Name, designation and contact details of key managerial personnel in IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "read with regulation 10(1) of the FC Regulations and shall come into force from April 01, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "If a lessor fails to meet its registration conditions, regulation 11 allows IFSCA to take action including suspension, withdrawal or cancellation of the registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "including suspension, withdrawal or cancellation of registration",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The resident-transfer restriction uses the definition of a person resident in India in section 2(v) of the Foreign Exchange Management Act, 1999.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "person resident in India (as defined in clause v of section 2 of the Foreign Exchange Management Act, 1999)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 5(4) makes any dealing with residents subject to that Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Provided that any dealing with residents shall be subject to the provisions of Foreign Exchange Management Act, 1999.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A lessor may open a special non-resident rupee (SNRR) account with an authorised dealer outside the IFSC under schedule 4 of the FEMA deposit regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The lessor may open an SNRR account with an authorised dealer in India (outside IFSC) under the provisions of schedule 4 of the Foreign Exchange Management (Deposit) Regulations, 2016",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A CBDT notification of 1 August 2023, in force from 1 September 2023, provides that no tax is to be deducted under section 194-I of the Income-tax Act, 1961 on lease rent paid to an IFSC unit for leasing a ship.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "no deduction of tax shall be made under section 194-I of the Income-tax Act on payment in the nature of lease rent or supplemental lease rent",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "to a person being a Unit of an International Financial Services Centre (hereinafter referred as ‘lessor’) for lease of a ship",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "This notification shall come into force from 1st day of September, 2023.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The lessor must give the lessee a declaration in Form No. 1, and the relief runs only for the ten consecutive assessment years for which it opts for the section 80LA deduction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "furnish a statement-cum-declaration in Form No.1 to the lessee",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "The above relaxation shall be available to the lessor only during the said previous years relevant to the ten consecutive assessment years",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "for which the lessor opts for claiming deduction under sub-sections (1A) and (2) of section 80LA of the Income-tax Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The notification is framed under section 197A(1F) and section 80LA of the Income-tax Act, 1961, and the texts examined for this guide do not settle how it operates under later income-tax legislation.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "In exercise of the powers conferred by sub-section (1F) of section 197A read with clause (c) of sub-section (2) of section 80LA, of the Income-tax Act, 1961",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The April 2025 circular confined the resident-transfer restriction to services solely for Indian residents in any single financial year and exempted new ships from Indian shipyards.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "for the purpose of providing services solely to person resident in India in any single financial year",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "shall not apply where the ship or ocean vessel being transferred is a new ship or ocean vessel acquired from a shipyard in India.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same circular replaced the currency clause and added the SNRR account option.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The lessor shall raise invoice for the permissible activities under the framework in any foreign currency specified in the first schedule to the IFSCA (Banking Regulations), 2020",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "The lessor may open an SNRR account with an authorised dealer in India (outside IFSC) under the provisions of schedule 4 of the Foreign Exchange Management (Deposit) Regulations, 2016",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In 2026 the website requirement took effect on 1 April, and the March fee circular restated the USD 2,500 fee for sharing resources.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "read with regulation 10(1) of the FC Regulations and shall come into force from April 01, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "seeking utilisation of office space or manpower or both (resources) in accordance with IFSCA (Finance Company) Regulations, 2021",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "as applicable, shall pay one-time fee of USD 2,500.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On 22 April 2026 IFSCA omitted the Explanation to clause 3.D(ii), which had required a separate authorisation under the ancillary services framework for asset management support services on other assets.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the Explanation contained in clause 3.D.(ii) of the Framework stands omitted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall obtain a separate authorisation under the Framework for enabling ancillary services",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA tied the omission to the TechFin and Ancillary Services Regulations, 2025, whose Third Schedule lists management of physical assets among services ancillary providers may not offer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Consequent to the inclusion of “management of physical assets” in the Third Schedule of the International Financial Services Centres Authority (TechFin and Ancillary Services) Regulations, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "specifying the services not permitted to be provided by TechFin and Ancillary Service Provider",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Finance Company (Amendment) Regulations, 2026, notified on 5 May 2026, define a special purpose vehicle as a finance company incorporated or administered by a trust and company service provider, and add SPV leasing or financing as a non-core activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Gandhinagar, the 5th May, 2026 International Financial Services Centres Authority (Finance Company) (Amendment) Regulations, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "“Special Purpose Vehicle (SPV)” means a Finance Company incorporated or administered or both, by a Trust and Company Service Provider, in such manner as may be specified by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "(ma) leasing or financing activity undertaken by an SPV, as permitted by the Authority;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The two-tier design lowers the entry cost for operating lessors, at USD 200,000 against USD 3 million, while reserving capital-ratio and exposure limits for financial leasing.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 200,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 3 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall be subject to the requirements under Regulation 4 (applicable prudential regulations)",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "shall maintain a minimum capital ratio at eight per cent. of its regulatory capital to its risk-weighted assets",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "a single counterparty or group of connected counterparties shall not exceed twenty-five per cent. of its available eligible capital base without the approval of the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because an operating lessor needs fresh permission to move into financial leases, the tier chosen at entry has lasting consequences.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "for undertaking operating lease for ship shall also have to seek permission",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Owned funds operate as a continuing condition rather than an entry ticket, since regulation 3(5)(i) speaks of maintaining them and failure to meet registration conditions can lead to suspension or cancellation.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "shall maintain the higher of the minimum capital or owned funds or net worth",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "including suspension, withdrawal or cancellation of registration",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "As the FAQs illustrate it, the resident-transfer rule catches existing Indian-held tonnage moved into GIFT purely to serve Indian charterers, not Indian groups expanding abroad.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the same asset is transferred/ leased by an entity set up in IFSC solely to serve Indian clients in a single financial year – not permitted",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "seeking to expand its shipping business by undertaking global operations or by bidding for foreign contracts",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "No, the existing business or contract cannot be shifted by setting up as a lessor in IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The texts do not define how 'solely' is measured within a financial year, for example by days, voyages or revenue, which leaves a question for vessels with mostly Indian employment.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "for the purpose of providing services solely to person resident in India in any single financial year",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "However, if the ship/ocean vessel in question caters to both Foreign and Indian residents, the same is permitted.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs that illustrate the rule are expressly not an interpretation of law and yield to the relevant Acts, regulations and rules in case of disparity, so they cannot displace the text of the restriction itself.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "These FAQs are not the interpretation of law but intend to provide a clarity on the concepts related to the said ‘SL Circular’.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "In case of any disparity between these FAQs and the provisions of relevant Acts/regulations/rules the later shall prevail.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Resource sharing is drafted for a registered lessor and a group entity not yet incorporated, so the guidelines do not on their face cover two lessors that are both already registered.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The proposed entity shall qualify to be a ‘group entity’ of either the applicant entity or that of its parent entity.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The application as mentioned in clause 3(i) above shall be made before the incorporation of the proposed entity in the IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "After the April 2026 omission, the Framework no longer points to the ancillary services route for managing ships owned outside the group, and the texts read here do not say where that activity now sits.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the Explanation contained in clause 3.D.(ii) of the Framework stands omitted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "specifying the services not permitted to be provided by TechFin and Ancillary Service Provider",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The new SPV category is not confined to ships, and the manner of incorporating or administering an SPV is left to be specified by IFSCA, so its use for ship leasing turns on that specification.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "“Special Purpose Vehicle (SPV)” means a Finance Company incorporated or administered or both, by a Trust and Company Service Provider, in such manner as may be specified by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "(ma) leasing or financing activity undertaken by an SPV, as permitted by the Authority;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Ship operating leasing in GIFT IFSC is a non-core activity needing owned funds of USD 200,000; financial or hybrid leasing is a core activity needing USD 3 million.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "an operating lease transactions for ship lease is classified as a ‘permitted non-core activity’",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "a financial lease transaction for ship lease including a hybrid of financial lease and operating lease transaction for ship lease is classified as a ‘permitted core activity’",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "A minimum owned fund of USD 200,000",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "A minimum owned fund of USD 3 million",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A lessor may not take Indian-resident tonnage into GIFT to serve only Indian residents in a financial year, though new ships from Indian shipyards are exempt.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "for the purpose of providing services solely to person resident in India in any single financial year",
+            "note": ""
+          },
+          {
+            "source": 8,
+            "quote": "shall not apply where the ship or ocean vessel being transferred is a new ship or ocean vessel acquired from a shipyard in India.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Office space or manpower may be shared only with IFSCA approval, sought before a new group entity is incorporated.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "if allowed by the International Financial Services Centre Authority not to maintain separate office",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "The proposed entity shall qualify to be a ‘group entity’ of either the applicant entity or that of its parent entity.",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "The application as mentioned in clause 3(i) above shall be made before the incorporation of the proposed entity in the IFSC.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Lessors invoice in foreign currency, keep US dollar balance sheets and report to IFSCA within 15 days of finalising annual accounts.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "The lessor shall raise invoice for the permissible activities under the framework in any foreign currency specified in the first schedule to the IFSCA (Banking Regulations), 2020",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "shall maintain its balance sheet only in United States Dollars (USD).",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "within 15 days from the finalisation of annual financial statements:",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "In April 2026 IFSCA dropped the ancillary-services route for asset management of other assets from the Framework.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "the Explanation contained in clause 3.D.(ii) of the Framework stands omitted.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "shall obtain a separate authorisation under the Framework for enabling ancillary services",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "The single-financial-year test makes the year-by-year pattern of a vessel's employment relevant to compliance.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 8,
+              "quote": "for the purpose of providing services solely to person resident in India in any single financial year",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "However, if the ship/ocean vessel in question caters to both Foreign and Indian residents, the same is permitted.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Charter employment through a GIFT entity depends on that entity holding ownership or leasehold rights in the vessel.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 5,
+              "quote": "only if such lessor has absolute or lease hold right over the ship/ocean vessel.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "Voyage Charters, Contract of Affreightments, employment in shipping pools",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Note how owned fund is defined net of revaluation reserves, losses and intangibles, and compare it with simple paid-up capital.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 6,
+              "quote": "excluding reserves created by revaluation of asset, as reduced by accumulated loss balance, book value of intangible assets and deferred revenue expenditure, if any;",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Trace how the May 2024 restriction was narrowed in April 2025 by the single-financial-year test and the shipyard exception.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "to an entity set up in the International Financial Services Centre (‘IFSC’), for the purpose of providing services solely to person resident in India.",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "for the purpose of providing services solely to person resident in India in any single financial year",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "shall not apply where the ship or ocean vessel being transferred is a new ship or ocean vessel acquired from a shipyard in India.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum owned fund must a ship financial lessor in GIFT IFSC maintain?",
+        "options": [
+          "USD 200,000",
+          "USD 1 million",
+          "USD 3 million",
+          "USD 5 million"
+        ],
+        "answer": 2,
+        "why": "Clause 3.I(i) of the Framework sets a minimum owned fund of USD 3 million.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "A minimum owned fund of USD 3 million",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which transfer is outside the resident-transfer restriction?",
+        "options": [
+          "An existing Indian-owned ship moved to GIFT to serve only Indian clients",
+          "A new ship acquired from a shipyard in India",
+          "An existing Indian charter shifted to GIFT",
+          "None of these"
+        ],
+        "answer": 1,
+        "why": "The April 2025 amendment disapplies the restriction to a new ship acquired from an Indian shipyard.",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "shall not apply where the ship or ocean vessel being transferred is a new ship or ocean vessel acquired from a shipyard in India.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "When must an application to share office space or manpower with a proposed group entity be made?",
+        "options": [
+          "Within six months after the new entity's registration",
+          "Before the proposed entity is incorporated in the IFSC",
+          "At the annual filing",
+          "No application is needed"
+        ],
+        "answer": 1,
+        "why": "Paragraph 4 of the October 2024 guidelines requires the application before incorporation.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The application as mentioned in clause 3(i) above shall be made before the incorporation of the proposed entity in the IFSC.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Framework for Ship Leasing (Circular F. No. 496/IFSCA/FC/SLF/2022-23/001 dated August 16, 2022, updated as on May 20, 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=91427247c5628a865846d173bc5a240f&fileName=Final_Revised_Framework_for_Ship_Leasing_20260520_1207.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-05-20"
+      },
+      {
+        "title": "Amendment to the Circular titled 'Framework for Ship Leasing' (F. No. IFSCA-FCR0SL/25/2025-Banking/2026-27/01)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a8df17fa&fileName=Amedment_to_Framework_for_Ship_Leasing_22_04_2026_20260422_0925.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-22"
+      },
+      {
+        "title": "Guidelines for utilisation of office space or manpower or both by Finance Company(ies)/ Unit(s) undertaking ship leasing activity in the International Financial Services Centre (\"IFSC\") (F. No. 496/IFSCA/FC/SLF/2024-25/003)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f316764c&fileName=final_october_04_2024_ship_leasing_utilisation_of_space_-_revised_post_legal_team_comments_-_fc_vers04102024081144.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-10-04"
+      },
+      {
+        "title": "Additional requirements for carrying out the permissible activities by Finance Company as a Lessor under 'Framework for Ship Leasing' (F. No 496/IFSCA/FC/SLF/2024-25/02)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3142045&fileName=08-05-2024-draft-circular-on-off-shoring-the-on-shore-06-05-2024-1-1-09052024115654.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-05-08"
+      },
+      {
+        "title": "FAQs on Circular titled \"Additional requirements for carrying out the permissible activities by Finance Company as a Lessor under 'Framework for Ship Leasing'\"",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f315cd7a&fileName=ship-leasing-faq-23-07-22423072024054256.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-07-23"
+      },
+      {
+        "title": "Clarification in relation to the permissible activities specified under the 'Framework for Ship Leasing' (F. No 496/ IFSCA/FC/SLF/2024-25/01)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f313b2da&fileName=permitted_activities_clarification_11_03_2024_03042024103242.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-04-02"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Finance Company) Regulations, 2021 [As amended upto May 07, 2026]",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7d455d1b&fileName=Vetted_FC_consolidated_final_regulations_2026_after_acc_cge_8_7_2026_20260709_0450.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-07-09"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Finance Company) (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/ 009)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=91427247c5628a865846d173bc32aeec&fileName=IFSCA__Finance_Company___Amendment__Regulations__2026__1__20260512_0750.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-05-05"
+      },
+      {
+        "title": "Amendment to the 'Framework for Ship Leasing' and relevant circulars (F. No. 496/IFSCA/FC/SLF/2025-26/01)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f318a44b&fileName=01-revision-circular-07-04-202507042025081210.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-07"
+      },
+      {
+        "title": "Notification F. No. IFSCA/2021-22/GN/021 specifying 'ship lease' as a financial product",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30e3af6&fileName=shiplease-notification20092022020007.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2022-01-07"
+      },
+      {
+        "title": "Requirement for a Finance Company/ Finance Unit (FC/FU) to have a website/ webpage (File No. IFSCA-FCR/4/2026-Banking)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=36ff47aaeb9222f627d166fe86880803&fileName=Circular_on_website_webpage_requirement_20260203_0647.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-02-03"
+      },
+      {
+        "title": "Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme (IFSCA-DTFA/1/2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a810d93a&fileName=02_03_2026_IFSCA_Fee_Circular_FY_2026_27_20260302_0641.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-02"
+      },
+      {
+        "title": "CBDT Notification No. 57/2023 (S.O. 3451(E)), New Delhi, 1st August, 2023",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3154317&fileName=16-not-57-2023_ship-leasing13062024083814.pdf",
+        "publisher": "Ministry of Finance (Department of Revenue), Central Board of Direct Taxes",
+        "byline": "",
+        "date": "2023-08-01"
+      }
+    ],
+    "slug": "ship-leasing-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "547302521",
+      "alt": "A cargo ship docked at night, its lights reflected in black water",
+      "focus": "50% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:17.567Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:14:00+05:30"
+  },
+  {
+    "title": "Aircraft leasing in GIFT IFSC: the law as at 13 December 2026",
+    "shortTitle": "GIFT aircraft leasing guide",
+    "dek": "How the Finance Company Regulations and IFSCA's Framework for Aircraft Lease govern lessors of aircraft, helicopters and engines: registration, owned fund, substance, the resident-transaction rule and the new SPV route.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Finance Company) Regulations, 2021 (Notification No. IFSCA/2020-21/GN/REG010, 25 March 2021), as amended up to 7 May 2026 including the IFSCA (Finance Company) (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/009, 5 May 2026); Framework for Aircraft Lease (Circular F. No. 172/IFSCA/Finance Company Regulations/2022-23/01, 18 May 2022, updated as on 26 February 2025)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, sections 3(1)(d)(vi), 12 and 13",
+      "Notification S.O. 3652(E), 16 October 2020 (aircraft lease as a financial product)",
+      "IFSCA (Finance Company) Regulations, 2021, regulations 2(1)(b), 2(1)(n), 3, 4, 5(1)(iii)(g), 5(1)(iii)(ma), 5(3A), 5(4), 6, 8(2), 9, 11 and the Schedule",
+      "IFSCA (Finance Company) (Amendment) Regulations, 2026 (F. No. IFSCA/GN/2026/009, 5 May 2026)",
+      "Framework for Aircraft Lease (Circular F. No. 172/IFSCA/Finance Company Regulations/2022-23/01), clauses C, E, F, H, I, J, L, N, O, O.1, O.2 and P",
+      "Circular F. No. 172/IFSCA/Finance Company Regulations/2024-25/01 (30 October 2024) and 2024-25/02 (26 February 2025)",
+      "Circular F. No. 535/IFSCA/FC/ALF/2023-24/02 (18 April 2023), with Rule 21B of the SEZ Rules, 2006",
+      "Circular IFSCA-FCR/4/2026-Banking (3 February 2026); Circular IFSCA-FCR0FCR/5/2025-Banking/01 (1 July 2025); Circular IFSCA-DTFA/1/2026 (2 March 2026), clause 7.3",
+      "CBDT Notification No. 65/2022 (S.O. 2777(E)), 16 June 2022"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "aircraft leasing",
+      "finance company",
+      "owned fund",
+      "substance",
+      "FEMA",
+      "SPV",
+      "guide"
+    ],
+    "sources": [
+      {
+        "title": "Framework for Aircraft Lease (updated as on February 26, 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31827cd&fileName=revised-framework-on-aircraft-lease_new_final04032025100638.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-02-26"
+      },
+      {
+        "title": "Amendment to the ‘Framework for Aircraft Lease’ with regard to transactions with person (s) resident in India",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31827e7&fileName=amendatory-circular-aircraft-lease_-final04032025100619.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-02-26"
+      },
+      {
+        "title": "Amendment to the ‘Framework for Aircraft Lease’ with regard to transactions with person (s) resident in India",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f316c2dd&fileName=al-circular-30-10-2024-final30102024044742.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-10-30"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Finance Company) Regulations, 2021 [As amended upto May 07, 2026]",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7d455d1b&fileName=Vetted_FC_consolidated_final_regulations_2026_after_acc_cge_8_7_2026_20260709_0450.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-07-09"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Finance Company) (Amendment) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=91427247c5628a865846d173bc32aeec&fileName=IFSCA__Finance_Company___Amendment__Regulations__2026__1__20260512_0750.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-05-05"
+      },
+      {
+        "title": "Utilisation of office space or manpower or both by entities undertaking aircraft leasing activity in the International Financial Services Centre (“IFSC”)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30ff7ce&fileName=circular_ultilisation-of-office-space-or-manpower-or-both-by-entities-in-ifsc18042023061122.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2023-04-18"
+      },
+      {
+        "title": "Requirement for a Finance Company/ Finance Unit (FC/FU) to have a website/ webpage",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=36ff47aaeb9222f627d166fe86880803&fileName=Circular_on_website_webpage_requirement_20260203_0647.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-02-03"
+      },
+      {
+        "title": "Guidance on submission of requests pertaining to changes requiring prior approval/ intimation to the Authority",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=21626bde60601ef44a0ed022010a1a20&fileName=SOP_Circular_upload_20250701_0722.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-07-01"
+      },
+      {
+        "title": "Notification S.O. 3652(E): aircraft lease notified as a financial product",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f306055c&fileName=aircraft-lease-notified-as-financial-product19102020115829.pdf",
+        "publisher": "Ministry of Finance (Department of Economic Affairs), Government of India",
+        "byline": "",
+        "date": "2020-10-16"
+      },
+      {
+        "title": "Notification No. 65/2022 (S.O. 2777(E)), Income Tax",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31510e8&fileName=9-not-65-2022-no-tds-on-payment-of-lease-rental-to-aircraft-lessor-in-ifsc13062024082928.pdf",
+        "publisher": "Central Board of Direct Taxes, Ministry of Finance (Department of Revenue)",
+        "byline": "",
+        "date": "2022-06-16"
+      },
+      {
+        "title": "Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a810d93a&fileName=02_03_2026_IFSCA_Fee_Circular_FY_2026_27_20260302_0641.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-02"
+      },
+      {
+        "title": "Aircraft Leasing",
+        "url": "https://ifsca.gov.in/Pages/Contents/Aircraft_Leasing",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs) On Finance Company / Finance Unit",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f314b6ee&fileName=draft-faqs-post-legal-consultation-11-6-2023-final-version11062024094558.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-06-11"
+      },
+      {
+        "title": "Order in the matter of Fly91 Aircraft Leasing IFSC Private Limited, 4 December 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=fc2cfb582037f82d92801abc7746f7d5&fileName=Order_dated_December_4__2026_in_the_matter_of_Fly91_Aircraft_Leasing_IFSC_Private_Limited_20261204_0658.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "Order in the matter of Sandhill Aviation IFSC Private Limited, 4 December 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=fc2cfb582037f82d92801abc77557501&fileName=Enforcement_Order_in_the_matter_of_Sandhill_Aviation_IFSC_Private_Limited_20261208_1057.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-04"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Since Notification S.O. 3652(E) of 16 October 2020, aircraft lease, covering operating, financial and hybrid leases of aircraft or helicopters, has been a notified financial product under the IFSCA Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "the Central Government herby notifies aircraft lease which shall include operating and financial lease and any hybrid of operating and financial lease of aircraft or helicopter",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA regulates the business through the IFSCA (Finance Company) Regulations, 2021, under which, as IFSCA's FAQs put it, an operating lease of aircraft is a non-core activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "now it intends to expand the scope of its activities to undertake operating lease for aircraft (which is non-core activity).",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The regime therefore serves lessors and financiers that wish to hold and lease aviation assets from GIFT IFSC; it does not confine promoters to India, but it does apply a jurisdictional test.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "the Central Government herby notifies aircraft lease which shall include operating and financial lease and any hybrid of operating and financial lease of aircraft or helicopter",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The applicant entity and/or its promoters shall be from a FATF compliant jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The applicant and its promoters must be from a FATF-compliant jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The applicant entity and/or its promoters shall be from a FATF compliant jurisdiction",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The principal instrument is the IFSCA (Finance Company) Regulations, 2021, which IFSCA has consolidated as amended up to 7 May 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "As amended upto May 07, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Framework for Aircraft Lease classifies a financial lease transaction for aircraft as a permitted core activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a financial lease transaction for aircraft lease is classified as a ‘permitted core activity’",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 5(3A) makes every non-core activity subject to the framework IFSCA specifies for it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "subject to the provisions of the respective framework as specified by the Authority",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For aircraft that framework is the Framework for Aircraft Lease, first issued on 18 May 2022 and updated several times since, including on 30 October 2024 and 26 February 2025, when IFSCA first inserted and then replaced clause O.2 on transactions with persons resident in India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "issued thereunder vide Circular No. 172/IFSCA/Finance Company Regulations/2022-23/01, dated May 18, 2022",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Framework for Aircraft Lease, updated as on November 15, 2023.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The AL Framework has now been amended with the insertion of a new clause, clause O.2 (Transactions with person resident in India).",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "No person(s) resident in India may sell, transfer, lease or otherwise dispose",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "No Lessor shall purchase, lease or otherwise acquire (“acquiring”) any asset(s) covered under this framework (“assets”) from person(s) resident in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "(Updated as on February 26, 2025)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular of 18 April 2023 governs the sharing of office space or manpower between group lessors under Rule 21B of the SEZ Rules, 2006.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "if allowed by the International Financial Services Centre Authority not to maintain separate office, may utilise office space or manpower or both, of another unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's Aircraft Leasing web page, as accessed on 13 December 2026, still lists the November 2023 version of the Framework rather than the February 2025 text.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "Framework for Aircraft Lease, updated as on November 15, 2023.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An applicant intending to undertake non-core activities may be considered for registration as a finance company even if it is a limited liability partnership or a trust.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "an applicant intending to undertake either one or more non-core activities may be considered for registration as ‘finance company’",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "even if incorporated in the form of a Limited Liability Partnership or a Trust",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Financial leasing requires a separate registration under Part II of the Framework.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall apply separately for registration for undertaking the permissible activities under this Part.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Conversely, IFSCA's FAQs indicate that a finance company already permitted to lend needs a separate registration under the Framework to take on aircraft operating leases.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "Consider a Finance Company is permitted to undertake core activity of lending in the form of loans",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "now it intends to expand the scope of its activities to undertake operating lease for aircraft (which is non-core activity).",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "it would require separate registration from the Authority under IFSCA Framework for Aircraft Lease for undertaking the said activity.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA states that the FAQs are not an interpretation of law.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "These FAQs are not the interpretation of law",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An operating lessor must maintain a minimum owned fund of USD 200,000 at all times, and a lessor undertaking financial leases USD 3 million.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 200,000 or its equivalent in freely convertible foreign currency, is to be maintained at all times",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 3 million or its equivalent in freely convertible foreign currency",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 3(5)(i) requires an entity combining activities to maintain the highest floor prescribed for any of them.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall maintain the higher of the minimum capital or owned funds or net worth",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Schedule exempts entities undertaking only non-core activities from regulations 4 and 8, subject to conditions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Undertaking one or more of the non-core activities only – without any core activity(ies).",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Regulation (4) and Regulation (8) subject to the following:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 4 includes a minimum capital ratio of eight per cent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall maintain a minimum capital ratio at eight per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that a financial lessor, as a core-activity entity, carries both the higher capital floor and the prudential ratios from which an operating-only lessor is relieved.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a financial lease transaction for aircraft lease is classified as a ‘permitted core activity’",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 3 million or its equivalent in freely convertible foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Regulation (4) and Regulation (8) subject to the following:",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall maintain a minimum capital ratio at eight per cent.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Besides leasing, a lessor may provide asset management support services and undertake sale and leaseback, purchase, novation, transfer and assignment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Asset Management Support Services for assets owned or leased out by the entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Sale and lease back, purchase, novation, transfer, assignment",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On substance, the Framework requires a lessor to deploy resources commensurate with its business operations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The Lessor shall deploy resources commensurate with its business operations.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Rule 21B of the SEZ Rules, as quoted in that circular, allows an aircraft-leasing unit that IFSCA permits not to keep a separate office to use the office space or manpower, or both, of another unit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "if allowed by the International Financial Services Centre Authority not to maintain separate office, may utilise office space or manpower or both, of another unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The two must be group entities, approval must be sought before the new entity is incorporated, and the new entity must apply for registration within six months.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "the relationship shall fall within the definition of group entity;",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The application under this circular shall be made before the incorporation of the proposed group entity in the IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "its application for registration as an aircraft lessor shall be received by the Authority within a period of six months from the date of receipt of approval",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The March 2026 fee circular sets a one-time fee of USD 2,500 for this approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "seeking utilisation of office space or manpower or both (resources) in accordance with IFSCA (Finance Company) Regulations, 2021,",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "as applicable, shall pay one-time fee of USD 2,500.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Within 15 days of finalising its annual financial statements, a lessor must furnish information to IFSCA that includes confirmation of compliance with the capital requirement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "within 15 days from the finalisation of annual financial statements",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Confirmation of compliance with capital requirement and details thereof.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 8(2) is engaged by, among other things, a change in control of at least twenty per cent of total share capital.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "change in control of at least twenty per-cent. of total share capital",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's July 2025 guidance requires prior approval only for finance companies permitted to undertake core activities, while non-core entities need only intimate the change.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Prior approval is required only for entities which are registered as a Finance Company and are permitted to undertake core activities.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "in case of FCs permitted to undertake non-core activities, Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read with the core and non-core split, this suggests that an operating-only lessor intimates a change in control while a financial lessor seeks approval first.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Prior approval is required only for entities which are registered as a Finance Company and are permitted to undertake core activities.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "in case of FCs permitted to undertake non-core activities, Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "now it intends to expand the scope of its activities to undertake operating lease for aircraft (which is non-core activity).",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a financial lease transaction for aircraft lease is classified as a ‘permitted core activity’",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "From 1 April 2026, a finance company serving clients other than its group entities must maintain a website or web page that includes, among other things, its grievance redressal procedure.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "all FCs / FUs providing services to clients other than their group entities, shall maintain a dedicated website/ web-page.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Grievance redressal procedure and contact details of the Grievance redressal officer;",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "read with regulation 10(1) of the FC Regulations and shall come into force from April 01, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 11 empowers IFSCA to act against a finance company that breaches the conditions of its registration, including by suspension, withdrawal or cancellation of registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "including suspension, withdrawal or cancellation of registration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two enforcement orders of 4 December 2026 against registered aircraft lessors apply these conditions: one restrains a lessor from seeking new business until it meets the minimum owned fund, and the other treats the deployment of commensurate manpower, on an ongoing basis, as a condition of registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "direct that the Noticee shall not seek new business out of IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "until it complies with the requirement pertaining to maintaining minimum owned fund",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "the requirement to deploy manpower commensurate with the business operations, on an ongoing basis, is a condition subject to which the registration has been granted",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "All transactions of a lessor must be in freely convertible foreign currency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "All transactions undertaken by a Lessor shall be in freely convertible foreign currency only.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A finance company may deal with residents as well as non-residents, but any dealing with residents is subject to the Foreign Exchange Management Act, 1999.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Provided that any dealing with residents shall be subject to the provisions of Foreign Exchange Management Act, 1999.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "CBDT Notification No. 65/2022, issued under the Income-tax Act, 1961 and in force from 1 July 2022, provides that no tax is deducted under section 194-I on lease rent paid to an IFSC unit for leasing an aircraft.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "In exercise of the powers conferred by sub-section (1F) of section 197A read with clause (c) of sub-section (2) of section 80LA, of the Income-tax Act,1961",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "no deduction of tax shall be made under section 194-I of the Income-tax Act on payment in the nature of lease rent or supplemental lease rent",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "to a person being a Unit located in International Financial Services Center (hereinafter the ‘lessor’) for lease of an aircraft",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "This notification shall come into force from 01.07.2022.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The relief depends on the lessor giving the lessee a statement-cum-declaration in Form No. 1, and the lessee must deduct tax for any year outside those declared.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "furnish a statement-cum-declaration in Form No. 1 to the lessee",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "The lessee shall be liable to deduct tax on payment of lease rent for any other year.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The notification was issued under the Income-tax Act, 1961; this guide has not verified its status under any later income-tax law.",
+                "kind": "assumption",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "In exercise of the powers conferred by sub-section (1F) of section 197A read with clause (c) of sub-section (2) of section 80LA, of the Income-tax Act,1961",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Clause O.2, inserted in October 2024, was first framed as a prohibition on persons resident in India selling, transferring, leasing or otherwise disposing of covered assets.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The AL Framework has now been amended with the insertion of a new clause, clause O.2 (Transactions with person resident in India).",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "No person(s) resident in India may sell, transfer, lease or otherwise dispose",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The February 2025 version instead bars the lessor from acquiring a covered asset from a person resident in India where the asset will afterwards be used solely by or for residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "No Lessor shall purchase, lease or otherwise acquire (“acquiring”) any asset(s) covered under this framework (“assets”) from person(s) resident in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "where post-acquisition, the asset will be operated or used solely by person(s) resident in India or to provide services to person(s) resident in India;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The bar does not apply where the seller is not a group entity of the lessor, or to a sale and leaseback of assets imported into India for the first time.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "acquiring by the Lessor is from such person(s) who is not a ‘Group Entity’ of the Lessor",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "acquiring by a Lessor is as a part of sale and leaseback arrangement of such asset(s) which are being imported into India for the first time",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2025 amendment added a third exception, for assets acquired from a manufacturer in India, so as to enable such purchases, with immediate effect.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "such asset(s) is acquired by the Lessor from a manufacturer of such asset(s) in India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "In order to enable purchase of assets covered by the AL framework by a Lessor in IFSC from the manufacturers of such assets in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the amendments to the AL Framework shall come into force with immediate effect.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that the obligation now falls on the entity IFSCA registers rather than on Indian sellers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "No person(s) resident in India may sell, transfer, lease or otherwise dispose",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "No Lessor shall purchase, lease or otherwise acquire (“acquiring”) any asset(s) covered under this framework (“assets”) from person(s) resident in India",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The FC (Amendment) Regulations, 2026, in force from their publication in the Gazette and reflected in the text consolidated up to 7 May 2026, define a Special Purpose Vehicle as a finance company incorporated or administered by a trust and company service provider in a manner to be specified by IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "“Special Purpose Vehicle (SPV)” means a Finance Company incorporated or administered or both, by a Trust and Company Service Provider, in such manner as may be specified by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "These regulations shall come into force on the date of their publication in the Official Gazette.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "As amended upto May 07, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They add leasing or financing by such an SPV as a non-core activity, with a minimum owned fund tied to the Companies Act, 2013 or such other amount as IFSCA specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "leasing or financing activity undertaken by an SPV, as permitted by the Authority;",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "shall be equivalent to the amount prescribed under the Companies Act, 2013, or such other amount as may be specified by the Authority.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The regime offers two price points: an operating lessor needs USD 200,000 and is exempt, on conditions, from regulations 4 and 8, while a financial lessor needs USD 3 million and carries capital ratios.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 200,000 or its equivalent in freely convertible foreign currency, is to be maintained at all times",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 3 million or its equivalent in freely convertible foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Regulation (4) and Regulation (8) subject to the following:",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall maintain a minimum capital ratio at eight per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a group that needs only operating leases, the fifteen-fold gap between the two floors makes the scope of its registration a significant cost variable.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 200,000 or its equivalent in freely convertible foreign currency, is to be maintained at all times",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "A minimum owned fund of USD 3 million or its equivalent in freely convertible foreign currency",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Clause O.2 is narrower than its heading suggests.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "No Lessor shall purchase, lease or otherwise acquire (“acquiring”) any asset(s) covered under this framework (“assets”) from person(s) resident in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "acquiring by the Lessor is from such person(s) who is not a ‘Group Entity’ of the Lessor",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It bites only where a lessor acquires from an Indian group entity, outside a first-import sale and leaseback and other than from an Indian manufacturer, an asset that will serve only Indian users; that reads as aimed at moving assets within a domestic group while they stay in Indian use, rather than at leasing to Indian operators generally.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "No Lessor shall purchase, lease or otherwise acquire (“acquiring”) any asset(s) covered under this framework (“assets”) from person(s) resident in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "where post-acquisition, the asset will be operated or used solely by person(s) resident in India or to provide services to person(s) resident in India;",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "acquiring by the Lessor is from such person(s) who is not a ‘Group Entity’ of the Lessor",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "acquiring by a Lessor is as a part of sale and leaseback arrangement of such asset(s) which are being imported into India for the first time",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "such asset(s) is acquired by the Lessor from a manufacturer of such asset(s) in India.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Substance remains a judgement: commensurate resources are not quantified, but the Rule 21B route lets groups share staff and offices at modest cost.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The Lessor shall deploy resources commensurate with its business operations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "if allowed by the International Financial Services Centre Authority not to maintain separate office, may utilise office space or manpower or both, of another unit",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "as applicable, shall pay one-time fee of USD 2,500.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The SPV route leaves two questions open: whether an aircraft-leasing SPV must also meet the Framework's USD 200,000 floor, given the highest-floor rule in regulation 3(5)(i), and what manner of incorporation or administration applies, since the definition leaves that to IFSCA to specify.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall be equivalent to the amount prescribed under the Companies Act, 2013, or such other amount as may be specified by the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "shall maintain the higher of the minimum capital or owned funds or net worth",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "subject to the provisions of the respective framework as specified by the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "“Special Purpose Vehicle (SPV)” means a Finance Company incorporated or administered or both, by a Trust and Company Service Provider, in such manner as may be specified by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Fact-specific questions on such structures can be taken to IFSCA under its Informal Guidance Scheme, 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "the guidance for such queries may be sought under the IFSCA (Informal Guidance) Scheme, 2024",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Aircraft operating leases are a non-core activity and financial leases a core activity under the IFSCA finance company regime.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 12,
+            "quote": "now it intends to expand the scope of its activities to undertake operating lease for aircraft (which is non-core activity).",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "a financial lease transaction for aircraft lease is classified as a ‘permitted core activity’",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "An operating lessor must keep a minimum owned fund of USD 200,000 at all times; a financial lessor needs USD 3 million.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "A minimum owned fund of USD 200,000 or its equivalent in freely convertible foreign currency, is to be maintained at all times",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "A minimum owned fund of USD 3 million or its equivalent in freely convertible foreign currency",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since February 2025, clause O.2 bars a lessor from acquiring covered assets from persons resident in India for use solely by or for residents, subject to three exceptions.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "No Lessor shall purchase, lease or otherwise acquire (“acquiring”) any asset(s) covered under this framework (“assets”) from person(s) resident in India",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "where post-acquisition, the asset will be operated or used solely by person(s) resident in India or to provide services to person(s) resident in India;",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "acquiring by the Lessor is from such person(s) who is not a ‘Group Entity’ of the Lessor",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "acquiring by a Lessor is as a part of sale and leaseback arrangement of such asset(s) which are being imported into India for the first time",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "such asset(s) is acquired by the Lessor from a manufacturer of such asset(s) in India.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Lessors must deploy resources commensurate with their business, and group lessors may share office space or manpower with IFSCA approval.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "The Lessor shall deploy resources commensurate with its business operations.",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "if allowed by the International Financial Services Centre Authority not to maintain separate office, may utilise office space or manpower or both, of another unit",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A 2026 amendment created a new SPV route for leasing or financing by finance companies incorporated or administered by trust and company service providers.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "“Special Purpose Vehicle (SPV)” means a Finance Company incorporated or administered or both, by a Trust and Company Service Provider, in such manner as may be specified by the Authority",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "leasing or financing activity undertaken by an SPV, as permitted by the Authority;",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "The choice between operating and financial leasing determines the capital floor, the prudential regime and whether a change in control needs prior approval.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "A minimum owned fund of USD 200,000 or its equivalent in freely convertible foreign currency, is to be maintained at all times",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "A minimum owned fund of USD 3 million or its equivalent in freely convertible foreign currency",
+              "note": ""
+            },
+            {
+              "source": 7,
+              "quote": "Prior approval is required only for entities which are registered as a Finance Company and are permitted to undertake core activities.",
+              "note": ""
+            },
+            {
+              "source": 7,
+              "quote": "in case of FCs permitted to undertake non-core activities, Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Acquisitions from Indian group companies of assets to be used solely by or for residents fall within clause O.2 unless an exception applies, such as purchase from an Indian manufacturer.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "No Lessor shall purchase, lease or otherwise acquire (“acquiring”) any asset(s) covered under this framework (“assets”) from person(s) resident in India",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "where post-acquisition, the asset will be operated or used solely by person(s) resident in India or to provide services to person(s) resident in India;",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "acquiring by the Lessor is from such person(s) who is not a ‘Group Entity’ of the Lessor",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "such asset(s) is acquired by the Lessor from a manufacturer of such asset(s) in India.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Compare the October 2024 and February 2025 versions of clause O.2 to see how IFSCA moved the obligation from Indian sellers to the regulated lessor.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "No person(s) resident in India may sell, transfer, lease or otherwise dispose",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "No Lessor shall purchase, lease or otherwise acquire (“acquiring”) any asset(s) covered under this framework (“assets”) from person(s) resident in India",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note how regulation 3(5)(i) makes an entity's capital floor the highest across all activities it combines.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "shall maintain the higher of the minimum capital or owned funds or net worth",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum owned fund must an aircraft operating lessor in GIFT IFSC maintain?",
+        "options": [
+          "USD 50,000",
+          "USD 200,000",
+          "USD 3 million",
+          "USD 5 million"
+        ],
+        "answer": 1,
+        "why": "The Framework requires a minimum owned fund of USD 200,000, maintained at all times.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "A minimum owned fund of USD 200,000 or its equivalent in freely convertible foreign currency, is to be maintained at all times",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which exception to clause O.2 did the February 2025 amendment add?",
+        "options": [
+          "Acquisition from a manufacturer of the asset in India",
+          "Acquisition from any non-resident",
+          "Leases of under one year",
+          "Assets used partly outside India"
+        ],
+        "answer": 0,
+        "why": "The amended clause exempts assets acquired by the lessor from a manufacturer of such assets in India.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "such asset(s) is acquired by the Lessor from a manufacturer of such asset(s) in India.",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "In order to enable purchase of assets covered by the AL framework by a Lessor in IFSC from the manufacturers of such assets in India",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under IFSCA's July 2025 guidance, which finance companies need prior approval for a change in management or control?",
+        "options": [
+          "All finance companies",
+          "Only those permitted to undertake core activities",
+          "Only finance units",
+          "None; intimation always suffices"
+        ],
+        "answer": 1,
+        "why": "The guidance requires prior approval only for finance companies permitted to undertake core activities.",
+        "evidence": [
+          {
+            "source": 7,
+            "quote": "Prior approval is required only for entities which are registered as a Finance Company and are permitted to undertake core activities.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "aircraft-leasing-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "294553252",
+      "alt": "A passenger jet on the apron at night, lit against a black sky",
+      "focus": "50% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:17.747Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:15:00+05:30"
   }
 ]
