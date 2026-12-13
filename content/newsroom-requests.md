@@ -16,10 +16,18 @@ Mark a request done (with the slug, or the reason it was dropped) when finished.
 3. GIFT City & IFSC (or the section that fits best): MCA amendment rules of November 2026 on direct overseas
    listing of Indian companies (including listing on IFSC exchanges). Source: e-Gazette or mca.gov.in.
 4. Catch-up sweep: for every section, screen from the day after its latest piece back to 45 days for any other
-   decided or issued development rating 8/10 or more not yet covered. Official sources first (IFSCA What's
+   decided or issued development rating 6/10 or more not yet covered. Official sources first (IFSCA What's
    New, circulars, regulations; giftgujarat.in/updates; e-Gazette; sezindia.gov.in; sci.gov.in; Gujarat HC).
 
-Pieces from these requests go live at once: use `--catch-up` with both `node scripts/newsroom-add.mjs` and
+5. The bar is now 6/10 (publisher's decision, 13 Dec 2026). Reconsider the items the 13 December runs dropped
+   only for rating 6-7.5 (see content/newsroom-log/2026-12-13-2105.md), for example: Union of India v. Vedanta
+   Ltd (Delhi HC, 10 Dec, Ssangyong); PISLA v. Haldia Coke (NCLT Special Bench, 7 Dec, applying Videocon);
+   IFSCA circular IFSCA-CMIR/63/2026-CMIR (11 Dec, ODI in capital market intermediaries); IFSCA CERT-In
+   advisories circular (25 Nov); Naval Overseas v. ITO (Gujarat HC, 10 Dec); Mukesh Malhotra v. Ramniwas
+   Rawat (SC, 9 Dec); Accelarated Freeze Drying v. CIT (SC, 8 Dec, slump sale); IOCL v. Madan Ram (Calcutta HC,
+   11 Dec); Pr. CIT v. Teras Ispat (Delhi HC, 7 Dec). Publish those that reach 6 and pass every other gate
+   (official primary source, verified, compliance). Still drop anything pending, interim or reserved.
+: use `--catch-up` with both `node scripts/newsroom-add.mjs` and
 `node scripts/schedule.mjs`.
 
 ## Done

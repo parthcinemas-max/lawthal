@@ -34,7 +34,7 @@ are never analysed. Each piece has a format: Deep dive, Explainer, Trend, Exam b
    fully verified and cleared is withheld. There is no human review step. Two further gates apply to
    every piece: it must cite an official or full-text primary source (a `.gov.in`/`.nic.in` court,
    government or regulator site, the e-Gazette, RBI or Indian Kanoon; see `ai.officialDomains`), and it
-   must rate at least `minSignificance` (8 of 10; the floor applies to analysis too, and the Opus
+   must rate at least `minSignificance` (6 of 10, lowered from 8 on 13 December 2026; the floor applies to analysis too, and the Opus
    fact-checker re-rates every story rather than trusting the writer's rating). Where the primary document and a news report differ,
    the primary document wins; an unresolved conflict means the story is withheld.
 5. **Schedule** (`npm run schedule`): approved stories get one of 12 daily slots (every 2 hours;

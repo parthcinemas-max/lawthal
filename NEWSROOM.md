@@ -24,7 +24,7 @@ before starting, and `README.md` sections "The Lawthal lens" and "Evidence and b
    catch-up run, at most 45 days back):
    final judgments and orders, enacted Acts and rules, issued notifications and circulars. Never pending,
    interim or reserved matters, drafts or consultation papers. Keep only what plausibly rates at least
-   `schedule.minSignificance` (8) out of 10 for legal significance and practical impact.
+   `schedule.minSignificance` (6) out of 10 for legal significance and practical impact.
 
 3. **Research.** For every candidate that clears the bar (there is no daily cap: research and writing cost
    nothing extra on the Claude plan, so cover everything significant; `schedule.postsPerDay`, 12, spreads them

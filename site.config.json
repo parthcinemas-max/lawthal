@@ -60,7 +60,7 @@
     },
     "note": "Up to 12 analysis pieces a day (one slot every 2 hours). Research and writing run in a Claude session on the publisher's plan (NEWSROOM.md), so volume is limited only by quality: empty slots are never padded.",
     "maxAnalysisPerRun": 1,
-    "minSignificance": 8,
+    "minSignificance": 6,
     "analysisSectionsPerDay": 1
   },
   "publisher": {
