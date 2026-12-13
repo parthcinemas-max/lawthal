@@ -1,0 +1,959 @@
+[
+ {
+  "title": "Commodity trading becomes a financial service in GIFT IFSC: what S.O. 6195(E) and 6196(E) do",
+  "shortTitle": "Commodity trading in GIFT IFSC",
+  "dek": "Two Finance Ministry notifications bring physical and merchanting commodity trade within IFSCA's remit. The legal basis now exists; the list of commodities, licensing and tax treatment do not.",
+  "eventDate": "2026-11-13",
+  "dateLabel": "Notification",
+  "court": "",
+  "bench": "",
+  "citation": "Ministry of Finance (Department of Economic Affairs), S.O. 6195(E) and S.O. 6196(E), 13 November 2026, F. No. 3/15/2022-EM",
+  "section": "gift-city",
+  "audience": "global",
+  "format": "Global brief",
+  "sections": [
+   {
+    "heading": "The development",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "On 13 November 2026 the Department of Economic Affairs issued two companion notifications under the International Financial Services Centres Authority Act, 2019.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "the Central Government hereby notifies ‘commodity trading’ as financial service.",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "the Central Government hereby notifies ‘commodity trading contract’ as financial product.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "S.O. 6195(E) notifies 'commodity trading' as a financial service, using the Central Government's power under section 3(1)(e)(xiv) of the Act.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "the Central Government hereby notifies ‘commodity trading’ as financial service.",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "In exercise of the powers conferred by sub-clause (xiv) of clause (e) of sub-section (1) of section 3",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "S.O. 6196(E) notifies 'commodity trading contract' as a financial product, using the power under section 3(1)(d)(vi).",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "the Central Government hereby notifies ‘commodity trading contract’ as financial product.",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "In exercise of the powers conferred by sub-clause (vi) of clause (d) of sub-section (1) of section 3",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Both came into force on publication in the Official Gazette, so they have applied since 13 November 2026.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "This notification shall come into force on the date of its publication in the Official Gazette.",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "This notification shall come into force on the date of its publication in the Official Gazette.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The reasoning",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The International Financial Services Centres Authority (IFSCA) exists to develop and regulate financial products, financial services and financial institutions in an International Financial Services Centre (IFSC).",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "develop and regulate the financial products, financial services and financial institutions",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The Act's lists of financial products and services each end with a residuary entry allowing the Central Government to add to them by notification.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "(vi) any other product or instrument that may be notified by the Central Government from time to time.",
+          "note": ""
+         },
+         {
+          "source": 2,
+          "quote": "(xiv) any other service that may be notified by the Central Government from time to time;",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Physical trade in goods sat outside those lists, so the effect of the two notifications is to bring it within the regulator's reach through the residuary entries.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "foreign currency contracts other than contracts to exchange one currency for another that are to be settled immediately",
+          "note": ""
+         },
+         {
+          "source": 2,
+          "quote": "(vi) any other product or instrument that may be notified by the Central Government from time to time.",
+          "note": ""
+         },
+         {
+          "source": 2,
+          "quote": "(xiv) any other service that may be notified by the Central Government from time to time;",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The drafting splits the subject in two: the contract is the product, while the trading activity carried out under that contract by an IFSC unit is the service.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "a contract under which a unit of an International Financial Services Centre trades a commodity with another party.",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "trading of a commodity under a commodity trading contract by a unit of an International Financial Services Centre",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "That split mirrors the Act's structure, in which a financial service includes buying and selling a financial product, so notifying the contract as a product gives the trading service an object.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "buying, selling, or subscribing to a financial product or agreeing to do so;",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "a contract under which a unit of an International Financial Services Centre trades a commodity with another party.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "A 'commodity' is defined as goods of every description capable of being delivered and traded, subject to three exclusions.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "“commodity” shall mean goods of every description, which are capable of being delivered and traded, but excludes:-",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Those exclusions cover actionable claims, money, currency and securities; species listed under the CITES convention; and items the Central Government specifies under the SCOMET export-control category.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "(i) actionable claims, money, currency, securities;",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "any species or specimens listed under the Convention on International Trade in Endangered Species of Wild Fauna and Flora",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "any items specified under Special Chemicals, Organisms, Materials, Equipment and Technologies by the Central Government",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The lineage",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The step was long in preparation: in May 2024 IFSCA set up an expert committee chaired by former Commerce Secretary Rajeev Kher to position GIFT IFSC as a global commodity trading hub.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "The Expert Committee will be chaired by Mr. Rajeev Kher, former Commerce Secretary.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Its terms of reference covered physical trade and merchanting trade as well as over-the-counter and exchange-traded derivatives.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "includes physical trade, Merchanting Trade as well as derivatives – OTC and Exchange-traded",
+          "note": ""
+         },
+         {
+          "source": 3,
+          "quote": "To explore enabling Merchanting Trades/Transactions through GIFT IFSC entities,",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Writing in Business Standard in January 2026, Khushboo Tiwari reported that IFSCA had sought a series of changes from the government, a central one being to notify commodity trading as a financial product under the Act, drawn from the committee's report.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 5,
+          "quote": "A central recommendation is to notify commodity trading as a “financial product” under the IFSCA Act",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "By August 2026, Business Today's Nachiket Kelkar reported the IFSCA chairperson as saying that the proposal was being examined by the Government of India.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 6,
+          "quote": "the proposal to permit commodity trading as a financial service and commodity contracts as financial products is being examined by the Government of India",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The residuary route is not new: a 2021 notification, S.O. 5199(E), made operating leases of equipment specified by IFSCA a financial product, and IFSCA used it in October 2026 to add GPUs and connected data centre equipment.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 4,
+          "quote": "notified operating lease including any hybrid of operating and financial lease of such product or equipment as",
+          "note": ""
+         },
+         {
+          "source": 4,
+          "quote": "specifies “Graphics Processing Units” and “connected data centre equipment” as equipment for the purposes of",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The trade lens",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The commercial problem the 2024 committee identified was that India is a large consumer and importer of commodities, yet most traders execute from other financial centres.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "Although India is one of the largest consumption markets and largest importers for many commodities, majority of the commodity traders are executing trades from",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Tiwari's Business Standard report also recorded the committee's finding that major Indian commodity traders had steadily moved to Dubai, Singapore and Hong Kong.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 5,
+          "quote": "It noted a steady migration of major Indian commodity traders to hubs such as Dubai, Singapore, and Hong Kong",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The definition of commodity trading covers shipment from one country to another or within a foreign country, whether or not the goods touch Indian ports.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "That wording suggests the target is offshore merchanting, where an IFSC unit buys and sells goods that may never enter India, rather than imports into the domestic market.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+          "note": ""
+         },
+         {
+          "source": 3,
+          "quote": "To explore enabling Merchanting Trades/Transactions through GIFT IFSC entities,",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Trade finance sits alongside the trade itself: Business Today's Nachiket Kelkar reported Rajaraman, the IFSCA chairperson, as saying that international banking units in the IFSC had extended trade credit of $50.6 billion and that the global trade finance gap weighed especially on smaller commodity traders.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 6,
+          "quote": "the international banking units in IFSC extended trade credit worth $50.6 billion to corporates and small and medium enterprises.",
+          "note": ""
+         },
+         {
+          "source": 6,
+          "quote": "Rajaraman noted the global trade finance gap was a major challenge, affecting especially the smaller commodity traders.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Second-order effects",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The notifications create jurisdiction but not a rulebook, and CorpLawUpdates' Komalpreet Singh notes that no eligible-commodity list, licensing process or trading rules have been issued.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 7,
+          "quote": "No eligible-commodity list, licensing process or trading rules have been issued yet",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "On Singh's account, therefore, units have a legal basis for commodity trading but, until IFSCA acts, no framework specifying who may undertake it and on what terms.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 7,
+          "quote": "No eligible-commodity list, licensing process or trading rules have been issued yet",
+          "note": ""
+         },
+         {
+          "source": 2,
+          "quote": "regulating such other financial products, financial services or financial institutions in the International Financial Services Centres as may be notified by the Central Government",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The definition of commodity is close to the broad approach IFSCA had sought: Business Standard's Khushboo Tiwari reported a proposal to move to a negative list that allows all commodities unless prohibited.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 5,
+          "quote": "Another key proposal is to adopt a broader definition of commodities by moving to a “negative list” approach",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "“commodity” shall mean goods of every description, which are capable of being delivered and traded, but excludes:-",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Other regimes continue to bite, since S.O. 6195(E) expressly keeps commodity trading subject to the applicable laws in force in India.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "The activity of commodity trading shall be subject to the provisions of the applicable laws in force in India.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Business Standard's Khushboo Tiwari notes that IFSC units, though treated as foreign entities under exchange control law, remain subject to the Foreign Trade (Development and Regulation) Act, 1992.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 5,
+          "quote": "Units operating in IFSCs are treated as foreign entities under Fema (Foreign Exchange Management Act), but remain subject to the Foreign Trade (Development & Regulation) Act, 1992",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The unasked question",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The two definitions are not the same width: the product covers any contract under which an IFSC unit trades a commodity with another party, with no requirement that the goods move abroad.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "a contract under which a unit of an International Financial Services Centre trades a commodity with another party.",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The cross-border shipment condition appears only in the definition of the service, so it is not clear whether a contract with no foreign shipment leg is a financial product that no notified service can be performed on.",
+        "kind": "question",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "a contract under which a unit of an International Financial Services Centre trades a commodity with another party.",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The savings clause for Indian law also appears only in S.O. 6195(E), not in S.O. 6196(E), which leaves the contract-level notification silent on how it relates to other Indian laws.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "The activity of commodity trading shall be subject to the provisions of the applicable laws in force in India.",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "a contract under which a unit of an International Financial Services Centre trades a commodity with another party.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The notifications also do not cover everything IFSCA proposed: Business Standard's Khushboo Tiwari reported that it wanted warehousing and commodity broking classified as financial services, and neither is mentioned in these two instruments.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 5,
+          "quote": "alongside classifying warehousing and commodity broking as “financial services”.",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "the Central Government hereby notifies ‘commodity trading’ as financial service.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The counter-reading",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "One reading treats 'commodity trading contract' as wide enough to reach commodity derivatives as well, since any contract under which a unit trades a commodity qualifies.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "a contract under which a unit of an International Financial Services Centre trades a commodity with another party.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The stronger reading confines it to trade in physical goods, because a commodity must be goods capable of being delivered and the service definition turns on shipment.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "“commodity” shall mean goods of every description, which are capable of being delivered and traded, but excludes:-",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "On that reading the notifications address physical and merchanting trade, while derivatives remain a separate strand of the committee's agenda.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "includes physical trade, Merchanting Trade as well as derivatives – OTC and Exchange-traded",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The global view",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The 2024 press release named Switzerland, Singapore, London, Chicago, Dubai, Shanghai and Rotterdam as the established commodity trading hubs, which is the competition GIFT IFSC is entering.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "Switzerland, Singapore, London, Chicago, Dubai, Shanghai, and Rotterdam are international commodity trading hubs.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "A foreign trading house reading these notifications would ask what licence it needs, which commodities qualify and how its income will be taxed, and the notifications answer none of those questions.",
+        "kind": "question",
+        "evidence": [
+         {
+          "source": 7,
+          "quote": "No eligible-commodity list, licensing process or trading rules have been issued yet",
+          "note": ""
+         },
+         {
+          "source": 5,
+          "quote": "The report also recommended taxation incentives and allowing IFSC banks to undertake commodity trading as priority areas.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Tiwari also reported that the committee recommended tax incentives and permission for IFSC banks to undertake commodity trading, neither of which these notifications address.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 5,
+          "quote": "The report also recommended taxation incentives and allowing IFSC banks to undertake commodity trading as priority areas.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Her report recorded industry experts' view that implementation would need approvals from several ministries, which suggests that the remaining elements may require the same inter-departmental process.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 5,
+          "quote": "implementing these recommendations would require approvals from multiple ministries and extensive inter-departmental consultations.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What to watch",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The next step lies with IFSCA, whose statutory duty is to develop and regulate the newly notified product and service.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "develop and regulate the financial products, financial services and financial institutions",
+          "note": ""
+         },
+         {
+          "source": 2,
+          "quote": "regulating such other financial products, financial services or financial institutions in the International Financial Services Centres as may be notified by the Central Government",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Further notifications on warehousing and commodity broking, and any tax measures, would complete the package IFSCA proposed in January 2026.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 5,
+          "quote": "alongside classifying warehousing and commodity broking as “financial services”.",
+          "note": ""
+         },
+         {
+          "source": 5,
+          "quote": "The report also recommended taxation incentives and allowing IFSC banks to undertake commodity trading as priority areas.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "A further point to follow is whether IFSCA's rules confine eligible units to merchanting and physical trade or open the way for the over-the-counter and exchange-traded commodity products the 2024 committee was asked to examine.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "includes physical trade, Merchanting Trade as well as derivatives – OTC and Exchange-traded",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "“commodity” shall mean goods of every description, which are capable of being delivered and traded, but excludes:-",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "takeaways": [
+   {
+    "text": "'Commodity trading' is now a financial service and 'commodity trading contract' a financial product under the IFSCA Act, from 13 November 2026.",
+    "kind": "fact",
+    "evidence": [
+     {
+      "source": 0,
+      "quote": "the Central Government hereby notifies ‘commodity trading’ as financial service.",
+      "note": ""
+     },
+     {
+      "source": 1,
+      "quote": "the Central Government hereby notifies ‘commodity trading contract’ as financial product.",
+      "note": ""
+     },
+     {
+      "source": 0,
+      "quote": "This notification shall come into force on the date of its publication in the Official Gazette.",
+      "note": ""
+     },
+     {
+      "source": 1,
+      "quote": "This notification shall come into force on the date of its publication in the Official Gazette.",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "text": "A 'commodity' means goods of every description capable of being delivered and traded, excluding actionable claims, money, currency and securities, CITES-listed species and SCOMET items.",
+    "kind": "fact",
+    "evidence": [
+     {
+      "source": 1,
+      "quote": "“commodity” shall mean goods of every description, which are capable of being delivered and traded, but excludes:-",
+      "note": ""
+     },
+     {
+      "source": 1,
+      "quote": "(i) actionable claims, money, currency, securities;",
+      "note": ""
+     },
+     {
+      "source": 1,
+      "quote": "any species or specimens listed under the Convention on International Trade in Endangered Species of Wild Fauna and Flora",
+      "note": ""
+     },
+     {
+      "source": 1,
+      "quote": "any items specified under Special Chemicals, Organisms, Materials, Equipment and Technologies by the Central Government",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "text": "The service covers shipments between or within foreign countries, with or without touching Indian ports.",
+    "kind": "fact",
+    "evidence": [
+     {
+      "source": 0,
+      "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "text": "CorpLawUpdates' Komalpreet Singh reports that no eligible-commodity list, licensing process or trading rules have yet been issued.",
+    "kind": "fact",
+    "evidence": [
+     {
+      "source": 7,
+      "quote": "No eligible-commodity list, licensing process or trading rules have been issued yet",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "forCorporates": {
+   "sentences": [
+    {
+     "text": "Groups that run commodity trading from established hubs such as Singapore or Dubai now have a legal basis for doing so through an IFSC unit, though, as CorpLawUpdates' Komalpreet Singh notes, the operating rules are still awaited.",
+     "kind": "analysis",
+     "evidence": [
+      {
+       "source": 3,
+       "quote": "Switzerland, Singapore, London, Chicago, Dubai, Shanghai, and Rotterdam are international commodity trading hubs.",
+       "note": ""
+      },
+      {
+       "source": 0,
+       "quote": "the Central Government hereby notifies ‘commodity trading’ as financial service.",
+       "note": ""
+      },
+      {
+       "source": 7,
+       "quote": "No eligible-commodity list, licensing process or trading rules have been issued yet",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "text": "Trading through an IFSC unit remains subject to the applicable laws in force in India, which, Business Standard's Khushboo Tiwari notes, include the Foreign Trade (Development and Regulation) Act, 1992.",
+     "kind": "fact",
+     "evidence": [
+      {
+       "source": 0,
+       "quote": "The activity of commodity trading shall be subject to the provisions of the applicable laws in force in India.",
+       "note": ""
+      },
+      {
+       "source": 5,
+       "quote": "Units operating in IFSCs are treated as foreign entities under Fema (Foreign Exchange Management Act), but remain subject to the Foreign Trade (Development & Regulation) Act, 1992",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "forStudents": {
+   "sentences": [
+    {
+     "text": "Study how residuary entries in section 3(1)(d) and 3(1)(e) of the IFSCA Act let the Central Government extend the regulator's jurisdiction by notification.",
+     "kind": "analysis",
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "(vi) any other product or instrument that may be notified by the Central Government from time to time.",
+       "note": ""
+      },
+      {
+       "source": 2,
+       "quote": "(xiv) any other service that may be notified by the Central Government from time to time;",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "text": "Compare the definitions of the product and the service and note which one carries the cross-border condition.",
+     "kind": "analysis",
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "a contract under which a unit of an International Financial Services Centre trades a commodity with another party.",
+       "note": ""
+      },
+      {
+       "source": 0,
+       "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "statutes": [
+   "International Financial Services Centres Authority Act, 2019, Sections 3(1)(d)(vi), 3(1)(e)(i), 3(1)(e)(xiv) and 12",
+   "S.O. 6195(E) and S.O. 6196(E), 13 November 2026",
+   "S.O. 5199(E), 14 December 2021",
+   "Foreign Trade (Development and Regulation) Act, 1992"
+  ],
+  "tags": [
+   "GIFT City",
+   "IFSC",
+   "IFSCA",
+   "commodities",
+   "merchanting trade",
+   "trade finance",
+   "financial product"
+  ],
+  "quiz": [
+   {
+    "q": "Which instrument notifies 'commodity trading contract' as a financial product?",
+    "options": [
+     "S.O. 6195(E)",
+     "S.O. 6196(E)",
+     "S.O. 5199(E)",
+     "IFSCA/GN/2026/017"
+    ],
+    "answer": 1,
+    "why": "S.O. 6196(E) notifies the commodity trading contract as a financial product.",
+    "evidence": [
+     {
+      "source": 1,
+      "quote": "the Central Government hereby notifies ‘commodity trading contract’ as financial product.",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "q": "Which of these is excluded from the definition of 'commodity'?",
+    "options": [
+     "Crude oil",
+     "Wheat",
+     "Securities",
+     "Copper"
+    ],
+    "answer": 2,
+    "why": "The definition excludes actionable claims, money, currency and securities.",
+    "evidence": [
+     {
+      "source": 1,
+      "quote": "(i) actionable claims, money, currency, securities;",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "q": "Under S.O. 6195(E), must the goods pass through an Indian port?",
+    "options": [
+     "Yes, always",
+     "Only for agricultural goods",
+     "No, the shipment may be with or without touching Indian ports",
+     "Only if the counterparty is Indian"
+    ],
+    "answer": 2,
+    "why": "The definition of commodity trading covers shipment with or without touching Indian ports.",
+    "evidence": [
+     {
+      "source": 0,
+      "quote": "involving its shipment from one country to another, or within a foreign country, with or without touching Indian ports.",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "S.O. 6195(E), 13 November 2026: 'commodity trading' notified as financial service (Gazette CG-DL-E-13112026-277890)",
+    "url": "https://egazette.gov.in/WriteReadData/2026/277890.pdf",
+    "publisher": "Ministry of Finance (Department of Economic Affairs)",
+    "byline": "",
+    "date": "2026-11-13"
+   },
+   {
+    "title": "S.O. 6196(E), 13 November 2026: 'commodity trading contract' notified as financial product (Gazette CG-DL-E-13112026-277891)",
+    "url": "https://egazette.gov.in/WriteReadData/2026/277891.pdf",
+    "publisher": "Ministry of Finance (Department of Economic Affairs)",
+    "byline": "",
+    "date": "2026-11-13"
+   },
+   {
+    "title": "International Financial Services Centres Authority Act, 2019",
+    "url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=d09c93fc98191af1801a5914f302d34c&fileName=59-ifsca-act-2019_mol-j09092020074609.pdf",
+    "publisher": "Ministry of Law and Justice (published by IFSCA)",
+    "byline": "",
+    "date": "2019-12-19"
+   },
+   {
+    "title": "Press release: Constitution of an Expert Committee on positioning GIFT IFSC as Global Commodity Trading Hub",
+    "url": "https://ifsca.gov.in/Document/Legal/press-release-expert-committee-on-positioning-gift-ifsc-as-global-commodity-trading-hub-22-may22052024041554.pdf",
+    "publisher": "International Financial Services Centres Authority",
+    "byline": "",
+    "date": "2024-05-22"
+   },
+   {
+    "title": "IFSCA notification IFSCA/GN/2026/017: GPUs and connected data centre equipment",
+    "url": "https://ifsca.gov.in/CommonDirect/DownloadFile?id=850da50e42b9c192894a42a7d2ca046f&fileName=Notification_on_GPU_and_connected_data_centre_equipmentas_a_financial_product_in_IFSC_20261104_1129.pdf",
+    "publisher": "International Financial Services Centres Authority",
+    "byline": "",
+    "date": "2026-10-22"
+   },
+   {
+    "title": "IFSCA seeks vast changes to develop commodity trading hub at GIFT-IFSC",
+    "url": "https://www.business-standard.com/markets/commodities/ifsca-seeks-wider-changes-to-develop-commodity-trading-hub-at-gift-ifsc-126010200940_1.html",
+    "publisher": "Business Standard",
+    "byline": "Khushboo Tiwari",
+    "date": "2026-01-02"
+   },
+   {
+    "title": "Beyond bullion: How IFSCA aims to position GIFT City as a commodity trading hub",
+    "url": "https://www.businesstoday.in/markets/story/beyond-bullion-how-ifsca-aims-to-position-gift-city-as-a-commodity-trading-hub-548833-2026-08-12",
+    "publisher": "Business Today",
+    "byline": "Nachiket Kelkar",
+    "date": "2026-08-12"
+   },
+   {
+    "title": "Commodity trading notified as financial product and service at GIFT IFSC",
+    "url": "https://www.corplawupdates.in/updates/ifsca-commodity-trading-financial-product-service-gift-city",
+    "publisher": "CorpLawUpdates.in",
+    "byline": "Komalpreet Singh",
+    "date": "2026-11-15"
+   }
+  ],
+  "significance": 7,
+  "imageId": "547302521",
+  "verified": true,
+  "complianceOk": true
+ }
+]

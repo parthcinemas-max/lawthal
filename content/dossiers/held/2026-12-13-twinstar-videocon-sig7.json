@@ -1,0 +1,835 @@
+[
+ {
+  "title": "Supreme Court: debentures are not 'payment' to dissenting creditors, and Videocon's plan goes back to lenders",
+  "shortTitle": "Videocon: NCDs are not payment",
+  "dek": "Twinstar's ₹2,962 crore plan failed because dissenting lenders were left with six-year debentures. The Court also kept Videocon's overseas oil assets out of the estate and set limits on NCLAT remands.",
+  "eventDate": "2026-11-16",
+  "dateLabel": "Judgment",
+  "court": "Supreme Court of India",
+  "bench": "Justice Pamidighantam Sri Narasimha and Justice Alok Aradhe",
+  "citation": "Twinstar Technologies Ltd v. Bank of Maharashtra & Ors., Civil Appeal No. 894 of 2022 with connected appeals, 2026 INSC 1214 (judgment of 16 November 2026)",
+  "section": "supreme-court",
+  "audience": "india",
+  "format": "Deep dive",
+  "sections": [
+   {
+    "heading": "The development",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "On 16 November 2026 a Supreme Court bench of Justices Pamidighantam Sri Narasimha and Alok Aradhe dismissed the appeals of Twinstar Technologies, whose resolution plan for Videocon Industries the National Company Law Appellate Tribunal (NCLAT) had set aside in January 2022; LawBeat's Aishwarya Iyer describes Twinstar as promoted by the Vedanta Group.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "Twin Star Technologies Limited, promoted by the Vedanta Group, had submitted a consolidated resolution plan",
+          "note": ""
+         },
+         {
+          "source": 2,
+          "quote": "We have upheld the power of the NCLAT to send the approved resolution plan to the CoC.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The Court upheld the NCLAT's decision to send the plan back to the committee of creditors (CoC), held that the CoC does not become functus officio on approving a plan, and held that oil and gas assets held through Videocon's subsidiaries are not Videocon's assets.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "does not become functus officio on approving a resolution plan and can revisit its decision where the approval is set aside in a statutory appeal",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "held that foreign oil and gas assets held through subsidiaries are not Videocon’s assets",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The plan entailed a haircut of about 95.85 per cent on admitted claims of more than ₹64,600 crore.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "The plan involved a haircut of approximately 95.85% on admitted claims of over ₹64,600 crore.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Bank of Maharashtra, IFCI and SIDBI, which voted against the plan, had challenged its approval before the NCLAT.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "three financial creditors — Bank of Maharashtra, IFCI and SIDBI — challenged the approval before the NCLAT.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The reasoning",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "Most of what the plan offered the financial creditors was paper: ₹200 crore upfront and non-convertible debentures with a face value of ₹2,700 crore, redeemable over six years.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "including Rs. 200 crore upfront and non-convertible debentures of Rs. 2,700 crore face value redeemable over six years",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The Court applied the rule from Jaypee Kensington that 'payment' to a dissenting financial creditor under Section 30(2)(b) of the Insolvency and Bankruptcy Code means money, not an equivalent offered by way of barter.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "The expression ‘payment’ refers only to payment of money and not to anything of its equivalent in the nature of barter.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "It found that the dissenters had not been given any separate entitlement to cash within that structure, so the plan did not pay them at all in the statutory sense.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "The dissenting financial creditors were not carved out of this structure by any express provision for payment in money.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "A clause in which Twinstar undertook to comply with the law did not help, because, as Verdictum's Agatha Shukla summarises the holding, a general undertaking cannot stand in for the plan's own terms.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "and that a general undertaking of compliance cannot substitute for plan terms",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Nor could the National Company Law Tribunal (NCLT) cure the defect by ordering cash for the dissenters: the Court held that this was in substance a modification of the plan, which only the CoC may make.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "It was in substance modification of the resolution plan by the NCLT which is impermissible",
+          "note": ""
+         },
+         {
+          "source": 3,
+          "quote": "Although the NCLT had directed payment in cash instead of debentures, the NCLAT held that this amounted to modifying the resolution plan",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Since only the CoC could cure the defect, the Court upheld the NCLAT's power to send the plan back to it.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "We have upheld the power of the NCLAT to send the approved resolution plan to the CoC.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The lineage",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The money rule itself is not new, since the Court took it from the three-judge bench decision in Jaypee Kensington; what this case adds is its application to debentures issued to the whole creditor class, with no separate cash track for dissenters.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "The expression ‘payment’ refers only to payment of money and not to anything of its equivalent in the nature of barter.",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "The dissenting financial creditors were not carved out of this structure by any express provision for payment in money.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Parliament has since amended Section 31(2) through the Insolvency and Bankruptcy Code (Amendment) Act, 2026, and the Court read the change as confirming that the remedy for a defective plan is to send it back to the CoC.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "confirms the legislative policy that the remedy for a defective resolution plan lies in remittance to the CoC",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The Court was careful to say that it decided this case on the law as it stood before that amendment.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "Our conclusion in the present case rests on the law as it then stood.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Its view of the CoC rests on the point that a plan's binding force assumes the plan complies with the Code, which is how it distinguished Ebix and Amtek Auto, rulings that stop a resolution applicant from walking away from its own plan.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "The binding character of a plan approved by the CoC presupposes a plan that is compliant with the Code.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The trade lens",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The numbers are stark: against a liquidation value of ₹2,568.13 crore, financial creditors as a class were to receive only ₹200 crore in cash at the outset.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "against liquidation value of Rs.2568.13 crores the financial creditors as a class were to receive an upfront payment of Rs. 200 crores",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The effect of the ruling is that a bidder offering deferred paper to the creditor class must set aside a separate, express cash entitlement for those who vote against, or the whole plan is exposed.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "The dissenting financial creditors were not carved out of this structure by any express provision for payment in money.",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "The expression ‘payment’ refers only to payment of money and not to anything of its equivalent in the nature of barter.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "That raises the upfront cash a bidder must commit in any plan that leans on debentures, and it gives dissenting lenders with small voting shares leverage out of proportion to their vote.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "against liquidation value of Rs.2568.13 crores the financial creditors as a class were to receive an upfront payment of Rs. 200 crores",
+          "note": ""
+         },
+         {
+          "source": 2,
+          "quote": "three financial creditors — Bank of Maharashtra, IFCI and SIDBI — challenged the approval before the NCLAT.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Here the plan had been approved with 95.09 per cent of the vote, yet appeals by three dissenting lenders exposed the legal defect that undid it.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "was approved by the CoC with a 95.09% voting share",
+          "note": ""
+         },
+         {
+          "source": 2,
+          "quote": "three financial creditors — Bank of Maharashtra, IFCI and SIDBI — challenged the approval before the NCLAT.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "Second-order effects",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The Court also laid down guardrails for future remands: as Verdictum's Agatha Shukla summarises them, a remand must rest on a finding of legal non-compliance, be used sparingly and carry strict timelines.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "Remand, the Court said, must rest on a finding of legal non-compliance, be used sparingly, and carry strict timelines.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "In practice, the NCLAT will have to record a specific legal non-compliance and set timelines whenever it remands a plan, rather than treating remand as a safe middle course.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "Remand, the Court said, must rest on a finding of legal non-compliance, be used sparingly, and carry strict timelines.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "For resolution professionals, the practical consequence is that a dissenter's cash entitlement and priority have to be written into the plan before it is put to the vote, not promised afterwards.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "and that a general undertaking of compliance cannot substitute for plan terms",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "The dissenting financial creditors were not carved out of this structure by any express provision for payment in money.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Writing in LawChakra, Priyanka Jha reads the ruling as confirming that deference to the CoC's commercial wisdom gives way where a plan fails statutory requirements.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "where a plan fails statutory requirements, such as the protections owed to dissenting financial creditors or mandatory regulatory approvals, the appellate tribunal can send it back",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The unasked question",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The power to revisit that the Court recognised is tied to legal defect: the binding force of an approved plan, it said, presupposes a plan that complies with the Code.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "The binding character of a plan approved by the CoC presupposes a plan that is compliant with the Code.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "It distinguished S.M. Kamal Pasha, in which the Court had described a CoC's attempt to withdraw its approval of a compliant plan as “shortsighted opportunism” rather than commercial wisdom.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "This Court termed that attempt “shortsighted opportunism” and not an exercise of commercial wisdom.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Writing in LawChakra, Priyanka Jha reports that the lenders holding 94.98 per cent of the vote sought reconsideration citing the steep haircut and the treatment of stakeholders.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "Lenders representing 94.98 percent of the voting share, who had initially backed the plan, later sought its reconsideration",
+          "note": ""
+         },
+         {
+          "source": 3,
+          "quote": "citing concerns over the steep haircut and the treatment of stakeholders.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The Court did not need to separate those commercial concerns from the legal defect, because approval had never become final and the plan had been found non-compliant.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "In the present case, the approval of the resolution plan never attained finality.",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "The binding character of a plan approved by the CoC presupposes a plan that is compliant with the Code.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "That leaves open how a tribunal should treat a request to reconsider that rests partly on a legal defect and partly on commercial regret, a mix this case came close to presenting.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "citing concerns over the steep haircut and the treatment of stakeholders.",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "This Court termed that attempt “shortsighted opportunism” and not an exercise of commercial wisdom.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The counter-reading",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "Twinstar's strongest case was that its plan, read with its clause promising payment strictly as Section 30(2)(b) requires and the NCLT's direction to pay the dissenters in cash, already gave them what the Code demands.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "and that a general undertaking of compliance cannot substitute for plan terms",
+          "note": ""
+         },
+         {
+          "source": 3,
+          "quote": "Although the NCLT had directed payment in cash instead of debentures, the NCLAT held that this amounted to modifying the resolution plan",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "On that view, sending the plan back simply reopened a commercial bargain that 95.09 per cent of the vote had approved.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 2,
+          "quote": "was approved by the CoC with a 95.09% voting share",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The Court rejected that reading: a compliance clause is no substitute for terms, and because the ₹200 crore upfront cash belonged to the financial creditors as a class, paying dissenters first necessarily changed what everyone else would receive.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "and that a general undertaking of compliance cannot substitute for plan terms",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "against liquidation value of Rs.2568.13 crores the financial creditors as a class were to receive an upfront payment of Rs. 200 crores",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "It was in substance modification of the resolution plan by the NCLT which is impermissible",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "Twinstar did win one point: the Court found that Competition Commission approval had been obtained before voting concluded, disagreeing with the NCLAT.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "It held the NCLAT wrong on CCI approval, which was obtained before voting concluded.",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "The global view",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "For foreign investors the second half of the judgment arguably matters more: foreign oil and gas assets held through Videocon's subsidiaries stay outside the parent's insolvency estate.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "held that foreign oil and gas assets held through subsidiaries are not Videocon’s assets",
+          "note": ""
+         },
+         {
+          "source": 0,
+          "quote": "(b) assets of any Indian or foreign subsidiary of the corporate debtor; and",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "The Court relied on Explanation (b) to Section 18, which excludes the assets of any Indian or foreign subsidiary of the corporate debtor.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "(b) assets of any Indian or foreign subsidiary of the corporate debtor; and",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "It also held, as Verdictum's Agatha Shukla reports, that the former promoter, having acquiesced in the process, could not later take the opposite position on those assets.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "the promoter, having acquiesced, could not approbate and reprobate",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "A foreign joint-venture partner would read this as confirmation that the Code respects the separate personality of subsidiaries, so offshore holding structures are not drawn into an Indian parent's insolvency merely because the parent owns them.",
+        "kind": "analysis",
+        "evidence": [
+         {
+          "source": 0,
+          "quote": "(b) assets of any Indian or foreign subsidiary of the corporate debtor; and",
+          "note": ""
+         },
+         {
+          "source": 1,
+          "quote": "held that foreign oil and gas assets held through subsidiaries are not Videocon’s assets",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What to watch",
+    "paragraphs": [
+     {
+      "sentences": [
+       {
+        "text": "The next step lies with the lenders, and writing in LawChakra, Priyanka Jha reads the ruling as clearing the way for them to revisit the plan.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 3,
+          "quote": "The decision also clears the way for Videocon’s lenders, who face one of the largest haircuts in Indian insolvency history, to revisit the plan.",
+          "note": ""
+         }
+        ]
+       },
+       {
+        "text": "GAIL's claim is to be dealt with by the resolution professional.",
+        "kind": "fact",
+        "evidence": [
+         {
+          "source": 1,
+          "quote": "GAIL’s claim is to be dealt with by the Resolution Professional",
+          "note": ""
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "takeaways": [
+   {
+    "text": "A plan that leaves dissenting financial creditors to be paid in six-year debentures does not provide 'payment' under Section 30(2)(b).",
+    "kind": "fact",
+    "evidence": [
+     {
+      "source": 0,
+      "quote": "The dissenting financial creditors were not carved out of this structure by any express provision for payment in money.",
+      "note": ""
+     },
+     {
+      "source": 1,
+      "quote": "including Rs. 200 crore upfront and non-convertible debentures of Rs. 2,700 crore face value redeemable over six years",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "text": "A general undertaking to comply cannot replace specific payment terms, and the NCLT cannot cure the gap by ordering cash, because that modifies the plan.",
+    "kind": "fact",
+    "evidence": [
+     {
+      "source": 1,
+      "quote": "and that a general undertaking of compliance cannot substitute for plan terms",
+      "note": ""
+     },
+     {
+      "source": 0,
+      "quote": "It was in substance modification of the resolution plan by the NCLT which is impermissible",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "text": "The CoC is not functus officio after approving a plan and may revisit it when approval is set aside on appeal.",
+    "kind": "fact",
+    "evidence": [
+     {
+      "source": 1,
+      "quote": "does not become functus officio on approving a resolution plan and can revisit its decision where the approval is set aside in a statutory appeal",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "text": "Assets of Indian or foreign subsidiaries stay outside the corporate debtor's insolvency estate.",
+    "kind": "fact",
+    "evidence": [
+     {
+      "source": 0,
+      "quote": "(b) assets of any Indian or foreign subsidiary of the corporate debtor; and",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "forCorporates": {
+   "sentences": [
+    {
+     "text": "Bidders whose plans pay creditors partly in debentures face a requirement to give dissenting financial creditors a separate, express entitlement to cash.",
+     "kind": "analysis",
+     "evidence": [
+      {
+       "source": 0,
+       "quote": "The dissenting financial creditors were not carved out of this structure by any express provision for payment in money.",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "text": "Groups holding overseas assets through subsidiaries have confirmation that those assets stay out of an Indian parent's insolvency.",
+     "kind": "analysis",
+     "evidence": [
+      {
+       "source": 0,
+       "quote": "(b) assets of any Indian or foreign subsidiary of the corporate debtor; and",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "text": "A resolution applicant's position remains open to challenge until appeals against approval are decided.",
+     "kind": "analysis",
+     "evidence": [
+      {
+       "source": 0,
+       "quote": "In the present case, the approval of the resolution plan never attained finality.",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "forStudents": {
+   "sentences": [
+    {
+     "text": "Trace how the Court carried Jaypee Kensington's rule that payment means money into a plan where debentures went to the whole creditor class.",
+     "kind": "analysis",
+     "evidence": [
+      {
+       "source": 0,
+       "quote": "The expression ‘payment’ refers only to payment of money and not to anything of its equivalent in the nature of barter.",
+       "note": ""
+      },
+      {
+       "source": 0,
+       "quote": "The dissenting financial creditors were not carved out of this structure by any express provision for payment in money.",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "text": "Note how the Court read the 2026 amendment to Section 31(2) as confirming remand while deciding the case on the earlier law.",
+     "kind": "analysis",
+     "evidence": [
+      {
+       "source": 0,
+       "quote": "confirms the legislative policy that the remedy for a defective resolution plan lies in remittance to the CoC",
+       "note": ""
+      },
+      {
+       "source": 0,
+       "quote": "Our conclusion in the present case rests on the law as it then stood.",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "text": "Compare the separate-personality reasoning under Section 18 with the promoter's argument that the overseas assets were really Videocon's.",
+     "kind": "analysis",
+     "evidence": [
+      {
+       "source": 0,
+       "quote": "(b) assets of any Indian or foreign subsidiary of the corporate debtor; and",
+       "note": ""
+      },
+      {
+       "source": 1,
+       "quote": "the promoter, having acquiesced, could not approbate and reprobate",
+       "note": ""
+      }
+     ]
+    }
+   ]
+  },
+  "statutes": [
+   "Insolvency and Bankruptcy Code, 2016, Sections 18, 30(2)(b), 31 and 61(3)",
+   "IBBI (Insolvency Resolution Process for Corporate Persons) Regulations, 2016, Regulation 38(1)(b)",
+   "Insolvency and Bankruptcy Code (Amendment) Act, 2026, proviso to Section 31(2)"
+  ],
+  "tags": [
+   "insolvency",
+   "IBC",
+   "Videocon",
+   "resolution plan",
+   "dissenting creditors",
+   "committee of creditors",
+   "NCLAT",
+   "Supreme Court"
+  ],
+  "quiz": [
+   {
+    "q": "Why did Twinstar's plan fail Section 30(2)(b)?",
+    "options": [
+     "It paid operational creditors less than liquidation value",
+     "Dissenting financial creditors were not given a separate entitlement to payment in money",
+     "It lacked Competition Commission approval",
+     "It was approved by less than 66 per cent of the vote"
+    ],
+    "answer": 1,
+    "why": "The Court found the dissenters were not carved out of the debenture structure by any express provision for payment in money.",
+    "evidence": [
+     {
+      "source": 0,
+      "quote": "The dissenting financial creditors were not carved out of this structure by any express provision for payment in money.",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "q": "On which issue did the Supreme Court disagree with the NCLAT?",
+    "options": [
+     "Whether the CoC was functus officio",
+     "Whether the NCLT could order cash payment",
+     "Whether Competition Commission approval was obtained before voting concluded",
+     "Whether the overseas oil assets belonged to Videocon"
+    ],
+    "answer": 2,
+    "why": "The Court held the NCLAT wrong on CCI approval, which had been obtained before voting concluded.",
+    "evidence": [
+     {
+      "source": 1,
+      "quote": "It held the NCLAT wrong on CCI approval, which was obtained before voting concluded.",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "q": "Which provision kept the assets of Videocon's subsidiaries out of its insolvency?",
+    "options": [
+     "Section 12A",
+     "Explanation (b) to Section 18",
+     "Section 30(4)",
+     "Regulation 38(1)(b)"
+    ],
+    "answer": 1,
+    "why": "Explanation (b) to Section 18 excludes the assets of any Indian or foreign subsidiary of the corporate debtor.",
+    "evidence": [
+     {
+      "source": 0,
+      "quote": "(b) assets of any Indian or foreign subsidiary of the corporate debtor; and",
+      "note": ""
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Twinstar Technologies Ltd v. Bank of Maharashtra & Ors., Civil Appeal No. 894 of 2022 (2026 INSC 1214), judgment",
+    "url": "https://ibbi.gov.in//uploads/order/2026-11-17-115545-7k4re-7fa2ff2a01f4c3fa9a1edd7990984744.pdf",
+    "publisher": "Supreme Court of India (published by the Insolvency and Bankruptcy Board of India)",
+    "byline": "",
+    "date": "2026-11-16"
+   },
+   {
+    "title": "CoC not functus officio on approving resolution plan; can revisit decision if approval is set aside in appeal: Supreme Court in Videocon case",
+    "url": "https://www.verdictum.in/supreme-court/twinstar-technologies-limited-v-bank-of-maharashtra-2026-insc-1214-videocon-insolvency-1625882",
+    "publisher": "Verdictum",
+    "byline": "Agatha Shukla",
+    "date": "2026-11-17"
+   },
+   {
+    "title": "Supreme Court upholds NCLAT order setting aside ₹2,962-cr Videocon resolution plan",
+    "url": "https://lawbeat.in/top-stories/supreme-court-upholds-nclat-order-setting-aside-2962-cr-videocon-resolution-plan-1652064",
+    "publisher": "LawBeat",
+    "byline": "Aishwarya Iyer",
+    "date": "2026-11-16"
+   },
+   {
+    "title": "Supreme Court upholds NCLAT power to return Videocon resolution plan to creditors, dismisses Twinstar appeals",
+    "url": "https://lawchakra.in/supreme-court/videocon-resolution-plan/",
+    "publisher": "LawChakra",
+    "byline": "Priyanka Jha",
+    "date": "2026-11-16"
+   }
+  ],
+  "significance": 7,
+  "imageId": "1201915122",
+  "verified": true,
+  "complianceOk": true
+ }
+]
