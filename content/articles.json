@@ -43922,5 +43922,3627 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:12:00+05:30"
+  },
+  {
+    "slug": "stock-exchanges-clearing-corporations-and-depositories-gift-ifsc-guide-20261213",
+    "title": "Stock exchanges, clearing corporations and depositories in GIFT IFSC: the MII regime as at December 2026",
+    "shortTitle": "MIIs in GIFT IFSC",
+    "dek": "How IFSCA recognises, owns, governs and supervises the market infrastructure institutions of GIFT City, and what changed by circular in 2025 and 2026.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Market Infrastructure Institutions) Regulations, 2021, as amended up to 1 November 2024",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Market Infrastructure Institutions) Regulations, 2021, Regulations 4, 8, 10, 14, 15, 16-19, 23, 24, 25A, 29, 31, 32, 39 and 63A",
+      "IFSCA (Market Infrastructure Institutions) (Amendment) Regulations, 2024 (Notification No. IFSCA/GN/2024/011)",
+      "Master Circular for recognised Stock Exchanges and recognised Clearing Corporations, 5 June 2026, clauses 3, 4, 29, 30 and 43, as amended on 25 November 2026",
+      "IFSCA circular on Governing Board of the MIIs, 13 October 2025",
+      "IFSCA Guidelines on critical issues for Public Interest Directors' meetings, 27 November 2026",
+      "IFSCA Guidelines on Cyber Security and Cyber Resilience for MIIs, 20 April 2026",
+      "IFSCA circular on Contribution to Settlement Guarantee Fund, 7 March 2025",
+      "Securities Contracts (Regulation) Rules, 1957, rule 19(2)(b), as amended by the Securities Contracts (Regulation) Amendment Rules, 2024"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "market infrastructure institutions",
+      "stock exchange",
+      "clearing corporation",
+      "depository",
+      "public interest directors",
+      "settlement guarantee fund",
+      "cyber security",
+      "capital markets"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA (Market Infrastructure Institutions) Regulations, 2021, as amended up to 1 November 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f316e86d&fileName=ifsca-market-infrastructure-institutions-regulations-2021-as-amended-up-to-november-01-202407112024061520.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-11-07"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Market Infrastructure Institutions) (Amendment) Regulations, 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f316dd9c&fileName=ifsca-market-infrastructure-institutions-amendment-regulations-202405112024053203.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-11-01"
+      },
+      {
+        "title": "Master Circular for recognised Stock Exchanges and recognised Clearing Corporations",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=91427247c5628a865846d173bcaf376a&fileName=Master_Circular_for_recognised_Stock_Exchanges_and_recognised_Clearing_Corporations__20260608_0611.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-06-05"
+      },
+      {
+        "title": "Amendment to the Master Circular for recognised Stock Exchanges and recognised Clearing Corporations",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc770d995c&fileName=Circular_on_Amendment_to_the_Master_Circular_for_recognised_Stock_Exchanges_and_recognised_Clearing_Corporations_20261125_0114.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-11-25"
+      },
+      {
+        "title": "Governing Board of the Market Infrastructure Institutions (MIIs)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a910091e6&fileName=Governing_Board_of_the_Market_Infrastructure_Institutions_20251013_0129.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-13"
+      },
+      {
+        "title": "Guidelines on critical issues to be discussed during the meetings of Public Interest Directors of the Market Infrastructure Institutions",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc771712f1&fileName=Guidelines_on_critical_issues_to_be_discussed_during_the_meetings_of_Public_Interest_Directors_of_the_Market_Infrastructure_Institutions_20261127_1226.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "Guidelines on Cyber Security and Cyber Resilience for Market Infrastructure Institutions (MIIs) in IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a8d614a8&fileName=Circular_Guidelines_CSCR_MIIs_20042026_20260420_0617.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-20"
+      },
+      {
+        "title": "Contribution to Settlement Guarantee Fund (SGF)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3184592&fileName=contribution-to-settlement-guarantee-fund-sgf-07032025074301.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-03-07"
+      },
+      {
+        "title": "Securities Contracts (Regulation) Amendment Rules, 2024 (G.S.R. 518(E))",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f315ffb0&fileName=securities-contracts-regulation-amendment-rules-202428082024103943.pdf&TitleName=Legal",
+        "publisher": "Ministry of Finance (Department of Economic Affairs), hosted by IFSCA",
+        "byline": "",
+        "date": "2024-08-28"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "In GIFT IFSC the market infrastructure institutions (MIIs) are the recognised stock exchanges, recognised clearing corporations and recognised depositories, which IFSCA's 2026 cyber guidelines describe, together with the bullion exchange, as systemically critical.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "comprising Stock Exchanges, Clearing Corporations, Depository and the Bullion Exchange are systemically critical",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Each must be a company incorporated in an IFSC, and no one may conduct or organise such an institution in an IFSC without recognition from the International Financial Services Centres Authority (IFSCA).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a company incorporated in an IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "depository in an IFSC unless he has obtained recognition from the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This guide covers the institutional regime for these three kinds of entity: who may set one up and own it, how it is governed, the settlement guarantee fund, what it may offer and what it reports; the bullion exchange, although named in the cyber guidelines, is outside its scope.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "comprising Stock Exchanges, Clearing Corporations, Depository and the Bullion Exchange are systemically critical",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a company incorporated in an IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The core text is the IFSCA (Market Infrastructure Institutions) Regulations, 2021, which IFSCA publishes in a consolidated version as amended up to 1 November 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "As amended up to November 01, 2024",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The latest amendment, the IFSCA (Market Infrastructure Institutions) (Amendment) Regulations, 2024 (Notification No. IFSCA/GN/2024/011), rewrote ownership, governance, staffing and product provisions discussed below.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a joint venture of market infrastructure institutions recognised in India, an IFSC or a Foreign Jurisdiction with a minimum of fifty-one per cent.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "after the words “any new category of securities”, the words “or other permitted financial products”",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 5 June 2026 IFSCA issued the Master Circular for recognised Stock Exchanges and recognised Clearing Corporations, which consolidates the circulars on those two kinds of MII and also binds broker dealers, clearing members and the depository where its terms reach them.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "hereby consolidates all the circulars pertaining to recognised Stock Exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "all Broker Dealers, Clearing Members and Depository are also required to ensure compliance",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That Master Circular was amended on 25 November 2026 to give market makers extra time for delivery.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "permit market makers for specified products to fulfil their delivery obligations within an additional period of up to two working days after expiry of the applicable settlement cycle",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Four other IFSCA circulars also bear on MIIs: Governing Board of the MIIs (13 October 2025), Guidelines on critical issues for Public Interest Directors' meetings (27 November 2026), the Cyber Security and Cyber Resilience Guidelines for MIIs (20 April 2026) and Contribution to Settlement Guarantee Fund (7 March 2025); the Master Circular supersedes the first and last so far as they concern exchanges and clearing corporations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Every Public Interest Director shall mandatorily attend the meetings of the Public Interest Directors",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "These Guidelines shall come into effect from April 01, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "the contribution of a Clearing Corporation to its SGF shall be considered as part of its net worth",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Sub: Governing Board of the Market Infrastructure Institutions (MIIs)",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "to the extent they pertain to recognised Stock Exchanges and recognised Clearing Corporations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For companies listing on an IFSC exchange, the Securities Contracts (Regulation) Amendment Rules, 2024 read the listing rules' references to twenty-five per cent as ten per cent, irrespective of the company's post-issue capital.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "an applicant company desirous of getting its securities listed on a recognised stock exchange in an International Financial Service Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "shall be construed as reference to “ten per cent.”, irrespective of the post issue capital of such company",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and recognition",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under Regulation 8(1) an applicant for a stock exchange or clearing corporation must be a demutualised company limited by shares.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "company limited by shares; (b) the applicant is demutualised",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A stock exchange must also show, under Regulation 8(2), screen-based trading and real-time surveillance, and a clearing corporation, under Regulation 8(3), a settlement procedure with netting, novation and a settlement guarantee.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "online surveillance capability which monitors prices, volumes and positions",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "including netting, novation and guarantee for settlement of trades",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Recognition may be permanent or for a fixed period of at least one year, under Regulation 10 and clause 3.1 of the Master Circular.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall be permanent or for such period not less than one year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where it is time-limited, the Master Circular requires the renewal application at least three months before expiry.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "at least three months prior to the expiry of the recognition",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the 2024 amendments let a joint venture of MIIs anchor any of the three types, a new venture can be promoted by more than one existing exchange or depository group.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a joint venture of market infrastructure institutions recognised in India, an IFSC or a Foreign Jurisdiction with a minimum of fifty-one per cent.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: net worth, ownership and fit and proper",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 14 requires every MII to keep net worth of at least USD 3 million at all times.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "net worth of at least USD 3 million at all times",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a stock exchange or depository, net worth is computed from paid-up equity capital plus free reserves, less specified deductions, while a clearing corporation's net worth is the value of its liquid assets.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "means the aggregate value of paid up equity share capital plus free reserves",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "'net worth of a clearing corporation' means the aggregate value of its liquid assets",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's March 2025 circular added that a clearing corporation's own contribution to its settlement guarantee fund counts towards that net worth.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "the contribution of a Clearing Corporation to its SGF shall be considered as part of its net worth",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Ownership is built around an anchor: a stock exchange must be at least 26% held by a stock exchange recognised in India or a Foreign Jurisdiction, or at least 51% held by a joint venture of MIIs.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a stock exchange recognised in India or a Foreign Jurisdiction with a minimum of twenty-six per cent.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "a joint venture of market infrastructure institutions recognised in India, an IFSC or a Foreign Jurisdiction with a minimum of fifty-one per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A clearing corporation's 26% anchor may be a stock exchange or clearing corporation, and a depository's must be a depository, under Regulations 17 and 18.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a stock exchange or a clearing corporation recognised in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a depository recognised in India or a Foreign Jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Any other person is capped at 25% of paid-up equity, acting alone or in concert.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "acquire or hold more than twenty-five per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under Regulation 19, anyone reaching 10% or more needs IFSCA's prior approval and must have no conflict of interest.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall not have any conflict of interest and obtain prior approval",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 23 requires directors, key management personnel and shareholders to be fit and proper at all times.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shareholders are fit and proper persons, at all times",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Governance: board, public interest directors and key personnel",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under Regulation 24(2) the board's public interest directors (PIDs) may not be fewer than its non-independent directors, a term introduced by the 2024 amendments.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "number of public interest directors shall not be less than the number of",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the words “non-independent director” shall be substituted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A PID may serve at most three terms across MIIs, to age seventy-five, and a managing director at most ten years, to age sixty-five.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a public interest director may be appointed for a maximum of three terms across recognised market infrastructure institutions",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for a maximum period of ten years, subject to maximum age limit of sixty five years",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The October 2025 circular requires the board to include at least one PID with the requisite qualification and experience in each of several specified areas.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Governing Board shall consist of at least one PID having the requisite qualification and experience in each of the areas of",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Nomination and Remuneration Committee identifies at least two candidates for each PID vacancy; IFSCA may select one of those shortlisted or, if it is not satisfied, nominate a PID itself, and no shareholder approval is needed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Nomination and Remuneration Committee (NRC) shall identify at least two candidates for each vacancy of a PID",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The Authority may select one of the shortlisted candidates for appointment as PID on the Governing Board of the MII.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "for appointment of PIDs, the MIIs shall not be required to obtain approval of its shareholders",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the Authority itself may nominate a person as a PID on the Governing Board of the MII",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The 2024 amendments also made the Nomination and Remuneration Committee responsible for key management personnel pay and required a chief risk officer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The Nomination and Remuneration Committee shall determine the compensation of key management personnel",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "shall appoint a chief risk officer",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Settlement guarantee fund and permitted products",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 31 requires each clearing corporation to keep a settlement guarantee fund whose corpus is the higher of the monthly stress-test requirement and USD 1 million.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "stress test value or USD 1 million, whichever is higher",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Master Circular bars any exposure against the fund.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "No exposure shall be permitted against the SGF",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also sets a default waterfall that generally starts with the defaulting member's own money, draws on the clearing corporation's contribution of at least 25% of the fund before the rest of the fund is shared pro rata, and ends with a pro-rata haircut to payouts.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Monies of defaulting member (including defaulting member’s primary contribution to SGF(s)",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "to the extent of at least 25% of SGF",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Any remaining loss to be covered by way of pro-rata haircut to payouts",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Since 2024 Regulation 29 requires IFSCA's prior approval before an exchange or clearing corporation introduces, or offers settlement services to, any new category of securities or other permitted financial products.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "after the words “any new category of securities”, the words “or other permitted financial products”",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Master Circular separately requires prior approval for every new derivative product.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "prior approval of IFSCA before introducing any derivative product",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Trading may not exceed 23 hours 30 minutes a day, with settlement at least once a day.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "23 hours and 30 minutes in a day, and settlement shall be done at least once a day",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Master Circular collects the periodic filings, including the half-yearly PID report within 60 days of the period's end.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "within 60 days from the end of reporting",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2026 cyber guidelines require incidents to be notified to IFSCA and CERT-In within 6 hours, permit cyber security audits only by CERT-In empanelled auditors, and require the audit report within 120 days of the financial year's end.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "shall be notified to IFSCA and CERT-In within 6 hours of noticing/ detecting such incidents",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "The MIIs shall engage only CERT-In empanelled Information Security (IS) auditor",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "submitted to IFSCA by the MIIs within 120 days from the end of the financial year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They also require an annual risk assessment that includes post-quantum risks.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "conduct a risk assessment (including post-quantum risks) of the IT environment of their organization on an annual basis",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2024 amendments cut the record-keeping period in Regulation 39(1) from twenty years to eight.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for the word “twenty”, the word “eight”",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "27 November 2026: the PID guidelines set the agenda for PIDs' meetings and half-yearly reports, including reliance on the parent entity and risks arising from artificial intelligence and machine learning.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "to review and rationalize the reliance of the Market Infrastructure Institutions on the parent entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "risks arising from the use of emerging technologies such as artificial intelligence (AI) and machine learning (ML)",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall be prepared for each half-year, namely, April to September and October to March",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Attendance at those meetings is mandatory, and the report goes directly to IFSCA whether or not it is first placed before the board.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Every Public Interest Director shall mandatorily attend the meetings of the Public Interest Directors",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall not be a prerequisite for, or otherwise affect the obligation of the Public Interest Directors to submit the report directly to the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "25 November 2026: market makers in products the clearing corporation specifies in consultation with IFSCA may complete delivery up to two working days after the settlement cycle.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "permit market makers for specified products to fulfil their delivery obligations within an additional period of up to two working days after expiry of the applicable settlement cycle",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the term ‘specified’ means specified by the recognised Clearing Corporation in consultation with the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "5 June 2026: the Master Circular consolidated the stock exchange and clearing corporation circulars.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "hereby consolidates all the circulars pertaining to recognised Stock Exchange",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "20 April 2026: IFSCA issued the cyber guidelines for MIIs, which state that they come into effect from 1 April 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "These Guidelines shall come into effect from April 01, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "13 October 2025: the governing board circular set PID qualifications, selection and review.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Governing Board shall consist of at least one PID having the requisite qualification and experience in each of the areas of",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "The Nomination and Remuneration Committee (NRC) shall identify at least two candidates for each vacancy of a PID",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "7 March 2025: the SGF circular counted a clearing corporation's contribution towards its net worth.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "the contribution of a Clearing Corporation to its SGF shall be considered as part of its net worth",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Master Circular supersedes earlier circulars, including the October 2025 board circular, only to the extent they pertain to stock exchanges and clearing corporations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "to the extent they pertain to recognised Stock Exchanges and recognised Clearing Corporations",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Governing Board of the Market October 13, IFSCA/CMD-DMIIT/PID- 15 Infrastructure Institutions 2025 MII/2025-26/001",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On that wording the October 2025 board circular, which by its subject covers all MIIs, is not superseded so far as it concerns the depository, although the Master Circular also asks the depository to comply where applicable; the texts do not say how the two fit together.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "to the extent they pertain to recognised Stock Exchanges and recognised Clearing Corporations",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "all Broker Dealers, Clearing Members and Depository are also required to ensure compliance",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Sub: Governing Board of the Market Infrastructure Institutions (MIIs)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Master Circular restates the 2025 SGF clarification that a clearing corporation's contribution forms part of its net worth.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "its SGF shall form part of its net worth",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same contribution therefore counts towards the USD 3 million net worth floor and is drawn on early in the waterfall, while the later step using the clearing corporation's other resources excludes USD 3 million; the texts do not say how a draw on the contribution bears on the floor.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "the contribution of a Clearing Corporation to its SGF shall be considered as part of its net worth",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "to the extent of at least 25% of SGF",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "net worth of at least USD 3 million at all times",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Resources of the Clearing Corporation (excluding USD 3 million",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The regulations have not been amended since November 2024; all change in 2025-26 has come through circulars, so the operative detail is spread across at least six instruments.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "As amended up to November 01, 2024",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "hereby consolidates all the circulars pertaining to recognised Stock Exchange",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The texts leave open which products the market-maker relief covers and on what conditions, since both are left to the clearing corporation and IFSCA to specify.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the term ‘specified’ means specified by the recognised Clearing Corporation in consultation with the Authority",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a group weighing an MII in GIFT City, the entry ticket is less the USD 3 million net worth than the anchor rule: without an existing recognised exchange, clearing corporation or depository holding 26%, or a joint venture of MIIs holding 51%, the ownership test cannot be met.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "net worth of at least USD 3 million at all times",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a stock exchange recognised in India or a Foreign Jurisdiction with a minimum of twenty-six per cent.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "a joint venture of market infrastructure institutions recognised in India, an IFSC or a Foreign Jurisdiction with a minimum of fifty-one per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Governance is designed to sit partly outside shareholder control: IFSCA chooses PIDs from the board's shortlist, PIDs report to IFSCA directly, and their 2026 agenda asks how far the MII leans on its parent.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Authority may select one of the shortlisted candidates for appointment as PID on the Governing Board of the MII.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall not be a prerequisite for, or otherwise affect the obligation of the Public Interest Directors to submit the report directly to the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "to review and rationalize the reliance of the Market Infrastructure Institutions on the parent entity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a subsidiary of an established exchange group, that last point reaches into day-to-day operations, because technology infrastructure and critical operational functions are what the guidelines name for PIDs to review and rationalise.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "to review and rationalize the reliance of the Market Infrastructure Institutions on the parent entity, particularly in relation to technology infrastructure, critical operational functions",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The relief is real but narrow: a ten per cent threshold for IFSC listings and extra delivery time for market makers widen the market the MIIs serve rather than easing the MIIs' own obligations.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "shall be construed as reference to “ten per cent.”, irrespective of the post issue capital of such company",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "permit market makers for specified products to fulfil their delivery obligations within an additional period of up to two working days after expiry of the applicable settlement cycle",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Stock exchanges, clearing corporations and depositories in GIFT IFSC need IFSCA recognition and must be IFSC-incorporated companies.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "a company incorporated in an IFSC",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Each needs USD 3 million net worth at all times and an anchor shareholder: a recognised exchange, clearing corporation or depository with 26% or a joint venture of MIIs with 51%; others are capped at 25%.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "net worth of at least USD 3 million at all times",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "a stock exchange recognised in India or a Foreign Jurisdiction with a minimum of twenty-six per cent.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "acquire or hold more than twenty-five per cent.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "PIDs may not be fewer than non-independent directors, IFSCA may select them from a shortlist of at least two, and the November 2026 guidelines confirm that their half-yearly reports go directly to IFSCA.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "number of public interest directors shall not be less than the number of",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "The Authority may select one of the shortlisted candidates for appointment as PID on the Governing Board of the MII.",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "shall not be a prerequisite for, or otherwise affect the obligation of the Public Interest Directors to submit the report directly to the Authority",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A clearing corporation's settlement guarantee fund must hold at least USD 1 million or the stress-test amount if higher, with no exposure permitted against it.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "stress test value or USD 1 million, whichever is higher",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "No exposure shall be permitted against the SGF",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The MII Regulations stand as amended up to 1 November 2024; 2025-26 changes came by circular.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "As amended up to November 01, 2024",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "hereby consolidates all the circulars pertaining to recognised Stock Exchange",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Ownership of a GIFT IFSC exchange, clearing corporation or depository is open mainly to existing market infrastructure groups, with financial investors limited to stakes of no more than 25% and subject to approval from 10%.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "a stock exchange recognised in India or a Foreign Jurisdiction with a minimum of twenty-six per cent.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "acquire or hold more than twenty-five per cent.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "shall not have any conflict of interest and obtain prior approval",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Product launches, including every new derivative, depend on IFSCA's prior approval, which sets the pace at which an exchange can widen its offering.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "after the words “any new category of securities”, the words “or other permitted financial products”",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "prior approval of IFSCA before introducing any derivative product",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Cyber obligations are now prescriptive, with a six-hour incident report and audits by CERT-In empanelled auditors.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 6,
+              "quote": "shall be notified to IFSCA and CERT-In within 6 hours of noticing/ detecting such incidents",
+              "note": ""
+            },
+            {
+              "source": 6,
+              "quote": "The MIIs shall engage only CERT-In empanelled Information Security (IS) auditor",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The regime shows a regulator using circulars under its regulations to build out governance detail, so the 2021 regulations alone no longer state the full law.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "hereby consolidates all the circulars pertaining to recognised Stock Exchange",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "As amended up to November 01, 2024",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare the anchor-shareholder model with the demutualisation requirement: ownership is concentrated in market institutions, while control is checked by public interest directors and IFSCA.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "company limited by shares; (b) the applicant is demutualised",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "number of public interest directors shall not be less than the number of",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum net worth must a recognised MII in GIFT IFSC keep at all times?",
+        "options": [
+          "USD 1 million",
+          "USD 3 million",
+          "USD 5 million",
+          "USD 10 million"
+        ],
+        "answer": 1,
+        "why": "Regulation 14 sets net worth of at least USD 3 million at all times.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "net worth of at least USD 3 million at all times",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Who may be the 51% shareholder of a recognised stock exchange in GIFT IFSC?",
+        "options": [
+          "Any foreign bank",
+          "A joint venture of market infrastructure institutions",
+          "A broker dealer in the IFSC",
+          "Any listed company"
+        ],
+        "answer": 1,
+        "why": "Since 2024 the alternative to a 26% stock exchange anchor is a joint venture of MIIs holding at least 51%.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "a joint venture of market infrastructure institutions recognised in India, an IFSC or a Foreign Jurisdiction with a minimum of fifty-one per cent.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Within what time must an MII notify a cyber security incident to IFSCA and CERT-In?",
+        "options": [
+          "6 hours",
+          "24 hours",
+          "3 days",
+          "30 days"
+        ],
+        "answer": 0,
+        "why": "The April 2026 guidelines require notification within 6 hours of noticing or detecting the incident.",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "shall be notified to IFSCA and CERT-In within 6 hours of noticing/ detecting such incidents",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "513623228",
+      "alt": "Rows of servers in a data centre glowing with blue lights",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:30.835Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:10:00+05:30"
+  },
+  {
+    "slug": "listing-securities-on-gift-ifsc-exchanges-guide-20261213",
+    "title": "Listing securities on the GIFT IFSC exchanges: IPOs, SPACs, depository receipts, debt and the 2026 frameworks",
+    "shortTitle": "Listing on GIFT IFSC exchanges",
+    "dek": "A guide to the IFSCA (Listing) Regulations, 2024 as amended up to 14 October 2025, and the circulars on rights issues, preferential issues and QIPs, convertible bonds, transition bonds and ISINs.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Listing) Regulations, 2024, as amended up to 14 October 2025",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Listing) Regulations, 2024, Regulations 3, 4, 6, 8, 9, 14, 16, 20, 40, 41, 42, 48, 54, 57, 59, 72, 76, 78, 79, 87, 96 and 106",
+      "IFSCA (Listing) (Amendment) Regulations, 2025",
+      "IFSCA Framework for rights issue (22 April 2026)",
+      "IFSCA Framework for preferential issues and QIP (22 April 2026)",
+      "IFSCA Framework for Transition Bonds (29 July 2025)"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "listing",
+      "IPO",
+      "SPAC",
+      "depository receipts",
+      "debt securities",
+      "transition bonds",
+      "QIP",
+      "ISIN"
+    ],
+    "sources": [
+      {
+        "title": "IFSCA (Listing) Regulations, 2024, as amended up to October 14, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a912979f0&fileName=IFSCA__Listing__Regulaions_2024_as_amended_up_to_October_14_2025_20251028_0106.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-28"
+      },
+      {
+        "title": "IFSCA (Listing) (Amendment) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a91157a70&fileName=IFSCA__Listing___Amendment__Regulations__2025_20251017_0533.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-17"
+      },
+      {
+        "title": "Circular: Framework for rights issue under the IFSCA (Listing) Regulations, 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a8ddff35&fileName=Framework_for_rights_issue_under_the_IFSCA__Listing__Regulations__2024_20260422_0605.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-22"
+      },
+      {
+        "title": "Circular: Framework for preferential issues and QIP under the IFSCA (Listing) Regulations 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a8de0b46&fileName=Framework_for_preferential_issues_and_QIP_under_the_IFSCA__Listing__Regulations_2024_20260422_0607.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-22"
+      },
+      {
+        "title": "Circular: Clarification on the listing of convertible debt securities on recognised stock exchanges in the IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=21626bde60601ef44a0ed02201d5a43b&fileName=Circular__Clarification_on_the_listing_of_convertible_debt_securities_20250918_0124.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-09-18"
+      },
+      {
+        "title": "Circular: Framework for Transition Bonds",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=21626bde60601ef44a0ed022015b43b6&fileName=Circular_on_Framework_for_Transition_Bonds_290725__1__20250729_0655.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-07-29"
+      },
+      {
+        "title": "Circular: Directions for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=36ff47aaeb9222f627d166fe869786d1&fileName=Directions_for_obtaining_ISINs_from_a_recognised_depository_in_IFSC_20260206_0530.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-02-06"
+      },
+      {
+        "title": "Circular: Extension of timeline for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999453321&fileName=Circular___Extension_of_timeline_for_ISIN_transfer___final_20260825_0503.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-25"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The International Financial Services Centres Authority (Listing) Regulations, 2024 (the Listing Regulations) are the rulebook for admitting securities to the recognised stock exchanges in GIFT IFSC: shares and convertible securities, debt securities, depository receipts and other financial products that IFSCA permits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the regulatory framework for listing of specified securities, debt securities, depository receipts and other permitted financial products on recognised stock exchanges in the IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 4 applies them to initial public offers (IPOs), including those by special purpose acquisition companies (SPACs), to secondary listings, and to further capital raising by a listed entity through rights issues, preferential issues and qualified institutions placements (QIPs).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "by a Special Purpose Acquisition Company",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Regulation 57 of the Listing Regulations enables a listed entity to make preferential issues or qualified institutions placement (QIP)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "listed in a jurisdiction outside IFSC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under Regulation 6(1)(a) the issuer may be incorporated or set up in an IFSC, in India or in a 'Foreign Jurisdiction', as defined in Regulation 3(1)(n).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in India or in a Foreign Jurisdiction",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The regime thus serves foreign companies, Indian and IFSC companies, and companies already listed elsewhere that want a second venue.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in India or in a Foreign Jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "listed in a jurisdiction outside IFSC",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The base text is the Listing Regulations, 2024, which IFSCA publishes in a consolidated version marked as amended up to 14 October 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "As amended up to 14th October",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That consolidation incorporates the IFSCA (Listing) (Amendment) Regulations, 2025, published in the Gazette of India on 14 October 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "International Financial Services Centres Authority (Listing) (Amendment) Regulations, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "NEW DELHI, TUESDAY, OCTOBER 14, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "In sub-regulation (8) of regulation 16 of the principal regulations, for the words “one hundred and thirty five”, the words “one hundred and eighty” shall be substituted.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Lawthal's check of IFSCA's regulations listing on 13 December 2026 found no later amending regulations.",
+                "kind": "assumption",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "As amended up to 14th October",
+                    "note": "Lawthal check of the IFSCA regulations listing, 13 December 2026"
+                  },
+                  {
+                    "source": 1,
+                    "quote": "International Financial Services Centres Authority (Listing) (Amendment) Regulations, 2025",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 57 leaves rights issues, preferential issues and QIPs to requirements the Authority specifies, and two circulars of 22 April 2026 now supply them: a framework for rights issues and a framework for preferential issues and QIPs.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "enables a listed entity to make rights issues",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Regulation 57 of the Listing Regulations enables a listed entity to make preferential issues or qualified institutions placement (QIP)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular of 18 September 2025 settles how convertible bonds list, and the Framework for Transition Bonds of 29 July 2025 adds a new ESG label for debt.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "has received representations seeking clarification regarding listing of convertible debt securities",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the Authority hereby labels the “Transition Bonds” as ESG-labelled debt securities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two circulars, of 6 February 2026 and 25 August 2026, decide which depository IFSC units must use when they obtain International Securities Identification Numbers (ISINs).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "shall obtain ISINs from a depository recognised by the IFSCA",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "it has been decided to extend the above-mentioned timeline to December 31, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a public Indian company listing its equity shares, Regulation 6(1) also brings in the rules it names, the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024; that direct-listing route is the subject of a separate Lawthal guide.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(Listing of equity shares in permissible jurisdictions) Rules, 2024",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and routes to listing",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Every listed security must be denominated in a specified foreign currency (Regulation 8), and Regulation 6(2) excludes an issuer if it, or any of its promoters, controlling shareholders or directors, is debarred from accessing the capital market, a wilful defaulter or a fugitive economic offender.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "denominated in a specified foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "debarred from accessing the capital market",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an IPO, Regulation 9 sets alternative financial tests, including operating revenue of at least USD 20 million or a post-issue market capitalisation of at least USD 25 million, beside a pre-tax profit test and any other criterion IFSCA specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "of at least USD twenty million",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "at least USD twenty five million",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A company already listed outside the IFSC may take a secondary listing without a public offer (Regulation 41) or list through a public offer, cross-referring to a recent prospectus for initial disclosures (Regulation 42).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "listed in a jurisdiction outside IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "by providing references to a recent prospectus",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 40 also allows specified securities to be listed without a public offer, but only in the manner the Authority specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "without making public offer in the manner",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An issue of depository receipts under Chapter VIII must be at least USD 700,000 (Regulation 59).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not less than USD seven hundred thousand",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Debt securities follow their own listing route in Chapter IX, and since 18 September 2025 that route also applies to foreign currency convertible bonds and similar instruments until they convert.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the procedure, manner, and conditions specified for the listing of debt securities in the Listing Regulations shall mutatis mutandis apply to convertible debt securities",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "in the nature of foreign currency convertible bonds (FCCBs) or similar instruments, until their conversion",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For an IPO, the lead managers file a draft offer document with IFSCA; where the issue exceeds USD 50 million it is hosted for public comment for seven working days and IFSCA may issue observations, while a smaller issue skips the comment window (Regulation 14).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "is USD fifty million or below",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "for seven working days, inviting comments from public",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "An issuer incorporated in India, including in an IFSC, follows the minimum public offer and public shareholding norms of the Securities Contracts (Regulation) Rules, 1957 (Regulation 20(1)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "under the Securities Contracts (Regulation) Rules, 1957",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An issuer incorporated outside India must offer at least ten per cent of post-issue capital to the public and keep public shareholding at that level on a continuous basis (Regulation 20(2)).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "post issue capital on a continuous basis",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A SPAC IPO must be at least USD 50 million (Regulation 48), its proceeds sit in an escrow account controlled by an independent custodian, and the business combination must close within the disclosed deadline, which cannot exceed 36 months from listing (Regulation 54).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "size not less than USD fifty million",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "controlled by an independent custodian",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall not exceed thirty six months",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Debt issuers need a rating from at least one credit rating agency registered with IFSCA (Regulation 72(1)), and ESG-labelled bonds add an independent external reviewer under Regulation 76(3), a condition the Transition Bonds framework adopts.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "credit rating agency registered with the Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "in accordance with the conditions mentioned in regulation 76(3) of the Listing Regulations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A transition bond must finance activities classified as 'transition' under a listed taxonomy or technology roadmap, and the issuer must have a credible entity-level transition plan with targets covering Scope 1 and Scope 2 emissions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "classified as “transition” under any of the following taxonomies/technology roadmaps",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "An issuer shall have a credible transition plan at the entity level.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "targets for reduction of GHG emissions, specifically covering Scope 1 and Scope 2 emissions",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "In a rights issue, the letter of offer carries Regulation 38 disclosures, the price is fixed before the record date, entitlements trade on the exchange through a registered broker dealer, and the issue stays open at least seven days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "as specified under regulation 38 of the Listing Regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The issuer shall decide the issue price before determining the record date.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "platform of the recognised stock exchanges through a registered broker dealer",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A preferential issue goes to selected persons on a private placement basis at a price set from a valuation report, and convertibles issued this way may run for up to 18 months, against 60 months for a QIP.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "to any select person or group of persons on a private placement basis",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Pricing shall be determined pursuant to the valuation report",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "sixty (60) months from the date of allotment, in case of a QIP",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A QIP needs a lead manager registered with IFSCA and a placement document stating that no public offer is made.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "investment bankers registered with the Authority as lead manager(s)",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "that no offer is being made to the public or to any other category of investors",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An entity whose specified securities have a primary listing on an IFSC exchange must disclose material or price-sensitive information immediately, which Regulation 87 defines as promptly and not later than twenty-four hours.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not later than twenty four hours",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Half-yearly financial statements go to the exchange immediately after board approval and in any event within 45 days of the end of the half year (Regulation 96(2), as substituted in 2025).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "but in any event not later than forty five days after the end of first half year",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An issuer with a secondary listing must release all its disclosures in English to the IFSC exchange at the same time as it releases them at home (Regulation 106).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "release all disclosures in English",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Issuers of green, social, sustainability and transition bonds report on the use of proceeds under Regulation 78(1), and transition bond issuers must also report annually on their transition plan until the bonds are redeemed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "The issuer shall make continuous disclosures in accordance with the regulation 78 (1) of the Listing Regulations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "at least on an annual basis, until the redemption proceeds of the Transition Bond are paid to the investors",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "During a rights issue, the issuer may make no further issue of specified securities until listing or refund unless the letter of offer discloses it, and an issuer that withdraws after announcing the record date cannot apply to list any of its specified securities for six months.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "An issuer shall not undertake any further issue of specified securities in any manner",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "it shall not be eligible to make an application for listing",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 25 August 2026 IFSCA extended to 31 December 2026 the deadline for IFSC units holding ISINs from Indian domestic depositories to obtain new ISINs from an IFSCA-recognised depository, with the depository's compliance report now due by 31 January 2027.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "it has been decided to extend the above-mentioned timeline to December 31, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "stands extended to January 31, 2027",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The February 2026 direction noted that several IFSC units still used domestic depositories, and it leaves debt issuers free to use international central securities depositories.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "several Units in the IFSC continue to obtain ISINs and hold their securities with the domestic depositories in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "an issuer may continue to avail the services of International Central Securities Depositories for issuance and listing of debt securities",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The two April 2026 frameworks apply only to entities listed solely on IFSC exchanges, and the rights framework adds that where the home jurisdiction's law directly conflicts with it, the home law prevails.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall apply to listed entities whose specified securities are listed solely on the recognised stock exchange(s) in the IFSC",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the applicable laws of the home jurisdiction of the issuer shall prevail",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The October 2025 amendment let offer-document financials be up to 180 days old instead of 135, and extended the allotment and refund deadline for IPOs, SPAC offers and depository receipt offers from five to eight working days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for the words “one hundred and thirty five”, the words “one hundred and eighty” shall be substituted",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for the word “five”, the word “eight” shall be substituted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The September 2025 convertible bond clarification applies to existing as well as proposed issuances and requires the offer document to state whether the shares issued on conversion are listed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall apply to all the existing and proposed issuances of convertible debt securities",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the listing status of the equity shares being issued upon conversion of such convertible debt securities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Transition Bonds framework of July 2025 treats transition bonds as ESG-labelled debt, a market IFSCA put at about USD 15.43 billion, or 25 per cent of listed debt, at 30 June 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "the Authority hereby labels the “Transition Bonds” as ESG-labelled debt securities",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "as on June 30, 2025 around USD 15.43 Bn of ESG-labelled debt securities, accounting for approximately 25% of the total USD 65.1 Bn debt securities",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Listing Regulations work as a frame: listing without a public offer under Regulation 40, and further issues by listed entities under Regulation 57, wait on requirements the Authority specifies.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "without making public offer in the manner",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "enables a listed entity to make rights issues",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The April 2026 circulars fill the Regulation 57 gap only for entities listed solely in the IFSC; for an issuer with a secondary listing neither framework applies, and no IFSC framework for its rights issues, preferential issues or QIPs appears among the instruments reviewed.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall not apply to the issuers with secondary listing",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall not apply to issuers with secondary listing on such recognised stock exchange(s)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The rights framework's conflict rule, harmonious compliance first and home law prevailing only on a direct conflict, anticipates foreign-incorporated issuers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "comply harmoniously with both sets of requirements",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the applicable laws of the home jurisdiction of the issuer shall prevail",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 79, as amended up to 14 October 2025, still points to the Fund Management Regulations of 2022 for listing funds, while the 2026 preferential issue and QIP framework cites the Fund Management Regulations of 2025, so the two instruments cite different fund rulebooks.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "IFSCA (Fund Management) Regulations, 2022",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "accredited investor other than individual as specified under the International Financial Services Centres Authority (Fund Management) Regulations, 2025",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The public shareholding rule splits by place of incorporation, so an IFSC-incorporated company follows the domestic Indian rules while a foreign company carries a flat ten per cent continuing floor.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "under the Securities Contracts (Regulation) Rules, 1957",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "post issue capital on a continuous basis",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For an issuer weighing GIFT IFSC, the regime offers a foreign-currency listing with alternative entry tests and, for issues up to USD 50 million, no public-comment stage.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "of at least USD twenty million",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "is USD fifty million or below",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "denominated in a specified foreign currency",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The trade-off is that two flexible routes, listing without an offer under Regulation 40 and follow-on raising after a secondary listing, still turn on requirements that none of the instruments reviewed for this guide supplies.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "without making public offer in the manner",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall not apply to issuers with secondary listing on such recognised stock exchange(s)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For debt, convertible bonds now share the debt-securities route, and transition bonds extend the ESG label to financing for activities classified as 'transition', widening a segment that already made up about a quarter of listed debt.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the procedure, manner, and conditions specified for the listing of debt securities in the Listing Regulations shall mutatis mutandis apply to convertible debt securities",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "classified as “transition” under any of the following taxonomies/technology roadmaps",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "as on June 30, 2025 around USD 15.43 Bn of ESG-labelled debt securities, accounting for approximately 25% of the total USD 65.1 Bn debt securities",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "The IFSCA (Listing) Regulations, 2024, as amended up to 14 October 2025, govern listing of shares, debt securities, depository receipts and other permitted products on the GIFT IFSC exchanges.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "As amended up to 14th October",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "the regulatory framework for listing of specified securities, debt securities, depository receipts and other permitted financial products on recognised stock exchanges in the IFSC",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Foreign-incorporated issuers must keep at least ten per cent public shareholding continuously; Indian and IFSC companies follow the Securities Contracts (Regulation) Rules, 1957.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "post issue capital on a continuous basis",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "under the Securities Contracts (Regulation) Rules, 1957",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Frameworks of 22 April 2026 govern rights issues, preferential issues and QIPs, but only for entities listed solely in the IFSC.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "shall apply to listed entities whose specified securities are listed solely on the recognised stock exchange(s) in the IFSC",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "Regulation 57 of the Listing Regulations enables a listed entity to make preferential issues or qualified institutions placement (QIP)",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Convertible bonds list on the debt-securities route, and transition bonds are now an ESG label with their own plan and reporting conditions.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "the procedure, manner, and conditions specified for the listing of debt securities in the Listing Regulations shall mutatis mutandis apply to convertible debt securities",
+            "note": ""
+          },
+          {
+            "source": 5,
+            "quote": "the Authority hereby labels the “Transition Bonds” as ESG-labelled debt securities",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "IFSC units holding ISINs from Indian domestic depositories must move to an IFSCA-recognised depository by 31 December 2026.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "shall obtain ISINs from a depository recognised by the IFSCA",
+            "note": ""
+          },
+          {
+            "source": 7,
+            "quote": "it has been decided to extend the above-mentioned timeline to December 31, 2026",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A foreign company considering an IFSC IPO must pass one of the alternative Regulation 9 tests, such as USD 20 million in operating revenue or USD 25 million in post-issue market capitalisation, and keep a ten per cent free float continuously.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "of at least USD twenty million",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "at least USD twenty five million",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "post issue capital on a continuous basis",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "A company already listed abroad can add an IFSC listing without an offer, but its later rights issues and placements fall outside the 2026 IFSC frameworks.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "listed in a jurisdiction outside IFSC",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "shall not apply to issuers with secondary listing on such recognised stock exchange(s)",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Bond issuers face an IFSCA-registered rating requirement, and transition bond issuers take on entity-level plan and annual reporting duties that run until redemption.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "credit rating agency registered with the Authority",
+              "note": ""
+            },
+            {
+              "source": 5,
+              "quote": "at least on an annual basis, until the redemption proceeds of the Transition Bond are paid to the investors",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The Listing Regulations show a regulator writing a short framework and filling it through circulars, as the 2026 rights and QIP frameworks issued under Regulation 57 show.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "enables a listed entity to make rights issues",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "Regulation 57 of the Listing Regulations enables a listed entity to make preferential issues or qualified institutions placement (QIP)",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare how Regulation 20 splits minimum public shareholding between Indian and foreign issuers with how the rights framework resolves conflicts with home-country law.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "post issue capital on a continuous basis",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "the applicable laws of the home jurisdiction of the issuer shall prevail",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum public shareholding must a company incorporated outside India keep after an IFSC IPO?",
+        "options": [
+          "Twenty-five per cent",
+          "Ten per cent of post-issue capital on a continuous basis",
+          "Whatever the Securities Contracts (Regulation) Rules, 1957 require",
+          "None"
+        ],
+        "answer": 1,
+        "why": "Regulation 20(2) sets a ten per cent continuing floor for foreign-incorporated issuers.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "post issue capital on a continuous basis",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "To which issuers do the April 2026 rights issue and preferential/QIP frameworks apply?",
+        "options": [
+          "All issuers listed in the IFSC",
+          "Only issuers with a secondary listing",
+          "Only entities whose specified securities are listed solely on IFSC exchanges",
+          "Only debt issuers"
+        ],
+        "answer": 2,
+        "why": "Both circulars apply to entities listed solely on IFSC exchanges and not to secondary listings.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "shall not apply to the issuers with secondary listing",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "By when must IFSC units that obtained ISINs from Indian domestic depositories obtain new ISINs from an IFSCA-recognised depository?",
+        "options": [
+          "31 August 2026",
+          "30 September 2026",
+          "31 December 2026",
+          "31 January 2027"
+        ],
+        "answer": 2,
+        "why": "The August 2026 circular extended the original 31 August 2026 deadline to 31 December 2026.",
+        "evidence": [
+          {
+            "source": 7,
+            "quote": "it has been decided to extend the above-mentioned timeline to December 31, 2026",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "1201915122",
+      "alt": "A white calculator and a magnifying glass on black",
+      "focus": "45% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:30.989Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:11:00+05:30"
+  },
+  {
+    "slug": "direct-listing-of-indian-companies-at-gift-ifsc-guide-20261213",
+    "title": "Direct listing of Indian companies on GIFT IFSC exchanges: the law as at 13 December 2026",
+    "shortTitle": "Direct listing at GIFT IFSC",
+    "dek": "How the Companies Act rules, the FEMA direct listing scheme and IFSCA's Listing Regulations let Indian public companies list in GIFT IFSC, and what the November 2026 amendment changed.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "Companies (Listing of equity instruments in permissible jurisdictions) Rules, 2024, as amended by the Amendment Rules, 2026 (G.S.R. 968(E), 3 November 2026)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "Companies Act, 2013, Section 23(3)",
+      "Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024, rules 2, 3, 4 and 5, First and Second Schedules",
+      "Companies (Listing of equity instruments in permissible jurisdictions) Amendment Rules, 2026, rules 2 to 7",
+      "Foreign Exchange Management (Non-debt Instruments) Rules, 2019, rules 2(aaa) and 34, Schedule XI paragraphs 1 to 6",
+      "IFSCA (Listing) Regulations, 2024, as amended up to 14 October 2025, Regulations 6, 8, 9, 13, 14, 18, 20, 29, 86, 87, 96 and 131",
+      "IFSCA (Listing) (Amendment) Regulations, 2025"
+    ],
+    "tags": [
+      "GIFT IFSC",
+      "direct listing",
+      "IFSCA",
+      "Companies Act",
+      "LEAP-1",
+      "NDI Rules",
+      "listing regulations",
+      "equity instruments",
+      "capital markets"
+    ],
+    "sources": [
+      {
+        "title": "The Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024 (G.S.R. 61(E))",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f312b1e5&fileName=the-companies-listing-of-equity-shares-in-permissible-jurisdictions-rules-202424012024061147.pdf&TitleName=Legal",
+        "publisher": "Ministry of Corporate Affairs (copy published by IFSCA)",
+        "byline": "",
+        "date": "2024-01-24"
+      },
+      {
+        "title": "The Companies (Listing of equity instruments in permissible jurisdictions) Amendment Rules, 2026 (G.S.R. 968(E))",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2d1fc5f&fileName=The_Companies__Listing_of_Equity_Instruments_in_Permissible_Jurisdictions__Amendment_Rules_2026_20261106_1101.pdf&TitleName=Legal",
+        "publisher": "Ministry of Corporate Affairs (copy published by IFSCA)",
+        "byline": "",
+        "date": "2026-11-03"
+      },
+      {
+        "title": "Foreign Exchange Management (Non-debt Instruments) Amendment Rules, 2024: Direct Listing of Equity Shares of Companies Incorporated in India on International Exchanges Scheme (S.O. 332(E))",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f312a343&fileName=foreign-exchange-management-nondebt-instruments-amendment-rules-2024-24012024061058.pdf&TitleName=Legal",
+        "publisher": "Ministry of Finance, Department of Economic Affairs (copy published by IFSCA)",
+        "byline": "",
+        "date": "2024-01-24"
+      },
+      {
+        "title": "FAQs issued by Central Government of India on Direct Listing Scheme",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f312b3e1&fileName=faqs-issued-by-central-government-of-india-on-direct-listing-scheme24012024061356.pdf&TitleName=Legal",
+        "publisher": "Government of India (copy published by IFSCA)",
+        "byline": "",
+        "date": "2024-01-24"
+      },
+      {
+        "title": "IFSCA (Listing) Regulations, 2024, as amended up to October 14, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a912979f0&fileName=IFSCA__Listing__Regulaions_2024_as_amended_up_to_October_14_2025_20251028_0106.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-28"
+      },
+      {
+        "title": "Circular: Framework for preferential issues and QIP under the IFSCA (Listing) Regulations 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d575554ec59b09e7fde503d3a8de0b46&fileName=Framework_for_preferential_issues_and_QIP_under_the_IFSCA__Listing__Regulations_2024_20260422_0607.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-04-22"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Listing) (Amendment) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a91157a70&fileName=IFSCA__Listing___Amendment__Regulations__2025_20251017_0533.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-13"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The direct listing regime lets a public company incorporated in India list its securities on a stock exchange in GIFT IFSC, something Indian companies could not do before January 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Indian companies were not allowed to issue or list equity shares abroad.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A domestic listing is not a precondition, although a company may list at home as well.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "not mandatory for an unlisted company intending to list on international exchanges to also list on domestic exchanges",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "also intends to get its equity shares listed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The legal base is Section 23(3) of the Companies Act, 2013, inserted by the Companies (Amendment) Act, 2020.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Section 23(3) was inserted in the Companies Act, 2013",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The only permissible jurisdiction named is the IFSC in India, and the only permitted exchanges are India International Exchange and NSE International Exchange.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "International Financial Services India International Exchange, NSE",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "only two exchanges namely, India International Exchange and NSE International Exchange",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Private companies are outside the regime.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Private companies are not eligible under the scheme",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Central Government's FAQs present the IFSC as a market for raising capital in foreign currency, and only non-residents may hold the listed shares, so the market is offshore in substance even though the exchange sits in India.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the international market at IFSC for raising capital in foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "permissible holder is not a person resident in India.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Three rulebooks interlock, each from a different rule-maker.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "criteria provided under Schedule XI of the Foreign Exchange Management (Non-debt Instruments) Rules, 2019 and the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Ministry of Corporate Affairs made the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024 by G.S.R. 61(E) on 24 January 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "G.S.R. 61(E).— In exercise of the powers conferred",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They were amended by the Companies (Listing of equity instruments in permissible jurisdictions) Amendment Rules, 2026, notified on 3 November 2026 as G.S.R. 968(E), which replace the word “shares” with “instruments” throughout the principal rules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Listing of equity instruments in permissible jurisdictions) Amendment Rules, 2026.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "New Delhi, the 3rd November, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for the word “shares”, wherever it occurs, the word “instruments’ shall be substituted.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Department of Economic Affairs in the Ministry of Finance inserted the Direct Listing Scheme as Schedule XI, with a new rule 34, into the Foreign Exchange Management (Non-debt Instruments) Rules, 2019 by S.O. 332(E) of 24 January 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "S.O. 332(E).—In exercise of the powers",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "A permissible holder may purchase or sell equity shares",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's Listing Regulations, 2024, in the consolidated text as amended up to 14 October 2025, govern the offer and continuing disclosure; Regulation 131 superseded the 2021 Issuance and Listing of Securities Regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "[As amended up to 14th October, 2025]",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Regulations, 2021 shall stand superseded.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs of 24 January 2024 still point to those superseded 2021 regulations, so they are a guide to policy rather than to the current IFSC rulebook.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "including the IFSCA (Issuance and Listing of Securities) Regulations, 2021",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Regulations, 2021 shall stand superseded.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility: who may list",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Rule 3 as first made covered unlisted public companies and covered listed public companies only so far as SEBI or IFSCA regulations or directions allow.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "listed public companies, so far as they are in accordance with regulations framed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Rule 4(1) lets an unlisted public company with no partly paid-up shares, not caught by rule 5, issue for listing, and an offer for sale by existing holders counts as an issue.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "which has no partly paid-up shares,",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "offer for sale of equity shares by existing shareholders",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Rule 5 excludes section 8 companies and Nidhis, companies limited by guarantee that have share capital, and companies with outstanding public deposits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "registered under section 8 or declared as Nidhi",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "is a company limited by guarantee and also having share capital;",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "has any outstanding deposits accepted from the public",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also excludes companies with a negative net worth, companies in default to banks or other secured creditors, and companies that have applied for winding-up or insolvency resolution.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "has a negative net worth;",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "has defaulted in payment of dues to any bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "has made any application for winding-up",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Schedule XI adds that the company, its promoters, promoter group, directors and selling shareholders may not be debarred from the capital market.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "not debarred from accessing the capital market",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Neither the company nor its promoters or directors may be a wilful defaulter or fugitive economic offender, and the company may not be under inspection or investigation under the Companies Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "is not a wilful defaulter;",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "is a fugitive economic offender.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "not under inspection or investigation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Unlisted companies follow the Ministry of Corporate Affairs' norms, while the FAQs recorded in January 2024 that SEBI was still preparing operational guidelines for listed companies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "norms notified by the Ministry of Corporate Affairs",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "SEBI is in the process of issuing the operational guidelines for listed public Indian companies.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 6(1) of the Listing Regulations then requires a public Indian company to meet both the Schedule XI and the Companies Act eligibility criteria.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "criteria provided under Schedule XI of the Foreign Exchange Management (Non-debt Instruments) Rules, 2019 and the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: holders, caps and price",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The shares are to be in dematerialised form and rank pari passu with shares listed in India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall be in dematerialised form and rank pari passu",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Issues and offers are subject to the FDI prohibited activities and sectoral caps in paragraphs 2 and 3 of Schedule I, with prior Government approval where that applies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "subject to prohibited activities, and sectoral caps prescribed",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "prior Government approval, wherever applicable, shall be obtained.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Shares listed abroad count towards the company's foreign holding.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "will be counted towards the foreign holding of the company.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under Explanation 1 to paragraph 2, a permissible holder is not a person resident in India, and the FAQs confirm that a resident may not invest or trade in these shares on an international exchange.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "permissible holder is not a person resident in India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Person resident in India is not allowed to invest or trade",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A holder who is a citizen of a country sharing a land border with India may hold the shares only with the Central Government's approval, and every permissible holder buys and sells within the foreign portfolio investment limit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shares land border with India,",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "only with the approval of the Central Government.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "subject to limit specified for foreign portfolio investment",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On an unlisted company's initial listing, the price comes from book building on the exchange and may not be below fair market value under FEMA rules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "determined by a book- building process",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall not be less than the fair market value",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 18 of the Listing Regulations carries these Schedule XI pricing rules into the IFSC offer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall also comply with the requirements prescribed under schedule XI",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The IFSC offer and the Registrar filing",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under Regulation 9 an IPO issuer needs operating revenue of at least USD 20 million, pre-tax profit of at least USD 1 million, or post-issue market capitalisation of at least USD 25 million.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "of at least USD twenty million",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "of at least USD one million",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "market capitalization of at least USD twenty five million;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The exchange grants or refuses in-principle approval within fifteen days of a complete application.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "reject the application within fifteen days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For issues above USD 50 million the draft is open for public comment for seven working days, and IFSCA may issue observations within twenty-one working days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "for seven working days, inviting comments from public;",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "on the draft offer document within twenty-one working days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The securities are denominated in a specified foreign currency, Indian-incorporated issuers follow the domestic minimum public offer and shareholding norms, and the pre-issue holdings of promoters and controlling shareholders are locked up for 180 days from allotment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "denominated in a specified foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "minimum offer and allotment to public",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "locked-up for a period of one hundred and eighty days",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under rule 4(4), the company files the prospectus with the Registrar in e-Form LEAP-1 within seven days after it is finalised and filed with the exchange.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "file the prospectus in e-Form LEAP-1",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "seven days after the same has been finalised",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs describe this MCA-21 filing as being for record purposes.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "filed in the MCA-21 Registry electronically for record purposes.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Rule 4(5) requires a company, once listed, to prepare its financial statements under Indian Accounting Standards, in addition to any other standard required for statements filed with the securities regulator concerned.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the company shall comply with Indian Accounting Standards",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in addition to any other accounting standard,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Paragraph 4(1) of Schedule XI keeps the company bound by the extant laws on issuing equity shares, including the Scheme itself, and lets it make arrangements with Indian and foreign depositories; paragraph 5 lets only the permissible holder direct the votes, directly or through a custodian.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "compliance with extant laws relating to issuance of equity shares",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "necessary arrangements with Indian Depository and Foreign Depository.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "exercised directly by the permissible holder",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under Chapter XII of the Listing Regulations, disclosable events and information go to the exchange promptly and within twenty-four hours, and audited annual financial statements within three months of the year end.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "immediately make disclosure to the recognised stock exchange(s)",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "promptly but not later than twenty four hours.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "three months of the end of financial year.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The listed entity appoints a qualified company secretary as its compliance officer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "a qualified company secretary as the compliance officer",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2026 Amendment Rules, dated 3 November 2026, widen what may be listed by defining equity instruments as equity shares, convertible debentures and preference shares issued by an Indian company.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "New Delhi, the 3rd November, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "“equity instruments” means equity shares, convertible debentures, preference shares issued by an Indian Company;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Public companies in the IFSC leave rule 3(a), and a new rule 3(c) covers unlisted IFSC public companies so far as they comply with the IFSCA Act and its regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "other than public companies in the International Financial Services Centres jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "in so far as they are in accordance with the provisions of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A company with a negative net worth may now list if it undertakes to allot at least 75 per cent of the net offer to qualified institutional buyers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a company having a negative net worth shall be eligible",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "undertakes to allot at least seventy-five per cent.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "of the net offer to qualified institutional buyers in accordance with the regulations framed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The wait after curing a creditor default falls from two years to more than six months, a filing default bars listing only while it is uncured, and Form LEAP-1 is replaced.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the words, “more than six months” shall be substituted;",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the words “and such default has not been made good” shall be inserted;",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for Form LEAP – 1, the following form shall be substituted,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 22 April 2026 IFSCA issued a framework for preferential issues and QIPs under Regulation 57, limited to entities listed solely in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Regulation 57 of the Listing Regulations enables a listed entity to make preferential issues or qualified institutions placement (QIP)",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "listed entities whose specified securities are listed solely on the recognised stock exchange(s) in the IFSC,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Listing (Amendment) Regulations, 2025, dated 13 October 2025, extended the time for allotment and refunds from five to eight working days, let financial information in an offer document be up to 180 days old instead of 135, and substituted Regulation 96(2) so that half-yearly financial statements are due within forty-five days of the half-year end.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "Gandhinagar, the 13th October, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "for the word “five”, the word “eight” shall be substituted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "for the words “one hundred and thirty five”, the words “one hundred and eighty” shall be substituted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "not later than forty five days after the end of first half year.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Companies Act rules now speak of equity instruments, but rule 34 and Schedule XI, in the text IFSCA publishes and with no later amendment in IFSCA's listings, speak of equity shares; the texts read do not say on what footing a permissible holder would hold a directly listed convertible debenture or preference share.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "“equity instruments” means equity shares, convertible debentures, preference shares issued by an Indian Company;",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "A permissible holder may purchase or sell equity shares",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The blanket substitution of “instruments” for “shares” also reaches phrases such as partly paid-up shares in rule 4(1), and the amendment does not say how they now read.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for the word “shares”, wherever it occurs, the word “instruments’ shall be substituted.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "which has no partly paid-up shares,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The negative-net-worth route depends on QIB rules framed by the market regulator, yet the QIB definition located in IFSCA's texts sits in the April 2026 circular, which applies only to entities listed solely in the IFSC and counts non-individual accredited investors; which definition governs an allotment under the proviso is not stated in the texts read.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "of the net offer to qualified institutional buyers in accordance with the regulations framed",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "listed entities whose specified securities are listed solely on the recognised stock exchange(s) in the IFSC,",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "accredited investor other than individual as specified",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2026 notification says the principal rules were last amended by G.S.R. 443(E) of 3 July 2025; that notification is not in IFSCA's listings and was not read, so this guide says nothing about its content.",
+                "kind": "assumption",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "lastly amended vide notification G.S.R. 443(E), dated the 3rd July, 2025.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For an unlisted Indian company, the regime offers a foreign-currency listing without changing its corporate form, at the cost of meeting three rulebooks at once.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the international market at IFSC for raising capital in foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "criteria provided under Schedule XI of the Foreign Exchange Management (Non-debt Instruments) Rules, 2019 and the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2026 changes admit companies with a negative net worth, subject to the QIB allotment, and widen the instrument menu, so the route is now open to issuers the 2024 text kept out.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "a company having a negative net worth shall be eligible",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "“equity instruments” means equity shares, convertible debentures, preference shares issued by an Indian Company;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because residents are excluded and listed shares count towards foreign holding, the IFSC float uses the same sectoral headroom as any existing foreign investment.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "permissible holder is not a person resident in India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "will be counted towards the foreign holding of the company.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall not exceed the limit on foreign holding",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Only public companies may list directly in GIFT IFSC; private companies, section 8 companies, Nidhis and several other classes are excluded.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "Private companies are not eligible under the scheme",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "registered under section 8 or declared as Nidhi",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since November 2026, convertible debentures and preference shares sit alongside equity shares as listable equity instruments.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "“equity instruments” means equity shares, convertible debentures, preference shares issued by an Indian Company;",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Only non-residents may hold the listed shares, within FDI sectoral caps and the foreign portfolio investment limit.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "permissible holder is not a person resident in India.",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "subject to limit specified for foreign portfolio investment",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The prospectus goes to the Registrar in e-Form LEAP-1 within seven days of being finalised and filed with the exchange.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "seven days after the same has been finalised",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A company with a negative net worth may list if at least 75 per cent of the net offer goes to qualified institutional buyers.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "undertakes to allot at least seventy-five per cent.",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "of the net offer to qualified institutional buyers in accordance with the regulations framed",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "An unlisted Indian public company can raise foreign currency in GIFT IFSC without a domestic listing, but it then carries Companies Act, FEMA and IFSCA obligations together.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "not mandatory for an unlisted company intending to list on international exchanges to also list on domestic exchanges",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "compliance with extant laws relating to issuance of equity shares",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The shorter wait after a cured default and the negative-net-worth route admit issuers that the 2024 rules excluded.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "the words, “more than six months” shall be substituted;",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "a company having a negative net worth shall be eligible",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Promoters and selling holders face their own eligibility tests, so an offer for sale depends on their records as well as the company's.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "not debarred from accessing the capital market",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Trace how Section 23(3) of the Companies Act, Schedule XI of the Non-debt Instruments Rules and Regulation 6 of the Listing Regulations hand off to one another.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "Section 23(3) was inserted in the Companies Act, 2013",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "criteria provided under Schedule XI of the Foreign Exchange Management (Non-debt Instruments) Rules, 2019 and the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare the 2024 and 2026 versions of rule 5 to see how the eligibility bars were relaxed.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "the words, “more than six months” shall be substituted;",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "a period of two years had lapsed since the date of making good the default;",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Under the 2026 Amendment Rules, which securities are “equity instruments”?",
+        "options": [
+          "Equity shares only",
+          "Equity shares, convertible debentures and preference shares",
+          "Equity shares and depository receipts",
+          "Any security approved by IFSCA"
+        ],
+        "answer": 1,
+        "why": "New rule 2(1)(ba) defines equity instruments as equity shares, convertible debentures and preference shares issued by an Indian company.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "“equity instruments” means equity shares, convertible debentures, preference shares issued by an Indian Company;",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "When must the unlisted public company file its prospectus with the Registrar in e-Form LEAP-1?",
+        "options": [
+          "Thirty days after listing",
+          "Within seven days after it is finalised and filed with the exchange",
+          "Before filing with the exchange",
+          "Within fifteen working days after the quarter"
+        ],
+        "answer": 1,
+        "why": "Rule 4(4) sets seven days after the prospectus is finalised and filed in the permitted exchange.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "seven days after the same has been finalised",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Who may hold equity shares of an Indian company listed directly on an IFSC exchange?",
+        "options": [
+          "Any investor, resident or not",
+          "Only Indian mutual funds",
+          "Only persons not resident in India",
+          "Only qualified institutional buyers"
+        ],
+        "answer": 2,
+        "why": "Explanation 1 to paragraph 2 of Schedule XI says a permissible holder is not a person resident in India.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "permissible holder is not a person resident in India.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "377453326",
+      "alt": "A glass office tower at night with warm light glowing on each floor",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:31.140Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:12:00+05:30"
   }
 ]
