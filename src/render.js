@@ -112,6 +112,10 @@ let SEAL = "";
 export const setSeal = (v) => { SEAL = String(v || ""); };
 let PUBLISHER = "";
 export const setPublisher = (v) => { PUBLISHER = String(v || ""); };
+// Grievances by WhatsApp: the reader's own WhatsApp opens a chat with the Grievance Officer, message pre-filled.
+let GRIEVANCE = { wa: "", email: "", site: "" };
+export const setGrievance = (v) => { GRIEVANCE = { wa: String(v?.wa || "").replace(/\D/g, ""), email: String(v?.email || ""), site: String(v?.site || "") }; };
+export const waLink = (text) => GRIEVANCE.wa ? `https://wa.me/${GRIEVANCE.wa}?text=${encodeURIComponent(text)}` : "";
 // Topics, for the topic name on each card.
 let TOPIC_LIST = [];
 export const setTopics = (v) => { TOPIC_LIST = Array.isArray(v) ? v : []; };
@@ -283,6 +287,7 @@ export function renderArticle(a, sec, ctx) {
       ${quiz}
       <h2>Sources</h2>
       <ol class="sources">${a.sources.map((s, i) => `<li id="src-${i + 1}">${s.publisher ? `<b>${esc(s.publisher)}</b>${s.byline ? `, ${esc(s.byline)}` : ""}${s.date ? ` · ${esc(s.date)}` : ""}<br>` : ""}<a href="${esc(s.url)}" rel="noopener nofollow" target="_blank">${esc(s.title)}</a></li>`).join("")}</ol>
+      ${GRIEVANCE.wa ? `<p class="report">Something wrong in this piece? <a class="wa-btn" href="${esc(waLink(`Grievance about ${GRIEVANCE.site}/a/${a.slug}.html ("${a.title}")\n\nWhat is wrong:\n`))}" target="_blank" rel="noopener noreferrer">Report on WhatsApp</a>${GRIEVANCE.email ? ` or email <a href="mailto:${esc(GRIEVANCE.email)}">${esc(GRIEVANCE.email)}</a>` : ""}. <a href="${ctx.page("grievance")}">Grievance policy</a></p>` : ""}
       ${series}
       <p class="fine">This analysis is for information and education. It is not legal advice and is not a substitute for the official text of the judgment, order or notification. Spotted an error? See our <a href="${ctx.page("corrections")}">corrections policy</a>.</p>
     </div>

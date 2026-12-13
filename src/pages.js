@@ -37,7 +37,9 @@ ${p.publisherName ? `<p>${cfg.name} is founded and published by ${p.publisherNam
 <p>${cfg.name} does not solicit legal work and does not advertise the services of any advocate.</p>` },
     grievance: { title: "Grievance redressal", body: `
 <p>If you have a grievance about any content on ${cfg.name}, including a concern about accuracy, privacy, a reporting restriction or a court order, please contact our Grievance Officer.</p>
-<dl class="kv"><dt>Grievance Officer</dt><dd>${g.name}</dd><dt>Email</dt><dd>${g.email}</dd><dt>Telephone</dt><dd>${g.phone}</dd><dt>Address</dt><dd>${p.address}</dd></dl>
+${p.grievanceWhatsApp ? `<p><a class="wa-btn wa-big" href="https://wa.me/${String(p.grievanceWhatsApp).replace(/\D/g, "")}?text=${encodeURIComponent(`Grievance about content on ${cfg.name} (${cfg.siteUrl})\n\nLink to the piece:\n\nWhat is wrong:\n\nMy name:`)}" target="_blank" rel="noopener noreferrer">Lodge a grievance on WhatsApp</a></p>
+<p class="soft">This opens WhatsApp with a message to our Grievance Officer. Add the link to the piece and what is wrong with it, and press send. You can also write to the email address below.</p>` : ""}
+<dl class="kv"><dt>Grievance Officer</dt><dd>${g.name}</dd><dt>Email</dt><dd>${g.email}</dd><dt>Telephone and WhatsApp</dt><dd>${g.phone}</dd><dt>Address</dt><dd>${p.address}</dd></dl>
 <p>We acknowledge every grievance within 24 hours and aim to resolve it within 15 days, in line with the timelines under the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021. Where a court order or a lawful direction requires content to be removed or modified, we act on it promptly.</p>
 <p>Every message to this address receives an automatic acknowledgement with a reference number. Each grievance is analysed with the help of an AI system against the piece concerned, the Code of Ethics and this site's editorial policy, and the decision is taken by the publisher. If no decision has been taken by the thirteenth day, the piece concerned is withdrawn as a precaution while it is reviewed.</p>` },
     corrections: { title: "Corrections", body: `

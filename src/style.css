@@ -506,3 +506,12 @@ html.js .qz-nojs{display:none}html:not(.js) .qz-opts{display:none}
 .sheet .clip{transform:none;filter:none;margin:4px 0 0}
 .sheet .clip .paper{-webkit-mask:none;mask:none;box-shadow:0 1px 3px #0002;border-radius:4px}
 @media(prefers-reduced-motion:reduce){.sheet,.sheet-panel,.minibar{transition:none}}
+
+/* Grievances by WhatsApp */
+.wa-btn{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#06301a!important;font:600 13px var(--sans);letter-spacing:.04em;text-transform:uppercase;text-decoration:none!important;border-radius:22px;padding:9px 16px;min-height:44px}
+.wa-btn::before{content:"";width:16px;height:16px;border-radius:50%;background:#06301a;-webkit-mask:radial-gradient(circle at 50% 50%,transparent 4px,#000 4.5px);mask:radial-gradient(circle at 50% 50%,transparent 4px,#000 4.5px)}
+.wa-btn:hover{background:#1ebe5b}
+.wa-big{font-size:15px;padding:12px 22px}
+.report{margin-top:28px;padding-top:18px;border-top:1px solid var(--faint);font:15px/1.7 var(--sans)}
+.report .wa-btn{margin:0 4px}
+@media print{.report,.wa-btn{display:none}}

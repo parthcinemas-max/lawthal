@@ -9,6 +9,7 @@
   const INTERVAL = 7000;        // ms each piece stays open before the next card opens
   const MAX_CARDS = 10;
   R.setSeal(CFG.seal); R.setPublisher(CFG.publisher?.publisherName); R.setTopics(CFG.topics);
+  R.setGrievance({ wa: CFG.publisher?.grievanceWhatsApp, email: CFG.publisher?.grievanceOfficer?.email, site: (CFG.siteUrl || location.origin).replace(/\/$/, "") });
   const secOf = (a) => SECTIONS.find((s) => s.id === a.section);
   const href = (a) => `#${a.slug}`;
   const page = (id) => `#${id}`;

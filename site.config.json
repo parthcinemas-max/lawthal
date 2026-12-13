@@ -72,7 +72,8 @@
       "phone": "+91 94266 24372"
     },
     "contactEmail": "contact@lawthal.com",
-    "publisherName": "Parth Joshi"
+    "publisherName": "Parth Joshi",
+    "grievanceWhatsApp": "919426624372"
   },
   "ai": {
     "note": "The site publishes deep analysis only, never news. Haiku screens for decided developments, Opus researches the primary document and the law around it and fact-checks, Sonnet writes. Writing and fact-checking run through the Batch API at half price. Budget is enforced from real usage; see scripts/lib/budget.mjs.",

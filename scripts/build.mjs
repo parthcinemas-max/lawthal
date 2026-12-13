@@ -42,6 +42,7 @@ const renderLib = read("src/render.js").replace(/^export \{[^}]*\};?\s*$/m, "").
 const jsonForScript = (v) => JSON.stringify(v).replace(/</g, "\\u003c");
 const { esc } = R;
 R.setSeal(CONFIG.seal); R.setPublisher(CONFIG.publisher?.publisherName); R.setTopics(CONFIG.topics);
+R.setGrievance({ wa: CONFIG.publisher?.grievanceWhatsApp, email: CONFIG.publisher?.grievanceOfficer?.email, site: CONFIG.siteUrl.replace(/\/$/, "") });
 // Fonts are served from this site (copied from the @fontsource packages), never from a third party,
 // so a reader's browser contacts no one but us. Latin and Latin Extended subsets (the latter has ₹).
 const FONT_FILES = [["inter", ["400", "500", "600"]], ["roboto-condensed", ["500", "700"]], ["source-serif-4", ["400", "600", "700", "400-italic"]]];
@@ -83,7 +84,7 @@ ${topBar()}
 <main id="main"></main>
 ${footer()}
 <script id="data" type="application/json">${jsonForScript({ config: CONFIG, articles: embed, pages })}</script>
-<script>const R = (() => { ${renderLib}; return { esc, longDate, pad2, setSeal, setPublisher, setTopics, mainTopic, renderTimed, renderShelf, renderCard, renderArticle, topicsOf, actOf, followBtn, claimsOf, textOf }; })();</script>
+<script>const R = (() => { ${renderLib}; return { esc, longDate, pad2, setSeal, setPublisher, setGrievance, waLink, setTopics, mainTopic, renderTimed, renderShelf, renderCard, renderArticle, topicsOf, actOf, followBtn, claimsOf, textOf }; })();</script>
 <script>${read("src/app.js")}</script>
 </body>
 </html>`;
