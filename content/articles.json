@@ -1219,6 +1219,1253 @@
     "publishAt": "2026-12-14T06:00:00+05:30"
   },
   {
+    "title": "Supreme Court: a DRT may execute its recovery certificate against property outside its local limits",
+    "shortTitle": "DRT execution reach",
+    "dek": "Reading 'may' in Section 19(23) of the Recovery of Debts and Bankruptcy Act as a judicial discretion, the Court settled a High Court split and required reasoned orders before out-of-area coercive steps.",
+    "eventDate": "2026-11-27",
+    "dateLabel": "Judgment",
+    "court": "Supreme Court of India",
+    "bench": "Justice Pamidighantam Sri Narasimha and Justice Alok Aradhe (judgment by Aradhe J)",
+    "citation": "Asst. General Manager, State Bank of India v. S. Loganathan & Ors., 2026 INSC 1287, Civil Appeal arising out of S.L.P. (C) No. 38284 of 2025 (judgment of 27 November 2026)",
+    "section": "supreme-court",
+    "audience": "india",
+    "format": "Deep dive",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 27 November 2026 a bench of Justices Pamidighantam Sri Narasimha and Alok Aradhe of the Supreme Court allowed the State Bank of India's appeal in Asst. General Manager, State Bank of India v. S. Loganathan & Ors., 2026 INSC 1287, and set aside a judgment of the Madras High Court.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Supreme Court on Friday (November 27) held",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Justice Pamidighantam Sri Narasimha and Justice Alok Aradhe set aside the Madras High Court's decision",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "allowing the State Bank of India's appeal",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court held that a Debts Recovery Tribunal which has issued a recovery certificate has authority to execute it against property outside its own local limits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "has the authority to execute the same in relation to properties situated outside its local limits",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It read Section 19(23) of the Recovery of Debts and Bankruptcy Act, 1993 as giving the Tribunal a discretion either to keep the execution or to send the certificate to another Tribunal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "gives the tribunal discretion to either retain execution or transmit the certificate",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In doing so it approved the Gujarat and Bombay High Courts and disapproved the contrary view of the Delhi, Punjab and Haryana, and Calcutta High Courts.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Court approved the view of the Gujarat and Bombay High Courts",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "disapproved the contrary view of the Delhi, Punjab and Haryana, and Calcutta High Courts",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The dispute concerned two mortgaged properties in Tiruchirappalli district, which lies within the jurisdiction of the Madurai Tribunal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "two properties at K. Sathanur Village, Tiruchirappalli, which fall within the jurisdiction of DRT, Madurai",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The bank's application was filed at Madurai and moved to Chennai at the borrower's request, after he alleged bias, and the Chennai Tribunal issued the recovery certificate on 7 January 2022.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "filed before DRT Madurai but transferred to Chennai at the borrower's request",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "On the Borrower's allegations of bias, the proceedings were transferred to DRT-III, Chennai.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "issued Recovery Certificate No. 14 of 2022 on January 7, 2022",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The High Court let the Chennai adjudication stand but directed that the certificate be sent to Madurai for execution.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "but directed that the certificate be transmitted to DRT Madurai for execution",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Supreme Court restored the recovery proceedings, including the attachment of 13 January 2023, and asked that execution be completed, preferably within six months.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "restored the recovery proceedings, including the attachment order dated January 13, 2023",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "preferably within six months from the date of receipt",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court began with procedure: the Code of Civil Procedure does not apply to execution under the 1993 Act so as to restrict the Tribunal's powers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "do not apply to execution proceedings under the 1993 Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It then kept two questions apart, where a claim may be adjudicated and how far a certificate may be executed, and refused to let the second be answered by the civil-court rule that the High Court had applied.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "two distinct stages under the 1993 Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "but directed that the certificate be transmitted to DRT Madurai for execution",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "do not apply to execution proceedings under the 1993 Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 19(1), which fixes where a bank may sue, deliberately leaves out the location of the mortgaged property.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "There is a conscious omission of the situs of the mortgaged property",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A certificate may therefore relate to property inside or outside the issuing Tribunal's limits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "relate to properties of the defendant situated within or outside the territorial limits",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The logic of this step is that the forum for the claim never depended on where the land lies, so the forum for execution cannot be tied to the land by implication alone.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "There is a conscious omission of the situs of the mortgaged property",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "relate to properties of the defendant situated within or outside the territorial limits",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On the text of Section 19(23), the Court relied on a contrast inside the provision: the main part says the issuing Tribunal may send copies of the certificate for execution, while the proviso says a receiving Tribunal shall return it if it lacks jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "it may send the copies of the certificate of recovery for execution",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "it shall return the same to the Tribunal which has issued it",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Parliament had used “may” in the main part of Section 19(23), but “shall” in its proviso",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "As Shilpa Soman reports for LiveLawBiz, the Court found that the proviso places no matching duty on the issuing Tribunal to transmit, and that the Act attaches no consequence to a failure to transmit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "It does not impose a corresponding obligation on the issuing tribunal to transmit the certificate.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the Act does not prescribe any consequence for non-transmission",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court read 'property' in the provision as including 'properties', so that it is engaged whenever any item covered by the certificate lies outside the issuing Tribunal's limits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The word “property” in Section 19(23) includes “properties”",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "attracted whenever any property covered by the certificate is situated outside those limits",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The holding is not a licence for the bank to pick the executing forum.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "not an option on the certificate holder or the Recovery Officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "cannot be exercised by the certificate holder by the mere filing of an affidavit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The discretion is a judicial one, exercised by the Presiding Officer; it is not an option for the certificate holder or the Recovery Officer, and a bank cannot exercise it by filing an affidavit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "not an option on the certificate holder or the Recovery Officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "exercised by the tribunal's Presiding Officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "cannot be exercised by the certificate holder by the mere filing of an affidavit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Writing in Verdictum, Agatha Shukla notes that the discretion has to be exercised through a reasoned order on a five-point test and safeguards.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "must be exercised by a reasoned order on the five-point test and safeguards",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Court traced the competing view to the Code of Civil Procedure, observing that decisions treating transmission as mandatory rested mainly on Section 39(4) of the Code and on Mohit Bhargava.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "rest substantially on Section 39(4) of the Code and on Mohit Bhargava",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 39(4) of the Code later set that older conflict at rest, and the Law Commission's 144th Report recorded that some High Courts had read 'may' in Section 39 as permitting execution beyond a court's limits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set at rest by sub-section (4) of Section 39",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "had been read by some High Courts as permitting such execution",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court inferred that where Parliament wanted a territorial restriction on execution under the Code it enacted one, and that it enacted none in the 1993 Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Where Parliament intended a territorial restriction on execution under the Code, it enacted one expressly.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This is the most consequential move in the judgment: the same permissive word that once divided courts under the Code was settled there by legislation, and the absence of a matching amendment in the 1993 Act is read as a deliberate choice.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "had been read by some High Courts as permitting such execution",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Where Parliament intended a territorial restriction on execution under the Code, it enacted one expressly.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Writing in LiveLaw, Yash Mittal describes the ruling as resolving divergent High Court opinions on the point.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The aforesaid ruling clarified divergent High Court opinions on the issue",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For lenders, the gain is the possibility of a single executing authority where securities are spread across states.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "has the authority to execute the same in relation to properties situated outside its local limits",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "can effectively execute the certificate with appropriate local assistance",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The structured test asks whether the issuing Tribunal's Recovery Officer can execute effectively with local assistance, which keeps distant property within reach without a second Tribunal.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "can effectively execute the certificate with appropriate local assistance",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Agatha Shukla records in Verdictum the bank's submission that the borrower had filed about 49 applications and appeals and stalled recovery for sixteen years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the Borrower had filed about 49 applications and appeals and stalled recovery for sixteen years",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The cost of that flexibility falls largely on borrowers and third parties.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "contest attachment, valuation, possession and sale before a distant forum",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "such appeal shall not be entertained by the Tribunal unless such person has deposited with the Tribunal fifty per cent. of the amount of debt due",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court itself recognised that debtors and others might have to contest attachment, valuation, possession and sale before a distant forum.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "contest attachment, valuation, possession and sale before a distant forum",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Distance also bears on the borrower's remedy, since an appeal against a Recovery Officer's order lies under Section 30 within thirty days and Section 30A bars it unless half the debt due is first deposited.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "any person aggrieved by an order of the Recovery Officer made under this Act may, within thirty days",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "such appeal shall not be entertained by the Tribunal unless such person has deposited with the Tribunal fifty per cent. of the amount of debt due",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read together, a borrower facing out-of-area execution may have to litigate at the creditor's chosen forum and pay to do so, which helps explain why the Court made the forum decision a judicial one instead of leaving it to the bank.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "such appeal shall not be entertained by the Tribunal unless such person has deposited with the Tribunal fifty per cent. of the amount of debt due",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the choice would, in practice, rest with the certificate holder",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "contest attachment, valuation, possession and sale before a distant forum",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The first consequence is procedural: every Tribunal now faces a distinct decision point.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "must pass a reasoned order while deciding the issue whether the execution should be retained or transmitted",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "before any coercive step is taken against a property situated outside the limits of the Tribunal",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the safeguards, the decision to retain or transmit is to be taken ordinarily when the certificate issues or soon after, and in any event before any coercive step against property outside the Tribunal's limits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "ordinarily at the time of issuing the recovery certificate or at the earliest thereafter",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "before any coercive step is taken against a property situated outside the limits of the Tribunal",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It follows notice to both the certificate holder and the debtors, and the structured test ends in a reasoned order.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "after notice to the certificate holder and the certificate debtors",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "must pass a reasoned order while deciding the issue whether the execution should be retained or transmitted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The listed factors include the balance of convenience, expedition, cost, avoidance of multiplicity and the stage of the execution.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "balance of convenience, expedition, cost, avoidance of multiplicity, the stage of the execution",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A reasoned order can be tested on its reasons, so the ground of dispute shifts from whether a Tribunal had power to whether it weighed these factors properly.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "must pass a reasoned order while deciding the issue whether the execution should be retained or transmitted",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "balance of convenience, expedition, cost, avoidance of multiplicity, the stage of the execution",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Banks already choose where to file, so the reasoned-order requirement operates as the Court's check on a second, consequential choice of forum.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the choice would, in practice, rest with the certificate holder",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "must pass a reasoned order while deciding the issue whether the execution should be retained or transmitted",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For Recovery Officers, the effect is that out-of-area attachment now presupposes a prior order of the Presiding Officer rather than an affidavit filed by the bank before the Recovery Officer.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "exercised by the tribunal's Presiding Officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "cannot be exercised by the certificate holder by the mere filing of an affidavit",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "before any coercive step is taken against a property situated outside the limits of the Tribunal",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The safeguards look forward, but this case looked back.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "before any coercive step is taken against a property situated outside the limits of the Tribunal",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "restored the recovery proceedings, including the attachment order dated January 13, 2023",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court said the decision should precede any coercive step outside the Tribunal's limits, yet the attachment it restored was made in January 2023, long before these safeguards were laid down.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "before any coercive step is taken against a property situated outside the limits of the Tribunal",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "restored the recovery proceedings, including the attachment order dated January 13, 2023",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court instead applied the test itself, finding the Chennai Tribunal's retention of the execution supported by a proper and just nexus, as both properties lie in one district of the same State and are not occupied by third parties or under prior attachment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "supported by a proper and just nexus",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "are not occupied by third parties or under prior attachment",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment does not say in terms what becomes of executions elsewhere that went beyond a Tribunal's limits without a reasoned order; its requirement that a territorial objection show prejudice and a failure of justice is the nearest guidance it offers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "resulted in prejudice to him and in a failure of justice",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "before any coercive step is taken against a property situated outside the limits of the Tribunal",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A second gap concerns competing creditors.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the subject of claims by third parties or of attachment by another Tribunal",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The structured test asks whether the property is the subject of third-party claims or of attachment by another Tribunal, but it treats these as factors to weigh rather than setting any rule of priority between executing authorities.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the subject of claims by third parties or of attachment by another Tribunal",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "balance of convenience, expedition, cost, avoidance of multiplicity, the stage of the execution",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The borrower's reading was textual.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "must be one of the “two or more” Tribunals",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 19(23) speaks of property within the limits of two or more Tribunals, and he argued that the issuing Tribunal must be one of them, so that where none of the property lies within its limits there is no discretion to exercise.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "must be one of the “two or more” Tribunals",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "it may send the copies of the certificate of recovery for execution",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "He added that deprivation of property by an officer acting without jurisdiction offends Article 300A of the Constitution.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "offends the mandate of Article 300A",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The reading has textual support, since the provision speaks of property within the limits of two or more Tribunals.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "must be one of the “two or more” Tribunals",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court answered it by treating the provision as engaged whenever any covered property lies outside the issuing Tribunal's limits, and by finding no statutory consequence for non-transmission.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "attracted whenever any property covered by the certificate is situated outside those limits",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the Act does not prescribe any consequence for non-transmission",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "It also rejected the opposite extreme, the amicus curiae's unqualified view, because that would leave the choice with the certificate holder.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the choice would, in practice, rest with the certificate holder",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The resulting position sits between the two readings: the power exists, but its use is a reviewable judicial decision.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "has the authority to execute the same in relation to properties situated outside its local limits",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "must pass a reasoned order while deciding the issue whether the execution should be retained or transmitted",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a foreign lender or investor holding Indian security, the ruling allows enforcement through one Tribunal even when collateral sits in several states.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "has the authority to execute the same in relation to properties situated outside its local limits",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "attracted whenever any property covered by the certificate is situated outside those limits",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Execution itself runs under the Second and Third Schedules to the Income-tax Act, 1961, which the 1993 Act applies to debt recovery.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The provisions of the Second and Third Schedules to the Income-tax Act, 1961",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An overseas reader would ask how long a reasoned order on retention or transmission takes to obtain, and how parallel executions are reconciled when the same asset is claimed by several creditors.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "must pass a reasoned order while deciding the issue whether the execution should be retained or transmitted",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the subject of claims by third parties or of attachment by another Tribunal",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Chennai Recovery Officer is to proceed with execution, preferably within six months of receiving the judgment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "preferably within six months from the date of receipt",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The remaining steps include taking possession of the residential property, and the Court directed protection for a legal representative of the borrower's late wife.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "taking possession of the residential property",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "safeguards be provided to the legal representative of the borrower's late wife",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court did not decide the borrower's pleas of nullity, abatement and fraud.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "It did not decide the Borrower's remaining pleas of nullity, abatement and fraud.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The judgment also records that a review application filed by the borrower is stated to be pending before the High Court.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a review application filed by him is stated to be pending",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Beyond this case, the practical test of the judgment will be how Debts Recovery Tribunals record reasoned orders under the structured test and safeguards.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "must pass a reasoned order while deciding the issue whether the execution should be retained or transmitted",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "must be exercised by a reasoned order on the five-point test and safeguards",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "The Tribunal that issues a recovery certificate has authority to execute it against property outside its local limits.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "has the authority to execute the same in relation to properties situated outside its local limits",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Whether to retain or transmit is a judicial discretion of the Tribunal, not an option for the bank or the Recovery Officer.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "not an option on the certificate holder or the Recovery Officer",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The decision follows notice and a reasoned order, and is to precede any coercive step against property outside the Tribunal's limits.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "after notice to the certificate holder and the certificate debtors",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "must pass a reasoned order while deciding the issue whether the execution should be retained or transmitted",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "before any coercive step is taken against a property situated outside the limits of the Tribunal",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Court treated the absence of any counterpart to Section 39(4) of the Code in the 1993 Act as deliberate.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Where Parliament intended a territorial restriction on execution under the Code, it enacted one expressly.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Lenders with collateral in several states can have one Tribunal execute, but only after a reasoned decision taken on notice to the borrower.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "after notice to the certificate holder and the certificate debtors",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "must pass a reasoned order while deciding the issue whether the execution should be retained or transmitted",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "A borrower who appeals against a Recovery Officer's order must first deposit half the debt due under Section 30A, which raises the stakes of where execution is conducted.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "such appeal shall not be entertained by the Tribunal unless such person has deposited with the Tribunal fifty per cent. of the amount of debt due",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "contest attachment, valuation, possession and sale before a distant forum",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Note the contrast between 'may' in the main part of Section 19(23) and 'shall' in its proviso, which the Court treated as deliberate.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "Parliament had used “may” in the main part of Section 19(23), but “shall” in its proviso",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare Section 39(4) of the Code, which the Court held has no counterpart in the 1993 Act.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "rest substantially on Section 39(4) of the Code and on Mohit Bhargava",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "Where Parliament intended a territorial restriction on execution under the Code, it enacted one expressly.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "Recovery of Debts and Bankruptcy Act, 1993, Sections 19(1), 19(22), 19(23), 25, 29, 30 and 30A",
+      "Code of Civil Procedure, 1908, Sections 16 and 39(4)",
+      "General Clauses Act, 1897, Section 13(2)",
+      "Constitution of India, Article 300A"
+    ],
+    "tags": [
+      "debt recovery",
+      "DRT",
+      "recovery certificate",
+      "territorial jurisdiction",
+      "banking",
+      "Supreme Court"
+    ],
+    "quiz": [
+      {
+        "q": "Who holds the discretion under Section 19(23) to retain or transmit a recovery certificate?",
+        "options": [
+          "The certificate holder bank",
+          "The Recovery Officer",
+          "The Presiding Officer of the issuing Tribunal",
+          "The Tribunal where the property lies"
+        ],
+        "answer": 2,
+        "why": "The discretion belongs to the Tribunal and is exercised by its Presiding Officer, not by the bank or the Recovery Officer.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "not an option on the certificate holder or the Recovery Officer",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "exercised by the tribunal's Presiding Officer",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "On which provision did the High Courts that treated transmission as mandatory mainly rely?",
+        "options": [
+          "Section 16 of the Code of Civil Procedure",
+          "Section 39(4) of the Code of Civil Procedure",
+          "Section 19(1) of the 1993 Act",
+          "Section 13(2) of the General Clauses Act"
+        ],
+        "answer": 1,
+        "why": "The Court found that the mandatory view rested mainly on Section 39(4) of the Code and on Mohit Bhargava.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "rest substantially on Section 39(4) of the Code and on Mohit Bhargava",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "By when should the Tribunal ordinarily decide whether to retain or transmit the certificate?",
+        "options": [
+          "After the sale is confirmed",
+          "Only when the debtor objects",
+          "At issue of the certificate or soon after, and before any coercive step out of area",
+          "Within six months of the attachment"
+        ],
+        "answer": 2,
+        "why": "The safeguards place the decision ordinarily at or soon after issue of the certificate, and in any event before any coercive step outside the Tribunal's limits.",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "ordinarily at the time of issuing the recovery certificate or at the earliest thereafter",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "before any coercive step is taken against a property situated outside the limits of the Tribunal",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Asst. General Manager, State Bank of India v. S. Loganathan & Ors., 2026 INSC 1287 (judgment)",
+        "url": "https://api.sci.gov.in/supremecourt/2025/66958/66958_2025_5_1502_76488_Judgement_27-Nov-2026.pdf",
+        "publisher": "Supreme Court of India",
+        "byline": "",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "The Recovery of Debts and Bankruptcy Act, 1993 (as on 25 August 2026)",
+        "url": "https://indiacode.gov.in/server/api/core/bitstreams/fa7a05f7-acd6-444b-8356-e9103fa46b36/content",
+        "publisher": "India Code",
+        "byline": "",
+        "date": "2026-08-25"
+      },
+      {
+        "title": "DRT Issuing Recovery Certificate Can Execute It Against Property Outside Its Jurisdiction : Supreme Court",
+        "url": "https://www.livelaw.in/supreme-court/drt-issuing-recovery-certificate-can-execute-it-against-property-outside-its-jurisdiction-supreme-court-560352",
+        "publisher": "LiveLaw",
+        "byline": "Yash Mittal",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "DRT Can Execute Recovery Certificate Against Properties Outside Its Territorial Limits: Supreme Court",
+        "url": "https://www.livelawbiz.com/recovery-laws/high-court/supreme-court-debt-recovery-tribunal-can-execute-recovery-certificate-against-properties-outside-territorial-limits-560399",
+        "publisher": "LiveLawBiz",
+        "byline": "Shilpa Soman",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "DRT Can Execute Recovery Certificate Against Property Outside Its Local Limits, Transmission U/S 19(23) RDB Act Is A Judicial Discretion: Supreme Court",
+        "url": "https://www.verdictum.in/supreme-court/asst-general-manager-state-bank-of-india-v-s-loganathan-recovery-of-debts-and-bankruptcy-act-1993-1626669",
+        "publisher": "Verdictum",
+        "byline": "Agatha Shukla",
+        "date": "2026-11-28"
+      }
+    ],
+    "significance": 8,
+    "slug": "sc-drt-recovery-certificate-execution-outside-territory-20261127",
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "1134177957",
+      "alt": "A hand with a red stamper over a document",
+      "focus": "65% 45%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T16:01:43.289Z",
+      "flagsAcknowledged": [
+        "pending-matter",
+        "allegation"
+      ]
+    },
+    "publishAt": "2026-12-13T21:31:00+05:30"
+  },
+  {
     "slug": "sc-balance-sheet-entries-acknowledge-debt-ibc-limitation-20261125",
     "section": "supreme-court",
     "audience": "global",
