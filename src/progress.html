@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Lawthal · newsroom progress</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0f10);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#666,#9a9a9a);--rule:light-dark(#e4e4e4,#2a2a2c);--gold:#d9a93a;--track:light-dark(#f1efe9,#1d1c1a);--ok:light-dark(#1d7a46,#5cc28a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Roboto Condensed",Inter,sans-serif;font-weight:800;line-height:1.05;margin:0}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:760px;margin:0 auto;padding:20px 18px 40px}
+</style></head><body>
+<style>
+header{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:14px}
+.logo{width:38px;height:38px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-weight:700}
+header h1{font-size:22px;letter-spacing:.2em}
+header p{margin:0;color:var(--mute);font-size:13px}
+.hero{padding:22px 0 8px}
+.big{font-size:64px}
+.big small{font-size:24px;color:var(--mute);font-weight:700}
+.bar{height:16px;background:var(--track);border-radius:9px;overflow:hidden;margin:12px 0 6px}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .8s}
+.meta{color:var(--mute);font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+<div class="wrap">
+<header><div class="logo">L</div><div><h1>LAWTHAL</h1><p>Newsroom progress · December 2026 coverage</p></div></header>
+<section class="hero">
+<div class="big"><span id="total">…</span> <small>of 50 December pieces live</small></div>
+<div class="bar"><i id="totalbar"></i></div>
+<div class="meta"><span id="updated">Loading…</span><span>Refreshes every 3 minutes</span></div>
+</section>
+<style>
+h2{font-size:20px;margin:26px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 2.6em;gap:10px;align-items:center;padding:6px 0}
+.row .bar{height:10px;margin:0}
+.row b{text-align:right;font-variant-numeric:tabular-nums}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.desk span{color:var(--mute);font-size:13px}
+.pill{font-size:12px;font-weight:600;padding:3px 9px;border-radius:20px;border:1px solid var(--rule);align-self:center;white-space:nowrap}
+.pill.run{border-color:var(--gold);color:var(--gold)}
+.pill.done{border-color:var(--ok);color:var(--ok)}
+.pill.off{opacity:.6}
+ol{padding:0;margin:0;list-style:none}
+ol li{padding:9px 0;border-bottom:1px solid var(--rule)}
+ol li span{display:block;color:var(--mute);font-size:12px}
+.err{color:#c0392b;font-size:13px}
+</style>
+<h2>By section</h2>
+<div id="sections"></div>
+<h2>Writing desks</h2>
+<div id="desks"></div>
+<h2>Latest pieces</h2>
+<ol id="latest"></ol>
+<p class="meta" style="margin-top:18px">Read straight from the site's public repository in your browser. Nothing here uses Claude.</p>
+</div>
+<script>
+{
+const REPO="parthcinemas-max/lawthal",TARGET=50,MIN="2026-12-01";
+const SECTIONS=[["supreme-court","Supreme Court"],["high-courts","High Courts"],["gujarat","Gujarat"],["gift-city","GIFT City & IFSC"],["sez","SEZs"]];
+const DESKS=[
+ ["A","Supreme Court","2026-12-13T16:22:00Z"],
+ ["B","Supreme Court, Sep–Oct (stopped: out of range)","2026-12-13T16:26:00Z",true],
+ ["C","Delhi & Bombay High Courts","2026-12-13T16:30:00Z"],
+ ["D","Other High Courts","2026-12-13T16:34:00Z"],
+ ["F","Gujarat High Court & tribunals","2026-12-13T16:42:00Z"],
+ ["G","GIFT City & IFSC","2026-12-13T16:46:00Z"],
+ ["H","SEZ commentary","2026-12-13T16:56:00Z"]];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const ist=d=>new Date(d).toLocaleString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+async function load(){
+ try{
+  const [arts,commits,logs]=await Promise.all([
+   fetch(`https://raw.githubusercontent.com/${REPO}/main/content/articles.json?t=${Date.now()}`).then(r=>r.json()),
+   fetch(`https://api.github.com/repos/${REPO}/commits?per_page=100&since=2026-12-13T16:00:00Z`).then(r=>r.ok?r.json():[]),
+   fetch(`https://api.github.com/repos/${REPO}/contents/content/newsroom-log`).then(r=>r.ok?r.json():[])]);
+  const live=arts.filter(a=>a.status==="published"&&(a.eventDate||"")>=MIN&&Date.parse(a.publishAt)<=Date.now());
+  $("total").textContent=live.length;
+  $("totalbar").style.width=Math.min(100,live.length/TARGET*100)+"%";
+  const max=Math.max(5,...SECTIONS.map(([k])=>live.filter(a=>a.section===k).length));
+  $("sections").innerHTML=SECTIONS.map(([k,l])=>{const n=live.filter(a=>a.section===k).length;return `<div class="row"><span>${l}</span><div class="bar"><i style="width:${n/max*100}%"></i></div><b>${n}</b></div>`}).join("");
+  const msgs=Array.isArray(commits)?commits.map(c=>c.commit.message.split("\n")[0]):[];
+  const names=Array.isArray(logs)?logs.map(f=>f.name):[];
+  $("desks").innerHTML=DESKS.map(([id,label,start,off])=>{
+   const n=msgs.filter(m=>new RegExp(`^(Archive desk|Desk) ${id}\\b`).test(m)).reduce((s,m)=>s+(+(m.match(/(\d+) new piece/)||[])[1]||0),0);
+   const done=names.some(x=>x.includes(`desk-${id}.`));
+   const st=off?["off","Stopped"]:done?["done","Finished"]:Date.now()>=Date.parse(start)?["run","Writing"]:["","Starts "+ist(start)];
+   return `<div class="desk"><div><strong>Desk ${id}</strong> · ${esc(label)}<span>${n} piece${n==1?"":"s"} pushed</span></div><span class="pill ${st[0]}">${st[1]}</span></div>`}).join("");
+  $("latest").innerHTML=live.sort((a,b)=>Date.parse(b.publishAt)-Date.parse(a.publishAt)).slice(0,10).map(a=>`<li><a href="/a/${encodeURIComponent(a.slug)}.html">${esc(a.title)}</a><span>${esc((SECTIONS.find(s=>s[0]===a.section)||[,""])[1])} · live ${ist(a.publishAt)}</span></li>`).join("")||"<li>Nothing yet.</li>";
+  $("updated").textContent="Updated "+ist(Date.now())+" IST";
+ }catch(e){$("updated").innerHTML='<span class="err">Could not refresh just now; trying again shortly.</span>'}
+}
+load();setInterval(load,180000);
+}
+</script>
+</body></html>

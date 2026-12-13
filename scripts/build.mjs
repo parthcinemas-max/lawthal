@@ -136,6 +136,7 @@ for (const [pkg] of FONT_FILES) for (const f of fontFileNames) {
   if (fs.existsSync(src)) fs.copyFileSync(src, path.join(DIST, "fonts", f));
 }
 fs.writeFileSync(path.join(DIST, ".nojekyll"), "");
+fs.copyFileSync(path.join(ROOT, "src", "progress.html"), path.join(DIST, "progress.html"));
 fs.writeFileSync(path.join(DIST, "index.html"), index);
 
 // Static story pages for search engines and link previews.
