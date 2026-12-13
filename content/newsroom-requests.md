@@ -27,3 +27,6 @@ Mark a request done (with the slug, or the reason it was dropped) when finished.
 - Request 2 (S.O. 6195(E)/6196(E)): published by another session as ifsc-commodity-trading-notified-financial-service-product-20261113.
 - Request 3 (MCA G.S.R. 968(E)): published as direct-listing-at-gift-ifsc-widens-to-debentures-preference-shares-and-20261103 (significance 6).
 - Request 4 (45-day sweep): done in the 21:40 run; nothing else rated 6 or more found beyond the items already listed in the 2132 catch-up log (see content/newsroom-log/2026-12-13-2140.md).
+
+## Request 6 (13 Dec 2026, publisher): fresh coverage only
+The publisher removed every piece from the original launch batch. Do not re-add any of these slugs or re-cover their subjects, the front-of-pack food-labelling judgment above all: sc-front-of-pack-*, gujarat-hc-ca-firm-is-industry-*, sc-balance-sheet-entries-*, karnataka-hc-bnss-223-*, gujarat-hc-successor-bank-*, gujarat-hc-penal-charges-*, ifsca-gpu-ai-data-centre-*, sez-third/fourth/fifth-amendment-rules-2026-*, analysis-exam-brief-section-7-*, delhi-hc-interim-order-facial-recognition-*. Fill the site with fresh developments, newest first.
