@@ -8,7 +8,7 @@ competitive-exam aspirants and law students.
 
 - **Research and writing:** Claude, in a daily scheduled Claude session on the publisher's Claude plan, following `NEWSROOM.md`. No paid API calls. `scripts/research.mjs` (the old API pipeline) is kept for reference and for its house style and fact-check rules, but nothing runs it.
 - **Build and deploy:** `.github/workflows/publish.yml`, every 15 minutes and on every push.
-- **Grievances:** `.github/workflows/grievance.yml` runs `scripts/grievance.mjs` every 15 minutes (no AI, no paid calls): an acknowledgement within minutes, and a forward to the publisher. The "Lawthal grievance analyst" scheduled Claude task analyses each grievance and emails the publisher the options with ready letters; the publisher replies with a letter (A, B, ...) and the desk sends that decision and withdraws the piece if chosen. Undecided grievances get a precautionary fallback on day 13. See `GRIEVANCES.md`.
+- **Grievances:** readers use the WhatsApp button (straight to the publisher's phone) or email grievance@lawthal.com, which GoDaddy forwards to the publisher's Gmail. The "Lawthal grievance analyst" scheduled Claude task (every 2 hours) acknowledges each email grievance, analyses it, emails the publisher options with ready letters, carries out the option the publisher replies with (including withdrawing a piece), and applies a precautionary fallback on day 13. No passwords, no paid calls. See `GRIEVANCES.md`. (`scripts/grievance.mjs` is an unused mailbox-based alternative.)
 
 ## How it works (the original API pipeline)
 
