@@ -258,7 +258,7 @@
     ].filter((v) => v.list.length);
     const list = frontList();
     main.innerHTML = R.renderTimed(list, { secOf, href, media: MEDIA, label: "Today's analysis", kicker: "Today's analysis",
-      next: "Your briefing", empty: "The first analysis of the day will appear here shortly." })
+      next: "Your briefing", empty: "" })
       + wireBox()
       + hub(list)
       + `<div class="shelves">${shelves.map((v) => R.renderShelf(v.list.slice(0, SHELF), { secOf, href, media: MEDIA, label: v.label, kicker: v.kicker, all: `#${v.id}`, follow: v.id })).join("")}
@@ -419,7 +419,7 @@
     const L = firstParts(live().filter((a) => f.some((id) => inSec(id)(a))));
     const list = [...L.filter((a) => !r.includes(a.slug)), ...L.filter((a) => r.includes(a.slug))];
     const labels = ALLSECS().filter((x) => f.includes(x.id));
-    cards(list, "My Desk", "Nothing in the sections you follow yet.", { kicker: `Following ${labels.length}: ${labels.map((x) => x.label).join(", ")}`,
+    cards(list, "My Desk", "", { kicker: `Following ${labels.length}: ${labels.map((x) => x.label).join(", ")}`,
       after: (f.includes("gift-city") ? wireBox() : "") + `<div class="shelves"><p class="shelves-all"><a class="tc-pill dark" href="#sections">Change what you follow</a></p></div>` });
     fillWire();
   }
@@ -483,8 +483,8 @@
       bindSave(); bindStory(story, mode);
       if (!reads.get().includes(story.slug)) reads.set([...reads.get(), story.slug]);
       markRead();
-    } else if (sec) { cards(sectionList(sec.id), sec.label, "New analysis appears here as it is published.", { follow: sec.id, kicker: "Court & region", after: sec.id === "gift-city" ? wireBox() : "" }); fillWire(); title = `${sec.label} · ${CFG.name}`; }
-    else if (topic) { cards(topicList(topic.id), topic.label, "New analysis on this topic appears here as it is published.", { follow: topic.id, kicker: "Topic" }); title = `${topic.label} · ${CFG.name}`; }
+    } else if (sec) { cards(sectionList(sec.id), sec.label, "", { follow: sec.id, kicker: "Court & region", after: sec.id === "gift-city" ? wireBox() : "" }); fillWire(); title = `${sec.label} · ${CFG.name}`; }
+    else if (topic) { cards(topicList(topic.id), topic.label, "", { follow: topic.id, kicker: "Topic" }); title = `${topic.label} · ${CFG.name}`; }
     else if (id === "boardroom") { boardroomView(); title = `Boardroom Brief · ${CFG.name}`; }
     else if (id === "exam-desk") { examView(); title = `Exam Desk · ${CFG.name}`; }
     else if (id === "desk") { deskView(); title = `My Desk · ${CFG.name}`; }
@@ -493,7 +493,7 @@
     else if (id === "laws") { lawsView(); title = `Law index · ${CFG.name}`; }
     else if (id === "courts") { courtsView(); title = `Courts & regulators · ${CFG.name}`; }
     else if (id === "glossary") { glossaryView(); title = `Glossary · ${CFG.name}`; }
-    else if (id === "global") { cards(rank(firstParts(L.filter((a) => a.audience === "global"))), "Global edition", "New analysis appears here as it is published.", { follow: "global", kicker: "For readers outside India" }); title = `Global edition · ${CFG.name}`; }
+    else if (id === "global") { cards(rank(firstParts(L.filter((a) => a.audience === "global"))), "Global edition", "", { follow: "global", kicker: "For readers outside India" }); title = `Global edition · ${CFG.name}`; }
     else if (id === "saved") { const s = store.get(); cards(L.filter((a) => s.includes(a.slug)), "Saved pieces", "Pieces you save in this browser appear here."); title = `Saved · ${CFG.name}`; }
     else if (PAGES[id]) { main.innerHTML = `<article class="page"><h1>${R.esc(PAGES[id].title)}</h1>${PAGES[id].body}</article>`; title = `${PAGES[id].title} · ${CFG.name}`; }
     else if (id.startsWith("search-")) { search(q.value); return; }

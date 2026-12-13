@@ -33,7 +33,7 @@ h1::before{content:"";display:block;width:48px;height:4px;background:var(--gold)
 <a href="/" style="text-decoration:none"><header><div class="logo">L</div><div><b>LAWTHAL</b><span>Analysis of Indian law for global trade</span></div></header></a>
 <section class="top">
 <div><h1>GIFT City live wire</h1>
-<p>Every update issued by IFSCA, GIFT City and GIFT SEZ, exactly as the official source lists it, linked to the official document. Nothing is rewritten.</p></div>
+<p>Every update from IFSCA, GIFT City and GIFT SEZ, with the official document.</p></div>
 <div class="live"><i></i><span id="chk">Live</span></div>
 </section>
 <div class="stats" id="stats">Loading the wire…</div>
@@ -67,7 +67,7 @@ input,select{font:16px Inter,sans-serif;min-height:44px;padding:0 12px;border:1p
 </style>
 <div id="list"></div>
 <button class="more" id="more" hidden>Show more</button>
-<p class="foot">Sources: <a href="https://ifsca.gov.in/Home/NewSection">IFSCA, What's New</a>; <a href="https://www.giftgujarat.in/updates">GIFT City, tenders and events</a>; <a href="https://www.giftgujarat.in/gift-sez/circulars-instructions">GIFT SEZ, circulars, instructions and Approval Committee minutes</a>. GIFT City's own "News" list is not included, because those entries link to newspapers rather than official documents. Lawthal's analysis of the significant updates appears in the <a href="/#gift-city">GIFT City &amp; IFSC</a> section.</p>
+<p class="foot">Sources: <a href="https://ifsca.gov.in/Home/NewSection">IFSCA</a> · <a href="https://www.giftgujarat.in/updates">GIFT City</a> · <a href="https://www.giftgujarat.in/gift-sez/circulars-instructions">GIFT SEZ</a></p>
 </div>
 <script>
 {
@@ -99,10 +99,10 @@ async function load(){
   const today=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Kolkata"});
   const recent=data.filter(isNew).length, todays=data.filter(i=>i.date===today).length;
   const bad=Object.entries(w.sources||{}).filter(([,v])=>!v.ok).map(([k])=>({ifsca:"IFSCA",gift:"GIFT City",sez:"GIFT SEZ"})[k]);
-  $("stats").innerHTML=`<span><strong>${data.length.toLocaleString("en-IN")}</strong> official updates</span><span><strong>${todays}</strong> dated today</span><span><strong>${recent}</strong> new in the last 48 hours</span><span>Latest: <strong>${esc(data[0]?fmt(data[0].date):"")}</strong></span>${bad.length?`<span>Temporarily unreachable: ${esc(bad.join(", "))} (showing the last good list)</span>`:""}`;
+  $("stats").innerHTML=`<span><strong>${data.length.toLocaleString("en-IN")}</strong> official updates</span><span>Latest: <strong>${esc(data[0]?fmt(data[0].date):"")}</strong></span>${bad.length?`<span>Temporarily unreachable: ${esc(bad.join(", "))} </span>`:""}`;
   render();
   setTimeout(()=>{try{localStorage.setItem("lw-wire-seen",new Date().toISOString())}catch(e){}},4000);
- }catch(e){$("stats").textContent="Could not load the wire just now; retrying shortly."}
+ }catch(e){$("stats").textContent="Could not load the updates."}
 }
 $("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;src=b.dataset.s;shown=STEP;document.querySelectorAll("#chips button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
 $("q").addEventListener("input",()=>{shown=STEP;render()});

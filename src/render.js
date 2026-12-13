@@ -162,7 +162,7 @@ function details(a, sec, href, n) {
 export function renderTimed(list, ctx) {
   const { secOf, href, media, label, kicker = "" } = ctx;
   if (!list.length) return `<section class="tc tc-empty"><div class="tc-shade"></div><div class="det on"><p class="det-place"><span>${esc(kicker || label)}</span></p>
-    <p class="det-title"><span>Nothing</span><span>here yet</span></p><p class="det-head">${esc(ctx.empty || "New analysis appears here as it is published.")}</p></div></section>`;
+    <p class="det-title"><span>Nothing</span><span>here yet</span></p>${ctx.empty ? `<p class="det-head">${esc(ctx.empty)}</p>` : ""}</div></section>`;
   return `<section class="tc" aria-roledescription="carousel" aria-label="${esc(label)}" data-count="${list.length}">
   <div class="tc-indicator" aria-hidden="true"></div>
   ${ctx.next ? `<p class="tc-next" aria-hidden="true">Next · ${esc(ctx.next)}<i></i></p>` : ""}
@@ -213,7 +213,7 @@ export function renderArticle(a, sec, ctx) {
   const { href, media, seriesParts = [], related = [], secOf, basedOn } = ctx;
   const [l1, l2] = lines(shortOf(a));
   const facts = [["Court or authority", a.court], ["Bench", a.bench], ["Case or instrument", a.citation],
-    [a.dateLabel, longDate(a.eventDate)], ["Published", longDate(a.published)], ["Revised", a.revised ? longDate(a.revised) + ", to our evidence standard" : ""]].filter(([, v]) => v);
+    [a.dateLabel, longDate(a.eventDate)], ["Published", longDate(a.published)], ["Revised", a.revised ? longDate(a.revised) : ""]].filter(([, v]) => v);
   const series = a.series ? `<nav class="series" aria-label="Parts of this analysis">
     <span>This analysis is in ${a.series.total} parts</span>
     ${seriesParts.map((p) => p.slug === a.slug ? `<b>Part ${p.series.part}</b>` : `<a href="${href(p)}">Part ${p.series.part}</a>`).join("")}
@@ -275,7 +275,7 @@ export function renderArticle(a, sec, ctx) {
         <p class="toast" role="status" aria-live="polite"></p>
       </div>
       <p class="readtime">${mins} min read · ${a.takeaways.length} key points${a.quiz?.length ? ` · ${a.quiz.length}-question quiz` : ""}</p>
-      <p class="note-an">${esc(a.format || "Analysis")}: this piece explains and interprets a decided judgment, enacted law or issued regulation. It is analysis, not legal advice.${a.sections.some((x) => x.paragraphs.some((p) => typeof p !== "string")) ? " Every statement carries numbered evidence: select a number, or open “Evidence” under a paragraph, to see the source, its byline and its own words." : ""}${basedOn ? ` It builds on our piece <a href="${href(basedOn)}">${esc(basedOn.title)}</a>.` : ""}</p>
+      <p class="note-an">${esc(a.format || "Analysis")}. Not legal advice.${basedOn ? ` It builds on our piece <a href="${href(basedOn)}">${esc(basedOn.title)}</a>.` : ""}</p>
       ${series}
       <div class="prose" data-m="full">${a.sections.map((s) => `<h2>${esc(s.heading)}</h2>${s.paragraphs.map((p) => paraHTML(a, p)).join("")}`).join("")}</div>
       <section class="box" data-m="full brief"><h2>Key points</h2><ul>${a.takeaways.map((t) => `<li>${said(a, t)}</li>`).join("")}</ul>${evidenceList(a, a.takeaways)}</section>
