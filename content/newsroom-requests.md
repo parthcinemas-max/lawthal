@@ -42,3 +42,6 @@ Being done by eight one-off "Lawthal archive desk" sessions, one partition each.
 - G. gift-city (IFSCA regulations, circulars, master circulars, DEA/RBI/SEBI notifications for IFSC), issued 1 Jun - 13 Dec 2026
 - H. sez (SEZ Rules amendments, DoC instructions, Board of Approval decisions, SEZ court rulings), issued 1 Jun - 13 Dec 2026
 Bar 6/10. Fresh, newest first within each partition. Never re-cover anything listed under Request 6.
+
+## Request 8 (13 Dec 2026, publisher): CURRENT AFFAIRS ONLY. Nothing older than 1 December 2026. Overrides Requests 4, 5 and 7.
+Only developments decided or issued on or after 1 December 2026. newsroom-add and the build now refuse anything with an earlier eventDate (site.config.json schedule.minEventDate). Any desk or run whose partition lies wholly before December: stop now, write a one-line log, and push nothing else. Any desk whose partition overlaps December: work only 1 December onwards.

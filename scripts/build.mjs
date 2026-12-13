@@ -32,7 +32,8 @@ if (process.env.LAWTHAL_PRODUCTION) {
   if (missing.length) { console.error("Refusing a public build:\n- " + missing.join("\n- ")); process.exit(1); }
 }
 
-const pub = all.filter((a) => a.status === "published" && a.publishAt);
+const MIN_DATE = CONFIG.schedule?.minEventDate || "";
+const pub = all.filter((a) => a.status === "published" && a.publishAt && (!MIN_DATE || (a.eventDate || "") >= MIN_DATE));
 const embed = pub.filter((a) => Date.parse(a.publishAt) <= now + LOOKAHEAD);
 const live = pub.filter((a) => Date.parse(a.publishAt) <= now).sort((a, b) => Date.parse(b.publishAt) - Date.parse(a.publishAt));
 const pages = PAGES(CONFIG);

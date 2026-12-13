@@ -21,6 +21,7 @@ const LIBRARY = JSON.parse(fs.readFileSync(path.join(ROOT, "media", "library.jso
 const HARD_BLOCK = new Set(["protected-identity", "in-camera", "prediction", "advice", "symbol-image"]);
 const OFFICIAL = CONFIG.ai.officialDomains ?? [];
 const MIN_SIG = CONFIG.schedule.minSignificance ?? 0;
+const MIN_DATE = CONFIG.schedule.minEventDate || "";
 const TODAY = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
 
 const norm = (t) => String(t).toLowerCase().replace(/[“”"‘’']/g, "").replace(/[–—]/g, "-").replace(/\s+/g, " ").trim();
@@ -56,6 +57,7 @@ for (const p of pieces) {
     ...validateArticle(rec),
     ...quotesOf(rec).filter((q) => !norm(dossier).includes(norm(q))).map((q) => `quotation not in the dossier: "${q.slice(0, 70)}"`),
     ...(!rec.sources.some((x) => isOfficial(x.url)) ? ["no official primary source (see ai.officialDomains)"] : []),
+    ...(MIN_DATE && !((rec.eventDate || "") >= MIN_DATE) ? [`eventDate ${rec.eventDate} before ${MIN_DATE} (publisher: nothing older than December 2026)`] : []),
     ...((rec.significance || 0) < MIN_SIG ? [`significance ${rec.significance} below ${MIN_SIG}`] : []),
     ...([...existing, ...added].some((e) => e.slug === rec.slug) ? ["duplicate slug"] : []),
   ];
