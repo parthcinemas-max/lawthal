@@ -68087,5 +68087,3677 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:25:00+05:30"
+  },
+  {
+    "slug": "gift-city-guide-tax-exemptions-non-residents-funds-relocation",
+    "title": "GIFT IFSC tax exemptions for non-residents and funds, and fund relocation, under the Income-tax Act, 2025",
+    "shortTitle": "IFSC fund tax exemptions",
+    "dek": "How Schedule VI and section 70 of the Income-tax Act, 2025, as amended by the Finance Act, 2026, exempt non-residents, specified funds and relocating offshore funds in GIFT City.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "Parliament of India (Income-tax Act, 2025)",
+    "bench": "",
+    "citation": "Income-tax Act, 2025 (No. 30 of 2025), sections 70 and 210 and Schedule VI, as amended by the Finance Act, 2026 (No. 4 of 2026)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "statutes": [
+      "Income-tax Act, 2025",
+      "Finance Act, 2026",
+      "Income-tax Act, 1961"
+    ],
+    "tags": [
+      "GIFT City",
+      "IFSC",
+      "income tax",
+      "non-residents",
+      "funds",
+      "fund relocation",
+      "Schedule VI"
+    ],
+    "sources": [
+      {
+        "title": "The Income-tax Act, 2025 (No. 30 of 2025)",
+        "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+        "publisher": "Ministry of Law and Justice (Legislative Department), Gazette of India",
+        "byline": "",
+        "date": "2025-08-21"
+      },
+      {
+        "title": "The Finance Act, 2026 (No. 4 of 2026)",
+        "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
+        "publisher": "Ministry of Law and Justice (Legislative Department), Gazette of India",
+        "byline": "",
+        "date": "2026-03-30"
+      },
+      {
+        "title": "Memorandum explaining the provisions in the Finance Bill, 2026",
+        "url": "https://www.indiabudget.gov.in/doc/memo.pdf",
+        "publisher": "Ministry of Finance, Government of India",
+        "byline": "",
+        "date": "2026-02-01"
+      },
+      {
+        "title": "CBDT Notification No. 16/2020 (S.O. 986(E)): securities notified under section 47(viiab) of the Income-tax Act, 1961",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f30462bb&fileName=45-cbdt-notification_securities_capital-gain_march-05-202010092020104923.pdf&TitleName=Legal",
+        "publisher": "Ministry of Finance (Central Board of Direct Taxes)",
+        "byline": "",
+        "date": "2020-03-05"
+      },
+      {
+        "title": "CBDT Notification No. 71/2023 (S.O. 3981(E)): amendment of Notification No. 16/2020",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3152e89&fileName=12-not-71-2023_list-of-securities-under-47-viiab-13062024083354.pdf&TitleName=Legal",
+        "publisher": "Ministry of Finance (Central Board of Direct Taxes)",
+        "byline": "",
+        "date": "2023-09-12"
+      },
+      {
+        "title": "CBDT Notification No. 17/2020 (S.O. 1057(E)): Eligible Foreign Investors in IFSC deemed FIIs under section 115AD",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3047273&fileName=46-cg-notification-on-efis-as-fiis-for-115ad_march-13-202010092020105004.pdf&TitleName=Legal",
+        "publisher": "Ministry of Finance (Central Board of Direct Taxes)",
+        "byline": "",
+        "date": "2020-03-13"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The income-tax incentives in GIFT City that concern foreign money now sit in the Income-tax Act, 2025, which repealed the Income-tax Act, 1961 and came into force on 1 April 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "into force on the 1st April, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Income-tax Act, 1961 is hereby repealed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its Schedule VI lists income that is left out of total income for certain persons located in an International Financial Services Centre (IFSC) or earning income from one.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "SERVICES CENTRE OR HAVING INCOME THEREFROM",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Three groups benefit: non-residents trading or contracting with IFSC entities, IFSC funds whose units are held by non-residents (called specified funds), and offshore funds that move their assets into a resultant fund.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "non-resident on a recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "entered into with an offshore banking unit",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "of which all the units other than the unit held by a sponsor or manager are held by non-residents except",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "resultant fund on or before the 31st March, 2030",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "This guide covers those three groups and the rate that section 210 applies to a specified fund's income.",
+                "kind": "assumption",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "SERVICES CENTRE OR HAVING INCOME THEREFROM",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "10 % in case of specified fund",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Read together, most of the provisions share a pattern: income escapes Indian tax where the investor is foreign, payment is in foreign currency and the activity runs through an IFSC exchange or entity.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "non-resident on a recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "paid or payable in foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "held by non-resident (not being the permanent establishment",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "entered into with an offshore banking unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where a condition fails in a year, the ordinary charge returns for that year.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "income shall be charged to tax",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Income-tax Act, 2025 (No. 30 of 2025) repeals the 1961 Act by its section 536(1).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Income-tax Act, 1961 is hereby repealed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For the current tax year the operative provisions are section 70(1)(r), (t) and (u) with the definitions in section 70(2), section 210 and Schedule VI.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "non-resident on a recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "original fund to the resulting fund",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "10 % in case of specified fund",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "SERVICES CENTRE OR HAVING INCOME THEREFROM",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Schedule VI has been amended by section 125 of the Finance Act, 2026 (No. 4 of 2026), which received assent on 30 March 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "received the assent of the President on the 30th March, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "In Schedule VI to the Income-tax Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Memorandum to the Finance Bill states that this amendment applies from tax year 2026-27.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "apply to the tax year 2026-27 and subsequent tax years",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Three notifications under the 1961 Act also shaped the regime: Notification No. 16/2020 listing IFSC-listed securities, an amendment to it by Notification No. 71/2023, and Notification No. 17/2020 on Eligible Foreign Investors.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "sub-clause (d) of clause (viiab) of section 47 of the Income-tax Act, 1961",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "(vii) unit of investment trust; (viii) unit of a scheme; (ix) unit of a Exchange Traded Fund",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "clause (a) of the Explanation to section 115 AD of the Income-tax Act, 1961",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 536(2)(j) of the 2025 Act carries forward notifications issued under the repealed Act so far as they are consistent with the new one, which is the route by which these older instruments may still operate.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not inconsistent with the corresponding provisions",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "sub-clause (d) of clause (viiab) of section 47 of the Income-tax Act, 1961",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "clause (a) of the Explanation to section 115 AD of the Income-tax Act, 1961",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the exemptions apply",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For non-residents, section 70(1)(r) provides that a transfer of specified assets by a non-resident on a recognised stock exchange in an IFSC is not treated as a transfer for capital gains, where the consideration is paid in foreign currency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "non-resident on a recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "paid or payable in foreign currency",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the 1961 Act, Notification No. 16/2020 had listed foreign currency bonds, mutual fund and business trust units, foreign currency equity shares and AIF units listed on an IFSC exchange for the purposes of section 47(viiab)(d).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the Central Government hereby notifies the following securities for the purposes of the said sub-clause",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "which are listed on a recognised stock exchange located in any International Financial Services Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "foreign currency denominated equity share of a company; (v) unit of Alternative Investment Fund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Notification No. 71/2023 added units of investment trusts, schemes and ETFs launched under the IFSCA fund management regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "(vii) unit of investment trust; (viii) unit of a scheme; (ix) unit of a Exchange Traded Fund",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Schedule VI then adds specific exclusions for non-residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "SERVICES CENTRE OR HAVING INCOME THEREFROM",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Income from transferring non-deliverable forwards, offshore derivative instruments or over-the-counter derivatives, and distributions on such instruments, is excluded where the contract is with an IFSC offshore banking unit or an IFSC-based Foreign Portfolio Investor (Serial No. 5).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "offshore derivative instruments or over-the-counter derivatives",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "entered into with an offshore banking unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Royalty or interest on the lease of an aircraft or ship paid by an IFSC unit is excluded for the non-resident recipient under Serial No. 6.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "lease of an aircraft or a ship",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For specified funds, Serial Nos. 1 to 4 of Schedule VI apply.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Existing provisions of Sl. No.1 to 4 of the Schedule VI applies to any specified fund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Serial No. 9 then excludes, for a unit holder of a specified fund, income received from the fund and gains on transferring its units.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "transfer of units in a specified fund",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A specified fund includes an IFSC fund registered as a Category III AIF whose units are held by non-residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "as a Category III Alternative Investment Fund",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "of which all the units other than the unit held by a sponsor or manager are held by non-residents except",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Units held by a sponsor or manager were already excepted from the non-resident test in the text enacted in 2025, and the 2026 substitution keeps that exception.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the unit held by a sponsor or manager;",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "of which all the units other than the unit held by a sponsor or manager are held by non-residents except",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Units of an investor who becomes resident in a later tax year are tolerated, but only while the number of units held by such residents stays within 5% of the total units issued.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "where such non-resident becomes resident",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the number of units held by such resident unit holder or holders do not exceed 5% of the total units issued",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The enacted text applied that 5% limit to both the aggregate value and the number of units; the substituted text refers only to the number of units.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "aggregate value and the number of units held",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the number of units held by such resident unit holder or holders do not exceed 5% of the total units issued",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The fund-level exclusions apply only to the part of the income attributable to units held by non-residents (other than an Indian permanent establishment) or to an offshore banking unit's investment division.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "held by non-resident (not being the permanent establishment",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "investment division of offshore banking unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The manner of computing the exempt share is left to rules, which this guide could not read from the official site.",
+                "kind": "assumption",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "held by non-resident (not being the permanent establishment",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For relocation, section 70(1)(t) and (u) take outside capital gains both the original fund's transfer of assets to the resultant fund and the investor's exchange of interests in the original fund for interests in the resultant fund.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "original fund to the resulting fund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The transfer of assets to the resultant fund must take place on or before 31 March 2030 to count as a relocation.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "resultant fund on or before the 31st March, 2030",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Schedule VI exclusions are conditional each year: section 11(2) brings income back into charge for any tax year in which the conditions are not satisfied.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "income shall be charged to tax",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a specified fund, this places continuing weight on the make-up of its unit holders, because the 5% limit on investors who later become resident must be met in each tax year for which the exclusions are claimed.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "income shall be charged to tax",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the number of units held by such resident unit holder or holders do not exceed 5% of the total units issued",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "After relocation, gains on shares of Indian companies sold by the resultant fund or a specified fund are excluded under Serial No. 10 only if those gains would not have been taxable had the relocation not taken place, and only to the extent of non-resident units.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "if that relocation had not taken place",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "attributable to units held by non-resident",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The relocated portfolio therefore carries the tax position it had offshore rather than gaining a fresh exemption.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "if that relocation had not taken place",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "original fund to the resulting fund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A resultant fund must therefore keep track of which shares came from the original fund and whether their gains would have been taxable before the move.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "if that relocation had not taken place",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax rate and the older notifications",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Section 210 sets a rate of 10% for a specified fund on income in respect of securities other than units referred to in section 208.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "other than units referred to in section 208",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "10 % in case of specified fund",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a specified fund, section 210 applies only to the extent of income attributable to units held by non-residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "attributable to units held by non-resident",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For tax year 2026-27, the Finance Act, 2026 levies no surcharge on the income-tax computed on that part of a specified fund's income.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for the tax year commencing on the 1st day of April, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "No surcharge on income-tax computed on that part of income",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 3(17)(ii) also disapplies the health and education cess under section 3(16), but only for income-tax specified in sub-sections (10) to (13) calculated on that income.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The provisions of sub-section (16) shall not apply",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "in respect of income-tax as specified in sub-sections (10) to (13)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Notification No. 17/2020 had deemed Eligible Foreign Investors trading on IFSC exchanges to be Foreign Institutional Investors for section 115AD of the 1961 Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall be deemed as Foreign Institutional Investor (FII) for the purposes of transactions in securities made on a recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "clause (a) of the Explanation to section 115 AD of the Income-tax Act, 1961",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Whether that deeming carries forward under the 2025 Act depends on the section 536(2)(j) consistency test rather than on any fresh notification this guide could verify.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not inconsistent with the corresponding provisions",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "clause (a) of the Explanation to section 115 AD of the Income-tax Act, 1961",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The main change is structural: from 1 April 2026 the IFSC exemptions for non-residents and funds sit in section 70 and Schedule VI of the 2025 Act instead of in the 1961 Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "into force on the 1st April, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "SERVICES CENTRE OR HAVING INCOME THEREFROM",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "non-resident on a recognised stock exchange",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Section 125 of the Finance Act, 2026 then substituted the long line of the specified-fund definition, a change the Memorandum to the Finance Bill describes as aligning it with section 10(4D) of the 1961 Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "In Schedule VI to the Income-tax Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "align the definition of “specified fund” with the definition provided under section 10(4D) of the Income-tax Act, 1961",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The same section replaced 2025 with 2030 in item (A) of sub-clause (ii), the part of the definition covering the investment division of an offshore banking unit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in sub-clause (ii), in item (A), for the figures “2025”, the figures “2030” shall be substituted",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "investment division of offshore banking unit",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Finance Act, 2026 amended section 70(1) only in clause (x), so the relocation provisions stand as enacted, with their 31 March 2030 deadline.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "In section 70 of the Income-tax Act, in sub-section (1), for clause (x)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "resultant fund on or before the 31st March, 2030",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The regime turns on who holds the fund rather than where it sits: a specified fund must be held by non-residents apart from sponsor or manager units and a narrow tolerance for investors who later become resident, and even then the fund-level exclusions reach only the non-resident share.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "held by non-resident (not being the permanent establishment",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "of which all the units other than the unit held by a sponsor or manager are held by non-residents except",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2026 substitution keeps the sponsor and manager exception and the 5% tolerance for investors who later become resident, measured now by number of units alone, so changes in investors' residence remain a live variable for the fund.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "of which all the units other than the unit held by a sponsor or manager are held by non-residents except",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the number of units held by such resident unit holder or holders do not exceed 5% of the total units issued",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The relocation route is time-bound and preserves rather than improves the offshore position, which suggests it is built for funds already outside India that want an IFSC base rather than for new tax savings.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "resultant fund on or before the 31st March, 2030",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "if that relocation had not taken place",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For non-resident counterparties, the exclusions attach to dealing with IFSC banking units, exchanges and lessors, which ties the tax benefit to activity booked in GIFT City.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "non-resident on a recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "entered into with an offshore banking unit",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "lease of an aircraft or a ship",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The open point is continuity: notifications under the 1961 Act survive only so far as they are consistent with the 2025 Act, and the computation rules were not available for this guide, so the detailed edges of the regime rest on instruments not re-read here.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "not inconsistent with the corresponding provisions",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the Central Government hereby notifies the following securities for the purposes of the said sub-clause",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "From 1 April 2026 the IFSC exemptions for non-residents and funds sit in section 70 and Schedule VI of the Income-tax Act, 2025.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "into force on the 1st April, 2026",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "SERVICES CENTRE OR HAVING INCOME THEREFROM",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Specified funds get exclusions only on income attributable to non-resident units, with a 5% tolerance for investors who later become resident.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "held by non-resident (not being the permanent establishment",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "the number of units held by such resident unit holder or holders do not exceed 5% of the total units issued",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Offshore funds may relocate to an IFSC fund tax-neutrally if the transfer happens by 31 March 2030.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "resultant fund on or before the 31st March, 2030",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "original fund to the resulting fund",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Finance Act, 2026 substituted the specified-fund test, keeping the sponsor and manager exception, and moved the offshore banking unit cut-off from 2025 to 2030.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "of which all the units other than the unit held by a sponsor or manager are held by non-residents except",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "in sub-clause (ii), in item (A), for the figures “2025”, the figures “2030” shall be substituted",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For a foreign fund manager weighing an Indian base, the effect is that relocation keeps the existing tax position on Indian shares rather than resetting it.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "if that relocation had not taken place",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "original fund to the resulting fund",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "For banks and lessors in GIFT City, the effect is that their non-resident counterparties' exclusions on derivatives and lease payments depend on dealing with an IFSC unit.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "entered into with an offshore banking unit",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "lease of an aircraft or a ship",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The regime illustrates the 2025 Act's schedule-based design, in which Schedule VI lists the excluded income and section 11(2) charges it if the conditions fail.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "SERVICES CENTRE OR HAVING INCOME THEREFROM",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "income shall be charged to tax",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Students can compare the 2026 specified-fund definition with section 10(4D) of the 1961 Act, which the amendment was said to align with.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "align the definition of “specified fund” with the definition provided under section 10(4D) of the Income-tax Act, 1961",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Under the Income-tax Act, 2025, by when must an offshore fund's assets be transferred to an IFSC resultant fund for the relocation to be tax-neutral?",
+        "options": [
+          "31 March 2025",
+          "31 March 2026",
+          "31 March 2030",
+          "There is no deadline"
+        ],
+        "answer": 2,
+        "why": "The definition of relocation requires the transfer to a resultant fund on or before 31 March 2030.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "resultant fund on or before the 31st March, 2030",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under Note 1(g) of Schedule VI as substituted by the Finance Act, 2026, whose units are disregarded in testing whether a specified fund's units are held by non-residents?",
+        "options": [
+          "Units held by any Indian resident",
+          "Units held by a sponsor or manager",
+          "Units held by banks",
+          "Units held by government bodies"
+        ],
+        "answer": 1,
+        "why": "The substituted text applies the non-resident test to all units other than those held by a sponsor or manager.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "of which all the units other than the unit held by a sponsor or manager are held by non-residents except",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What rate does section 210 set for a specified fund on income in respect of securities other than units referred to in section 208?",
+        "options": [
+          "5%",
+          "10%",
+          "20%",
+          "30%"
+        ],
+        "answer": 1,
+        "why": "Section 210's table sets 10% for a specified fund on income in respect of securities other than units referred to in section 208.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "other than units referred to in section 208",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "10 % in case of specified fund",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "relatedSlug": "",
+    "seriesKey": "",
+    "part": 1,
+    "totalParts": 1,
+    "published": "2026-12-13",
+    "image": {
+      "id": "377453326",
+      "alt": "A glass office tower at night with warm light glowing on each floor",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:55:33.148Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:25:00+05:30"
+  },
+  {
+    "slug": "gift-city-guide-gst-on-ifsc-supplies",
+    "title": "GST for GIFT IFSC units: SEZ-unit registration, refunds to suppliers and the 2026 rule changes",
+    "shortTitle": "GST and IFSC units",
+    "dek": "How GST reaches an IFSC unit through its SEZ status: separate registration, refund claims by suppliers to SEZ units, and the CBIC and SEZ changes of 2026.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "Central Board of Indirect Taxes and Customs",
+    "bench": "",
+    "citation": "Notification No. 05/2026–Central Tax and Circular No. 257/03/2026-GST, both dated 26 October 2026; SEZ Rules, 2006 as amended by G.S.R. 114(E) (3 February 2026) and G.S.R. 895(E) (15 October 2026)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "statutes": [
+      "Central Goods and Services Tax Rules, 2017, rules 89, 90 and 91 and FORMS GST REG-01, RFD-01 and INV-01, as amended by Notification No. 05/2026–Central Tax",
+      "Central Goods and Services Tax Act, 2017, section 168(1)",
+      "Special Economic Zones Act, 2005, sections 12(7) and 18",
+      "Special Economic Zones Rules, 2006, rules 19(1A), 19(4) and 19(6B) and Form GA"
+    ],
+    "tags": [
+      "GIFT IFSC",
+      "GST",
+      "SEZ",
+      "zero-rated supply",
+      "GST registration",
+      "refund",
+      "e-invoice",
+      "IFSCA",
+      "CBIC"
+    ],
+    "sources": [
+      {
+        "title": "CBIC Circular No. 257/03/2026-GST: Guidelines for the handling applications for GST registration",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2ca34ff&fileName=Circular_No_257_03_2026__1__20261104_1149.pdf&TitleName=Legal",
+        "publisher": "Central Board of Indirect Taxes and Customs (via International Financial Services Centres Authority)",
+        "byline": "",
+        "date": "2026-10-26"
+      },
+      {
+        "title": "Notification No. 05/2026–Central Tax: Central Goods and Services Tax (Amendment) Rules, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2ca5719&fileName=central_tax_05_gst_27102026_20261104_1153.pdf&TitleName=Legal",
+        "publisher": "Central Board of Indirect Taxes and Customs (via International Financial Services Centres Authority)",
+        "byline": "",
+        "date": "2026-10-26"
+      },
+      {
+        "title": "SEZ Compliance FAQs Booklet v2.0, Office of Administrator (IFSCA)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999291d03&fileName=FAQ_Administrator__IFSCA__V2_20260820_0613.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-08-20"
+      },
+      {
+        "title": "G.S.R. 114(E): Special Economic Zones Rules, 2026 (rule 19(1A) and Form GA)",
+        "url": "https://sezindia.gov.in/sites/default/files/sez_rules_amendments/IFSC%20rule%20change%20from%20GA.pdf",
+        "publisher": "Department of Commerce, Government of India",
+        "byline": "",
+        "date": "2026-02-03"
+      },
+      {
+        "title": "G.S.R. 895(E): Special Economic Zones (Fourth Amendment) Rules, 2026",
+        "url": "https://sezindia.gov.in/sites/default/files/sez_rules_amendments/Rule%2021B%20dt.%2015th%20October%2C%202026_1.pdf",
+        "publisher": "Department of Commerce, Government of India",
+        "byline": "",
+        "date": "2026-10-15"
+      },
+      {
+        "title": "IFSCA Circular: Single Window IT System inter-alia for registration and approval from IFSCA, SEZ authorities, GSTN, RBI, SEBI and IRDAI",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f31664c5&fileName=single-window-it-system-inter-alia-for-registration-and-approval-from-ifsca-sez-authorities-gstn-rbi-sebi-and-irdai08102024051216.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-09-30"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "Who this applies to: IFSC units as SEZ units",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "According to the SEZ compliance FAQs of the Administrator (IFSCA), every business in GIFT IFSC sits inside a Special Economic Zone, because under section 18 of the Special Economic Zones Act, 2005 an International Financial Services Centre can be set up only within an SEZ.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Under Section 18 of the SEZ Act, an International Financial Services Centre (IFSC) can be setup only within a SEZ.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The office of the Administrator (IFSCA) states that every unit licensed, registered or authorised by IFSCA is also an SEZ unit and must comply with the SEZ Act and Rules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "every IFSC unit approved/licenced/registered/authorized by IFSCA under the IFSCA Act is an SEZ unit also and has to comply with the provisions of the SEZ Act/Rules also",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For goods and services tax (GST), that SEZ status is the starting point: the GST registration form asks whether the applicant is an SEZ unit, and the rules on its registration and on refunds to its suppliers turn on that label.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "every IFSC unit approved/licenced/registered/authorized by IFSCA under the IFSCA Act is an SEZ unit also and has to comply with the provisions of the SEZ Act/Rules also",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "applying for registration as SEZ Unit or as a SEZ Developer, need to clearly exercise the option of “Yes”",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The refund application under the Central Goods and Services Tax (CGST) Rules, 2017 has a distinct category for supplies made to an SEZ unit or developer without payment of tax.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Refund Type: On account of supplies made to SEZ unit or SEZ Developer (without payment of tax)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The form's calculation for that category uses the \"turnover of zero-rated supply\", an expression it defines by reference to rule 89(4) of the CGST Rules.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Turnover of zero-rated supply of goods and services shall have the same meaning as defined in rule 89(4).",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Refund Type: On account of supplies made to SEZ unit or SEZ Developer (without payment of tax)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The rules therefore concern two groups: the IFSC unit, which registers for GST as an SEZ unit, and suppliers in the rest of India, whose refund claims depend on the SEZ category of their customer.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "applying for registration as SEZ Unit or as a SEZ Developer, need to clearly exercise the option of “Yes”",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Refund Type: On account of supplies made to SEZ unit or SEZ Developer (without payment of tax)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The FAQs also record that the powers of the Development Commissioner for IFSC units are vested in an IFSCA officer designated as the Administrator (IFSCA) under section 12(7) of the SEZ Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the powers of the Development Commissioner for IFSC units have been vested with an officer of IFSCA designated as ‘Administrator (IFSCA)’ vide Section 12 (7) of the SEZ Act",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The SEZ Rules, 2006 were amended by G.S.R. 114(E) of 3 February 2026, the Special Economic Zones Rules, 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "These rules may be called the Special Economic Zones Rules, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "That amendment requires the Administrator (IFSCA) to issue the Letter of Approval for an IFSC unit in a new Form GA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The Administrator (IFSCA) shall issue a Letter of Approval in Form GA, for setting up of the Unit in an International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Rules were amended again by G.S.R. 895(E) of 15 October 2026, the Special Economic Zones (Fourth Amendment) Rules, 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "These rules may be called the Special Economic Zones (Fourth Amendment) Rules, 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On the GST side, Notification No. 05/2026–Central Tax of 26 October 2026 makes the CGST (Amendment) Rules, 2026, which come into force on 1 November 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall come into force on the 1st day of November,2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The substituted refund application, FORM GST RFD-01, applies from 1 December 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall be substituted with effect from the 01st day of December, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Changes to the e-invoice schema in FORM GST INV-01 apply from 1 January 2027.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in FORM GST INV-01 with effect from 1st day of January, 2027",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 26 October 2026 CBIC also issued Circular No. 257/03/2026-GST, a set of guidelines for applicants filing GST registration applications.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "hereby issues the following guidelines for the applicants filing application for GST registration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's circular of 30 September 2024 on its Single Window IT System (SWITS) governs how IFSC applicants route their SEZ approvals and GST registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "approvals from SEZ Authorities and registration from GSTN",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Registration: a GSTIN for an SEZ unit",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "SWITS allows an entity setting up in the IFSC to apply for GST registration through the single window.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "SWITS also provides the facility for an entity to apply for Goods and Services Tax Number (GSTN), thereby simplifying the tax registration for businesses.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since 1 October 2024, applicants other than those in the listed exceptions must file exclusively through SWITS, including for SEZ approvals and GST registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "from October 01, 2024, all the applicants, except those mentioned under clause 6 (i.e. Exceptions), shall submit/file their applications exclusively through SWITS",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "approvals from SEZ Authorities and registration from GSTN",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The exceptions include bullion clearing and trading members and qualified jewellers, who continue to apply in the regular or physical mode until further notice.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Bullion Clearing, Trading Members and Qualified Jewellers",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall continue to submit their applications in the regular/physical mode, until further notice",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under the CBIC circular, an applicant registering as an SEZ unit must select \"Yes\" in the correct category of the registration application and upload a copy of its approval order.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "applying for registration as SEZ Unit or as a SEZ Developer, need to clearly exercise the option of “Yes”",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "the applicant is also required to upload the copy of such Approval Order",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The circular states that a separate GST registration is mandatory for an SEZ unit, even where the applicant already holds a registration for a place of business outside the SEZ.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A separate GST registration is mandatory for an SEZ Unit or SEZ Developer",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "even if the applicant already holds a GST registration for a place of business located outside the SEZ",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An Indian group that already has a GSTIN therefore cannot extend that registration to its IFSC unit; the unit needs its own.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The SEZ Unit cannot be covered under the existing non-SEZ GSTIN.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "As proof of the principal place of business, the circular accepts approval letters or other documents issued by the Government of India or the competent SEZ authorities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "approval letters, certificates, or other documents issued by the Government of India or the competent SEZ authorities",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where the applicant has opted for and completed Aadhaar authentication, the proper officer must process the application within seven working days of submission.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "within a period of seven working days from the date of submission of the application",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "If the proper officer takes no action within the period specified in rule 9 of the CGST Rules, the registration is deemed to have been approved.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "The registration shall be deemed to have been approved if no action is taken by the proper officer",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: the Letter of Approval and the bond",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The FAQs state that an entity setting up an IFSC unit must obtain the Letter of Approval under the SEZ Act before it obtains IFSCA's approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "to obtain the Letter of Approval (LOA) under the SEZ Act, before obtaining the IFSCA approval",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Form GA extends to the unit all the facilities and entitlements admissible to a unit in an SEZ.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "is pleased to extend to you all the facilities and entitlements admissible to a unit in a Special Economic Zone",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the same form, the unit must undertake export of financial services under the SEZ Act for five years from the commencement of its authorised operations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "You shall undertake export of financial services as per provisions of the Special Economic Zones Act, 2005",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "for a period of five years from the date of commencement of authorised operations",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The unit may import or procure from the Domestic Tariff Area all the items required for the authorised operations in its approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "You may import or procure from the Domestic Tariff Area all the items required for your authorised operations under this approval",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It may also supply services into the Domestic Tariff Area as per stipulated norms.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "You may supply or provide services in the Domestic Tariff Area and as per stipulated norms",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For GST the phrase \"authorised operations\" carries weight: the Letter of Approval is where a unit's authorised operations are set out, and the e-invoice codes from 2027 sort tax-paid supplies to an SEZ by whether they are for authorised or non-authorised operations.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "You may import or procure from the Domestic Tariff Area all the items required for your authorised operations under this approval",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "SEZWPA: To SEZ with Payment for Authorised Operations",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "SEZWPNA: To SEZ with Payment for Non-Authorised Operations",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "According to the FAQs, the unit's Bond-cum-Legal Undertaking (BLUT) is sized by a calculation sheet of the customs duties and GST the unit projects to save over the next five financial years.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "What is the meaning of Bond-cum-Legal Undertaking (BLUT) in the SEZ Act/Rules?",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Bond Value calculation sheet enumerates the total Customs duties and GST that the SEZ unit projects to save in the next 05 financial years.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs add that the bond is approved jointly by the Specified Officer of Customs and the Administrator (IFSCA).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "the BLUT is required to be approved jointly by the Specified Officer of Customs and the Administrator (IFSCA)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that the GST benefit of SEZ status is estimated in advance and secured by a bond, rather than left open-ended.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Bond Value calculation sheet enumerates the total Customs duties and GST that the SEZ unit projects to save in the next 05 financial years.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the BLUT is required to be approved jointly by the Specified Officer of Customs and the Administrator (IFSCA)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations for the unit",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under the Fourth Amendment, an IFSC unit's service activity commences on the date the International Financial Services Centres Authority first grants its recognition, registration, licence or authorisation in final form.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "for a Unit set up in an International Financial Service Centre, grant of the first recognition, registration, license or authorisation, by whatever name called, in its final form",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "by the International Financial Services Centres Authority, shall be considered as commencement of service activity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Form GA runs the five-year export obligation from the commencement of authorised operations; read with the new proviso, the natural reading is that this clock starts on the date of the IFSCA licence, although the two texts use slightly different words.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "for a period of five years from the date of commencement of authorised operations",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "shall be considered as commencement of service activity and the date of commencement shall be the date of grant of such recognition, registration, license or authorisation",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Renewal of an IFSC unit's Letter of Approval is decided on IFSCA's recommendations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the renewal of Letter of Approval shall be decided based on the recommendations of the International Financial Services Centres Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The criteria include cases of default in statutory payments.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "cases of default, if any, of statutory payments",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The criterion does not name any particular levy; on its plain wording it is wide enough to take in tax dues such as GST, which would link a unit's GST record to the renewal of its SEZ approval.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "cases of default, if any, of statutory payments",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Bond Value calculation sheet enumerates the total Customs duties and GST that the SEZ unit projects to save in the next 05 financial years.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "GST mechanics for supplies to IFSC units",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "From 1 December 2026 the refund application has dedicated categories for supplies made to SEZ units or developers, including supplies made without payment of tax.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall be substituted with effect from the 01st day of December, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Refund Type: On account of supplies made to SEZ unit or SEZ Developer (without payment of tax)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A supplier claiming such a refund declares that tax has not been collected from the SEZ unit or developer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "tax has not been collected from the Special Economic Zone unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the without-payment route, the amount available as refund is worked out under the formula in rule 89(4), using the turnover of zero-rated supply.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall be worked out in accordance with the formula prescribed in rule 89(4)",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Turnover of zero-rated supply of goods and services shall have the same meaning as defined in rule 89(4).",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The effect is that the Indian supplier, not the IFSC unit, carries the paperwork and waits for the refund on a supply made to an IFSC unit without payment of tax.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Refund Type: On account of supplies made to SEZ unit or SEZ Developer (without payment of tax)",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "tax has not been collected from the Special Economic Zone unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Processing has been tightened: an application that is neither acknowledged nor marked deficient within ten days of filing is deemed acknowledged.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "within a period of ten days of filing of the refund application, such application shall be deemed to have been acknowledged",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The common portal, rather than an officer, must then generate an order in FORM GST RFD-04 within three working days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall generate an order in FORM GST RFD-04 within a period of three working days",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "From 1 January 2027 the e-invoice schema separates supplies to an SEZ with payment for authorised operations from supplies with payment for non-authorised operations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in FORM GST INV-01 with effect from 1st day of January, 2027",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "SEZWPA: To SEZ with Payment for Authorised Operations",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "SEZWPNA: To SEZ with Payment for Non-Authorised Operations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The codes require the supplier to sort tax-paid supplies to SEZ units at the invoice stage by reference to the operations in the unit's approval, which makes the scope of the unit's Letter of Approval relevant to its suppliers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "SEZWPA: To SEZ with Payment for Authorised Operations",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "SEZWPNA: To SEZ with Payment for Non-Authorised Operations",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "You may import or procure from the Domestic Tariff Area all the items required for your authorised operations under this approval",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "In February 2026 the SEZ Rules prescribed Form GA for the Letter of Approval of IFSC units, issued by the Administrator (IFSCA).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The Administrator (IFSCA) shall issue a Letter of Approval in Form GA, for setting up of the Unit in an International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In October 2026 the Fourth Amendment fixed the commencement date of an IFSC unit at the date of its first final IFSCA licence.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall be considered as commencement of service activity and the date of commencement shall be the date of grant of such recognition, registration, license or authorisation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In late October 2026 CBIC published its registration guidelines and the CGST Rules were amended, with staged effect from 1 November 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "hereby issues the following guidelines for the applicants filing application for GST registration",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "shall come into force on the 1st day of November,2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The refund form changes took effect on 1 December 2026, and the new e-invoice codes for SEZ supplies take effect on 1 January 2027.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "shall be substituted with effect from the 01st day of December, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "in FORM GST INV-01 with effect from 1st day of January, 2027",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The central point is that an IFSC unit's GST position is derived: IFSCA licenses the financial activity, but GST law deals with the unit as an SEZ unit.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "every IFSC unit approved/licenced/registered/authorized by IFSCA under the IFSCA Act is an SEZ unit also and has to comply with the provisions of the SEZ Act/Rules also",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "applying for registration as SEZ Unit or as a SEZ Developer, need to clearly exercise the option of “Yes”",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "There is a wording gap in the forms: the circular asks for an approval letter issued by the Development Commissioner of the SEZ, while an IFSC unit's Letter of Approval now comes from the Administrator (IFSCA) in Form GA.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "issued by the Development Commissioner of the SEZ is required to be uploaded",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The Administrator (IFSCA) shall issue a Letter of Approval in Form GA, for setting up of the Unit in an International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The gap is narrowed by the circular's own answer accepting documents from the competent SEZ authorities, and by the vesting of the Development Commissioner's powers in the Administrator (IFSCA).",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "approval letters, certificates, or other documents issued by the Government of India or the competent SEZ authorities",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "the powers of the Development Commissioner for IFSC units have been vested with an officer of IFSCA designated as ‘Administrator (IFSCA)’ vide Section 12 (7) of the SEZ Act",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For suppliers pricing services to IFSC units, the ten-day deemed acknowledgement and the three-working-day portal order reduce the risk that refund claims on supplies to SEZ units stall at the first stage.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "within a period of ten days of filing of the refund application, such application shall be deemed to have been acknowledged",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "shall generate an order in FORM GST RFD-04 within a period of three working days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For the unit, the bond sized on projected GST savings and, on the reading above, the renewal criterion on statutory payments make its GST compliance part of its SEZ standing rather than a separate track.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Bond Value calculation sheet enumerates the total Customs duties and GST that the SEZ unit projects to save in the next 05 financial years.",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "cases of default, if any, of statutory payments",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the 2024 circular, bullion clearing and trading members and qualified jewellers apply in the regular or physical mode until further notice, so their GST registration does not run through the single window.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Bullion Clearing, Trading Members and Qualified Jewellers",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall continue to submit their applications in the regular/physical mode, until further notice",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "approvals from SEZ Authorities and registration from GSTN",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "According to the Administrator (IFSCA), every IFSCA-licensed unit is also an SEZ unit; CBIC's circular makes a separate GST registration mandatory for an SEZ unit.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "every IFSC unit approved/licenced/registered/authorized by IFSCA under the IFSCA Act is an SEZ unit also and has to comply with the provisions of the SEZ Act/Rules also",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "A separate GST registration is mandatory for an SEZ Unit or SEZ Developer",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "From 1 December 2026 suppliers to SEZ units claim refunds under dedicated RFD-01 categories and declare that no tax was collected from the unit.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "shall be substituted with effect from the 01st day of December, 2026",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "tax has not been collected from the Special Economic Zone unit",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "From 1 January 2027 e-invoices distinguish tax-paid supplies to an SEZ for authorised and for non-authorised operations.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "SEZWPA: To SEZ with Payment for Authorised Operations",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "SEZWPNA: To SEZ with Payment for Non-Authorised Operations",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "in FORM GST INV-01 with effect from 1st day of January, 2027",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 15 October 2026 an IFSC unit's commencement date is the date of its first final IFSCA licence.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "shall be considered as commencement of service activity and the date of commencement shall be the date of grant of such recognition, registration, license or authorisation",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For an Indian group setting up in GIFT IFSC, the unit's GSTIN, Letter of Approval and bond are linked documents, and the bond amount reflects projected GST savings.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "A separate GST registration is mandatory for an SEZ Unit or SEZ Developer",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "The Bond Value calculation sheet enumerates the total Customs duties and GST that the SEZ unit projects to save in the next 05 financial years.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Suppliers invoicing IFSC units carry the refund paperwork, and from 2027 their e-invoices must show whether a tax-paid supply is for the unit's authorised operations.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "tax has not been collected from the Special Economic Zone unit",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "SEZWPA: To SEZ with Payment for Authorised Operations",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "SEZWPNA: To SEZ with Payment for Non-Authorised Operations",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The IFSC shows how GST can attach to legal status: an IFSC unit is reached through the SEZ category.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "Under Section 18 of the SEZ Act, an International Financial Services Centre (IFSC) can be setup only within a SEZ.",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "every IFSC unit approved/licenced/registered/authorized by IFSCA under the IFSCA Act is an SEZ unit also and has to comply with the provisions of the SEZ Act/Rules also",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The 2026 changes show several instruments moving one regime: amended CGST Rules, a section 168(1) circular and amended SEZ Rules.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "shall come into force on the 1st day of November,2026",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "hereby issues the following guidelines for the applicants filing application for GST registration",
+              "note": ""
+            },
+            {
+              "source": 4,
+              "quote": "These rules may be called the Special Economic Zones (Fourth Amendment) Rules, 2026.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Under the CBIC circular of 26 October 2026, can an SEZ unit be covered by its owner's existing GST registration for a place of business outside the SEZ?",
+        "options": [
+          "Yes, as an additional place of business",
+          "Yes, if the State is the same",
+          "No, a separate GST registration is mandatory",
+          "Only if IFSCA consents"
+        ],
+        "answer": 2,
+        "why": "The circular states that a separate GST registration is mandatory for an SEZ unit even where a registration outside the SEZ exists.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "A separate GST registration is mandatory for an SEZ Unit or SEZ Developer",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "even if the applicant already holds a GST registration for a place of business located outside the SEZ",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "From when does the substituted FORM GST RFD-01 apply?",
+        "options": [
+          "1 November 2026",
+          "1 December 2026",
+          "1 January 2027",
+          "1 April 2027"
+        ],
+        "answer": 1,
+        "why": "Notification No. 05/2026–Central Tax substitutes FORM GST RFD-01 with effect from 1 December 2026.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "shall be substituted with effect from the 01st day of December, 2026",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under the SEZ (Fourth Amendment) Rules, 2026, what marks the commencement of an IFSC unit's service activity?",
+        "options": [
+          "Execution of the bond",
+          "Issue of the Letter of Approval",
+          "Grant of GST registration",
+          "Grant of the first final IFSCA recognition, registration, licence or authorisation"
+        ],
+        "answer": 3,
+        "why": "The new proviso treats the grant of the first IFSCA recognition, registration, licence or authorisation in final form as commencement.",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "for a Unit set up in an International Financial Service Centre, grant of the first recognition, registration, license or authorisation, by whatever name called, in its final form",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "shall be considered as commencement of service activity and the date of commencement shall be the date of grant of such recognition, registration, license or authorisation",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "relatedSlug": "",
+    "seriesKey": "",
+    "part": 1,
+    "totalParts": 1,
+    "published": "2026-12-13",
+    "image": {
+      "id": "473913568",
+      "alt": "A white calculator and notebook on a yellow desk",
+      "focus": "60% 40%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:55:33.270Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:27:00+05:30"
+  },
+  {
+    "slug": "gift-city-guide-fema-rbi-rules-for-ifsc",
+    "title": "GIFT City guide: FEMA and RBI rules for the IFSC, from non-resident status to LRS accounts",
+    "shortTitle": "FEMA rules for the IFSC",
+    "dek": "How the FEMA (IFSC) Regulations, 2015, IFSCA's currency directions, the LRS route and RBI's 2025-26 account amendments place GIFT City units outside India for exchange control.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "Reserve Bank of India and International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "Foreign Exchange Management (International Financial Services Centre) Regulations, 2015 (FEMA.339/2015-RB), as amended up to 7 January 2020",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "kind": "guide",
+    "statutes": [
+      "Foreign Exchange Management Act, 1999, sections 13, 44A and 47",
+      "International Financial Services Centres Authority Act, 2019, sections 2, 12, 13 and First Schedule",
+      "Foreign Exchange Management (International Financial Services Centre) Regulations, 2015, regulations 3 to 5",
+      "Foreign Exchange Management (Foreign Currency Accounts by a person resident in India) Regulations, 2015, as amended up to 9 October 2025",
+      "Foreign Exchange Management (Deposit) Regulations, 2016, as amended by the Sixth Amendment Regulations, 2026",
+      "Foreign Exchange Management (Overseas Investment) Rules, 2022, rules 2, 4(a), 15 and Schedule V"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "FEMA",
+      "RBI",
+      "Liberalised Remittance Scheme",
+      "foreign currency account",
+      "SNRR account",
+      "person resident outside India",
+      "FLA return",
+      "overseas investment"
+    ],
+    "sources": [
+      {
+        "title": "Foreign Exchange Management (International Financial Services Centre) Regulations, 2015 (Notification No. FEMA.339/2015-RB), as amended up to 7 January 2020",
+        "url": "https://rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=12098",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2015-03-02"
+      },
+      {
+        "title": "Foreign Exchange Management (International Financial Services Centre) (Amendment) Regulations, 2020 (Notification No. FEMA. 397/RB-2020)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3032464&fileName=55-rbi_dea_rupee_notification_annex-210092020093852.pdf&TitleName=Legal",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2020-01-07"
+      },
+      {
+        "title": "The International Financial Services Centres Authority Act, 2019",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f302d34c&fileName=59-ifsca-act-2019_mol-j09092020074609.pdf&TitleName=Legal",
+        "publisher": "Government of India",
+        "byline": "",
+        "date": "2019-12-19"
+      },
+      {
+        "title": "IFSCA Directions on business in foreign currency at International Financial Services Centres (F.No.110/IFSCA/Banking Regulation/2020-21/4)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f306ccd4&fileName=4-directons-on-business-in-foreign-currency-at-ifscs04122020071730.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2020-12-04"
+      },
+      {
+        "title": "A.P. (DIR Series) Circular No. 15: Remittances to International Financial Services Centres (IFSCs) under the Liberalised Remittance Scheme (LRS)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3159adf&fileName=apdircircularno15951e78c6770d4fdf97640b7e13dedb0811072024024030.pdf&TitleName=Legal",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2024-07-10"
+      },
+      {
+        "title": "Master Direction - Liberalised Remittance Scheme (LRS), updated as on 6 September 2024",
+        "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10192",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2024-09-06"
+      },
+      {
+        "title": "Directions to IBUs for operations of the Foreign Currency Accounts (FCA) of Indian resident individuals opened under the LRS",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f3177260&fileName=revised-circular-lrs_pdf13122024033414.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-12-13"
+      },
+      {
+        "title": "Amendment to the Directions to IBUs for operations of the FCA of Indian resident individuals opened under the LRS",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=f4ac1b5b4a9f69ca6f378d84bb48d371&fileName=Amendatory_Circular_Operations_of_the_FCA_of_RIs_opened_under_LRS_20250623_0457.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-06-23"
+      },
+      {
+        "title": "Foreign Exchange Management (Foreign Currency Accounts by a person resident in India) (Seventh Amendment) Regulations, 2025",
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12916&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2025-10-06"
+      },
+      {
+        "title": "Foreign Exchange Management (Foreign Currency Accounts by a person resident in India) (Amendment) Regulations, 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f313f4ed&fileName=fema-10r-3-30042024063324.pdf&TitleName=Legal",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2024-04-19"
+      },
+      {
+        "title": "Foreign Exchange Management (Mode of Payment and Reporting of Non-Debt Instruments) (Amendment) Regulations, 2024",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=d09c93fc98191af1801a5914f313f53b&fileName=fema-395-2-30042024063357.pdf&TitleName=Legal",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2024-04-19"
+      },
+      {
+        "title": "Opening of an account of a person resident in India (IFSCA circular to banking units)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=21626bde60601ef44a0ed022017d7361&fileName=circular_on_indian_exporter_opening_FCA__Final__2__20250813_0701.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-08-13"
+      },
+      {
+        "title": "Foreign Exchange Management (Deposit) (Sixth Amendment) Regulations, 2026",
+        "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13553&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2026-06-18"
+      },
+      {
+        "title": "Amendment to the circular on permissible transactions through the Special Non-Resident Rupee (SNRR) accounts of IFSC units",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=91427247c5628a865846d173bcedd7c2&fileName=Circular_on_amendment_to_SNRR_account_transactions_circular__2__20260619_0602.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-06-19"
+      },
+      {
+        "title": "Foreign Exchange Management (Overseas Investment) Rules, 2022",
+        "url": "https://rbi.org.in/Scripts/Bs_viewcontent.aspx?Id=5087",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2022-08-22"
+      },
+      {
+        "title": "FAQs on Annual Return on Foreign Liabilities and Assets (FLA) under FEMA, 1999 issued by the Reserve Bank of India (IFSCA circular IFSCA-BDev0DEAC/1/2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=91427247c5628a865846d173bc04f5f4&fileName=FAQs_on_FLA_under_FEMA__1999_issued_by_RBI__1__20260502_1020.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-05-01"
+      },
+      {
+        "title": "Annual Return on Foreign Liabilities and Assets (FLA) under FEMA, 1999: FAQs, updated as on 1 July 2026",
+        "url": "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=1171",
+        "publisher": "Reserve Bank of India",
+        "byline": "",
+        "date": "2026-07-01"
+      }
+    ],
+    "significance": 5,
+    "sections": [
+      {
+        "heading": "What the FEMA regime for the IFSC is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Foreign Exchange Management Act, 1999 (FEMA) reaches an International Financial Services Centre (IFSC) through short Reserve Bank of India (RBI) regulations whose core rule is that a financial institution or branch set up in the IFSC, and permitted or recognised by the Government or a regulator, is treated as a person resident outside India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set up in the IFSC and permitted/recognised as such by the Government of India or a Regulatory Authority shall be treated as a person resident outside India.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Financial institution is defined widely, to include banks, non-banking financial companies, insurers, brokerage firms, investment banks, funds, trusts, exchanges and clearing houses.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall include banks, non-banking financial companies, insurance companies, brokerage firms, merchant banks, investment banks, pension funds, mutual funds, trusts, exchanges, clearing houses",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that an IFSC unit, though located in India, sits on the foreign side of India's exchange-control line, so its dealings with onshore residents are cross-border transactions for FEMA purposes.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set up in the IFSC and permitted/recognised as such by the Government of India or a Regulatory Authority shall be treated as a person resident outside India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "may make Overseas Investment in an IFSC in India",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The rules therefore matter to onshore residents dealing with IFSC units, to IFSC units dealing with India, and to foreign groups deciding which side of the line a GIFT City entity stands on.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set up in the IFSC and permitted/recognised as such by the Government of India or a Regulatory Authority shall be treated as a person resident outside India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "shall continue to comply with applicable FEMA reporting obligations, including FLA reporting in respect of its outbound investment in Entity B.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The base text is the Foreign Exchange Management (International Financial Services Centre) Regulations, 2015, RBI Notification No. FEMA.339/2015-RB of 2 March 2015, in RBI's consolidated form as amended up to 7 January 2020.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(Includes amendments up to 7th January 2020)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its only amendment, FEMA 397/RB-2020, added a proviso to regulation 4.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "subsequently amended vide: 1. Notification no. FEMA 397/RB-2020",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Amendment– The following proviso be added to principal regulation 4",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The International Financial Services Centres Authority Act, 2019 applies to IFSCs set up under section 18 of the Special Economic Zones Act, 2005.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "This Act shall apply to the International Financial Services Centres set up under section 18 of the Special Economic Zones Act, 2005.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under section 13(1) of that Act, the powers of each regulator under the Acts in its First Schedule are exercised inside the IFSCs by the International Financial Services Centres Authority (IFSCA), so far as they concern regulating financial products, services and institutions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "all powers exercisable by an appropriate regulator, specified under column (2) of the First Schedule",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "be exercised by the Authority in so far as it relates to the regulation of the financial products, financial services or financial institutions",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "FEMA is listed in that Schedule against the Reserve Bank, and the 2019 Act inserted section 44A into FEMA, under which RBI's FEMA powers do not extend to an IFSC and are exercisable by IFSCA to that extent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "4. The Foreign Exchange Management Act, 1999 (42 of 1999);",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under regulation 4 of the 2015 Regulations, IFSCA issued Directions on business in foreign currency on 4 December 2020.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "In exercise of the powers conferred under section 4 of the Regulations",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Other instruments are RBI's A.P. (DIR Series) Circular No. 15 of 10 July 2024, its Liberalised Remittance Scheme (LRS) Master Direction updated as on 6 September 2024, IFSCA's directions to IFSC Banking Units (IBUs) of 13 December 2024 as amended on 23 June 2025, and RBI's 2025-26 account amendments.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "For these permissible purposes, resident individuals can open Foreign Currency Account (FCA) in IFSCs.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "( Updated as on September 06, 2024 )",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "is for the purpose declared while remitting the money to the FCA under LRS or is for a purpose permitted under LRS",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "shall have the same meaning as assigned to it in clause (g) of section 3 of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "may open, hold and maintain with an authorised dealer in India or its branch outside India (including in an IFSC in India)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the regime applies: the IFSC as 'outside India'",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Non-resident status attaches only to a unit permitted or recognised by the Government or a Regulatory Authority, which the 2015 Regulations define by naming RBI, SEBI, IRDA, PFRDA and the Forward Market Commission, plus any other statutory authority empowered to regulate a financial institution.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set up in the IFSC and permitted/recognised as such by the Government of India or a Regulatory Authority shall be treated as a person resident outside India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "or any other statutory authority empowered to regulate a financial institution under the Indian laws.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2015 text predates IFSCA and does not name it; IFSCA's role rests on those residual words read with section 13 of the 2019 Act.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "or any other statutory authority empowered to regulate a financial institution under the Indian laws.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "all powers exercisable by an appropriate regulator, specified under column (2) of the First Schedule",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 5 provides that, subject to section 1(3) of FEMA and unless RBI provides otherwise, no other FEMA regulations apply to an IFSC financial institution or branch.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "nothing contained in any other regulations shall apply to a financial institution or branch of a financial institution set up in an IFSC.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Overseas Investment Rules, 2022 adopt the same geography: a foreign entity includes one in an IFSC, and an IFSC recognised stock exchange is treated as one outside India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "“foreign entity” means an entity formed or registered or incorporated outside India, including International Financial Services Centre that has limited liability",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "A recognised stock exchange in the IFSC shall be treated as a recognised stock exchange outside India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since October 2025, the Foreign Currency Accounts (FCA) Regulations say expressly that the accounts regulation 5 lets a resident open abroad can also be opened in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "the foreign currency accounts permitted to be opened ‘outside India/ abroad’ can also be opened in International Financial Services Centre.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: currency, counterparties and the rupee",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 4 leaves the concerned Regulatory Authority to determine the foreign currency, and the persons, with which an IFSC institution does business.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall conduct such business in such foreign currency and with such persons, whether resident or otherwise, as the concerned Regulatory Authority may determine.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since 2020 a proviso lets RBI, by general or specific permission, allow such business in Indian rupees.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "allow such financial institution or its branch to conduct such business in Indian Rupee",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Using regulation 4, IFSCA directed that all transactions in IFSCs be undertaken in a freely convertible foreign currency and only via bank transfers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "All transactions in IFSCs shall be undertaken in a freely convertible foreign currency and only via bank transfers.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Specified derivatives involving the rupee or rupee interest rates may be undertaken if settled in freely convertible foreign currency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "derivatives involving Indian Rupee (INR) or INR interest rates, to be settled in any freely convertible foreign currency, may be undertaken by Financial Institutions",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "An IFSC institution may undertake capital account transactions, other than accepting deposits, with residents and non-residents in freely convertible foreign currency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "may undertake capital account transactions, excluding acceptance of deposits, with a person resident in India or a person resident outside India",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "All transactions in IFSCs shall be undertaken in a freely convertible foreign currency and only via bank transfers.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Before such a transaction with a resident, it must satisfy itself that the transaction complies with RBI's regulations, directions or guidelines.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall satisfy itself prior to undertaking a capital account transaction with a person resident in India that such transaction is in compliance",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Current account transactions are permitted subject to the Central Government's rules, and a banking unit may also lend in rupees to residents and non-residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "subject to the rules issued by the Central Government in respect of current account transactions.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "INR denominated loans, in any form, to persons resident in India and persons resident outside India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The design gives the IFSC unit a checking duty: it is foreign, but it must confirm that its onshore counterparty acts within that counterparty's own FEMA permissions.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall satisfy itself prior to undertaking a capital account transaction with a person resident in India that such transaction is in compliance",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "set up in the IFSC and permitted/recognised as such by the Government of India or a Regulatory Authority shall be treated as a person resident outside India.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA may, on application, compound a contravention of section 13 of FEMA connected with an IFSC transaction, and under section 13(5) of the 2019 Act penalties and fees are realised in foreign currency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "in connection with a transaction in an IFSC, may on an application, be compounded by the International Financial Services Centres Authority",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The penalties, fines, fees and settlement amounts shall be collected or realised in the foreign currency equivalent of the penalty or fine imposed.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations: LRS money, resident accounts and rupee accounts",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Before July 2024, LRS remittances to IFSCs were limited to a short list of purposes, such as investing in securities other than those of onshore Indian issuers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "At present, remittances under LRS to IFSCs can be made only for: i. Making investments in IFSCs in securities except those issued by entities/ companies resident in India (outside IFSC)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "RBI's circular of 10 July 2024 lets authorised persons facilitate LRS remittances to IFSCs for financial products and services under the IFSCA Act, and for transactions in other foreign jurisdictions through an FCA held in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Availing financial services or financial products as per the International Financial Services Centres Authority Act, 2019 within IFSCs; and",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "All current or capital account transactions, in any other foreign jurisdiction (other than IFSCs) through an FCA held in IFSCs.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "for all permissible purposes under LRS for (i) availing financial services or financial products as per the International Financial Services Centres Authority Act, 2019 within IFSCs",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The LRS Master Direction sets the limit at USD 2,50,000 per financial year and does not extend the scheme to companies, firms, Hindu undivided families or trusts.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Authorised Dealers may freely allow remittances by resident individuals up to USD 2,50,000 per Financial Year (April-March)",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The Scheme is not available to corporates, partnership firms, HUF, Trusts, etc.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's directions of 13 December 2024, which displaced those of 10 October 2024, require onshore LRS inflows to be routed through an authorised person.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "dated October 10, 2024, shall not apply.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "ensure that all the remittances into the FCA from onshore India under LRS are routed through an Authorised Person",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Unused foreign exchange must go back to the individual's designated bank unless reinvested within 180 days, fixed deposits must run under 180 days, and the account may not settle domestic transactions with other residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "unless reinvested within a period of 180 days from the date of such receipt/ realisation/ purchase/ acquisition or date of return to India shall repatriated through an AP",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "Fixed Deposits may be offered to RI provided that the tenure of such deposits is less than 180 days",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "such RI shall not settle any domestic transactions with other RI through the FCA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The amendment of 23 June 2025 lets money be spent or sent from the account for the declared purpose or any purpose permitted under LRS.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "is for the purpose declared while remitting the money to the FCA under LRS or is for a purpose permitted under LRS",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Outside LRS, IFSCA clarified on 13 August 2025 that a resident's foreign currency account with a bank outside India includes an IBU account in a specified foreign currency, which IBUs may open without IFSCA's prior permission.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "shall include an account opened with an IBU in any of the specified foreign currencies.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "IBUs may therefore open such accounts for persons resident in India without prior permission of the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "IBUs may permit opening of Foreign Currency Accounts by RI for purposes other than LRS",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an IFSC unit's own rupee receipts, IFSCA's circular of 19 June 2026 allows business receipts outside the IFSC to pass through a Special Non-Resident Rupee (SNRR) account with an onshore authorised dealer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "permits a unit set up in an IFSC to open an SNRR account with an authorised dealer in India (outside IFSC) for its business-related transactions outside IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They must reach the unit's IBU account in a specified foreign currency within 30 working days, except amounts credited for administrative expenses.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "shall be remitted to the account maintained by such financial institution with an IBU in a specified foreign currency within a period of thirty (30) working days",
+                    "note": ""
+                  },
+                  {
+                    "source": 13,
+                    "quote": "the requirement of remittance shall not be applicable on amounts credited to such SNRR account for meeting administrative expenses.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Overseas investment and FLA reporting",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Rule 15 of the Overseas Investment Rules lets a person resident in India invest in an IFSC on the terms in Schedule V.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "may make Overseas Investment in an IFSC in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Schedule V lets a non-financial Indian entity failing the net-profit test make overseas direct investment (ODI) in an IFSC financial-services entity other than a bank or insurer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "who does not meet the net profit condition as required under these rules, may make ODI in an IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A resident individual may make ODI in an IFSC entity if it has no subsidiary or step-down subsidiary outside the IFSC where the individual has control, and a contribution to an IFSC fund counts as portfolio investment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 14,
+                    "quote": "if such entity does not have subsidiary or step down subsidiary outside IFSC where the resident individual has control in the foreign entity.",
+                    "note": ""
+                  },
+                  {
+                    "source": 14,
+                    "quote": "may make contribution to an investment fund or vehicle set up in an IFSC as OPI",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On the annual return on Foreign Liabilities and Assets (FLA), IFSCA told institutions on 1 May 2026 that RBI's answers to questions 43 to 45 were being discussed with RBI and to await IFSCA's further instructions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 15,
+                    "quote": "Please refer to question nos. 43, 44 and 45 and replies thereto of the FAQs on Annual Return on Foreign Liabilities and Assets (FLA) under FEMA, 1999",
+                    "note": ""
+                  },
+                  {
+                    "source": 15,
+                    "quote": "Financial Institutions are advised that the contents of the said FAQs are being discussed with the Reserve Bank of India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 15,
+                    "quote": "Financial Institutions are further advised to await further instructions from the Authority before taking any action on the matter.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "RBI's FAQs, as updated on 1 July 2026, say that IFSCA-regulated entities with investment from or outside India follow IFSCA's instructions for the FLA return and do not file it with RBI.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "Such entities are advised to follow the relevant instructions issued by IFSCA for submission of FLA return.",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "(Updated as on July 01, 2026)",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "These entities are not required to file the FLA return with RBI.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A foreign entity's investment in an IFSC subsidiary counts as inward foreign direct investment for balance of payments statistics.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "If a foreign entity establishes a subsidiary in IFSC, will that investment be classified as foreign direct investment",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "investment in subsidiary in IFSC will be classified as inward foreign direct investment for the compilation of balance of payment and other external sector statistics.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The onshore investor keeps reporting its outbound investment in its own FLA return, while the IFSC entity does not file for that investment.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "shall continue to comply with applicable FEMA reporting obligations, including FLA reporting in respect of its outbound investment in Entity B.",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "For the specific investment made by Entity A in to Entity B, Entity B is not required to file the FLA return.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The FCA Seventh Amendment of 6 October 2025 inserted a definition of IFSC and rewrote the exporter's account rule.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "shall have the same meaning as assigned to it in clause (g) of section 3 of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "being an exporter, may open, hold and maintain a Foreign Currency Account with a bank outside India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An exporter's account with a bank in an IFSC may now hold funds until the end of three months, against the end of the next month elsewhere.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "three months in case of accounts maintained with banks in an International Financial Services Centre; or",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "next month for all other jurisdictions;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Deposit (Sixth Amendment) Regulations of 18 June 2026 let a non-resident hold an SNRR account with an authorised dealer's branch in an IFSC, for permitted dealings with residents and bona fide dealings with non-residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "may open, hold and maintain with an authorised dealer in India or its branch outside India (including in an IFSC in India)",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "for putting through any bona fide transaction with a person resident outside India.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Two RBI amendments of 19 April 2024 concern direct listing of Indian companies on International Exchanges and the accounts that receive the proceeds.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "or through direct listing of equity shares of companies incorporated in India on International Exchanges",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "The proceeds of purchase / subscription of equity shares of an Indian company listed on an International Exchange shall either be remitted to a bank account in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Neither text names the IFSC, so its IFSC relevance turns on whether an IFSC exchange is an International Exchange, which these amendments do not themselves settle.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "or through direct listing of equity shares of companies incorporated in India on International Exchanges",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "The proceeds of purchase / subscription of equity shares of an Indian company listed on an International Exchange shall either be remitted to a bank account in India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2015 IFSC Regulations have not been amended since January 2020.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(Includes amendments up to 7th January 2020)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "subsequently amended vide: 1. Notification no. FEMA 397/RB-2020",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what this means for a business choosing the IFSC",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The structure rests on one deeming rule, and most practical consequences, from account opening to FLA reporting, follow from treating the IFSC unit as non-resident.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "set up in the IFSC and permitted/recognised as such by the Government of India or a Regulatory Authority shall be treated as a person resident outside India.",
+                    "note": ""
+                  },
+                  {
+                    "source": 16,
+                    "quote": "the investment by Entity A is an investment in a person resident outside India (for the limited purpose of FEMA, 1999).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Rule-making is split: RBI writes the onshore regulations deciding what residents may do across the line, while IFSCA uses regulation 4 and section 13 to govern currency and conduct inside the IFSC.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "the foreign currency accounts permitted to be opened ‘outside India/ abroad’ can also be opened in International Financial Services Centre.",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "may open, hold and maintain with an authorised dealer in India or its branch outside India (including in an IFSC in India)",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "In exercise of the powers conferred under section 4 of the Regulations",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "all powers exercisable by an appropriate regulator, specified under column (2) of the First Schedule",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2025-26 changes write the IFSC expressly into RBI's account regulations rather than leaving it to inference.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "shall have the same meaning as assigned to it in clause (g) of section 3 of the International Financial Services Centres Authority Act, 2019",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "may open, hold and maintain with an authorised dealer in India or its branch outside India (including in an IFSC in India)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For onshore exporters, the three-month window gives an IFSC account a regulatory edge over a bank abroad.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "three months in case of accounts maintained with banks in an International Financial Services Centre; or",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "next month for all other jurisdictions;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For individuals, the LRS channel now reaches well beyond securities, but the 180-day rule and the bar on domestic settlement stop the IFSC account acting as an onshore substitute.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Availing financial services or financial products as per the International Financial Services Centres Authority Act, 2019 within IFSCs; and",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "unless reinvested within a period of 180 days from the date of such receipt/ realisation/ purchase/ acquisition or date of return to India shall repatriated through an AP",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "such RI shall not settle any domestic transactions with other RI through the FCA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For IFSC units, the SNRR route eases rupee collections, yet the 30-working-day condition keeps their money in foreign currency, consistent with the 2020 currency direction.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 13,
+                    "quote": "shall be remitted to the account maintained by such financial institution with an IBU in a specified foreign currency within a period of thirty (30) working days",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "All transactions in IFSCs shall be undertaken in a freely convertible foreign currency and only via bank transfers.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The open point is FLA filing: RBI has routed IFSC entities to IFSCA's instructions, and the texts read for this guide do not show those instructions.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 16,
+                    "quote": "Such entities are advised to follow the relevant instructions issued by IFSCA for submission of FLA return.",
+                    "note": ""
+                  },
+                  {
+                    "source": 15,
+                    "quote": "Financial Institutions are further advised to await further instructions from the Authority before taking any action on the matter.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "An IFSC financial institution or branch permitted by a regulator is a person resident outside India under FEMA.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "set up in the IFSC and permitted/recognised as such by the Government of India or a Regulatory Authority shall be treated as a person resident outside India.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "IFSCA exercises RBI's FEMA powers inside the IFSC and has required transactions there to be in freely convertible foreign currency through banks.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "All transactions in IFSCs shall be undertaken in a freely convertible foreign currency and only via bank transfers.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Resident individuals may use LRS to fund an IFSC foreign currency account for IFSC financial products and onward foreign transactions, subject to the 180-day reinvestment rule.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "Availing financial services or financial products as per the International Financial Services Centres Authority Act, 2019 within IFSCs; and",
+            "note": ""
+          },
+          {
+            "source": 4,
+            "quote": "All current or capital account transactions, in any other foreign jurisdiction (other than IFSCs) through an FCA held in IFSCs.",
+            "note": ""
+          },
+          {
+            "source": 6,
+            "quote": "unless reinvested within a period of 180 days from the date of such receipt/ realisation/ purchase/ acquisition or date of return to India shall repatriated through an AP",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 2025, RBI's account rules name the IFSC expressly, including a three-month window for exporters and SNRR accounts at IFSC branches.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "three months in case of accounts maintained with banks in an International Financial Services Centre; or",
+            "note": ""
+          },
+          {
+            "source": 12,
+            "quote": "may open, hold and maintain with an authorised dealer in India or its branch outside India (including in an IFSC in India)",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "For Indian groups, money placed in an IFSC subsidiary is outbound investment that stays in the parent's own FLA return, while the subsidiary's currency and counterparties follow IFSCA's directions.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 16,
+              "quote": "shall continue to comply with applicable FEMA reporting obligations, including FLA reporting in respect of its outbound investment in Entity B.",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "All transactions in IFSCs shall be undertaken in a freely convertible foreign currency and only via bank transfers.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "For exporters weighing where to hold export proceeds, an IBU account now carries a longer holding window than a bank in other jurisdictions.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 8,
+              "quote": "three months in case of accounts maintained with banks in an International Financial Services Centre; or",
+              "note": ""
+            },
+            {
+              "source": 11,
+              "quote": "shall include an account opened with an IBU in any of the specified foreign currencies.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The IFSC shows how a statute can move a regulator's powers within a defined territory: section 13 and new FEMA section 44A shift RBI's powers to IFSCA only so far as IFSC financial regulation is concerned.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "be exercised by the Authority in so far as it relates to the regulation of the financial products, financial services or financial institutions",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The FEMA (IFSC) Regulations, 2015 achieve their result through a deeming provision rather than by changing the definition of residence in FEMA itself.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "set up in the IFSC and permitted/recognised as such by the Government of India or a Regulatory Authority shall be treated as a person resident outside India.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What is the RBI notification number of the FEMA (IFSC) Regulations, 2015?",
+        "options": [
+          "FEMA.354/2015-RB",
+          "FEMA.339/2015-RB",
+          "FEMA.397/RB-2020",
+          "FEMA 10(R)/2015-RB"
+        ],
+        "answer": 1,
+        "why": "The 2015 Regulations were notified as FEMA.339/2015-RB; FEMA 397/RB-2020 is the 2020 amendment.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Notification no. FEMA 339/2015-RB dated March 02, 2015",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "subsequently amended vide: 1. Notification no. FEMA 397/RB-2020",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Within how long must an IFSC unit move business receipts from its SNRR account to its IBU account?",
+        "options": [
+          "7 days",
+          "30 working days",
+          "90 days",
+          "180 days"
+        ],
+        "answer": 1,
+        "why": "IFSCA's 19 June 2026 circular sets thirty working days, with an exception for administrative expenses.",
+        "evidence": [
+          {
+            "source": 13,
+            "quote": "shall be remitted to the account maintained by such financial institution with an IBU in a specified foreign currency within a period of thirty (30) working days",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under RBI's FLA FAQs updated on 1 July 2026, who files the FLA return for an IFSC entity's foreign investment?",
+        "options": [
+          "The IFSC entity with RBI",
+          "The IFSC entity under IFSCA's instructions, not with RBI",
+          "Only the foreign investor",
+          "No one"
+        ],
+        "answer": 1,
+        "why": "RBI's FAQs direct IFSCA-regulated entities to IFSCA's instructions and state they need not file with RBI.",
+        "evidence": [
+          {
+            "source": 16,
+            "quote": "Such entities are advised to follow the relevant instructions issued by IFSCA for submission of FLA return.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "relatedSlug": "",
+    "seriesKey": "",
+    "part": 1,
+    "totalParts": 1,
+    "published": "2026-12-13",
+    "image": {
+      "id": "421136593",
+      "alt": "Black globe with country outlines, low-key light",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:55:33.395Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:26:00+05:30"
   }
 ]
