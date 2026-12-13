@@ -6,6 +6,7 @@ name: grievances
 on:
   schedule:
     - cron: "*/15 * * * *"
+  push: { branches: [main] }   # also run on every push, so a change is tested at once
   workflow_dispatch: {}
 permissions: { contents: write, actions: write }
 concurrency: { group: grievances, cancel-in-progress: false }
