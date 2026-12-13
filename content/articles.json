@@ -9100,6 +9100,942 @@
     "revised": "2026-12-08"
   },
   {
+    "slug": "analysis-exam-brief-section-7-ibc-limitation-and-penal-charges-20261125",
+    "section": "supreme-court",
+    "kind": "analysis",
+    "relatedSlug": "sc-balance-sheet-entries-acknowledge-debt-ibc-limitation-20261125",
+    "audience": "global",
+    "status": "published",
+    "publishAt": "2026-12-05T06:12:00+05:30",
+    "published": "2026-12-05",
+    "eventDate": "2026-11-25",
+    "dateLabel": "Judgment",
+    "significance": 6,
+    "title": "Exam brief: two autumn rulings on admitting Section 7 IBC petitions",
+    "dek": "A Supreme Court judgment on limitation and a Gujarat High Court order on penal charges: in neither case did an old claim or disputed charges, by themselves, keep a Section 7 petition out of the NCLT.",
+    "court": "Supreme Court of India; Gujarat High Court",
+    "bench": "",
+    "citation": "UV Asset Reconstruction Company Limited v. Gautam Sinha and Others, 2026 INSC 1263; Takshashila Resicom Private Limited v. Sheth Fincap Services Private Limited, R/Special Civil Application No. 13836 of 2026 (Gujarat High Court, 23 October 2026)",
+    "image": {
+      "id": "183180961",
+      "alt": "An old open book and leather-bound volumes on a black table",
+      "focus": "50% 50%"
+    },
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 25 November 2026, in UV Asset Reconstruction Company Ltd. v. Gautam Sinha, the Supreme Court held that a company's balance-sheet entries can acknowledge a debt under Section 18 of the Limitation Act, 1963.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Supreme Court has held that entries in a company’s balance sheets can constitute valid acknowledgement of debt under Section 18 of the Limitation Act, 1963."
+                  }
+                ]
+              },
+              {
+                "text": "A month earlier, on 23 October 2026, the Gujarat High Court ruled in Takshashila Resicom Pvt. Ltd. v. Sheth Fincap Services Pvt. Ltd.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "In a significant ruling on October 23, 2026, the Gujarat High Court"
+                  },
+                  {
+                    "source": 4,
+                    "quote": "M/s Takshashila Resicom Pvt. Ltd. v. M/s Sheth Fincap Services Pvt. Ltd."
+                  }
+                ]
+              },
+              {
+                "text": "There Justice Nisha M. Thakore dismissed a writ petition by the borrower and its directors against the NCLT, Ahmedabad Bench's admission of insolvency proceedings.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "presided over by Justice Nisha M. Thakore"
+                  },
+                  {
+                    "source": 3,
+                    "quote": "dismissed a writ petition filed by Takshashila Resicom Private Limited and its directors challenging the NCLT Ahmedabad Bench's orders"
+                  }
+                ]
+              },
+              {
+                "text": "The dismissal rested solely on maintainability, but the Court also said that including penal charges and interest in a claim does not by itself oust the NCLT's jurisdiction under Section 7.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the present petition is dismissed solely on the ground of issue of maintainability."
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the inclusion of penal charges and interest in a financial creditor's claim does not, by itself, oust the National Company Law Tribunal's (NCLT) jurisdiction"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Read together, the rulings deal with two objections to a financial creditor's Section 7 application: that the claim is out of time, and that it includes charges said not to be financial debt.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Supreme Court has held that entries in a company’s balance sheets can constitute valid acknowledgement of debt under Section 18 of the Limitation Act, 1963."
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the claim included substantial penal charges and interest that did not qualify as financial debt under the IBC and that the NCLT lacked jurisdiction to adjudicate such components."
+                  }
+                ]
+              },
+              {
+                "text": "The Supreme Court answered the first through acknowledgement in the debtor's accounts and expressly left default to the NCLT, while the High Court described admission as a summary inquiry into whether a default of at least ₹1 crore has occurred.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "by this judgment, we are only holding that the application is within time."
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning: limitation in UV Asset Reconstruction",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Section 18 starts a fresh limitation period from the date on which a written, signed acknowledgement made within time is signed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a fresh period of limitation shall be computed from the time when the acknowledgment was so signed."
+                  }
+                ]
+              },
+              {
+                "text": "The Court treated it as settled, in view of Asset Reconstruction Co. (India) Ltd. v. Bishal Jaiswal, (2021) 6 SCC 366, that balance-sheet entries can be such an acknowledgement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "in view of the categoric pronouncement of this Court in Asset Reconstruction Co. (India) Ltd. v. Bishal Jaiswal, (2021) 6 SCC 366."
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The Supreme Court has held that entries in a company’s balance sheets can constitute valid acknowledgement of debt under Section 18 of the Limitation Act, 1963."
+                  }
+                ]
+              },
+              {
+                "text": "Whether a particular entry qualifies depends on the tenor, context and surrounding circumstances of the document.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "whether a particular balance-sheet entry amounts to acknowledgment depends on the document’s tenor, context and surrounding circumstances."
+                  }
+                ]
+              },
+              {
+                "text": "Applying that test, the Court found a clear acknowledgement in the long-term borrowings shown in the debtor's accounts for 2015-16, 2016-17 and 2017-18.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "We are satisfied that there is a clear acknowledgement of liability in terms of long-term borrowings in the balance sheets for the Financial Years 2015-16, 2016-17 and 2017-18."
+                  }
+                ]
+              },
+              {
+                "text": "The debtor pointed to a note stating that no default was continuing, but another note recorded the NPA declaration and pending recovery proceedings, and the Court held that the notes contradicted each other.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "There is no default continuing or otherwise, as at the Balance Sheet date, in payment of term loan."
+                  },
+                  {
+                    "source": 2,
+                    "quote": "another acknowledged that the account had earlier been declared a non-performing asset because of defaults and that recovery proceedings were pending before the Debts Recovery Tribunal."
+                  },
+                  {
+                    "source": 0,
+                    "quote": "In fact, there is a contradiction in the Notes."
+                  }
+                ]
+              },
+              {
+                "text": "The Court then confined its holding to limitation and sent only the question of default under Section 7(5) back to the NCLT.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "by this judgment, we are only holding that the application is within time."
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning: penal charges in Takshashila Resicom",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The NCLT admitted the lender's applications by an order dated 25 September 2026, which led to the start of the insolvency process.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "by order dated 25.09.2026, the Tribunal has admitted the petitions which has culminated into initiation of CIRP"
+                  }
+                ]
+              },
+              {
+                "text": "The borrowers' counsel pointed out that the claimed default of ₹7,40,33,665 included, besides principal and interest, penal charges of ₹1,37,28,750.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the total default amount is referred as Rs.7,40,33,665/-, which includes a principal amount of Rs.5,23,00,000/- plus interest of Rs.80,03,440/-"
+                  },
+                  {
+                    "source": 1,
+                    "quote": "plus penal charges of Rs.1,37,28,750/-"
+                  }
+                ]
+              },
+              {
+                "text": "According to LiveLaw Biz's Sandhra Suresh, the petitioners argued that the penal charges and interest were not financial debt and lay outside the NCLT's jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the claim included substantial penal charges and interest that did not qualify as financial debt under the IBC and that the NCLT lacked jurisdiction to adjudicate such components."
+                  }
+                ]
+              },
+              {
+                "text": "The High Court answered that such components change the quantum of a claim without removing jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "inclusion of interest and penalty components alters the quantum of the claim but does not inherently divest the NCLT of its jurisdiction."
+                  }
+                ]
+              },
+              {
+                "text": "At admission the NCLT acts summarily and need only be satisfied that a default of at least ₹1 crore has occurred.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Court added that penal charges generally count as financial debt only where the loan agreement expressly provides for them as a consequence of default.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "are generally accepted as part of the financial debt only if explicitly stipulated in the financial contract/loan agreement as a consequence of default."
+                  }
+                ]
+              },
+              {
+                "text": "Testing that, it said, falls to the resolution professional, who may refuse any unverified part of a claim.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "could refuse to admit any portion of the claim that was unverified"
+                  }
+                ]
+              },
+              {
+                "text": "Because the same objections were already before the NCLAT in a pending appeal, the Court declined to exercise its writ jurisdiction.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the present petition is dismissed solely on the ground of issue of maintainability."
+                  }
+                ]
+              },
+              {
+                "text": "This brief expresses no view on that pending appeal.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Supreme Court built on Dena Bank v. C. Shivakumar Reddy, Vidyasagar Prasad v. UCO Bank and IL & FS Financial Services v. Adhunik Meghalaya Steels.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Dena Bank v. C. Shivakumar Reddy (2021), Vidyasagar Prasad v. UCO Bank (2024) and IL & FS Financial Services Limited v. Adhunik Meghalaya Steels Private Limited (2026)."
+                  }
+                ]
+              },
+              {
+                "text": "CaseMine's commentary describes the judgment as applying the Bishal Jaiswal rule to notes that pointed in different directions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The present judgment applies that rule to notes that pointed in different directions."
+                  }
+                ]
+              },
+              {
+                "text": "The High Court, according to Law Finder News, relied on Supreme Court decisions including Davis Kotala Varki v. Samson T. George and Mohammed Enterprises (Tanzania) Limited v. Faruk Ali Khan.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Citing recent Supreme Court precedents, including Davis Kotala Varki v. Samson T. George and Mohammed Enterprises (Tanzania) Limited v. Faruk Ali Khan"
+                  }
+                ]
+              },
+              {
+                "text": "It restated the settled rule that an alternative remedy does not bar a writ, but ordinarily calls for restraint.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "does not completely exclude the High Court's writ jurisdiction, but ordinarily warrants judicial restraint."
+                  }
+                ]
+              },
+              {
+                "text": "On claims, it drew on Swiss Ribbons v. Union of India for the point that a resolution professional has only administrative powers to verify and collate claims.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Supreme Court in the case of Swiss Ribbons Vs. Union of India"
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the RP only has administrative powers to verify and collate claims."
+                  }
+                ]
+              },
+              {
+                "text": "On these accounts, neither court purported to make new law; each applied an existing line of authority to a fresh pattern of facts.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The present judgment applies that rule to notes that pointed in different directions."
+                  },
+                  {
+                    "source": 3,
+                    "quote": "does not completely exclude the High Court's writ jurisdiction, but ordinarily warrants judicial restraint."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens and the global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For lenders and asset reconstruction companies, the combined effect is a more predictable admission stage, because neither the age of a claim nor the inclusion of disputed charges was treated as a bar in itself where the statutory tests were met.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "We are satisfied that there is a clear acknowledgement of liability in terms of long-term borrowings in the balance sheets for the Financial Years 2015-16, 2016-17 and 2017-18."
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
+                  }
+                ]
+              },
+              {
+                "text": "Writing in The Economic Times on the Supreme Court ruling, Indu Bhan reports Rahul Garg of Asire Consulting as saying it shifts disputes over legacy NPAs back to debt and default.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "For banks and ARCs sitting on legacy NPAs, this shifts the IBC battleground back to the fundamentals of debt and default, rather than technical defences."
+                  }
+                ]
+              },
+              {
+                "text": "A foreign lender will ask whether its contractual default charges will count, and the High Court's answer is that they generally do only if the loan agreement expressly stipulates them.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "are generally accepted as part of the financial debt only if explicitly stipulated in the financial contract/loan agreement as a consequence of default."
+                  }
+                ]
+              },
+              {
+                "text": "An overseas reader should also note that, on Ahmedabad Mirror's account of the ruling, the statutory appeal under the Code is treated as the adequate remedy against admission.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "the availability of a statutory appellate mechanism under the Insolvency and Bankruptcy Code (IBC) provides an adequate remedy"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The rulings shift attention to documents drafted long before any dispute: signed accounts in one case and the penalty clauses of a loan agreement in the other.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "We are satisfied that there is a clear acknowledgement of liability in terms of long-term borrowings in the balance sheets for the Financial Years 2015-16, 2016-17 and 2017-18."
+                  },
+                  {
+                    "source": 1,
+                    "quote": "are generally accepted as part of the financial debt only if explicitly stipulated in the financial contract/loan agreement as a consequence of default."
+                  }
+                ]
+              },
+              {
+                "text": "Garg's comment to The Economic Times that each signed figure can serve as an admission captures the accounting side of that shift.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "every figure you sign can be used as an admission"
+                  }
+                ]
+              },
+              {
+                "text": "Work also moves from the admission hearing to claim verification, where the resolution professional may reject penal charges that fail the legal test.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the resolution professional can also examine and reject the claim raised towards penal charges"
+                  },
+                  {
+                    "source": 3,
+                    "quote": "could refuse to admit any portion of the claim that was unverified"
+                  }
+                ]
+              },
+              {
+                "text": "On standing, the High Court accepted that management of the debtor vests in the interim resolution professional once the process begins.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "once CIRP commences and an IRP is appointed, the management and legal representation of the corporate debtor vest exclusively with the IRP."
+                  }
+                ]
+              },
+              {
+                "text": "It nonetheless treated the petition as maintainable so far as the former directors brought it in their personal capacity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the writ petition was maintainable insofar as it was filed by the erstwhile directors in their personal capacity."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The High Court's reasoning leaves open who finally decides a contested penal charge, since it said the resolution professional can reject such a claim while also recording that the professional has only administrative powers.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the resolution professional can also examine and reject the claim raised towards penal charges"
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the RP only has administrative powers to verify and collate claims."
+                  }
+                ]
+              },
+              {
+                "text": "For an examiner, the link between the cases is the concept of default: the Supreme Court remitted that question to the NCLT and expressed no view on it, while the High Court placed it at the centre of the admission inquiry.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
+                  }
+                ]
+              },
+              {
+                "text": "CaseMine puts the Supreme Court's distinction plainly: keeping an application within time is different from proving the default needed to admit it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "The judgment draws a clear line between keeping an insolvency application within time and proving the default needed to admit it."
+                  }
+                ]
+              },
+              {
+                "text": "As the same commentary observes, a company may owe money without being in default.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "A company may owe money without being in default."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "In the Supreme Court, the debtor's case was that a balance-sheet entry read with the auditor's statement of no default was not an unequivocal admission of liability.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "read with the Auditor’s statement that there is no default, is not an unequivocal admission of subsisting liability"
+                  }
+                ]
+              },
+              {
+                "text": "On limitation the Court did not accept it, holding that the notes contradicted each other because another note recorded the NPA and recovery proceedings.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "another acknowledged that the account had earlier been declared a non-performing asset because of defaults and that recovery proceedings were pending before the Debts Recovery Tribunal."
+                  },
+                  {
+                    "source": 0,
+                    "quote": "In fact, there is a contradiction in the Notes."
+                  }
+                ]
+              },
+              {
+                "text": "In the High Court, the borrowers' case was that charges outside the definition of financial debt took the application outside the NCLT's power.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "the claim included substantial penal charges and interest that did not qualify as financial debt under the IBC and that the NCLT lacked jurisdiction to adjudicate such components."
+                  }
+                ]
+              },
+              {
+                "text": "The High Court's stated view was that such components alter the quantum of a claim rather than the tribunal's jurisdiction, with verification left to the insolvency process.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "inclusion of interest and penalty components alters the quantum of the claim but does not inherently divest the NCLT of its jurisdiction."
+                  },
+                  {
+                    "source": 3,
+                    "quote": "could refuse to admit any portion of the claim that was unverified"
+                  }
+                ]
+              },
+              {
+                "text": "The High Court did not decide whether these particular charges qualify, leaving penal charges and other substantive issues to the appropriate forums.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "The Court refrained from delving into the merits of the dispute, leaving the adjudication of penal charges and other substantive issues to the appropriate forums."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The borrowers' appeal before the NCLAT was recorded as pending, and the dismissal leaves the parties to pursue their case there.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
+                  },
+                  {
+                    "source": 5,
+                    "quote": "The dismissal leaves the parties to pursue their case before the NCLAT."
+                  }
+                ]
+              },
+              {
+                "text": "In UV Asset Reconstruction, the NCLT will consider only the plea on default under Section 7(5).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
+                  }
+                ]
+              },
+              {
+                "text": "Both proceedings are pending, and this brief does not anticipate their outcome.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
+                  },
+                  {
+                    "source": 2,
+                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
+                  }
+                ]
+              },
+              {
+                "text": "The Supreme Court also left undecided whether the one-time settlement offers were acknowledgements.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "we are not considering the aspect with regard to the OTS."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Balance-sheet entries can acknowledge a debt under Section 18 of the Limitation Act.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "The Supreme Court has held that entries in a company’s balance sheets can constitute valid acknowledgement of debt under Section 18 of the Limitation Act, 1963."
+          }
+        ]
+      },
+      {
+        "text": "The Gujarat High Court said interest and penalty components alter the quantum of a claim but do not inherently divest the NCLT of its jurisdiction.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "inclusion of interest and penalty components alters the quantum of the claim but does not inherently divest the NCLT of its jurisdiction."
+          }
+        ]
+      },
+      {
+        "text": "At admission the NCLT asks summarily whether a default of at least ₹1 crore has occurred.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
+          }
+        ]
+      },
+      {
+        "text": "Writing in LiveLaw Biz, Sandhra Suresh reports the Gujarat High Court’s view that the resolution professional could refuse any unverified part of a claim.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "could refuse to admit any portion of the claim that was unverified"
+          }
+        ]
+      }
+    ],
+    "forCorporates": [
+      {
+        "text": "Signed accounts and loan-agreement penalty clauses are both read closely when a Section 7 application is admitted and claims are verified.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "We are satisfied that there is a clear acknowledgement of liability in terms of long-term borrowings in the balance sheets for the Financial Years 2015-16, 2016-17 and 2017-18."
+          },
+          {
+            "source": 1,
+            "quote": "are generally accepted as part of the financial debt only if explicitly stipulated in the financial contract/loan agreement as a consequence of default."
+          }
+        ]
+      },
+      {
+        "text": "Challenges to an admission order ordinarily proceed by statutory appeal to the NCLAT rather than by writ.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "the availability of a statutory appellate mechanism under the Insolvency and Bankruptcy Code (IBC) provides an adequate remedy"
+          },
+          {
+            "source": 3,
+            "quote": "does not completely exclude the High Court's writ jurisdiction, but ordinarily warrants judicial restraint."
+          }
+        ]
+      }
+    ],
+    "forStudents": [
+      {
+        "text": "Link Section 18 of the Limitation Act and Bishal Jaiswal with Section 7(5) of the Code, and keep acknowledgement separate from default.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "a fresh period of limitation shall be computed from the time when the acknowledgment was so signed."
+          },
+          {
+            "source": 6,
+            "quote": "The judgment draws a clear line between keeping an insolvency application within time and proving the default needed to admit it."
+          }
+        ]
+      },
+      {
+        "text": "For the writ point, note that an alternative remedy ordinarily calls for restraint, and the Swiss Ribbons limit on a resolution professional's powers.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "does not completely exclude the High Court's writ jurisdiction, but ordinarily warrants judicial restraint."
+          },
+          {
+            "source": 1,
+            "quote": "the RP only has administrative powers to verify and collate claims."
+          }
+        ]
+      }
+    ],
+    "statutes": [
+      "Insolvency and Bankruptcy Code, 2016, Sections 7, 7(5) and 61",
+      "Limitation Act, 1963, Section 18",
+      "Constitution of India, Article 226"
+    ],
+    "tags": [
+      "IBC",
+      "limitation",
+      "exam brief",
+      "analysis"
+    ],
+    "sources": [
+      {
+        "title": "UV Asset Reconstruction Company Ltd. v. Gautam Sinha & Ors., Civil Appeal No. 3006 of 2020, judgment dated 25 November 2026 (2026 INSC 1263)",
+        "url": "https://api.sci.gov.in/supremecourt/2020/11321/11321_2020_12_1501_76407_Judgement_25-Nov-2026.pdf",
+        "publisher": "Supreme Court of India",
+        "byline": "",
+        "date": "2026-11-25"
+      },
+      {
+        "title": "M/s Takshashila Resicom Private Limited & Ors. v. M/s Sheth Fincap Services Private Limited & Ors., R/Special Civil Application No. 13836 of 2026, oral order dated 23 October 2026",
+        "url": "https://www.livelawbiz.com/pdf_upload/2026/11/05/takshashila-resicom-private-limited-710038.pdf",
+        "publisher": "High Court of Gujarat (order text hosted by LiveLaw Biz)",
+        "byline": "",
+        "date": "2026-10-23"
+      },
+      {
+        "title": "Balance-Sheet Entries Can Constitute Valid Acknowledgement Of Debt: Supreme Court Restores CIRP Application Before NCLT",
+        "url": "https://www.verdictum.in/supreme-court/uv-asset-reconstruction-company-limited-v-gautam-sinha-and-others-2026-insc-1263-1626513",
+        "publisher": "Verdictum",
+        "byline": "Muhib Makhdoomi",
+        "date": "2026-11-26"
+      },
+      {
+        "title": "Penal Charges In Debt Claim Do Not Oust NCLT's IBC Jurisdiction: Gujarat High Court",
+        "url": "https://www.livelawbiz.com/ibc/inclusion-of-penal-charges-in-debt-claim-does-not-oust-nclts-jurisdiction-for-cirp-plea-admission-gujarat-hc-557501",
+        "publisher": "LiveLaw Biz",
+        "byline": "Sandhra Suresh",
+        "date": "2026-11-05"
+      },
+      {
+        "title": "Gujarat High Court Declines Writ Petition Challenging NCLT's Admission of CIRP under IBC; Upholds Statutory Appeal Mechanism",
+        "url": "https://lawfinder.news/articles/gujarat-high-court-declines-writ-petition-challenging-nclts-admission-of-cirp-under-ibc-upholds-statutory-appeal-mechanism",
+        "publisher": "Law Finder News",
+        "byline": "LAW FINDER NEWS NETWORK",
+        "date": "2026-11-10"
+      },
+      {
+        "title": "HC rejects developer’s plea against insolvency action",
+        "url": "https://www.ahmedabadmirror.com/hc-rejects-developers-plea-against-insolvency-action/81925445.html",
+        "publisher": "Ahmedabad Mirror",
+        "byline": "",
+        "date": "2026-11-05"
+      },
+      {
+        "title": "Balance-Sheet Entries Can Extend IBC Limitation Despite a “No Default” Note",
+        "url": "https://www.casemine.com/commentary/in/balance-sheet-entries-can-extend-ibc-limitation-despite-a-no-default-note/view",
+        "publisher": "CaseMine",
+        "byline": "",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Supreme Court: Balance sheet debt acknowledgement can extend IBC limitation period",
+        "url": "https://m.economictimes.com/industry/banking/finance/banking/supreme-court-balance-sheet-debt-acknowledgement-can-extend-ibc-limitation-period/articleshow/136179209.cms",
+        "publisher": "The Economic Times",
+        "byline": "INDU BHAN",
+        "date": "2026-11-26"
+      }
+    ],
+    "review": {
+      "editor": "Automated standards check (AI)",
+      "at": "2026-12-05T07:00:00Z",
+      "flagsAcknowledged": [
+        "pending-matter"
+      ],
+      "revisedTo": "evidence standard",
+      "quotesVerified": "2026-12-08"
+    },
+    "shortTitle": "Section 7 admissions",
+    "format": "Exam brief",
+    "quiz": [
+      {
+        "q": "Which objection to admission did the Supreme Court decide in UV Asset Reconstruction?",
+        "options": [
+          "Limitation",
+          "Penal charges",
+          "Writ maintainability",
+          "Arbitration"
+        ],
+        "answer": 0,
+        "why": "The Supreme Court held that balance-sheet entries acknowledged the debt and decided only that the application was within time.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "by this judgment, we are only holding that the application is within time."
+          }
+        ]
+      },
+      {
+        "q": "According to the Gujarat High Court, what is the effect of including penal charges in a Section 7 claim?",
+        "options": [
+          "It ousts the NCLT's jurisdiction",
+          "It alters the quantum but does not divest the NCLT of jurisdiction",
+          "It requires a civil suit",
+          "It makes the claim time-barred"
+        ],
+        "answer": 1,
+        "why": "The High Court said such components alter the quantum of the claim but do not inherently divest the NCLT of jurisdiction.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "inclusion of interest and penalty components alters the quantum of the claim but does not inherently divest the NCLT of its jurisdiction."
+          }
+        ]
+      },
+      {
+        "q": "Why did the Gujarat High Court decline to exercise writ jurisdiction?",
+        "options": [
+          "The NCLT lacked jurisdiction",
+          "The directors had no standing at all",
+          "The same issues were pending in a statutory appeal before the NCLAT",
+          "The claim was below ₹1 crore"
+        ],
+        "answer": 2,
+        "why": "The petitioners had already appealed to the NCLAT, which was pending, and the petition was dismissed on maintainability.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
+          },
+          {
+            "source": 1,
+            "quote": "the present petition is dismissed solely on the ground of issue of maintainability."
+          }
+        ]
+      }
+    ],
+    "revised": "2026-12-08"
+  },
+  {
     "slug": "sc-front-of-pack-warning-labels-article-21-part-1-20261126",
     "section": "supreme-court",
     "audience": "global",
@@ -10915,942 +11851,6 @@
           {
             "source": 4,
             "quote": "Compliance shall be voluntary until a period of 48 months from the date of final notification of these regulations and mandatory thereafter."
-          }
-        ]
-      }
-    ],
-    "revised": "2026-12-08"
-  },
-  {
-    "slug": "analysis-exam-brief-section-7-ibc-limitation-and-penal-charges-20261125",
-    "section": "supreme-court",
-    "kind": "analysis",
-    "relatedSlug": "sc-balance-sheet-entries-acknowledge-debt-ibc-limitation-20261125",
-    "audience": "global",
-    "status": "published",
-    "publishAt": "2026-12-05T06:12:00+05:30",
-    "published": "2026-12-05",
-    "eventDate": "2026-11-25",
-    "dateLabel": "Judgment",
-    "significance": 6,
-    "title": "Exam brief: two autumn rulings on admitting Section 7 IBC petitions",
-    "dek": "A Supreme Court judgment on limitation and a Gujarat High Court order on penal charges: in neither case did an old claim or disputed charges, by themselves, keep a Section 7 petition out of the NCLT.",
-    "court": "Supreme Court of India; Gujarat High Court",
-    "bench": "",
-    "citation": "UV Asset Reconstruction Company Limited v. Gautam Sinha and Others, 2026 INSC 1263; Takshashila Resicom Private Limited v. Sheth Fincap Services Private Limited, R/Special Civil Application No. 13836 of 2026 (Gujarat High Court, 23 October 2026)",
-    "image": {
-      "id": "183180961",
-      "alt": "An old open book and leather-bound volumes on a black table",
-      "focus": "50% 50%"
-    },
-    "sections": [
-      {
-        "heading": "The development",
-        "paragraphs": [
-          {
-            "sentences": [
-              {
-                "text": "On 25 November 2026, in UV Asset Reconstruction Company Ltd. v. Gautam Sinha, the Supreme Court held that a company's balance-sheet entries can acknowledge a debt under Section 18 of the Limitation Act, 1963.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 2,
-                    "quote": "The Supreme Court has held that entries in a company’s balance sheets can constitute valid acknowledgement of debt under Section 18 of the Limitation Act, 1963."
-                  }
-                ]
-              },
-              {
-                "text": "A month earlier, on 23 October 2026, the Gujarat High Court ruled in Takshashila Resicom Pvt. Ltd. v. Sheth Fincap Services Pvt. Ltd.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 4,
-                    "quote": "In a significant ruling on October 23, 2026, the Gujarat High Court"
-                  },
-                  {
-                    "source": 4,
-                    "quote": "M/s Takshashila Resicom Pvt. Ltd. v. M/s Sheth Fincap Services Pvt. Ltd."
-                  }
-                ]
-              },
-              {
-                "text": "There Justice Nisha M. Thakore dismissed a writ petition by the borrower and its directors against the NCLT, Ahmedabad Bench's admission of insolvency proceedings.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 4,
-                    "quote": "presided over by Justice Nisha M. Thakore"
-                  },
-                  {
-                    "source": 3,
-                    "quote": "dismissed a writ petition filed by Takshashila Resicom Private Limited and its directors challenging the NCLT Ahmedabad Bench's orders"
-                  }
-                ]
-              },
-              {
-                "text": "The dismissal rested solely on maintainability, but the Court also said that including penal charges and interest in a claim does not by itself oust the NCLT's jurisdiction under Section 7.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "the present petition is dismissed solely on the ground of issue of maintainability."
-                  },
-                  {
-                    "source": 3,
-                    "quote": "the inclusion of penal charges and interest in a financial creditor's claim does not, by itself, oust the National Company Law Tribunal's (NCLT) jurisdiction"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "sentences": [
-              {
-                "text": "Read together, the rulings deal with two objections to a financial creditor's Section 7 application: that the claim is out of time, and that it includes charges said not to be financial debt.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 2,
-                    "quote": "The Supreme Court has held that entries in a company’s balance sheets can constitute valid acknowledgement of debt under Section 18 of the Limitation Act, 1963."
-                  },
-                  {
-                    "source": 3,
-                    "quote": "the claim included substantial penal charges and interest that did not qualify as financial debt under the IBC and that the NCLT lacked jurisdiction to adjudicate such components."
-                  }
-                ]
-              },
-              {
-                "text": "The Supreme Court answered the first through acknowledgement in the debtor's accounts and expressly left default to the NCLT, while the High Court described admission as a summary inquiry into whether a default of at least ₹1 crore has occurred.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 0,
-                    "quote": "by this judgment, we are only holding that the application is within time."
-                  },
-                  {
-                    "source": 2,
-                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
-                  },
-                  {
-                    "source": 3,
-                    "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The reasoning: limitation in UV Asset Reconstruction",
-        "paragraphs": [
-          {
-            "sentences": [
-              {
-                "text": "Section 18 starts a fresh limitation period from the date on which a written, signed acknowledgement made within time is signed.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 0,
-                    "quote": "a fresh period of limitation shall be computed from the time when the acknowledgment was so signed."
-                  }
-                ]
-              },
-              {
-                "text": "The Court treated it as settled, in view of Asset Reconstruction Co. (India) Ltd. v. Bishal Jaiswal, (2021) 6 SCC 366, that balance-sheet entries can be such an acknowledgement.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 2,
-                    "quote": "in view of the categoric pronouncement of this Court in Asset Reconstruction Co. (India) Ltd. v. Bishal Jaiswal, (2021) 6 SCC 366."
-                  },
-                  {
-                    "source": 2,
-                    "quote": "The Supreme Court has held that entries in a company’s balance sheets can constitute valid acknowledgement of debt under Section 18 of the Limitation Act, 1963."
-                  }
-                ]
-              },
-              {
-                "text": "Whether a particular entry qualifies depends on the tenor, context and surrounding circumstances of the document.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 2,
-                    "quote": "whether a particular balance-sheet entry amounts to acknowledgment depends on the document’s tenor, context and surrounding circumstances."
-                  }
-                ]
-              },
-              {
-                "text": "Applying that test, the Court found a clear acknowledgement in the long-term borrowings shown in the debtor's accounts for 2015-16, 2016-17 and 2017-18.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 0,
-                    "quote": "We are satisfied that there is a clear acknowledgement of liability in terms of long-term borrowings in the balance sheets for the Financial Years 2015-16, 2016-17 and 2017-18."
-                  }
-                ]
-              },
-              {
-                "text": "The debtor pointed to a note stating that no default was continuing, but another note recorded the NPA declaration and pending recovery proceedings, and the Court held that the notes contradicted each other.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 0,
-                    "quote": "There is no default continuing or otherwise, as at the Balance Sheet date, in payment of term loan."
-                  },
-                  {
-                    "source": 2,
-                    "quote": "another acknowledged that the account had earlier been declared a non-performing asset because of defaults and that recovery proceedings were pending before the Debts Recovery Tribunal."
-                  },
-                  {
-                    "source": 0,
-                    "quote": "In fact, there is a contradiction in the Notes."
-                  }
-                ]
-              },
-              {
-                "text": "The Court then confined its holding to limitation and sent only the question of default under Section 7(5) back to the NCLT.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 0,
-                    "quote": "by this judgment, we are only holding that the application is within time."
-                  },
-                  {
-                    "source": 2,
-                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The reasoning: penal charges in Takshashila Resicom",
-        "paragraphs": [
-          {
-            "sentences": [
-              {
-                "text": "The NCLT admitted the lender's applications by an order dated 25 September 2026, which led to the start of the insolvency process.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "by order dated 25.09.2026, the Tribunal has admitted the petitions which has culminated into initiation of CIRP"
-                  }
-                ]
-              },
-              {
-                "text": "The borrowers' counsel pointed out that the claimed default of ₹7,40,33,665 included, besides principal and interest, penal charges of ₹1,37,28,750.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "the total default amount is referred as Rs.7,40,33,665/-, which includes a principal amount of Rs.5,23,00,000/- plus interest of Rs.80,03,440/-"
-                  },
-                  {
-                    "source": 1,
-                    "quote": "plus penal charges of Rs.1,37,28,750/-"
-                  }
-                ]
-              },
-              {
-                "text": "According to LiveLaw Biz's Sandhra Suresh, the petitioners argued that the penal charges and interest were not financial debt and lay outside the NCLT's jurisdiction.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 3,
-                    "quote": "the claim included substantial penal charges and interest that did not qualify as financial debt under the IBC and that the NCLT lacked jurisdiction to adjudicate such components."
-                  }
-                ]
-              },
-              {
-                "text": "The High Court answered that such components change the quantum of a claim without removing jurisdiction.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "inclusion of interest and penalty components alters the quantum of the claim but does not inherently divest the NCLT of its jurisdiction."
-                  }
-                ]
-              },
-              {
-                "text": "At admission the NCLT acts summarily and need only be satisfied that a default of at least ₹1 crore has occurred.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 3,
-                    "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "sentences": [
-              {
-                "text": "The Court added that penal charges generally count as financial debt only where the loan agreement expressly provides for them as a consequence of default.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "are generally accepted as part of the financial debt only if explicitly stipulated in the financial contract/loan agreement as a consequence of default."
-                  }
-                ]
-              },
-              {
-                "text": "Testing that, it said, falls to the resolution professional, who may refuse any unverified part of a claim.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 3,
-                    "quote": "could refuse to admit any portion of the claim that was unverified"
-                  }
-                ]
-              },
-              {
-                "text": "Because the same objections were already before the NCLAT in a pending appeal, the Court declined to exercise its writ jurisdiction.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 3,
-                    "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
-                  },
-                  {
-                    "source": 1,
-                    "quote": "the present petition is dismissed solely on the ground of issue of maintainability."
-                  }
-                ]
-              },
-              {
-                "text": "This brief expresses no view on that pending appeal.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 3,
-                    "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The lineage",
-        "paragraphs": [
-          {
-            "sentences": [
-              {
-                "text": "The Supreme Court built on Dena Bank v. C. Shivakumar Reddy, Vidyasagar Prasad v. UCO Bank and IL & FS Financial Services v. Adhunik Meghalaya Steels.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 2,
-                    "quote": "Dena Bank v. C. Shivakumar Reddy (2021), Vidyasagar Prasad v. UCO Bank (2024) and IL & FS Financial Services Limited v. Adhunik Meghalaya Steels Private Limited (2026)."
-                  }
-                ]
-              },
-              {
-                "text": "CaseMine's commentary describes the judgment as applying the Bishal Jaiswal rule to notes that pointed in different directions.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 6,
-                    "quote": "The present judgment applies that rule to notes that pointed in different directions."
-                  }
-                ]
-              },
-              {
-                "text": "The High Court, according to Law Finder News, relied on Supreme Court decisions including Davis Kotala Varki v. Samson T. George and Mohammed Enterprises (Tanzania) Limited v. Faruk Ali Khan.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 4,
-                    "quote": "Citing recent Supreme Court precedents, including Davis Kotala Varki v. Samson T. George and Mohammed Enterprises (Tanzania) Limited v. Faruk Ali Khan"
-                  }
-                ]
-              },
-              {
-                "text": "It restated the settled rule that an alternative remedy does not bar a writ, but ordinarily calls for restraint.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 3,
-                    "quote": "does not completely exclude the High Court's writ jurisdiction, but ordinarily warrants judicial restraint."
-                  }
-                ]
-              },
-              {
-                "text": "On claims, it drew on Swiss Ribbons v. Union of India for the point that a resolution professional has only administrative powers to verify and collate claims.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "Supreme Court in the case of Swiss Ribbons Vs. Union of India"
-                  },
-                  {
-                    "source": 1,
-                    "quote": "the RP only has administrative powers to verify and collate claims."
-                  }
-                ]
-              },
-              {
-                "text": "On these accounts, neither court purported to make new law; each applied an existing line of authority to a fresh pattern of facts.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 6,
-                    "quote": "The present judgment applies that rule to notes that pointed in different directions."
-                  },
-                  {
-                    "source": 3,
-                    "quote": "does not completely exclude the High Court's writ jurisdiction, but ordinarily warrants judicial restraint."
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The trade lens and the global view",
-        "paragraphs": [
-          {
-            "sentences": [
-              {
-                "text": "For lenders and asset reconstruction companies, the combined effect is a more predictable admission stage, because neither the age of a claim nor the inclusion of disputed charges was treated as a bar in itself where the statutory tests were met.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 0,
-                    "quote": "We are satisfied that there is a clear acknowledgement of liability in terms of long-term borrowings in the balance sheets for the Financial Years 2015-16, 2016-17 and 2017-18."
-                  },
-                  {
-                    "source": 3,
-                    "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
-                  }
-                ]
-              },
-              {
-                "text": "Writing in The Economic Times on the Supreme Court ruling, Indu Bhan reports Rahul Garg of Asire Consulting as saying it shifts disputes over legacy NPAs back to debt and default.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 7,
-                    "quote": "For banks and ARCs sitting on legacy NPAs, this shifts the IBC battleground back to the fundamentals of debt and default, rather than technical defences."
-                  }
-                ]
-              },
-              {
-                "text": "A foreign lender will ask whether its contractual default charges will count, and the High Court's answer is that they generally do only if the loan agreement expressly stipulates them.",
-                "kind": "question",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "are generally accepted as part of the financial debt only if explicitly stipulated in the financial contract/loan agreement as a consequence of default."
-                  }
-                ]
-              },
-              {
-                "text": "An overseas reader should also note that, on Ahmedabad Mirror's account of the ruling, the statutory appeal under the Code is treated as the adequate remedy against admission.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 5,
-                    "quote": "the availability of a statutory appellate mechanism under the Insolvency and Bankruptcy Code (IBC) provides an adequate remedy"
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "Second-order effects",
-        "paragraphs": [
-          {
-            "sentences": [
-              {
-                "text": "The rulings shift attention to documents drafted long before any dispute: signed accounts in one case and the penalty clauses of a loan agreement in the other.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 0,
-                    "quote": "We are satisfied that there is a clear acknowledgement of liability in terms of long-term borrowings in the balance sheets for the Financial Years 2015-16, 2016-17 and 2017-18."
-                  },
-                  {
-                    "source": 1,
-                    "quote": "are generally accepted as part of the financial debt only if explicitly stipulated in the financial contract/loan agreement as a consequence of default."
-                  }
-                ]
-              },
-              {
-                "text": "Garg's comment to The Economic Times that each signed figure can serve as an admission captures the accounting side of that shift.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 7,
-                    "quote": "every figure you sign can be used as an admission"
-                  }
-                ]
-              },
-              {
-                "text": "Work also moves from the admission hearing to claim verification, where the resolution professional may reject penal charges that fail the legal test.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "the resolution professional can also examine and reject the claim raised towards penal charges"
-                  },
-                  {
-                    "source": 3,
-                    "quote": "could refuse to admit any portion of the claim that was unverified"
-                  }
-                ]
-              },
-              {
-                "text": "On standing, the High Court accepted that management of the debtor vests in the interim resolution professional once the process begins.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 4,
-                    "quote": "once CIRP commences and an IRP is appointed, the management and legal representation of the corporate debtor vest exclusively with the IRP."
-                  }
-                ]
-              },
-              {
-                "text": "It nonetheless treated the petition as maintainable so far as the former directors brought it in their personal capacity.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 4,
-                    "quote": "the writ petition was maintainable insofar as it was filed by the erstwhile directors in their personal capacity."
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The unasked question",
-        "paragraphs": [
-          {
-            "sentences": [
-              {
-                "text": "The High Court's reasoning leaves open who finally decides a contested penal charge, since it said the resolution professional can reject such a claim while also recording that the professional has only administrative powers.",
-                "kind": "question",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "the resolution professional can also examine and reject the claim raised towards penal charges"
-                  },
-                  {
-                    "source": 1,
-                    "quote": "the RP only has administrative powers to verify and collate claims."
-                  }
-                ]
-              },
-              {
-                "text": "For an examiner, the link between the cases is the concept of default: the Supreme Court remitted that question to the NCLT and expressed no view on it, while the High Court placed it at the centre of the admission inquiry.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 2,
-                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
-                  },
-                  {
-                    "source": 3,
-                    "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
-                  }
-                ]
-              },
-              {
-                "text": "CaseMine puts the Supreme Court's distinction plainly: keeping an application within time is different from proving the default needed to admit it.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 6,
-                    "quote": "The judgment draws a clear line between keeping an insolvency application within time and proving the default needed to admit it."
-                  }
-                ]
-              },
-              {
-                "text": "As the same commentary observes, a company may owe money without being in default.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 6,
-                    "quote": "A company may owe money without being in default."
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "The counter-reading",
-        "paragraphs": [
-          {
-            "sentences": [
-              {
-                "text": "In the Supreme Court, the debtor's case was that a balance-sheet entry read with the auditor's statement of no default was not an unequivocal admission of liability.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 0,
-                    "quote": "read with the Auditor’s statement that there is no default, is not an unequivocal admission of subsisting liability"
-                  }
-                ]
-              },
-              {
-                "text": "On limitation the Court did not accept it, holding that the notes contradicted each other because another note recorded the NPA and recovery proceedings.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 2,
-                    "quote": "another acknowledged that the account had earlier been declared a non-performing asset because of defaults and that recovery proceedings were pending before the Debts Recovery Tribunal."
-                  },
-                  {
-                    "source": 0,
-                    "quote": "In fact, there is a contradiction in the Notes."
-                  }
-                ]
-              },
-              {
-                "text": "In the High Court, the borrowers' case was that charges outside the definition of financial debt took the application outside the NCLT's power.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 3,
-                    "quote": "the claim included substantial penal charges and interest that did not qualify as financial debt under the IBC and that the NCLT lacked jurisdiction to adjudicate such components."
-                  }
-                ]
-              },
-              {
-                "text": "The High Court's stated view was that such components alter the quantum of a claim rather than the tribunal's jurisdiction, with verification left to the insolvency process.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 1,
-                    "quote": "inclusion of interest and penalty components alters the quantum of the claim but does not inherently divest the NCLT of its jurisdiction."
-                  },
-                  {
-                    "source": 3,
-                    "quote": "could refuse to admit any portion of the claim that was unverified"
-                  }
-                ]
-              },
-              {
-                "text": "The High Court did not decide whether these particular charges qualify, leaving penal charges and other substantive issues to the appropriate forums.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 4,
-                    "quote": "The Court refrained from delving into the merits of the dispute, leaving the adjudication of penal charges and other substantive issues to the appropriate forums."
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": "What to watch",
-        "paragraphs": [
-          {
-            "sentences": [
-              {
-                "text": "The borrowers' appeal before the NCLAT was recorded as pending, and the dismissal leaves the parties to pursue their case there.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 3,
-                    "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
-                  },
-                  {
-                    "source": 5,
-                    "quote": "The dismissal leaves the parties to pursue their case before the NCLAT."
-                  }
-                ]
-              },
-              {
-                "text": "In UV Asset Reconstruction, the NCLT will consider only the plea on default under Section 7(5).",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 2,
-                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
-                  }
-                ]
-              },
-              {
-                "text": "Both proceedings are pending, and this brief does not anticipate their outcome.",
-                "kind": "analysis",
-                "evidence": [
-                  {
-                    "source": 3,
-                    "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
-                  },
-                  {
-                    "source": 2,
-                    "quote": "It remitted the matter to the NCLT to consider only the first respondent’s plea concerning the occurrence of default under Section 7(5) of the Insolvency and Bankruptcy Code."
-                  }
-                ]
-              },
-              {
-                "text": "The Supreme Court also left undecided whether the one-time settlement offers were acknowledgements.",
-                "kind": "fact",
-                "evidence": [
-                  {
-                    "source": 0,
-                    "quote": "we are not considering the aspect with regard to the OTS."
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      {
-        "text": "Balance-sheet entries can acknowledge a debt under Section 18 of the Limitation Act.",
-        "kind": "fact",
-        "evidence": [
-          {
-            "source": 2,
-            "quote": "The Supreme Court has held that entries in a company’s balance sheets can constitute valid acknowledgement of debt under Section 18 of the Limitation Act, 1963."
-          }
-        ]
-      },
-      {
-        "text": "The Gujarat High Court said interest and penalty components alter the quantum of a claim but do not inherently divest the NCLT of its jurisdiction.",
-        "kind": "fact",
-        "evidence": [
-          {
-            "source": 1,
-            "quote": "inclusion of interest and penalty components alters the quantum of the claim but does not inherently divest the NCLT of its jurisdiction."
-          }
-        ]
-      },
-      {
-        "text": "At admission the NCLT asks summarily whether a default of at least ₹1 crore has occurred.",
-        "kind": "fact",
-        "evidence": [
-          {
-            "source": 3,
-            "quote": "The NCLT operates in a summary jurisdiction under Section 7 and is only required to satisfy that a default of at least Rs.1 crore has occurred."
-          }
-        ]
-      },
-      {
-        "text": "Writing in LiveLaw Biz, Sandhra Suresh reports the Gujarat High Court’s view that the resolution professional could refuse any unverified part of a claim.",
-        "kind": "fact",
-        "evidence": [
-          {
-            "source": 3,
-            "quote": "could refuse to admit any portion of the claim that was unverified"
-          }
-        ]
-      }
-    ],
-    "forCorporates": [
-      {
-        "text": "Signed accounts and loan-agreement penalty clauses are both read closely when a Section 7 application is admitted and claims are verified.",
-        "kind": "analysis",
-        "evidence": [
-          {
-            "source": 0,
-            "quote": "We are satisfied that there is a clear acknowledgement of liability in terms of long-term borrowings in the balance sheets for the Financial Years 2015-16, 2016-17 and 2017-18."
-          },
-          {
-            "source": 1,
-            "quote": "are generally accepted as part of the financial debt only if explicitly stipulated in the financial contract/loan agreement as a consequence of default."
-          }
-        ]
-      },
-      {
-        "text": "Challenges to an admission order ordinarily proceed by statutory appeal to the NCLAT rather than by writ.",
-        "kind": "analysis",
-        "evidence": [
-          {
-            "source": 5,
-            "quote": "the availability of a statutory appellate mechanism under the Insolvency and Bankruptcy Code (IBC) provides an adequate remedy"
-          },
-          {
-            "source": 3,
-            "quote": "does not completely exclude the High Court's writ jurisdiction, but ordinarily warrants judicial restraint."
-          }
-        ]
-      }
-    ],
-    "forStudents": [
-      {
-        "text": "Link Section 18 of the Limitation Act and Bishal Jaiswal with Section 7(5) of the Code, and keep acknowledgement separate from default.",
-        "kind": "analysis",
-        "evidence": [
-          {
-            "source": 0,
-            "quote": "a fresh period of limitation shall be computed from the time when the acknowledgment was so signed."
-          },
-          {
-            "source": 6,
-            "quote": "The judgment draws a clear line between keeping an insolvency application within time and proving the default needed to admit it."
-          }
-        ]
-      },
-      {
-        "text": "For the writ point, note that an alternative remedy ordinarily calls for restraint, and the Swiss Ribbons limit on a resolution professional's powers.",
-        "kind": "analysis",
-        "evidence": [
-          {
-            "source": 3,
-            "quote": "does not completely exclude the High Court's writ jurisdiction, but ordinarily warrants judicial restraint."
-          },
-          {
-            "source": 1,
-            "quote": "the RP only has administrative powers to verify and collate claims."
-          }
-        ]
-      }
-    ],
-    "statutes": [
-      "Insolvency and Bankruptcy Code, 2016, Sections 7, 7(5) and 61",
-      "Limitation Act, 1963, Section 18",
-      "Constitution of India, Article 226"
-    ],
-    "tags": [
-      "IBC",
-      "limitation",
-      "exam brief",
-      "analysis"
-    ],
-    "sources": [
-      {
-        "title": "UV Asset Reconstruction Company Ltd. v. Gautam Sinha & Ors., Civil Appeal No. 3006 of 2020, judgment dated 25 November 2026 (2026 INSC 1263)",
-        "url": "https://api.sci.gov.in/supremecourt/2020/11321/11321_2020_12_1501_76407_Judgement_25-Nov-2026.pdf",
-        "publisher": "Supreme Court of India",
-        "byline": "",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "M/s Takshashila Resicom Private Limited & Ors. v. M/s Sheth Fincap Services Private Limited & Ors., R/Special Civil Application No. 13836 of 2026, oral order dated 23 October 2026",
-        "url": "https://www.livelawbiz.com/pdf_upload/2026/11/05/takshashila-resicom-private-limited-710038.pdf",
-        "publisher": "High Court of Gujarat (order text hosted by LiveLaw Biz)",
-        "byline": "",
-        "date": "2026-10-23"
-      },
-      {
-        "title": "Balance-Sheet Entries Can Constitute Valid Acknowledgement Of Debt: Supreme Court Restores CIRP Application Before NCLT",
-        "url": "https://www.verdictum.in/supreme-court/uv-asset-reconstruction-company-limited-v-gautam-sinha-and-others-2026-insc-1263-1626513",
-        "publisher": "Verdictum",
-        "byline": "Muhib Makhdoomi",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Penal Charges In Debt Claim Do Not Oust NCLT's IBC Jurisdiction: Gujarat High Court",
-        "url": "https://www.livelawbiz.com/ibc/inclusion-of-penal-charges-in-debt-claim-does-not-oust-nclts-jurisdiction-for-cirp-plea-admission-gujarat-hc-557501",
-        "publisher": "LiveLaw Biz",
-        "byline": "Sandhra Suresh",
-        "date": "2026-11-05"
-      },
-      {
-        "title": "Gujarat High Court Declines Writ Petition Challenging NCLT's Admission of CIRP under IBC; Upholds Statutory Appeal Mechanism",
-        "url": "https://lawfinder.news/articles/gujarat-high-court-declines-writ-petition-challenging-nclts-admission-of-cirp-under-ibc-upholds-statutory-appeal-mechanism",
-        "publisher": "Law Finder News",
-        "byline": "LAW FINDER NEWS NETWORK",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "HC rejects developer’s plea against insolvency action",
-        "url": "https://www.ahmedabadmirror.com/hc-rejects-developers-plea-against-insolvency-action/81925445.html",
-        "publisher": "Ahmedabad Mirror",
-        "byline": "",
-        "date": "2026-11-05"
-      },
-      {
-        "title": "Balance-Sheet Entries Can Extend IBC Limitation Despite a “No Default” Note",
-        "url": "https://www.casemine.com/commentary/in/balance-sheet-entries-can-extend-ibc-limitation-despite-a-no-default-note/view",
-        "publisher": "CaseMine",
-        "byline": "",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Supreme Court: Balance sheet debt acknowledgement can extend IBC limitation period",
-        "url": "https://m.economictimes.com/industry/banking/finance/banking/supreme-court-balance-sheet-debt-acknowledgement-can-extend-ibc-limitation-period/articleshow/136179209.cms",
-        "publisher": "The Economic Times",
-        "byline": "INDU BHAN",
-        "date": "2026-11-26"
-      }
-    ],
-    "review": {
-      "editor": "Automated standards check (AI)",
-      "at": "2026-12-05T07:00:00Z",
-      "flagsAcknowledged": [
-        "pending-matter"
-      ],
-      "revisedTo": "evidence standard",
-      "quotesVerified": "2026-12-08"
-    },
-    "shortTitle": "Section 7 admissions",
-    "format": "Exam brief",
-    "quiz": [
-      {
-        "q": "Which objection to admission did the Supreme Court decide in UV Asset Reconstruction?",
-        "options": [
-          "Limitation",
-          "Penal charges",
-          "Writ maintainability",
-          "Arbitration"
-        ],
-        "answer": 0,
-        "why": "The Supreme Court held that balance-sheet entries acknowledged the debt and decided only that the application was within time.",
-        "evidence": [
-          {
-            "source": 0,
-            "quote": "by this judgment, we are only holding that the application is within time."
-          }
-        ]
-      },
-      {
-        "q": "According to the Gujarat High Court, what is the effect of including penal charges in a Section 7 claim?",
-        "options": [
-          "It ousts the NCLT's jurisdiction",
-          "It alters the quantum but does not divest the NCLT of jurisdiction",
-          "It requires a civil suit",
-          "It makes the claim time-barred"
-        ],
-        "answer": 1,
-        "why": "The High Court said such components alter the quantum of the claim but do not inherently divest the NCLT of jurisdiction.",
-        "evidence": [
-          {
-            "source": 1,
-            "quote": "inclusion of interest and penalty components alters the quantum of the claim but does not inherently divest the NCLT of its jurisdiction."
-          }
-        ]
-      },
-      {
-        "q": "Why did the Gujarat High Court decline to exercise writ jurisdiction?",
-        "options": [
-          "The NCLT lacked jurisdiction",
-          "The directors had no standing at all",
-          "The same issues were pending in a statutory appeal before the NCLAT",
-          "The claim was below ₹1 crore"
-        ],
-        "answer": 2,
-        "why": "The petitioners had already appealed to the NCLAT, which was pending, and the petition was dismissed on maintainability.",
-        "evidence": [
-          {
-            "source": 3,
-            "quote": "Justice Thakore noted that the petitioners had already challenged the NCLT's orders before the NCLAT and that the appeal remained pending."
-          },
-          {
-            "source": 1,
-            "quote": "the present petition is dismissed solely on the ground of issue of maintainability."
           }
         ]
       }
