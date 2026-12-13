@@ -47544,5 +47544,1076 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:12:00+05:30"
+  },
+  {
+    "slug": "market-abuse-rules-in-gift-ifsc-securities-markets-guide-20261213",
+    "title": "Market abuse rules in GIFT IFSC: insider trading, UPSI and manipulation under the IFSCA 2026 Regulations",
+    "shortTitle": "IFSC market abuse rules",
+    "dek": "IFSCA's 2026 Regulations displace SEBI's insider trading and unfair trade practices codes in GIFT IFSC with a short code of their own.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "IFSCA (Prohibition of Market Abuse in Securities Markets) Regulations, 2026 (IFSCA/GN/2026/012)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Prohibition of Market Abuse in Securities Markets) Regulations, 2026, Regulations 1 to 13 and both regulations numbered 15",
+      "IFSCA (Listing) Regulations, 2024, Regulations 86, 87, 105 and 116",
+      "IFSCA (Capital Market Intermediaries) Regulations, 2025, Regulations 15, 28(13), 35(4) and 41 and Schedule II",
+      "IFSCA (Electronic Trading Platforms) Regulations, 2026, Regulations 2 and 14(1)(d)"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "market abuse",
+      "insider trading",
+      "UPSI",
+      "market manipulation",
+      "listed entities",
+      "capital market intermediaries",
+      "securities markets"
+    ],
+    "sources": [
+      {
+        "title": "International Financial Services Centres Authority (Prohibition of Market Abuse in Securities Markets) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d0459997e12ae&fileName=IFSCA__prohibition_of_Market_Abuse_in_Securities_Markets__Regulations__2026_20260907_1122.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-07"
+      },
+      {
+        "title": "IFSCA (Listing) Regulations, 2024, as amended up to October 14, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=47a297ad49aaae8fa365313a912979f0&fileName=IFSCA__Listing__Regulaions_2024_as_amended_up_to_October_14_2025_20251028_0106.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-10-28"
+      },
+      {
+        "title": "IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a553a8&fileName=IFSCA__Capital_Market_Intermediaries__Regulations__2025_as_amended_up_to_05_September_2026_20260916_0112.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-16"
+      },
+      {
+        "title": "IFSCA (Electronic Trading Platforms) Regulations, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999b2ab3d&fileName=IFSCA__Electronic_Trading_Platforms__Regulations__2026_20260918_1130.pdf&TitleName=Legal",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-09-18"
+      }
+    ],
+    "significance": 6,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The IFSCA (Prohibition of Market Abuse in Securities Markets) Regulations, 2026 are the International Financial Services Centres Authority's own code against insider trading and market manipulation in the securities market of GIFT IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "manipulative, fraudulent or unfair trade practice",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "(Prohibition of Insider Trading) Regulations, 2015",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They displace, inside the IFSC only, two SEBI codes: the SEBI (Prohibition of Insider Trading) Regulations, 2015 and the SEBI (Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market) Regulations, 2003, which are disapplied in the IFSC rather than repealed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(Prohibition of Insider Trading) Regulations, 2015",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall not apply in the International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The two central prohibitions are addressed to persons generally, not only to entities IFSCA regulates: insiders may not trade while holding material non-public information, and no one may engage in manipulative, fraudulent or unfair trade practices.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "manipulative, fraudulent or unfair trade practice",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "access to, material non-public information",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Specific duties fall on entities whose securities are listed on a recognised stock exchange in the IFSC and on their controlling shareholders and directors.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "listed on a recognised stock exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "controlling shareholders and directors of a listed entity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Capital market intermediaries meet the same subject twice over, because the Schedule II code of conduct in the CMI Regulations already bars insider trading by them and their management.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A CMI shall abide by the Code of Conduct as specified in Schedule II.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "A CMI shall ensure that it or any of its principal officer, directors, or employees having power of management shall not indulge in insider trading.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The principal text is notification IFSCA/GN/2026/012, which appears in the Gazette of India Extraordinary No. 527, an issue dated on its face 1 September 2026; IFSCA uploaded it on 7 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "NEW DELHI, TUESDAY, SEPTEMBER 1, 2026/",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 1(2) brings the Regulations into force on the date of their publication in the Official Gazette and names no other date, so commencement follows the publication date, which the issue itself prints as 1 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "come into force on the date",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "NEW DELHI, TUESDAY, SEPTEMBER 1, 2026/",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's listings show no amendment regulations, no consolidated version and no circular issued under these Regulations up to 13 December 2026, so the Regulations stand as first notified.",
+                "kind": "assumption",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "come into force on the date",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "In the English text the numbering runs from regulation 13 to two regulations numbered 15, the first on relaxing strict enforcement and the second on disapplication and savings; there is no regulation 14, so this guide refers to them as the first and second regulation 15.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "15. Power to relax strict enforcement",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "15. Disapplication and savings. (1)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The second regulation 15 disapplies the two SEBI codes in the IFSC from commencement and deems anything done under them earlier to have been done under the corresponding new provisions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall not apply in the International Financial Services Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "deemed to have been done",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two other instruments supply the surrounding rules: the IFSCA (Listing) Regulations, 2024, as amended up to 14 October 2025, and the IFSCA (Capital Market Intermediaries) Regulations, 2025, as amended up to 5 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "[As amended up to 14th October, 2025]",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "[As amended up to 05th September, 2026]",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Scope and key definitions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 3(1)(j) treats securities as listed only if they are listed on a recognised stock exchange in the IFSC, and the prohibitions in Regulations 4, 5 and 7 also cover securities proposed to be listed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "listed on a recognised stock exchange",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A connected person under Regulation 3(1)(c) is anyone associated with an entity, in any capacity, at any time in the six months before the act in question.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "during the six months prior",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An insider under Regulation 3(1)(h) is either a connected person or anyone in possession of, or having access to, material non-public information.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "access to, material non-public information",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 3(1)(l) treats material non-public information and unpublished price sensitive information as one concept: information not generally available that is likely to materially impact the price of the entity's securities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "likely to materially impact the price",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The definition then lists sixteen categories that such information ordinarily includes, starting with financial results and dividends and running to insolvency proceedings and the grant or loss of key licences.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(i) financial results; (ii) dividends;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A designated person under Regulation 3(1)(e) means the controlling shareholders and directors of a listed entity, plus anyone else the entity chooses to categorise.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "controlling shareholders and directors of a listed entity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The definition of dealing in securities expressly reaches trading through mule accounts, defined as accounts effectively controlled by someone other than the named holder.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "themselves or through mule accounts",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions: the prohibitions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Regulation 4(1) bars an insider from communicating or giving access to material non-public information unless the sharing is for legitimate purposes, performance of duties or discharge of legal obligations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in furtherance of legitimate purposes",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 5(1) bars an insider from trading, or causing another to trade, in listed or proposed-to-be-listed securities while in possession of such information, and Regulation 5(2) presumes that any such trade was made on the basis of that information.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "presumed that such trade(s) were executed",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 5(3) lets the trader explain the trade by demonstrating circumstances, including an off-market transfer between insiders holding the same information, a block deal window trade between persons who held it without breaching Regulation 4, a statutory or regulatory obligation, pre-priced stock options, information barriers in a non-individual insider, and a trading plan disclosed to the exchange at least 120 days in advance.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "one hundred and twenty days",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "presumed that such trade(s) were executed",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Regulation 8(1) bars any manipulative, fraudulent or unfair trade practice in the securities market, without prejudice to the separate prohibitions on deceptive dealing in Regulation 7.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "manipulative, fraudulent or unfair trade practice",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 8(2) deems twenty-three kinds of dealing to fall within that prohibition, including false appearance of trading, benchmark manipulation, false media dissemination, mis-selling, wash trades and repeated order cancellation with no intent to execute.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "order and cancelling it repeatedly",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its Explanation states that the list is not exhaustive, so conduct caught by Regulation 7 is prohibited even if Regulation 8(2) does not name it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "this sub-regulation are not exhaustive",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Under Regulation 6(1) every listed entity must have a policy for disclosures by designated persons.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "controlling shareholders and directors of a listed entity",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 6(2) requires a designated person to tell the listed entity of trades by the person or immediate relatives within two trading days, once the traded value over a calendar quarter exceeds USD 25,000 or another value IFSCA specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "two trading days of such transaction",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "in excess of USD twenty-five thousand",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 6(3) then gives the listed entity two working days to notify the exchange and host the disclosure on its website.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "two working days of receipt",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 9 requires each listed entity to keep an adequate and effective system of internal controls and a code of conduct, covering confidentiality of such information, limits on its procurement and communication, identification of employees with access, and periodic review.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "internal controls and a code of conduct",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For intermediaries, the CMI Regulations' Schedule II code bars passing unpublished price sensitive information and manipulative or deceptive transactions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "passing of unpublished price sensitive information to any other intermediary or any person",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall not indulge in manipulative, fraudulent or deceptive transactions or schemes or spread rumours",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Credit rating agencies must have systems to prevent trading on such information under Regulation 28(13), investment bankers may not trade on it under Regulation 35(4), and research entities may not engage in insider trading or front running.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "procedures and systems for preventing trading on the basis of unpublished price sensitive information",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "enter into any transaction in securities of issuer on the basis of unpublished price sensitive information",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall not engage in insider trading or front running or front running of its own research report",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On enforcement, Regulation 10 sends any contravention to the corresponding provisions of the IFSCA Act, and Regulation 11 lets IFSCA warn, censure, suspend or cancel the registration of a regulated person who contravenes the Regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "corresponding provisions of the Act",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "suspend or cancel the registration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Regulations contain no investigation chapter and no penalty amounts of their own; Regulation 10 leaves enforcement to the corresponding provisions of the IFSCA Act.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "corresponding provisions of the Act",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 8 September 2026 IFSCA notified the Electronic Trading Platforms Regulations, which define market abuse on an electronic trading platform by reference to intention and require platform operators to report incidents to IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "NOTIFICATION Gandhinagar, the 8th September, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "with the intention to unreasonably disadvantage other Participant(s), distort the pricing mechanisms on an ETP",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "promptly report any incident of Market Abuse to the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The CMI Regulations, including their Schedule II code, stand as amended up to 5 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "[As amended up to 05th September, 2026]",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Market Abuse Regulations themselves appear in the Gazette issue dated 1 September 2026, and from their commencement the SEBI insider trading and unfair trade practices codes no longer apply in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "NEW DELHI, TUESDAY, SEPTEMBER 1, 2026/",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall not apply in the International Financial Services Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Listing Regulations, whose disclosure rules feed the insider regime, were last consolidated as amended up to 14 October 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "[As amended up to 14th October, 2025]",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How the pieces fit together",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Insider liability turns on information not yet generally available, and the Listing Regulations supply the main route by which it becomes available: Regulation 87 requires disclosure to the exchange of material or price sensitive information within 24 hours.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The Listed Entity shall immediately make disclosure to the recognised stock exchange(s) of any event or information",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "immediately shall mean promptly but not later than twenty four hours",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "likely to materially impact the price",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Materiality under Regulation 87 depends partly on the board's opinion and a board-approved materiality policy, while the market abuse definition uses an objective price-impact test, so the two may not always match.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "in the opinion of the board of directors of the Listed Entity, is material or price sensitive",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "The Listed Entity shall frame a policy for determination of materiality",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "likely to materially impact the price",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Debt issuers carry a parallel duty under Regulation 116, and exchanges must disseminate disclosures immediately under Regulation 105.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The issuer shall immediately disclose to the recognised stock exchange(s) all events which are material or price sensitive.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "disclosures made by the Listed Entities are immediately disseminated on their websites",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Regulations contain no trading window, no structured digital database and no compliance officer of their own; for prevention they rely on the internal controls and code of conduct that Regulation 9 requires of each listed entity.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "internal controls and a code of conduct",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "No text issued up to 13 December 2026 adds standards to Regulation 9 or changes the USD 25,000 threshold in Regulation 6, although both regulations allow IFSCA to do so.",
+                "kind": "assumption",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in excess of USD twenty-five thousand",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "internal controls and a code of conduct",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For securities traded on an electronic trading platform, the platform rules' intention-based definition sits alongside the wider Regulation 8 list, since securities are among the platform's eligible instruments.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "“Eligible Instruments” means securities, money market instruments, foreign exchange",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "with the intention to unreasonably disadvantage other Participant(s), distort the pricing mechanisms on an ETP",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "this sub-regulation are not exhaustive",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 11 actions sit alongside the CMI Regulations' power to suspend or cancel an intermediary's registration for breach of any regulation.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "suspend or cancel the registration",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "including suspension or cancellation of registration, against a CMI",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For an issuer weighing a GIFT IFSC listing, the regime is compact: fifteen numbered regulations in four chapters, built around bars on misuse of material non-public information and on manipulative practices, a presumption against informed trading and a short list of entity duties.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "presumed that such trade(s) were executed",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "manipulative, fraudulent or unfair trade practice",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The compliance load for a listed entity centres on a disclosure policy, a USD 25,000 quarterly trigger for insiders' trades and an internal-controls code, layered on the Listing Regulations' 24-hour disclosure rule.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "in excess of USD twenty-five thousand",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "internal controls and a code of conduct",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "immediately shall mean promptly but not later than twenty four hours",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The breadth of Regulation 8 and its open-ended Explanation leave IFSCA wide room to treat conduct the list does not name as prohibited, which gives market participants less certainty than the short text suggests.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "this sub-regulation are not exhaustive",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "The 2026 Regulations disapply the SEBI insider trading and unfair trade practices codes inside GIFT IFSC and save earlier actions.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall not apply in the International Financial Services Centre",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "deemed to have been done",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Insiders include anyone associated with an entity in the six months before the act, and anyone holding material non-public information.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "during the six months prior",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "access to, material non-public information",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Trading while holding such information is presumed to be based on it, subject to listed defences including 120-day trading plans.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "presumed that such trade(s) were executed",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "one hundred and twenty days",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Designated persons report trades above USD 25,000 a quarter within two trading days; the entity tells the exchange within two working days.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "in excess of USD twenty-five thousand",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "two trading days of such transaction",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "two working days of receipt",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "There is no trading window or structured digital database; listed entities must instead keep internal controls and a code of conduct.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "internal controls and a code of conduct",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A listed entity in GIFT IFSC needs a disclosure policy for designated persons and an internal-controls code under Regulations 6 and 9.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "controlling shareholders and directors of a listed entity",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "internal controls and a code of conduct",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Its controlling shareholders and directors carry a personal reporting duty once quarterly trades pass USD 25,000.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "controlling shareholders and directors of a listed entity",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "in excess of USD twenty-five thousand",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Intermediaries face both these Regulations and the CMI Schedule II code, and IFSCA can suspend or cancel registration under either.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "suspend or cancel the registration",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "including suspension or cancellation of registration, against a CMI",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Compare the single definition of material non-public information with the Listing Regulations' board-driven materiality test in Regulation 87.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "likely to materially impact the price",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "in the opinion of the board of directors of the Listed Entity, is material or price sensitive",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note a drafting point: the English text has no regulation 14 and two regulations numbered 15.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "15. Power to relax strict enforcement",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "15. Disapplication and savings. (1)",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Which SEBI instruments do the IFSCA Market Abuse Regulations disapply in the IFSC?",
+        "options": [
+          "The SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 only",
+          "The SEBI insider trading Regulations, 2015 and the SEBI unfair trade practices Regulations, 2003",
+          "The SEBI (Intermediaries) Regulations, 2008",
+          "None; they apply alongside SEBI's codes"
+        ],
+        "answer": 1,
+        "why": "The second regulation numbered 15, on disapplication and savings, says the SEBI insider trading and unfair trade practices codes shall not apply in the IFSC.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "(Prohibition of Insider Trading) Regulations, 2015",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "shall not apply in the International Financial Services Centre",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Within what time must a designated person disclose a reportable trade to the listed entity?",
+        "options": [
+          "Within two trading days",
+          "Within seven days",
+          "Within 24 hours",
+          "At the end of the calendar quarter"
+        ],
+        "answer": 0,
+        "why": "Regulation 6(2) requires disclosure within two trading days once the USD 25,000 quarterly threshold is crossed.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "two trading days of such transaction",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "in excess of USD twenty-five thousand",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "How far in advance must a trading plan be disclosed to the exchange to support the Regulation 5(3)(f) explanation?",
+        "options": [
+          "30 days",
+          "60 days",
+          "90 days",
+          "120 days"
+        ],
+        "answer": 3,
+        "why": "Regulation 5(3)(f) refers to an irrevocable trading plan disclosed at least 120 days in advance.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "one hundred and twenty days",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "1201915122",
+      "alt": "A white calculator and a magnifying glass on black",
+      "focus": "45% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:40:33.577Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:10:00+05:30"
   }
 ]
