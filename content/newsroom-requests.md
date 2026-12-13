@@ -23,7 +23,7 @@ The publisher removed every piece from the original launch batch. Do not re-add 
 ## Request 7 (13 Dec 2026, publisher): archive of at least 100 more pieces
 Being done by eight one-off "Lawthal archive desk" sessions, one partition each. The daily newsroom must NOT work these partitions; it continues with new developments only. Each desk marks its line done here with its count.
 - A. supreme-court, decided 1 Nov - 13 Dec 2026
-- B. supreme-court, decided 1 Sep - 31 Oct 2026
+- B. supreme-court, decided 1 Sep - 31 Oct 2026 (stopped under Request 8, 0 pieces)
 - C. supreme-court, decided 1 Jul - 31 Aug 2026
 - D. high-courts (other than Gujarat), decided 1 Nov - 13 Dec 2026
 - E. high-courts (other than Gujarat), decided 1 Aug - 31 Oct 2026
@@ -36,6 +36,7 @@ Bar 6/10. Fresh, newest first within each partition. Never re-cover anything lis
 Only developments decided or issued on or after 1 December 2026. newsroom-add and the build now refuse anything with an earlier eventDate (site.config.json schedule.minEventDate). Any desk or run whose partition lies wholly before December: stop now, write a one-line log, and push nothing else. Any desk whose partition overlaps December: work only 1 December onwards.
 - Desk C (high-courts: Delhi and Bombay High Courts, decided 1-13 Dec 2026): DONE, 5 pieces (see content/newsroom-log/2026-12-13-2215-desk-C.md).
 - Desk G (gift-city: IFSCA and DEA/RBI/SEBI/MCA IFSC instruments, issued 1-13 Dec 2026): DONE, 0 pieces. Two written and checked, both re-rated below 6 (see content/newsroom-log/2026-12-13-2230-desk-G.md).
+- Desk B (supreme-court, decided 1 Sep - 31 Oct 2026): STOPPED, 0 pieces (partition wholly before December; see content/newsroom-log/2026-12-13-*-desk-B.md).
 
 ## Request 9 (13 Dec 2026, publisher): SEZ commentary
 Every SEZ gets many updates a month: cover them as commentary, bar 3/10 for the sez section (see NEWSROOM.md, "SEZ commentary"). December 2026 onwards. Desk H is doing 1-13 December; the daily newsroom continues it every day.
