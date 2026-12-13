@@ -1,0 +1,31 @@
+# GIFT City live wire: every 10 minutes, list every update from the official sources (IFSCA What's New,
+# GIFT City tenders and events, GIFT SEZ circulars and Approval Committee minutes) in content/wire.json,
+# and republish the site when anything changed. No AI and no paid calls. See scripts/wire.mjs.
+name: wire
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}
+  push: { branches: [main], paths: ["scripts/wire.mjs", ".github/workflows/wire.yml"] }
+permissions: { contents: write, actions: write }
+concurrency: { group: wire, cancel-in-progress: false }
+jobs:
+  wire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Check the official sources
+        run: node scripts/wire.mjs
+      - name: Publish if anything changed
+        run: |
+          git config user.name "lawthal-wire"
+          git config user.email "contact@lawthal.com"
+          if ! git diff --quiet content/wire.json; then
+            git add content/wire.json && git commit -m "Wire: new official GIFT City updates"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+            gh workflow run publish.yml
+          fi
+        env: { GH_TOKEN: "${{ github.token }}" }

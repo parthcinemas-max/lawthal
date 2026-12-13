@@ -7,6 +7,10 @@ The session runs once a day. It follows the same standard as the old API pipelin
 the house style (`STYLE`) and the fact-check rules (`VERIFY_RULES`) in that file are the rules. Read both
 before starting, and `README.md` sections "The Lawthal lens" and "Evidence and bylines".
 
+## GIFT City live wire
+
+content/wire.json lists every official update from IFSCA, GIFT City and GIFT SEZ (refreshed every 10 minutes by .github/workflows/wire.yml; shown at https://lawthal.com/wire.html). Screen it first for GIFT City candidates: every new circular, regulation, notification, framework, master circular and press release there is a candidate for analysis; tenders, careers and events are not.
+
 ## SEZ commentary (standing instruction from the publisher)
 
 Every SEZ gets many updates a month. The sez section runs as commentary on those updates, at a bar of 3/10 (schedule.minSignificanceBySection.sez): gazette notifications notifying, extending, enlarging, reducing or de-notifying SEZs, changes of developer or co-developer, Board of Approval minutes and decisions, SEZ Rules amendments, Department of Commerce instructions, SEZ-related CBIC/GST notifications, and court rulings. Small same-day items may be grouped into one piece; use format "Commentary" and kind "commentary". Every run screens sezindia.gov.in and the e-Gazette for these.

@@ -137,6 +137,7 @@ for (const [pkg] of FONT_FILES) for (const f of fontFileNames) {
 }
 fs.writeFileSync(path.join(DIST, ".nojekyll"), "");
 fs.copyFileSync(path.join(ROOT, "src", "progress.html"), path.join(DIST, "progress.html"));
+fs.copyFileSync(path.join(ROOT, "src", "wire.html"), path.join(DIST, "wire.html"));
 fs.writeFileSync(path.join(DIST, "index.html"), index);
 
 // Static story pages for search engines and link previews.
@@ -181,6 +182,7 @@ const appArticle = (a) => ({
   series: a.series || null, url: `${site}/a/${a.slug}.html`,
 });
 fs.mkdirSync(path.join(DIST, "api"), { recursive: true });
+if (fs.existsSync(path.join(ROOT, "content", "wire.json"))) fs.copyFileSync(path.join(ROOT, "content", "wire.json"), path.join(DIST, "api", "wire.json"));
 fs.writeFileSync(path.join(DIST, "api", "feed.json"), JSON.stringify({
   version: 1, generated: new Date(now).toISOString(), siteUrl: site,
   site: { name: CONFIG.name, motto: CONFIG.motto, tagline: CONFIG.tagline, publisherName: CONFIG.publisher?.publisherName || "",

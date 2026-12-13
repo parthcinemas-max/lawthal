@@ -325,6 +325,15 @@
     });
   }
 
+  // GIFT City live wire: the latest official updates (IFSCA, GIFT City, GIFT SEZ), from /api/wire.json.
+  const wireBox = () => `<section class="wire-box"><p class="shelf-kicker">Live wire · checked every 10 minutes</p><h2>Every official GIFT City update</h2><ol class="wire-list" id="wirelist"><li>Loading…</li></ol><p class="shelves-all"><a class="tc-pill dark" href="/wire.html">Open the full live wire</a></p></section>`;
+  function fillWire() {
+    const ol = document.getElementById("wirelist"); if (!ol) return;
+    fetch("/api/wire.json?t=" + Date.now()).then((r) => r.json()).then((w) => {
+      ol.innerHTML = (w.items || []).slice(0, 8).map((i) => `<li><span>${R.esc(i.date.split("-").reverse().join("/"))} · ${R.esc(i.source)} · ${R.esc(i.type)}</span><a href="${R.esc(i.url)}" target="_blank" rel="noopener">${R.esc(i.title)}</a></li>`).join("");
+    }).catch(() => { ol.innerHTML = `<li><a href="/wire.html">Open the live wire</a></li>`; });
+  }
+
   // ---------- More views ----------
   const group = (list, key) => list.reduce((m, a) => { for (const k of [].concat(key(a))) (m[k] ||= []).push(a); return m; }, {});
   const link = (a) => `<a href="${href(a)}">${R.esc(a.title)}</a>`;
@@ -409,7 +418,8 @@
     const list = [...L.filter((a) => !r.includes(a.slug)), ...L.filter((a) => r.includes(a.slug))];
     const labels = ALLSECS().filter((x) => f.includes(x.id));
     cards(list, "My Desk", "Nothing in the sections you follow yet.", { kicker: `Following ${labels.length}: ${labels.map((x) => x.label).join(", ")}`,
-      after: `<div class="shelves"><p class="shelves-all"><a class="tc-pill dark" href="#sections">Change what you follow</a></p></div>` });
+      after: (f.includes("gift-city") ? wireBox() : "") + `<div class="shelves"><p class="shelves-all"><a class="tc-pill dark" href="#sections">Change what you follow</a></p></div>` });
+    fillWire();
   }
 
   // Reel on phones: the card on screen gets "on" (its headline slides in), a counter says which card of how many,
@@ -471,7 +481,7 @@
       bindSave(); bindStory(story, mode);
       if (!reads.get().includes(story.slug)) reads.set([...reads.get(), story.slug]);
       markRead();
-    } else if (sec) { cards(sectionList(sec.id), sec.label, "New analysis appears here as it is published.", { follow: sec.id, kicker: "Court & region" }); title = `${sec.label} · ${CFG.name}`; }
+    } else if (sec) { cards(sectionList(sec.id), sec.label, "New analysis appears here as it is published.", { follow: sec.id, kicker: "Court & region", after: sec.id === "gift-city" ? wireBox() : "" }); fillWire(); title = `${sec.label} · ${CFG.name}`; }
     else if (topic) { cards(topicList(topic.id), topic.label, "New analysis on this topic appears here as it is published.", { follow: topic.id, kicker: "Topic" }); title = `${topic.label} · ${CFG.name}`; }
     else if (id === "boardroom") { boardroomView(); title = `Boardroom Brief · ${CFG.name}`; }
     else if (id === "exam-desk") { examView(); title = `Exam Desk · ${CFG.name}`; }
