@@ -42,6 +42,7 @@ Only developments decided or issued on or after 1 December 2026. newsroom-add an
 
 ## Request 9 (13 Dec 2026, publisher): SEZ commentary
 Every SEZ gets many updates a month: cover them as commentary, bar 3/10 for the sez section (see NEWSROOM.md, "SEZ commentary"). December 2026 onwards. Desk H is doing 1-13 December; the daily newsroom continues it every day.
+- Desk H (sez, 1-13 Dec 2026): DONE, 6 pieces, all commentary on the 144th Board of Approval minutes issued 2 Dec 2026 (see content/newsroom-log/2026-12-13-2252-desk-H.md).
 
 ## Request 10 (13 Dec 2026, publisher): GIFT City commentary on every official update
 Bar for gift-city is now 3/10 (like SEZ). Cover every IFSCA / GIFT City / GIFT SEZ update of substance on the live wire (content/wire.json) from 1 December onwards, including consultation papers as commentary on proposals (see NEWSROOM.md, "GIFT City live wire"). Desk G's two checked drafts (ODI clarification; aircraft lessors) were published by the publisher's session.
