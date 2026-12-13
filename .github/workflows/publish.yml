@@ -1,0 +1,48 @@
+# Runs the newsroom on GitHub Actions and deploys to GitHub Pages.
+# Needs repository secret ANTHROPIC_API_KEY. Set siteUrl and publisher details in site.config.json first.
+name: newsroom
+on:
+  schedule:
+    - cron: "7 15 * * *"     # research, verify, approve and schedule once a day (20:37 IST)
+    - cron: "*/15 * * * *"   # rebuild every 15 minutes so new slots go live
+  push: { branches: [main] }
+  workflow_dispatch: {}
+permissions: { contents: write, pages: write, id-token: write }
+jobs:
+  # Research can take a few hours (writing and fact-checking run through the Batch API),
+  # so it runs apart from the 15-minute rebuilds.
+  research:
+    if: github.event.schedule == '7 15 * * *' || github.event_name == 'workflow_dispatch'
+    concurrency: { group: research, cancel-in-progress: false }
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - name: Research, fact-check and schedule
+        env: { ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}" }
+        run: |
+          node scripts/research.mjs
+          node scripts/schedule.mjs
+          git config user.name "newsroom-bot"
+          git config user.email "newsroom-bot@users.noreply.github.com"
+          git add content && git commit -m "Newsroom: new approved stories" || true
+          git pull --rebase && git push
+
+  build:
+    if: github.event.schedule != '7 15 * * *'
+    concurrency: { group: build, cancel-in-progress: true }
+    runs-on: ubuntu-latest
+    environment: { name: github-pages }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: node scripts/build.mjs --lookahead 20
+        env: { LAWTHAL_PRODUCTION: "1" }   # refuses to build while siteUrl or publisher details are placeholders
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - uses: actions/deploy-pages@v4

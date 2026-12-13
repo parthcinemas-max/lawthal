@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lawthal</string>
+    <string name="widget_name">Lawthal: today</string>
+    <string name="widget_desc">Today\'s three newest analyses</string>
+    <string name="channel_new">New analyses in sections you follow</string>
+</resources>

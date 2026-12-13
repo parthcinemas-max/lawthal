@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#FF111214</color>
+    <color name="gold">#FFECAD29</color>
+    <color name="paper">#FFFFFFFF</color>
+    <color name="soft">#FF5C5F66</color>
+    <color name="launcher_bg">#FF111214</color>
+</resources>

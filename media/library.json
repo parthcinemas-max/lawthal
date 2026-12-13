@@ -1,0 +1,731 @@
+[
+  {
+    "id": "212881840",
+    "alt": "An open packet of potato chips on black",
+    "focus": "50% 50%",
+    "tags": [
+      "food",
+      "consumer",
+      "FSSAI",
+      "health",
+      "labelling"
+    ],
+    "black": true,
+    "note": "Cut out onto black from the licensed original (media/originals/raw/)."
+  },
+  {
+    "id": "616318392",
+    "alt": "Black-and-white view looking up at glass office towers against a dramatic sky",
+    "focus": "50% 40%",
+    "tags": [
+      "corporate",
+      "insolvency",
+      "banking",
+      "finance",
+      "IBC"
+    ]
+  },
+  {
+    "id": "396912987",
+    "alt": "Close-up of a surveillance camera lens in the dark",
+    "focus": "50% 50%",
+    "tags": [
+      "privacy",
+      "surveillance",
+      "data protection",
+      "technology"
+    ]
+  },
+  {
+    "id": "366726144",
+    "alt": "A judge's gavel against a black background",
+    "focus": "55% 50%",
+    "tags": [
+      "court",
+      "criminal law",
+      "procedure",
+      "general"
+    ],
+    "cutout": true,
+    "black": true
+  },
+  {
+    "id": "134477298",
+    "alt": "A desk lamp lighting a stack of files in a dark office",
+    "focus": "60% 55%",
+    "tags": [
+      "labour",
+      "employment",
+      "professional firms",
+      "tax",
+      "accounts"
+    ],
+    "black": true
+  },
+  {
+    "id": "480053175",
+    "alt": "Black-and-white view of corporate skyscrapers in a financial district",
+    "focus": "50% 45%",
+    "tags": [
+      "banking",
+      "mergers",
+      "arbitration",
+      "corporate"
+    ]
+  },
+  {
+    "id": "320478744",
+    "alt": "A judge's gavel on a wooden table in low light",
+    "focus": "45% 50%",
+    "tags": [
+      "court",
+      "insolvency",
+      "NCLT",
+      "writ",
+      "general"
+    ]
+  },
+  {
+    "id": "513623228",
+    "alt": "Rows of servers in a data centre glowing with blue lights",
+    "focus": "50% 50%",
+    "tags": [
+      "technology",
+      "AI",
+      "data centre",
+      "fintech",
+      "IFSC"
+    ]
+  },
+  {
+    "id": "377453326",
+    "alt": "A glass office tower at night with warm light glowing on each floor",
+    "focus": "50% 50%",
+    "tags": [
+      "IFSC",
+      "GIFT City",
+      "funds",
+      "offices",
+      "finance"
+    ]
+  },
+  {
+    "id": "1885049058",
+    "alt": "Aerial view of a container terminal and cranes at dusk",
+    "focus": "50% 50%",
+    "tags": [
+      "SEZ",
+      "customs",
+      "trade",
+      "exports",
+      "port"
+    ]
+  },
+  {
+    "id": "292347875",
+    "alt": "A container ship alongside port cranes at sunset",
+    "focus": "45% 60%",
+    "tags": [
+      "SEZ",
+      "exports",
+      "drawback",
+      "shipping",
+      "trade"
+    ]
+  },
+  {
+    "id": "657034303",
+    "alt": "Ahmedabad's Sabarmati riverfront and a bridge lit up at night",
+    "focus": "50% 60%",
+    "tags": [
+      "Gujarat",
+      "Ahmedabad",
+      "city",
+      "general"
+    ]
+  },
+  {
+    "id": "408176639",
+    "alt": "Bronze statue of Lady Justice holding the scales, against a dark background",
+    "focus": "50% 30%",
+    "tags": [
+      "justice",
+      "court",
+      "Supreme Court",
+      "High Court",
+      "ruling",
+      "judgment"
+    ],
+    "cutout": true
+  },
+  {
+    "id": "374726546",
+    "alt": "Statue of Lady Justice on a pedestal, lit against a dark background",
+    "focus": "50% 40%",
+    "tags": [
+      "justice",
+      "court",
+      "constitution",
+      "rights",
+      "Supreme Court"
+    ],
+    "cutout": true
+  },
+  {
+    "id": "1205500364",
+    "alt": "Lady Justice statue with raised scales, low-key light",
+    "focus": "60% 40%",
+    "tags": [
+      "justice",
+      "court",
+      "High Court",
+      "appeal"
+    ]
+  },
+  {
+    "id": "996446427",
+    "alt": "Bronze Themis with scales and sword",
+    "focus": "55% 40%",
+    "tags": [
+      "justice",
+      "court",
+      "criminal",
+      "sentencing",
+      "Gujarat"
+    ],
+    "cutout": true
+  },
+  {
+    "id": "339302751",
+    "alt": "Antique brass balance scale",
+    "focus": "50% 50%",
+    "tags": [
+      "balance",
+      "arbitration",
+      "dispute",
+      "tax",
+      "valuation"
+    ],
+    "cutout": true
+  },
+  {
+    "id": "199126132",
+    "alt": "Gold bars stacked in a stepped pyramid",
+    "focus": "50% 60%",
+    "tags": [
+      "gold",
+      "bullion",
+      "IIBX",
+      "GIFT City",
+      "exchange",
+      "trade"
+    ],
+    "cutout": true
+  },
+  {
+    "id": "406954939",
+    "alt": "Close view of stacked gold bars",
+    "focus": "50% 50%",
+    "tags": [
+      "gold",
+      "bullion",
+      "IIBX",
+      "GIFT City",
+      "customs"
+    ]
+  },
+  {
+    "id": "280192992",
+    "alt": "Tall stack of document files and paper",
+    "focus": "50% 50%",
+    "tags": [
+      "filings",
+      "compliance",
+      "records",
+      "litigation",
+      "SEZ"
+    ],
+    "cutout": true
+  },
+  {
+    "id": "1960521902",
+    "alt": "Three classical stone columns",
+    "focus": "50% 40%",
+    "tags": [
+      "institution",
+      "constitution",
+      "Supreme Court",
+      "government"
+    ],
+    "cutout": true
+  },
+  {
+    "id": "130930213",
+    "alt": "Red wax seal on a rolled document",
+    "focus": "50% 50%",
+    "tags": [
+      "order",
+      "notification",
+      "seal",
+      "gazette",
+      "contract"
+    ]
+  },
+  {
+    "id": "113239417",
+    "alt": "Seal stamp beside a blank blue wax impression",
+    "focus": "50% 50%",
+    "tags": [
+      "notification",
+      "approval",
+      "licence",
+      "registration"
+    ]
+  },
+  {
+    "id": "421136593",
+    "alt": "Black globe with country outlines, low-key light",
+    "focus": "50% 50%",
+    "tags": [
+      "global",
+      "foreign investment",
+      "FEMA",
+      "IFSC",
+      "treaty"
+    ],
+    "cutout": true
+  },
+  {
+    "id": "441509360",
+    "alt": "Red king chess piece against a dark background",
+    "focus": "50% 40%",
+    "tags": [
+      "strategy",
+      "competition",
+      "merger",
+      "CCI",
+      "takeover"
+    ]
+  },
+  {
+    "id": "410167535",
+    "alt": "Bow of a cargo ship at a port",
+    "focus": "50% 50%",
+    "tags": [
+      "shipping",
+      "port",
+      "export",
+      "SEZ",
+      "customs",
+      "trade"
+    ]
+  },
+  {
+    "id": "184082961",
+    "alt": "Fountain pen signing a contract",
+    "focus": "60% 50%",
+    "tags": [
+      "contract",
+      "agreement",
+      "arbitration",
+      "signature"
+    ]
+  },
+  {
+    "id": "1023222926",
+    "alt": "Atal Bridge over the Sabarmati river in Ahmedabad, lit in red and yellow",
+    "focus": "50% 30%",
+    "tags": [
+      "Gujarat",
+      "Ahmedabad",
+      "Gujarat High Court",
+      "state",
+      "infrastructure"
+    ]
+  },
+  {
+    "id": "674961600",
+    "alt": "Looking up at a blue glass office tower against a clear sky",
+    "focus": "50% 40%",
+    "tags": [
+      "corporate",
+      "company",
+      "IBC",
+      "insolvency",
+      "banking",
+      "finance"
+    ]
+  },
+  {
+    "id": "1202070242",
+    "alt": "Blue glass skyscraper against a bright sky with clouds",
+    "focus": "60% 50%",
+    "tags": [
+      "corporate",
+      "business",
+      "labour",
+      "tax",
+      "regulation"
+    ]
+  },
+  {
+    "id": "372057000",
+    "alt": "North Block of the Central Secretariat, New Delhi, in sunlight",
+    "focus": "50% 45%",
+    "tags": [
+      "government",
+      "ministry",
+      "notification",
+      "policy",
+      "Union"
+    ]
+  },
+  {
+    "id": "454126704",
+    "alt": "Bandra\u2013Worli Sea Link, Mumbai, by day",
+    "focus": "40% 50%",
+    "tags": [
+      "Mumbai",
+      "infrastructure",
+      "Bombay High Court",
+      "finance",
+      "markets"
+    ]
+  },
+  {
+    "id": "241274377",
+    "alt": "Aerial view of a container ship between port terminals",
+    "focus": "50% 50%",
+    "tags": [
+      "SEZ",
+      "port",
+      "export",
+      "customs",
+      "trade",
+      "shipping"
+    ]
+  },
+  {
+    "id": "291515830",
+    "alt": "Bright fresh vegetables on supermarket shelves",
+    "focus": "50% 50%",
+    "tags": [
+      "food",
+      "FSSAI",
+      "consumer",
+      "labelling",
+      "health"
+    ]
+  },
+  {
+    "id": "386849255",
+    "alt": "Bright server room with open racks in a data centre",
+    "focus": "50% 50%",
+    "tags": [
+      "technology",
+      "data",
+      "IFSC",
+      "leasing",
+      "privacy",
+      "AI"
+    ]
+  },
+  {
+    "id": "112326694",
+    "alt": "Brass scales of justice on law books in a bright library",
+    "focus": "45% 60%",
+    "tags": [
+      "court",
+      "law",
+      "exam",
+      "students",
+      "judgment",
+      "Supreme Court"
+    ]
+  },
+  {
+    "id": "313767843",
+    "alt": "Judge's gavel on a bright white desk",
+    "focus": "80% 50%",
+    "tags": [
+      "court",
+      "ruling",
+      "judgment",
+      "litigation",
+      "tribunal"
+    ]
+  },
+  {
+    "id": "1502897364",
+    "alt": "Gothic colonial-era building in Kala Ghoda, Mumbai, under a blue sky",
+    "focus": "50% 40%",
+    "tags": [
+      "heritage",
+      "court",
+      "High Court",
+      "institution",
+      "exam"
+    ]
+  },
+  {
+    "id": "979732847",
+    "alt": "Aerial view of a city highway and industrial buildings",
+    "focus": "50% 50%",
+    "tags": [
+      "SEZ",
+      "industry",
+      "infrastructure",
+      "land",
+      "development"
+    ]
+  },
+  {
+    "id": "195020468",
+    "alt": "The word acknowledgement highlighted in yellow in a dictionary",
+    "focus": "30% 40%",
+    "tags": [
+      "IBC",
+      "limitation",
+      "acknowledgement",
+      "debt",
+      "Supreme Court",
+      "law"
+    ],
+    "palette": true
+  },
+  {
+    "id": "232837112",
+    "alt": "A contract with a red official seal and a pen",
+    "focus": "60% 50%",
+    "tags": [
+      "contract",
+      "arbitration",
+      "agreement",
+      "bank",
+      "seal",
+      "law"
+    ],
+    "palette": true
+  },
+  {
+    "id": "381361725",
+    "alt": "A white business jet in a bright white hangar",
+    "focus": "50% 55%",
+    "tags": [
+      "GIFT City",
+      "IFSC",
+      "aircraft leasing",
+      "funds",
+      "lessor"
+    ],
+    "palette": true
+  },
+  {
+    "id": "473913568",
+    "alt": "A white calculator and notebook on a yellow desk",
+    "focus": "60% 40%",
+    "tags": [
+      "accounting",
+      "chartered accountant",
+      "firm",
+      "labour",
+      "tax"
+    ],
+    "palette": true
+  },
+  {
+    "id": "239322776",
+    "alt": "A red STOP sign planted in a mound of white sugar",
+    "focus": "62% 45%",
+    "tags": [
+      "food",
+      "labelling",
+      "health",
+      "warning",
+      "Supreme Court"
+    ],
+    "palette": true
+  },
+  {
+    "id": "448701507",
+    "alt": "An aisle of cardboard stock on pallets in a warehouse",
+    "focus": "50% 50%",
+    "tags": [
+      "SEZ",
+      "warehouse",
+      "goods",
+      "customs",
+      "DTA"
+    ],
+    "palette": true
+  },
+  {
+    "id": "465890101",
+    "alt": "A red graphics card (GPU) on black",
+    "focus": "55% 50%",
+    "tags": [
+      "GPU",
+      "AI",
+      "data centre",
+      "leasing",
+      "IFSC",
+      "technology"
+    ],
+    "palette": true,
+    "black": true,
+    "flip": true
+  },
+  {
+    "id": "1134177957",
+    "alt": "A hand with a red stamper over a document",
+    "focus": "65% 45%",
+    "tags": [
+      "NCLT",
+      "insolvency",
+      "order",
+      "stamp",
+      "bank",
+      "penal charges"
+    ],
+    "palette": true
+  },
+  {
+    "id": "430686297",
+    "alt": "Red, yellow and orange shipping containers at a port with a reach stacker",
+    "focus": "50% 55%",
+    "tags": [
+      "SEZ",
+      "exports",
+      "port",
+      "customs",
+      "drawback",
+      "trade"
+    ],
+    "palette": true
+  },
+  {
+    "id": "611879443",
+    "alt": "A kraft envelope with a red wax seal",
+    "focus": "50% 50%",
+    "tags": [
+      "notice",
+      "summons",
+      "criminal procedure",
+      "BNSS",
+      "public servant"
+    ],
+    "palette": true
+  },
+  {
+    "id": "458085920",
+    "alt": "Two jam jars with blank white labels",
+    "focus": "62% 55%",
+    "tags": [
+      "food",
+      "labelling",
+      "consumer",
+      "informed choice",
+      "health"
+    ],
+    "palette": true
+  },
+  {
+    "id": "183180961",
+    "alt": "An old open book and leather-bound volumes on a black table",
+    "focus": "50% 50%",
+    "tags": [
+      "accounts",
+      "books of account",
+      "acknowledgement",
+      "limitation",
+      "law",
+      "study",
+      "exam"
+    ],
+    "black": true,
+    "flip": true
+  },
+  {
+    "id": "124846258",
+    "alt": "Brass scales of justice on a wooden table against a black background",
+    "focus": "50% 55%",
+    "tags": [
+      "justice",
+      "fair hearing",
+      "procedure",
+      "criminal procedure",
+      "safeguards",
+      "public servant"
+    ],
+    "black": true
+  },
+  {
+    "id": "1201915122",
+    "alt": "A white calculator and a magnifying glass on black",
+    "focus": "45% 50%",
+    "tags": [
+      "accounts",
+      "audit",
+      "balance sheet",
+      "chartered accountant",
+      "scrutiny",
+      "finance"
+    ],
+    "black": true
+  },
+  {
+    "id": "130596395",
+    "alt": "A gold-nibbed fountain pen on black",
+    "focus": "55% 50%",
+    "tags": [
+      "contract",
+      "arbitration",
+      "agreement",
+      "signature",
+      "bank"
+    ],
+    "black": true
+  },
+  {
+    "id": "294553252",
+    "alt": "A passenger jet on the apron at night, lit against a black sky",
+    "focus": "50% 55%",
+    "tags": [
+      "aircraft leasing",
+      "aviation",
+      "GIFT City",
+      "IFSC",
+      "funds",
+      "lessor"
+    ],
+    "black": true
+  },
+  {
+    "id": "563712207",
+    "alt": "A cardboard box opening with light inside, on black",
+    "focus": "60% 55%",
+    "tags": [
+      "goods",
+      "SEZ",
+      "customs",
+      "returned goods",
+      "trade",
+      "logistics"
+    ],
+    "black": true
+  },
+  {
+    "id": "547302521",
+    "alt": "A cargo ship docked at night, its lights reflected in black water",
+    "focus": "50% 55%",
+    "tags": [
+      "port",
+      "exports",
+      "SEZ",
+      "drawback",
+      "shipping",
+      "trade"
+    ],
+    "black": true
+  }
+]

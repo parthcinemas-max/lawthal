@@ -1,0 +1,622 @@
+{
+  "name": "Lawthal",
+  "seal": "L",
+  "motto": "Analysis of Indian law for global trade",
+  "tagline": "Deep analysis of India's courts, GIFT City and its Special Economic Zones",
+  "siteUrl": "https://lawthal.com",
+  "language": "en-IN",
+  "maxWordsPerArticle": 1800,
+  "sections": [
+    {
+      "id": "gujarat",
+      "label": "Gujarat Courts",
+      "motif": "arch",
+      "beat": "All courts and tribunals in Gujarat: the Gujarat High Court (Ahmedabad), district and sessions courts, commercial courts, family courts, consumer commissions, NCLT Ahmedabad bench, the Gujarat RERA Appellate Tribunal, and other quasi-judicial bodies seated in Gujarat.",
+      "navLabel": "Gujarat"
+    },
+    {
+      "id": "supreme-court",
+      "label": "Supreme Court",
+      "motif": "pillars",
+      "beat": "The Supreme Court of India: judgments, constitution bench references, significant orders, and administrative decisions of the Chief Justice of India.",
+      "navLabel": "Supreme Court"
+    },
+    {
+      "id": "high-courts",
+      "label": "High Courts",
+      "motif": "dome",
+      "beat": "The High Courts of India other than Gujarat (for example Delhi, Bombay, Madras, Calcutta, Karnataka, Allahabad, Punjab and Haryana, Kerala, Telangana): rulings with national significance.",
+      "navLabel": "High Courts"
+    },
+    {
+      "id": "gift-city",
+      "label": "GIFT City & IFSC",
+      "motif": "towers",
+      "beat": "GIFT City and the GIFT International Financial Services Centre: the International Financial Services Centres Authority (IFSCA) regulations and circulars, banking units, funds, capital markets, insurance, aircraft and ship leasing, bullion exchange, fintech, tax incentives, and major entrants.",
+      "navLabel": "GIFT City"
+    },
+    {
+      "id": "sez",
+      "label": "Special Economic Zones",
+      "motif": "port",
+      "beat": "Special Economic Zones across India: the SEZ Act 2005 and SEZ Rules 2006, amendments, Department of Commerce notifications, Board of Approval decisions, Development Commissioner orders, court and tribunal rulings on SEZ tax, customs and GST, and proposed replacement legislation.",
+      "navLabel": "SEZs"
+    }
+  ],
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "postsPerDay": 3,
+    "nightStart": "22:00",
+    "nightEnd": "06:00",
+    "nightAudience": "global",
+    "researchRunsPerDay": 1,
+    "maxQueueAgeHours": 24,
+    "sectionTargets": {
+      "gujarat": 1,
+      "supreme-court": 1,
+      "high-courts": 1,
+      "gift-city": 1,
+      "sez": 1
+    },
+    "note": "At most 3 analysis pieces a day (parts of a series count separately). Sections take turns, starting from a different one each day, so every section is covered across the week. Empty slots are never padded.",
+    "maxAnalysisPerRun": 1,
+    "minSignificance": 8,
+    "analysisSectionsPerDay": 1
+  },
+  "publisher": {
+    "legalName": "Parth Joshi",
+    "address": "Ahmedabad, Gujarat, India",
+    "grievanceOfficer": {
+      "name": "Grievance Officer, Lawthal",
+      "email": "contact@lawthal.com",
+      "phone": "+91 94266 24372"
+    },
+    "contactEmail": "contact@lawthal.com",
+    "publisherName": "Parth Joshi"
+  },
+  "ai": {
+    "note": "The site publishes deep analysis only, never news. Haiku screens for decided developments, Opus researches the primary document and the law around it and fact-checks, Sonnet writes. Writing and fact-checking run through the Batch API at half price. Budget is enforced from real usage; see scripts/lib/budget.mjs.",
+    "models": {
+      "triage": "claude-haiku-5-5",
+      "research": "claude-opus-5-5",
+      "write": "claude-sonnet-5-5",
+      "verify": "claude-opus-5-5"
+    },
+    "effort": {
+      "triage": "low",
+      "research": "medium",
+      "write": "medium",
+      "verify": "high"
+    },
+    "budgetInrPerMonth": 5000,
+    "inrPerUsd": 88,
+    "safetyMargin": 0.95,
+    "maxSearchesPerDay": 40,
+    "maxSearchesPerCall": 5,
+    "maxFetchesPerCall": 16,
+    "maxFetchTokens": 8000,
+    "minUsdToStartCall": 0.03,
+    "searchUsdPer1000": 10,
+    "prices": {
+      "claude-opus-5-5": {
+        "in": 4,
+        "out": 20,
+        "cacheRead": 0.2
+      },
+      "claude-sonnet-5-5": {
+        "in": 2,
+        "out": 10,
+        "cacheRead": 0.1
+      },
+      "claude-haiku-5-5": {
+        "in": 0.1,
+        "out": 0.5,
+        "longPromptThreshold": 100000,
+        "longIn": 0.5,
+        "longOut": 2.5,
+        "cacheRead": 0.01
+      }
+    },
+    "officialSourceRule": "Every piece must cite at least one official or full-text primary source (a court, government or regulator website, the e-Gazette, or Indian Kanoon). Otherwise it is withheld.",
+    "officialDomains": [
+      "gov.in",
+      "nic.in",
+      "indiankanoon.org",
+      "rbi.org.in",
+      "egazette.gov.in"
+    ],
+    "maxFetchesPerStory": 8,
+    "maxCandidatesPerSection": 4,
+    "batchMaxWaitMinutes": 180,
+    "minUsdToStartJob": 0.8
+  },
+  "sourcePages": {
+    "gujarat": [
+      "https://www.livelaw.in/high-court/gujarat-high-court",
+      "https://www.verdictum.in/gujarat-high-court"
+    ],
+    "supreme-court": [
+      "https://www.verdictum.in/supreme-court",
+      "https://www.livelaw.in/supreme-court"
+    ],
+    "high-courts": [
+      "https://www.livelaw.in/high-court",
+      "https://www.verdictum.in/karnataka-high-court",
+      "https://www.livelawbiz.com/arbitration",
+      "https://www.livelawbiz.com/ibc"
+    ],
+    "gift-city": [
+      "https://teamleaseregtech.com/updates/",
+      "https://www.india-briefing.com/news/"
+    ],
+    "sez": [
+      "https://a2ztaxcorp.net/",
+      "https://www.taxheal.com/"
+    ]
+  },
+  "topics": [
+    {
+      "id": "insolvency",
+      "label": "Insolvency & Restructuring",
+      "keywords": [
+        "IBC",
+        "insolvency",
+        "Insolvency and Bankruptcy",
+        "NCLT",
+        "NCLAT",
+        "liquidation",
+        "resolution plan",
+        "resolution professional",
+        "asset reconstruction",
+        "ARC",
+        "corporate debtor"
+      ]
+    },
+    {
+      "id": "arbitration",
+      "label": "Arbitration & Disputes",
+      "keywords": [
+        "arbitration",
+        "arbitral",
+        "mediation",
+        "Arbitration and Conciliation",
+        "enforcement of award",
+        "commercial court"
+      ]
+    },
+    {
+      "id": "banking",
+      "label": "Banking, Lending & Fintech",
+      "keywords": [
+        "bank",
+        "banking",
+        "RBI",
+        "NBFC",
+        "loan",
+        "lender",
+        "SARFAESI",
+        "DRT",
+        "asset reconstruction",
+        "ARC",
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "id": "capital-markets",
+      "label": "Capital Markets & Funds",
+      "keywords": [
+        "SEBI",
+        "fund",
+        "funds",
+        "securities",
+        "AIF",
+        "FPI",
+        "listing",
+        "stock exchange",
+        "capital market",
+        "fund management"
+      ]
+    },
+    {
+      "id": "tax-trade",
+      "label": "Tax, Customs & Trade",
+      "keywords": [
+        "tax",
+        "GST",
+        "customs",
+        "drawback",
+        "customs duty",
+        "DTA",
+        "export",
+        "exports",
+        "import",
+        "Bill of Export",
+        "transfer pricing",
+        "input tax credit"
+      ]
+    },
+    {
+      "id": "corporate",
+      "label": "Corporate & Commercial",
+      "keywords": [
+        "Companies Act",
+        "merger",
+        "mergers",
+        "amalgamation",
+        "director",
+        "directors",
+        "shareholder",
+        "contract",
+        "commercial",
+        "successor"
+      ]
+    },
+    {
+      "id": "employment",
+      "label": "Employment & Labour",
+      "keywords": [
+        "labour law",
+        "Industrial Disputes",
+        "Labour Court",
+        "workman",
+        "workmen",
+        "employee",
+        "wages",
+        "gratuity",
+        "POSH",
+        "trade union"
+      ]
+    },
+    {
+      "id": "criminal",
+      "label": "Criminal & White-Collar",
+      "keywords": [
+        "BNSS",
+        "Bharatiya Nagarik Suraksha Sanhita",
+        "BNS",
+        "criminal",
+        "PMLA",
+        "money laundering",
+        "prosecution",
+        "cognizance",
+        "sanction",
+        "FIR"
+      ]
+    },
+    {
+      "id": "constitutional",
+      "label": "Constitutional & Public Law",
+      "keywords": [
+        "Article 21",
+        "Article 14",
+        "Article 19",
+        "Article 226",
+        "Article 227",
+        "Article 32",
+        "constitution",
+        "writ",
+        "fundamental right",
+        "continuing mandamus",
+        "public interest"
+      ]
+    },
+    {
+      "id": "consumer-health",
+      "label": "Consumer, Food & Health",
+      "keywords": [
+        "FSSAI",
+        "consumer",
+        "consumer protection",
+        "food",
+        "labelling",
+        "public health",
+        "health",
+        "pharma",
+        "drug",
+        "FMCG"
+      ]
+    },
+    {
+      "id": "technology",
+      "label": "Technology, Data & AI",
+      "keywords": [
+        "AI",
+        "artificial intelligence",
+        "GPU",
+        "data centre",
+        "data protection",
+        "privacy",
+        "biometrics",
+        "digital",
+        "cyber",
+        "IT Act",
+        "technology"
+      ]
+    },
+    {
+      "id": "leasing",
+      "label": "Leasing, Aviation & Shipping",
+      "keywords": [
+        "leasing",
+        "lease",
+        "lessor",
+        "lessors",
+        "aircraft",
+        "aircraft leasing",
+        "ship",
+        "ship leasing",
+        "aviation",
+        "vessel"
+      ]
+    },
+    {
+      "id": "gift-ifsc",
+      "label": "IFSC Regulation",
+      "keywords": [
+        "IFSCA",
+        "IFSC",
+        "GIFT IFSC",
+        "International Financial Services Centre"
+      ]
+    },
+    {
+      "id": "sez-law",
+      "label": "SEZ Law & Procedure",
+      "keywords": [
+        "SEZ",
+        "SEZ Rules",
+        "Special Economic Zone",
+        "Special Economic Zones",
+        "Development Commissioner",
+        "Specified Officer"
+      ]
+    },
+    {
+      "id": "real-estate",
+      "label": "Real Estate & Infrastructure",
+      "keywords": [
+        "RERA",
+        "real estate",
+        "land acquisition",
+        "infrastructure project",
+        "construction",
+        "housing",
+        "mortgage"
+      ]
+    },
+    {
+      "id": "competition",
+      "label": "Competition & Antitrust",
+      "keywords": [
+        "CCI",
+        "Competition Act",
+        "competition law",
+        "antitrust",
+        "cartel",
+        "abuse of dominance"
+      ]
+    },
+    {
+      "id": "environment",
+      "label": "Environment, Energy & ESG",
+      "keywords": [
+        "environment",
+        "environmental",
+        "NGT",
+        "pollution",
+        "climate",
+        "ESG",
+        "renewable",
+        "energy",
+        "electricity"
+      ]
+    },
+    {
+      "id": "ip",
+      "label": "Intellectual Property",
+      "keywords": [
+        "trademark",
+        "trade mark",
+        "patent",
+        "copyright",
+        "Designs Act",
+        "intellectual property"
+      ]
+    },
+    {
+      "id": "cross-border",
+      "label": "Cross-Border & Foreign Investment",
+      "keywords": [
+        "FEMA",
+        "FDI",
+        "foreign investment",
+        "foreign investor",
+        "cross-border",
+        "NRI",
+        "overseas",
+        "foreign portfolio"
+      ]
+    }
+  ],
+  "desks": [
+    {
+      "id": "boardroom",
+      "label": "Boardroom Brief",
+      "about": "What each development means for boards, general counsel and investors, in under a minute a piece."
+    },
+    {
+      "id": "exam-desk",
+      "label": "Exam Desk",
+      "about": "Exam briefs, provisions to revise and a self-check quiz on every piece, for aspirants and law students."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "IBC",
+      "def": "Insolvency and Bankruptcy Code, 2016: India's law for the time-bound resolution or liquidation of insolvent companies, partnerships and individuals."
+    },
+    {
+      "term": "Section 7",
+      "def": "Section 7 of the IBC: lets a financial creditor apply to the NCLT to start the corporate insolvency resolution process against a corporate debtor in default.",
+      "when": "Insolvency"
+    },
+    {
+      "term": "NCLT",
+      "def": "National Company Law Tribunal: the adjudicating authority for company law matters and for corporate insolvency under the IBC."
+    },
+    {
+      "term": "NCLAT",
+      "def": "National Company Law Appellate Tribunal: hears appeals from orders of the NCLT; its orders can be appealed to the Supreme Court."
+    },
+    {
+      "term": "corporate insolvency resolution process",
+      "def": "The time-bound IBC process in which an insolvency professional runs a defaulting company while creditors consider a resolution plan."
+    },
+    {
+      "term": "interim resolution professional",
+      "def": "The insolvency professional who takes over management of the corporate debtor when the NCLT admits an insolvency application."
+    },
+    {
+      "term": "resolution professional",
+      "def": "The insolvency professional who manages the corporate debtor during the resolution process and verifies creditors' claims."
+    },
+    {
+      "term": "financial debt",
+      "def": "Under the IBC, a debt disbursed against the consideration for the time value of money, such as a loan carrying interest."
+    },
+    {
+      "term": "acknowledgement of debt",
+      "def": "A written admission of liability signed by the debtor. Under Section 18 of the Limitation Act, if made before the limitation period expires, it starts a fresh period."
+    },
+    {
+      "term": "limitation",
+      "def": "The time limit within which a legal claim must be brought, set mainly by the Limitation Act, 1963."
+    },
+    {
+      "term": "asset reconstruction company",
+      "def": "A company registered with the RBI that buys and recovers distressed loans from banks and financial institutions."
+    },
+    {
+      "term": "non-performing asset",
+      "def": "A loan on which interest or principal has remained overdue beyond the period set by the RBI, usually 90 days."
+    },
+    {
+      "term": "writ",
+      "def": "An order of a High Court (Article 226) or the Supreme Court (Article 32) enforcing rights or controlling the actions of public authorities."
+    },
+    {
+      "term": "Article 226",
+      "def": "The Constitution's grant of power to High Courts to issue writs for the enforcement of fundamental and other legal rights."
+    },
+    {
+      "term": "Article 227",
+      "def": "The Constitution's grant to High Courts of supervisory power over courts and tribunals within their territory."
+    },
+    {
+      "term": "Article 21",
+      "def": "The Constitution's guarantee that no person shall be deprived of life or personal liberty except according to procedure established by law."
+    },
+    {
+      "term": "continuing mandamus",
+      "def": "A court keeping a case open and issuing directions over time to secure compliance, instead of closing it with one order."
+    },
+    {
+      "term": "part-heard",
+      "def": "A case whose hearing has begun but not concluded, so it stays before the same bench."
+    },
+    {
+      "term": "remitted",
+      "def": "Sent back to a lower court or authority to decide afresh, often on a limited question."
+    },
+    {
+      "term": "cognizance",
+      "def": "The point at which a Magistrate or court formally takes notice of an offence to begin proceedings.",
+      "when": "Nagarik"
+    },
+    {
+      "term": "BNSS",
+      "def": "Bharatiya Nagarik Suraksha Sanhita, 2023: the code of criminal procedure that replaced the Code of Criminal Procedure, 1973."
+    },
+    {
+      "term": "sanction",
+      "def": "Prior permission from the competent authority, required before a court takes cognizance of certain offences alleged against public servants.",
+      "when": "Nagarik"
+    },
+    {
+      "term": "Section 8",
+      "def": "Section 8 of the Arbitration and Conciliation Act, 1996: a court must refer the parties to arbitration if a party applies no later than its first statement on the substance of the dispute, unless it finds prima facie that no valid arbitration agreement exists.",
+      "when": "Arbitration"
+    },
+    {
+      "term": "successor-in-interest",
+      "def": "A person or entity that takes over the rights and liabilities of another, for example after a merger."
+    },
+    {
+      "term": "industry",
+      "def": "Under Section 2(j) of the Industrial Disputes Act, 1947, as read in Bangalore Water Supply v. A. Rajappa: a systematic activity, organised by cooperation between employer and employees, providing goods or services that satisfy human wants.",
+      "when": "Industrial Disputes"
+    },
+    {
+      "term": "IFSC",
+      "def": "International Financial Services Centre: a jurisdiction in India that provides financial services to non-residents and residents, largely in foreign currency. GIFT IFSC in Gujarat is the first."
+    },
+    {
+      "term": "IFSCA",
+      "def": "International Financial Services Centres Authority: the unified regulator for financial services in India's IFSCs, set up under the IFSCA Act, 2019."
+    },
+    {
+      "term": "GIFT City",
+      "def": "Gujarat International Finance Tec-City near Gandhinagar, which houses India's first International Financial Services Centre."
+    },
+    {
+      "term": "SEZ",
+      "def": "Special Economic Zone: an area notified under the SEZ Act, 2005 that is treated as outside India's customs territory for its authorised operations."
+    },
+    {
+      "term": "DTA",
+      "def": "Domestic Tariff Area: the part of India outside Special Economic Zones."
+    },
+    {
+      "term": "Specified Officer",
+      "def": "The customs officer assigned to an SEZ to supervise the movement of goods and related procedures."
+    },
+    {
+      "term": "Letter of Approval",
+      "def": "The approval issued to an SEZ unit or developer setting out the activities it may carry on in the zone."
+    },
+    {
+      "term": "drawback",
+      "def": "A refund of customs and certain other duties paid on inputs used to make exported goods."
+    },
+    {
+      "term": "input tax credit",
+      "def": "Under GST, credit for tax paid on purchases that a business can set off against tax on its own supplies."
+    },
+    {
+      "term": "operating lease",
+      "def": "A lease in which the lessor keeps the risks and rewards of ownership and the asset returns to it at the end of the term."
+    },
+    {
+      "term": "FSSAI",
+      "def": "Food Safety and Standards Authority of India: the food regulator under the Food Safety and Standards Act, 2006."
+    },
+    {
+      "term": "front-of-pack",
+      "def": "Labelling on the front of a food package, such as warnings for high sugar, fat or salt."
+    },
+    {
+      "term": "Labour Court",
+      "def": "A court set up under the Industrial Disputes Act, 1947 to adjudicate industrial disputes such as dismissals."
+    },
+    {
+      "term": "muster roll",
+      "def": "An employer's register recording the attendance of its workers."
+    }
+  ],
+  "minWordsPerArticle": 1000,
+  "minWordsFrom": "2026-12-09",
+  "maxQuoteWords": 30,
+  "maxQuotedWordsPerSource": 150,
+  "minQuoteWords": 5
+}
