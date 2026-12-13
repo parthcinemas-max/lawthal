@@ -46,3 +46,6 @@ Bar 6/10. Fresh, newest first within each partition. Never re-cover anything lis
 ## Request 8 (13 Dec 2026, publisher): CURRENT AFFAIRS ONLY. Nothing older than 1 December 2026. Overrides Requests 4, 5 and 7.
 Only developments decided or issued on or after 1 December 2026. newsroom-add and the build now refuse anything with an earlier eventDate (site.config.json schedule.minEventDate). Any desk or run whose partition lies wholly before December: stop now, write a one-line log, and push nothing else. Any desk whose partition overlaps December: work only 1 December onwards.
 - Desk C (high-courts: Delhi and Bombay High Courts, decided 1-13 Dec 2026): DONE, 5 pieces (see content/newsroom-log/2026-12-13-2215-desk-C.md).
+
+## Request 9 (13 Dec 2026, publisher): SEZ commentary
+Every SEZ gets many updates a month: cover them as commentary, bar 3/10 for the sez section (see NEWSROOM.md, "SEZ commentary"). December 2026 onwards. Desk H is doing 1-13 December; the daily newsroom continues it every day.

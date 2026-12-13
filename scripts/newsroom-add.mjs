@@ -58,7 +58,7 @@ for (const p of pieces) {
     ...quotesOf(rec).filter((q) => !norm(dossier).includes(norm(q))).map((q) => `quotation not in the dossier: "${q.slice(0, 70)}"`),
     ...(!rec.sources.some((x) => isOfficial(x.url)) ? ["no official primary source (see ai.officialDomains)"] : []),
     ...(MIN_DATE && !((rec.eventDate || "") >= MIN_DATE) ? [`eventDate ${rec.eventDate} before ${MIN_DATE} (publisher: nothing older than December 2026)`] : []),
-    ...((rec.significance || 0) < MIN_SIG ? [`significance ${rec.significance} below ${MIN_SIG}`] : []),
+    ...((rec.significance || 0) < (CONFIG.schedule.minSignificanceBySection?.[rec.section] ?? MIN_SIG) ? [`significance ${rec.significance} below ${CONFIG.schedule.minSignificanceBySection?.[rec.section] ?? MIN_SIG}`] : []),
     ...([...existing, ...added].some((e) => e.slug === rec.slug) ? ["duplicate slug"] : []),
   ];
   if (reasons.length) { failed++; console.log(`WITHHELD ${rec.slug}\n  - ${reasons.join("\n  - ")}`); continue; }

@@ -62,7 +62,10 @@
     "maxAnalysisPerRun": 1,
     "minSignificance": 6,
     "analysisSectionsPerDay": 1,
-    "minEventDate": "2026-12-01"
+    "minEventDate": "2026-12-01",
+    "minSignificanceBySection": {
+      "sez": 3
+    }
   },
   "publisher": {
     "legalName": "Parth Joshi",

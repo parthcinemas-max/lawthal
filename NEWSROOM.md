@@ -7,6 +7,10 @@ The session runs once a day. It follows the same standard as the old API pipelin
 the house style (`STYLE`) and the fact-check rules (`VERIFY_RULES`) in that file are the rules. Read both
 before starting, and `README.md` sections "The Lawthal lens" and "Evidence and bylines".
 
+## SEZ commentary (standing instruction from the publisher)
+
+Every SEZ gets many updates a month. The sez section runs as commentary on those updates, at a bar of 3/10 (schedule.minSignificanceBySection.sez): gazette notifications notifying, extending, enlarging, reducing or de-notifying SEZs, changes of developer or co-developer, Board of Approval minutes and decisions, SEZ Rules amendments, Department of Commerce instructions, SEZ-related CBIC/GST notifications, and court rulings. Small same-day items may be grouped into one piece; use format "Commentary" and kind "commentary". Every run screens sezindia.gov.in and the e-Gazette for these.
+
 ## The run
 
 0. **Requests first.** Read `content/newsroom-requests.md`. Work through every open request before anything
