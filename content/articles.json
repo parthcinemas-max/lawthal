@@ -57935,5 +57935,3685 @@
       "flagsAcknowledged": []
     },
     "publishAt": "2026-12-13T23:15:00+05:30"
+  },
+  {
+    "title": "Global and regional corporate treasury centres in GIFT City: the law as at 13 December 2026",
+    "shortTitle": "GIFT treasury centres (GRCTC)",
+    "dek": "A group treasury in GIFT IFSC needs USD 0.2 million of owned funds and five staff on the ground, may serve only group entities, and must comply with FEMA when dealing with Indian residents. A December 2026 proposal on re-invoicing is open for comment.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "Framework for Finance Company/Finance Unit undertaking the activity of Global/Regional Corporate Treasury Centres, Circular F. No. IFSCA/24/2024-Banking-FC/01 dated April 04, 2025 (updated as on June 09, 2025), as amended by Circular F. No. IFSCA/24/2024-Banking-FC/02 dated June 9, 2025; IFSCA (Finance Company) Regulations, 2021, as amended upto May 07, 2026",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "IFSCA (Finance Company) Regulations, 2021 (as amended upto May 07, 2026), Regulations 3(3), 3(5), 5(1)(ii)(e), 5(4), 5(6) and 9",
+      "Framework for Finance Company/Finance Unit undertaking the activity of Global/Regional Corporate Treasury Centres (Circular F. No. IFSCA/24/2024-Banking-FC/01, April 04, 2025, updated as on June 09, 2025), Clauses 2, 3, 5, 6, 12, 13, 14, 15, 16, 18, 19 and Annex II",
+      "Circular F. No. IFSCA/24/2024-Banking-FC/02, June 9, 2025 (proviso to clause 3(2)(ii))",
+      "Guidelines on Corporate Governance and Disclosure Requirements for a Finance Company (updated as on April 04, 2025), Paras 3.1 and 3.2",
+      "Circular efile No. IFSCA-FCR0FCR/5/2025-Banking/01, July 1, 2025 (prior approval and intimation)",
+      "Circular File No. IFSCA-FCR/4/2026-Banking, February 03, 2026 (website requirement)",
+      "Foreign Exchange Management Act, 1999 (as applied by clause 12 of the Framework and regulation 5(4))"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "GRCTC",
+      "corporate treasury",
+      "finance company",
+      "finance unit",
+      "owned fund",
+      "FEMA",
+      "re-invoicing",
+      "guide"
+    ],
+    "sources": [
+      {
+        "title": "Framework for Finance Company/Finance Unit undertaking the activity of Global/ Regional Corporate Treasury Centres (updated as on June 09, 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=f4ac1b5b4a9f69ca6f378d84bb21232c&fileName=grctc_framework_updated_as_on_june_09_202509062025030915_20250610_1224.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-06-09"
+      },
+      {
+        "title": "Amendment to the 'Framework for Finance Company/Finance Unit undertaking the activity of Global/ Regional Corporate Treasury Centres'",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=f4ac1b5b4a9f69ca6f378d84bb21285f&fileName=amendment_to_grctc_circular_june_09_2025_final_09062025034224_20250610_1226.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-06-09"
+      },
+      {
+        "title": "Framework for Finance Company/Finance Unit undertaking the activity of Global/ Regional Corporate Treasury Centres",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f318a023&fileName=framework-for-grctc_updated07042025120933.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-04"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Finance Company) Regulations, 2021, as amended upto May 07, 2026",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7d455d1b&fileName=Vetted_FC_consolidated_final_regulations_2026_after_acc_cge_8_7_2026_20260709_0450.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-07-09"
+      },
+      {
+        "title": "Guidelines on Corporate Governance and Disclosure Requirements for a Finance Company (updated as on April 04, 2025)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f3189eba&fileName=02-guidelines-on-corporate-governance-and-disclosure-requirements-for-a-finance-company04042025061002.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-04"
+      },
+      {
+        "title": "Guidance for Finance Companies/ Units on submission of requests pertaining to changes requiring prior approval/ intimation to the Authority",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=21626bde60601ef44a0ed022010a1a20&fileName=SOP_Circular_upload_20250701_0722.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-07-01"
+      },
+      {
+        "title": "Requirement for a Finance Company/ Finance Unit (FC/FU) to have a website/ webpage",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=36ff47aaeb9222f627d166fe86880803&fileName=Circular_on_website_webpage_requirement_20260203_0647.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-02-03"
+      },
+      {
+        "title": "Consultation paper on proposed change in the definition of 'Re-invoicing' in the Framework for Finance Company/Finance Unit undertaking the activity of Global/ Regional Corporate Treasury Centres",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=fc2cfb582037f82d92801abc774202f5&fileName=Approved_Public_Consultation_Reinvoicing_definition_04_12_26_20261204_0234.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "GRCTC",
+        "url": "https://ifsca.gov.in/Pages/Contents/GRCTC",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A Global/Regional Corporate Treasury Centre (GRCTC) in GIFT IFSC is a finance company or finance unit that runs treasury functions for a corporate group.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Buy or Sell derivatives; (e) Global/Regional Corporate Treasury Centres; and",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "for its Group Entities and/or for the Group Entities of its Parent",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IFSCA (Finance Company) Regulations, 2021 list the activity among those a finance company or finance unit may undertake.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Buy or Sell derivatives; (e) Global/Regional Corporate Treasury Centres; and",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its clients are confined to the group: it may act for its own group entities and for the group entities of its parent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "for its Group Entities and/or for the Group Entities of its Parent",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "'Group Entities' is drawn widely: it extends even to entities sharing a common brand name or linked by an equity holding of 20 per cent and above.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "(v) common brand name or (vi) investment in equity shares of 20 per cent and above;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The Parent and the Group Entities may be persons resident in India or outside India, so the regime is open both to Indian groups and to foreign multinationals.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "may either be a person resident in India or a person resident outside India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In substance, the regime licenses an in-house finance function sited in the IFSC; it is not a route to serving unrelated customers.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "for its Group Entities and/or for the Group Entities of its Parent",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "may either be a person resident in India or a person resident outside India",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The activity rests on regulation 5(1)(ii)(e) of the FC Regulations, which IFSCA has consolidated as amended up to 7 May 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "[ As amended upto May 07, 2026]",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Buy or Sell derivatives; (e) Global/Regional Corporate Treasury Centres; and",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The operative detail is in the Framework for Finance Company/Finance Unit undertaking the activity of Global/Regional Corporate Treasury Centres, circular F. No. IFSCA/24/2024-Banking-FC/01 of 4 April 2025, which replaced the earlier framework.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Framework for Finance Company/Finance Unit undertaking the activity of Global/Regional Corporate Treasury Centres F. No. IFSCA/24/2024-Banking-FC/01 04/04/2025 Circular",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "in supersession of the Framework at C above, hereby issues an updated Framework",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA amended it by circular F. No. IFSCA/24/2024-Banking-FC/02 of 9 June 2025 and published an updated version incorporating the change.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The updated GRCTC Framework, incorporating the above-mentioned amendments can be accessed at",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "General circulars for all finance companies also apply where relevant, including a July 2025 guidance note on approvals and intimations and a February 2026 website requirement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "in case of FCs permitted to undertake non-core activities, Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "all FCs / FUs providing services to clients other than their group entities, shall maintain a dedicated website/ web-page.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A GRCTC may be set up as a company or as a branch of a company incorporated in India or outside India.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "either in the form of a company or a branch of a company incorporated in India or outside India.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For the branch, or finance unit, route, regulation 3(3) ordinarily lets a finance unit take up core activities only if the applicant meets the conditions in its first proviso.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "a Finance Unit can be set up for undertaking core activities as specified in these regulations only if the applicant",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A second proviso disapplies those conditions for an entity setting up a GRCTC as a finance unit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall not apply to an incorporated entity which desires to set up a Global/Regional Corporate Treasury Centre as a Finance Unit in the IFSCs",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "At the time of applying, the applicant must undertake to employ at least five qualified personnel based in the IFSC, including the Head of Treasury and the Compliance Officer, before operations begin.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "at least five (5) qualified personnel, based in IFSC, to undertake the permissible activities including the Head of Treasury and the Compliance Officer before commencement of operations;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Its parent must not be from a jurisdiction that the FATF's public statement identifies as a high-risk jurisdiction subject to a call for action.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Financial Action Task Force (FATF) as “High Risk Jurisdiction – subject to call for action”;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Once registered, the centre must commence operations within six months of the grant of its Certificate of Registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall commence its operations within six (6) months from the date of grant of Certificate of Registration.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The fees are USD 1000 on application, USD 12,500 on registration and USD 25,000 a year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Application Fee: USD 1000 (one time); b. Registration Fee: USD 12,500 (one time); c. Recurring Fee: USD 25,000 per annum.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A GRCTC must have and maintain a minimum owned fund of USD 0.2 million at all times.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall have and maintain a minimum owned fund of USD 0.2 million at all times.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a finance unit, the owned fund may be kept at the parent level.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "the required owned fund may be maintained at the parent level.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Where an entity combines activities, regulation 3(5) requires it to maintain the higher of the amounts prescribed for each activity, so a treasury centre that also takes on other regulated business would face the larger figure.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall maintain the higher of the minimum capital or owned funds or net worth prescribed for each activity or category of activities",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall have and maintain a minimum owned fund of USD 0.2 million at all times.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The permitted activities are broad and include borrowing, including through inter-company deposits.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Borrowing including in the form of inter-company deposits;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For derivatives, Annex II goes beyond hedging and allows a GRCTC to take positions in the financial instrument or market of its choice.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "to take positions in the financial instrument/market of its choice.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Re-invoicing is allowed only where the GRCTC does not take physical possession of the goods.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Framework requires board-approved policies, among them a risk management policy.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "must have a Board approved risk management policy",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since April 2025, IFSCA's general corporate governance guidelines for finance companies expressly exclude a finance company registered for GRCTC activity.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "except for a Finance Company registered for undertaking the activity of Global/Regional Corporate Treasury Centre.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A GRCTC must keep an updated list of its Service Recipients and give it to IFSCA when called for.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall maintain an updated list of its Service Recipients and provide such list to the Authority, when called for.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under regulation 9 of the FC Regulations, every finance company and unit must furnish information on its operations in the manner, interval and form IFSCA specifies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall furnish information relating to its operations to the Authority, in such manner, interval and form, as may be specified by the Authority.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read together, the texts suggest that the Framework sets no periodic return of its own, leaving reporting to what IFSCA specifies under regulation 9 and to the list of Service Recipients produced on call.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "shall furnish information relating to its operations to the Authority, in such manner, interval and form, as may be specified by the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall maintain an updated list of its Service Recipients and provide such list to the Authority, when called for.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "For a GRCTC finance company, clause 15(5) of the Framework makes a change in control of at least twenty per cent subject to IFSCA's prior approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "change in control of at least twenty per-cent. of total share capital",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall be subject to prior approval of the Authority and such other requirements",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA's July 2025 guidance note, however, states that for a GRCTC only intimation is required.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "in case of FCs permitted to undertake non-core activities, Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The February 2026 website requirement applies to finance companies and units serving clients other than their group entities; a GRCTC serves only its Service Recipients.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "all FCs / FUs providing services to clients other than their group entities, shall maintain a dedicated website/ web-page.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "for its Group Entities and/or for the Group Entities of its Parent",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Where Service Recipients are persons resident in India, the GRCTC must comply with the Foreign Exchange Management Act, 1999, as applicable.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall comply with the provisions of the Foreign Exchange Management Act, 1999, as applicable.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 5(4) of the FC Regulations similarly subjects any dealing with residents to that Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Provided that any dealing with residents shall be subject to the provisions of Foreign Exchange Management Act, 1999.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Within the IFSC, a GRCTC must transact in a specified foreign currency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall undertake transactions in IFSC in any of the Specified Foreign Currency(ies).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It may open a Special Non-resident Rupee (SNRR) account with an authorised dealer in India outside the IFSC for its business there.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "may open a Special Non-resident Rupee (SNRR) account",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that the Framework opens the door to Indian group entities but leaves each transaction with them to be tested under FEMA, not under IFSCA's rules alone.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall comply with the provisions of the Foreign Exchange Management Act, 1999, as applicable.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Provided that any dealing with residents shall be subject to the provisions of Foreign Exchange Management Act, 1999.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The April 2025 Framework superseded the earlier GRCTC framework and replaced it with an updated one.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "in supersession of the Framework at C above, hereby issues an updated Framework",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 9 June 2025, citing stakeholder feedback, IFSCA let the Chairperson relax the five-person staffing condition, having regard to the proposed activities and business volume.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Based on feedback received from stakeholders, the said GRCTC Framework is hereby amended",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the Chairperson of the Authority may grant relaxation from the above condition, considering the permissible activities proposed to be undertaken and the proposed business volume,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Any relaxation lasts no more than one year from commencement of operations, and the July 2025 guidance note lists such a relaxation among the requests made to IFSCA in advance.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "for a period not exceeding one year from the date of commencement of operations.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "Relaxation from the requirement of employment of certain number of qualified personnel, as specified under clause 3(2)(ii)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The website requirement came into force on 1 April 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "of the FC Regulations and shall come into force from April 01, 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On 4 December 2026 IFSCA issued a consultation paper proposing to redefine re-invoicing, following government notifications treating commodity trading as a financial service and commodity trading contracts as financial products.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "has notified ‘commodity trading’ as financial service and ‘commodity trading contract’ as financial product",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The draft would let a GRCTC stand between the original seller and the final buyer and buy and sell the goods in its own name.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "under which a GRCTC is interposed between the original seller and the final buyer of goods / commodities,",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "so as to permit the GRCTC to buy/sell the goods in its own name as part of the re-invoicing structure.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It is a proposal open for comment until 26 December 2026, not law; unless and until IFSCA amends the Framework, the no-physical-possession condition continues to apply.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "on or before December 26, 2026, in the format given below.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The entry price is modest in capital, USD 0.2 million, but the real commitment is people: five qualified staff in the IFSC, including a Head of Treasury.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall have and maintain a minimum owned fund of USD 0.2 million at all times.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "at least five (5) qualified personnel, based in IFSC, to undertake the permissible activities including the Head of Treasury and the Compliance Officer before commencement of operations;",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The June 2025 relaxation, made on stakeholder feedback, suggests that staffing rather than capital was the condition that drew pressure, yet its one-year limit makes it a ramp rather than an exemption.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Based on feedback received from stakeholders, the said GRCTC Framework is hereby amended",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "for a period not exceeding one year from the date of commencement of operations.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The texts leave two tensions unresolved.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "to take positions in the financial instrument/market of its choice.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Finance Unit, as the case may be, shall not undertake or fund any speculative transaction.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "shall be subject to prior approval of the Authority and such other requirements",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "in case of FCs permitted to undertake non-core activities, Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Annex II permits position-taking, while regulation 5(6) of the FC Regulations bars any finance company or unit from undertaking or funding a speculative transaction; the Framework does not say where one ends and the other begins.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "to take positions in the financial instrument/market of its choice.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Finance Unit, as the case may be, shall not undertake or fund any speculative transaction.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "And it is unclear whether a change in control of a GRCTC finance company needs prior approval, as the Framework says, or intimation, as the later guidance note states.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall be subject to prior approval of the Authority and such other requirements",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "in case of FCs permitted to undertake non-core activities, Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The re-invoicing proposal, if adopted, would move a GRCTC from financing its group's trade towards buying and selling goods in its own name, and so towards bearing risk as a party to that trade.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "so as to permit the GRCTC to buy/sell the goods in its own name as part of the re-invoicing structure.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "provided that the GRCTC does not take physical possession of such goods",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For case-specific questions of this kind, IFSCA's page points to its Informal Guidance Scheme, 2024.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "the guidance for such queries may be sought under the IFSCA (Informal Guidance) Scheme, 2024",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "A GRCTC is registered as a finance company or finance unit and must keep a minimum owned fund of USD 0.2 million at all times.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall have and maintain a minimum owned fund of USD 0.2 million at all times.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "It may serve only Service Recipients, essentially its own and its parent's group entities, resident in India or abroad.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "for its Group Entities and/or for the Group Entities of its Parent",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "may either be a person resident in India or a person resident outside India",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "It must undertake to employ at least five qualified IFSC-based staff, a condition the Chairperson may relax for up to one year from commencement of operations.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "at least five (5) qualified personnel, based in IFSC, to undertake the permissible activities including the Head of Treasury and the Compliance Officer before commencement of operations;",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "for a period not exceeding one year from the date of commencement of operations.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Dealings with Indian residents remain subject to FEMA.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall comply with the provisions of the Foreign Exchange Management Act, 1999, as applicable.",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": "Provided that any dealing with residents shall be subject to the provisions of Foreign Exchange Management Act, 1999.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A 4 December 2026 consultation paper proposing that a GRCTC may buy and sell goods in its own name when re-invoicing is a proposal open for comment until 26 December 2026.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 7,
+            "quote": "so as to permit the GRCTC to buy/sell the goods in its own name as part of the re-invoicing structure.",
+            "note": ""
+          },
+          {
+            "source": 7,
+            "quote": "on or before December 26, 2026, in the format given below.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "The binding cost of a GIFT treasury centre is staff on the ground rather than capital, though a time-limited relaxation is available.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "at least five (5) qualified personnel, based in IFSC, to undertake the permissible activities including the Head of Treasury and the Compliance Officer before commencement of operations;",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "shall have and maintain a minimum owned fund of USD 0.2 million at all times.",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "for a period not exceeding one year from the date of commencement of operations.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Group treasuries serving Indian affiliates from GIFT face FEMA on each such dealing, and the texts leave open how far position-taking in derivatives sits with the bar on speculative transactions.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "shall comply with the provisions of the Foreign Exchange Management Act, 1999, as applicable.",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "to take positions in the financial instrument/market of its choice.",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "Finance Unit, as the case may be, shall not undertake or fund any speculative transaction.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Compare clause 15(5) of the Framework, requiring prior approval for a change in control, with the July 2025 guidance note's statement that a GRCTC need only intimate.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "shall be subject to prior approval of the Authority and such other requirements",
+              "note": ""
+            },
+            {
+              "source": 5,
+              "quote": "in case of FCs permitted to undertake non-core activities, Global/ Regional Corporate Treasury Centre (GRCTC) and operating as a FU only intimation is required.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note how the regime layers a circular-based framework on regulation 5 of the FC Regulations, so that the circular supplies most of the operative conditions.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "Buy or Sell derivatives; (e) Global/Regional Corporate Treasury Centres; and",
+              "note": ""
+            },
+            {
+              "source": 8,
+              "quote": "Framework for Finance Company/Finance Unit undertaking the activity of Global/Regional Corporate Treasury Centres F. No. IFSCA/24/2024-Banking-FC/01 04/04/2025 Circular",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum owned fund must a GRCTC maintain?",
+        "options": [
+          "USD 3 million",
+          "USD 0.2 million",
+          "USD 5 million",
+          "No minimum"
+        ],
+        "answer": 1,
+        "why": "Clause 6 of the Framework requires a minimum owned fund of USD 0.2 million at all times.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall have and maintain a minimum owned fund of USD 0.2 million at all times.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Under the current Framework, on what condition may a GRCTC act as a re-invoicing centre?",
+        "options": [
+          "It must hold the goods in an IFSC warehouse",
+          "It must not take physical possession of the goods",
+          "It must buy the goods in its own name",
+          "It needs no condition"
+        ],
+        "answer": 1,
+        "why": "Annex II allows re-invoicing provided the GRCTC does not take physical possession of the goods; the December 2026 change is only a proposal.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "provided that the GRCTC does not take physical possession of such goods",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What did the 9 June 2025 amendment add to the Framework?",
+        "options": [
+          "A higher owned fund",
+          "A power for the Chairperson to relax the staffing condition",
+          "A ban on serving Indian residents",
+          "A new application fee"
+        ],
+        "answer": 1,
+        "why": "The amendment inserted a proviso letting the Chairperson grant relaxation from the staffing condition.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "the Chairperson of the Authority may grant relaxation from the above condition, considering the permissible activities proposed to be undertaken and the proposed business volume,",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "corporate-treasury-centres-grctc-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "1201915122",
+      "alt": "A white calculator and a magnifying glass on black",
+      "focus": "45% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:26.106Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:13:00+05:30"
+  },
+  {
+    "title": "Global in-house centres in GIFT City: the law as at 13 December 2026",
+    "shortTitle": "GIFT City GICs: the law",
+    "dek": "The 2025 GIC Regulations open GIFT IFSC to financial groups' captive service units, with a 10% India allowance, an onshoring route, officers on the ground and a turnover-based fee.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "International Financial Services Centres Authority (Global In-House Centres) Regulations, 2025 (F. No. IFSCA/GN/2025/012, 24 December 2025); Reporting norms circular eF.No.: 4598/IFSCA-FSSD/3/2026-FSSD, 4 November 2026; Fee Circular IFSCA-DTFA/1/2026, 2 March 2026 (updated 13 March 2026)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "International Financial Services Centres Authority Act, 2019, sections 12(1) and 28(1); section 3(1)(e)(xiv) (notification S.O. 3653(E), 16 October 2020)",
+      "IFSCA (Global In-House Centres) Regulations, 2025, regulations 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 20 and 21",
+      "IFSCA circular on reporting norms for TechFin and ancillary service providers, GICs and BATF service providers, 4 November 2026",
+      "IFSCA Fee Circular IFSCA-DTFA/1/2026, 2 March 2026, as corrected by Circular IFSCA-DTFA/2/2026, 13 March 2026, paras 3.1, 4.3, 5.1, 15.1 and Schedule-I, item E",
+      "IFSCA (Global In-House Centres) Regulations, 2020 (repealed) and IFSCA circular F. No. 29/IFSCA/GIC/2020-21, 18 November 2020 (superseded)"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "global in-house centres",
+      "GIC",
+      "global capability centres",
+      "captive centres",
+      "reporting",
+      "fees"
+    ],
+    "sources": [
+      {
+        "title": "International Financial Services Centres Authority (Global In-House Centres) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=38fea9cc5969551d78bf00e670e2eeee&fileName=268967_20260101_0255.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-12-24"
+      },
+      {
+        "title": "Frequently Asked Questions on International Financial Services Centres Authority (Global In-House Centres) Regulations, 2025",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=36ff47aaeb9222f627d166fe86bf0b8a&fileName=FAQs_on_IFSCA_GIC__Reg__2025_20260213_1019.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-02-13"
+      },
+      {
+        "title": "Reporting Norms for the TechFin and Ancillary Service Providers, Global In-House Centres and Book-keeping, Accounting, Taxation and Financial Crime Compliance Service Providers",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=850da50e42b9c192894a42a7d2cd0aed&fileName=Reporting_Formats_for_TechFin_and_Ancillary_Services_Provider__BATF_Services_Providers_and_Global_In_house_Centres_in_IFSCs_20261104_0640.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-11-04"
+      },
+      {
+        "title": "Corrigendum to the Fee Circular dated March 02, 2026 (with the Fee Circular updated as on March 13, 2026)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a84dfe0b&fileName=Corrigendum_to_the_Fee_Circular_dated_March_02__2026_20260313_0737.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-13"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Global In-House Centres) Regulations, 2020 (repealed)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30682ea&fileName=gic_regulations18112020074308.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2020-11-12"
+      },
+      {
+        "title": "Global In-House Centres (GIC) in the International Financial Services Centre (IFSC) (circular, superseded)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f30688db&fileName=gic-circular19112020044120.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2020-11-18"
+      },
+      {
+        "title": "Notification S.O. 3653(E): Global in-House Centres notified as financial service",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f306055c&fileName=aircraft-lease-notified-as-financial-product19102020115829.pdf",
+        "publisher": "Ministry of Finance, Government of India",
+        "byline": "",
+        "date": "2020-10-16"
+      },
+      {
+        "title": "Global In-house Centres",
+        "url": "https://ifsca.gov.in/Pages/Contents/Global_In_house_Centres",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-12-13"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A global in-house centre (GIC) is a unit in GIFT IFSC that delivers services relating to financial products to entities of its own financial group.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a service provided by a GIC Unit for delivering services relating to financial products",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Central Government notified GICs as a financial service under the IFSCA Act, 2019 on 16 October 2020, leaving the eligibility criteria to IFSCA's regulations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "notifies Global in-House Centres (GIC), as financial service to provide services relating to financial products and financial services, for which eligibility criteria shall be provided by the Authority in regulations.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "One stated aim of the 2025 Regulations is to bring back to the IFSC India-centric financial services and transactions now carried out in offshore financial centres.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "bring back the India centric financial services and transactions that are currently carried out in offshore financial centres",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The regime is open only to financial groups, not to financial service providers serving the market at large.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "engaged in providing financial services or carrying out financial activities including banks, Non-Banking Financial Companies (NBFCs)",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a service provided by a GIC Unit for delivering services relating to financial products",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A 'Financial Institution Group' means group entities engaged in providing financial services or carrying out financial activities, including banks and non-banking financial companies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "engaged in providing financial services or carrying out financial activities including banks, Non-Banking Financial Companies (NBFCs)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Group membership is drawn broadly: it extends to entities linked by a common brand name or by an equity or capital contribution of 20 per cent or more.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "common brand name; (v). investment in equity shares or capital contribution of 20 per cent",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that branded networks and minority-held affiliates of a financial group can qualify, not only wholly owned subsidiaries.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "common brand name; (v). investment in equity shares or capital contribution of 20 per cent",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The principal instrument is the International Financial Services Centres Authority (Global In-House Centres) Regulations, 2025, notified as F. No. IFSCA/GN/2025/012 on 24 December 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "International Financial Services Centres Authority (Global In-House Centres) Regulations, 2025 IFSCA IFSCA/GN/2025/012 24-12-2025 Regulation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "They replaced the 2020 Regulations, which IFSCA's GIC page now marks as repealed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "International Financial Services Centres Authority (Global In-House Centres) Regulations, 2020 (Repealed)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Two later circulars fill in the detail: a reporting circular of 4 November 2026 made under regulation 12, and IFSCA's general fee circular dated 2 March 2026, as corrected on 13 March 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "regulation 12 of the IFSCA (Global In-House Centres) Regulations, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "It is reiterated that the Fee Circular dated March 02, 2026, shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA also issued FAQs on 13 February 2026; several points below rest on them, including the exclusion of onshored work from the 10% ceiling and the freedom to move staff.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "However, the above ceiling is not applicable in the following case:",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "There are no restrictions on transfer of existing employees",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's website files GICs under a 'Global Capability Centres (GCCs)' heading, beside TechFin and ancillary service providers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Global Capability Centres (GCCs) TechFin Ancillary Service Global In-house Centres",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On IFSCA's own presentation, then, a GIC sits with the support-service regimes rather than with the licensed financial businesses it serves.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Global Capability Centres (GCCs) TechFin Ancillary Service Global In-house Centres",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a service provided by a GIC Unit for delivering services relating to financial products",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The operating models the FAQs recognise are captive centre, build-operate-transfer, joint venture and hybrid.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "Captive Centre, Build-Operate-Transfer, Joint Venture or Hybrid.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A GIC unit may be a company or LLP incorporated in the IFSC, or a branch of a company or LLP incorporated outside it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "A company or LLP incorporated in the IFSC; or (ii) A branch of a company or LLP incorporated outside the IFSC.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The applicant's promoters or partners, and the parent entity where the unit is a branch, must not come from a jurisdiction that the Financial Action Task Force has identified as a high-risk jurisdiction subject to a call for action.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "All the promoters or partners of the applicant entity",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "parent entity (in case of a branch) must not be from a jurisdiction identified by the Financial Action Task Force (FATF) as a “High-Risk Jurisdiction subject to call for action.”",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA may first grant in-principle approval, with conditions to be met within 180 days, before issuing a certificate of registration.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "IFSCA may grant in-principle approval to the applicant, for compliance of certain conditions within 180 days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The USD 1,000 application fee accompanies the application, and the USD 2,500 registration fee is payable within 15 days of the in-principle decision being communicated, before registration is granted.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Global In-House Centres $1,000 Registration $2,500 Annual fee $2,500",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "within 15 days of such intimation, pay the applicable fee before the grant of licence, registration, recognition or authorisation",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A GIC unit's core clients are the non-resident entities of its group.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "provide services to the entities of the Financial Institution Group which are ‘non-resident’",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It may also serve group entities in India, but that work must not exceed 10% of its total revenue in a financial year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "must not exceed 10% of the total revenue of the GIC Unit in a financial year.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Separately, an entity outside India that already serves Indian group entities may carry on the same activities from the IFSC with IFSCA's prior approval, and the FAQs place this onshored work outside the 10% ceiling.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "may undertake the same activities from the International Financial Service Centre, subject to the prior approval of the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "However, the above ceiling is not applicable in the following case:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The two routes together let a group bring home India-facing work now done offshore without breaching the export orientation of the regime.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "may undertake the same activities from the International Financial Service Centre, subject to the prior approval of the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "bring back the India centric financial services and transactions that are currently carried out in offshore financial centres",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "must not exceed 10% of the total revenue of the GIC Unit in a financial year.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A unit may not be set up by transferring existing contracts or work arrangements from the group's Indian entities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall not be set up in International Financial Service Centre by way of transferring of existing contracts or work arrangements",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "By contrast, the FAQs state that there are no restrictions on transferring existing employees from Indian group entities.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "There are no restrictions on transfer of existing employees",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The result is that people may move to GIFT City but the Indian group entities' existing mandates may not, so the unit's work has to come from non-resident group entities, new work within the 10% allowance or approved onshoring.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall not be set up in International Financial Service Centre by way of transferring of existing contracts or work arrangements",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "There are no restrictions on transfer of existing employees",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "may undertake the same activities from the International Financial Service Centre, subject to the prior approval of the Authority.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Each unit must have a principal officer and a compliance officer, both full-time employees based in the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "(PO and CO) must be full-time employees; and must be based in the IFSC Unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Regulations, as read, set no minimum capital or net worth; the substance they demand is in people and governance.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "(PO and CO) must be full-time employees; and must be based in the IFSC Unit",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "A company or LLP incorporated in the IFSC; or (ii) A branch of a company or LLP incorporated outside the IFSC.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The reporting circular of 4 November 2026 took effect immediately and requires a monthly report by the 10th of the following month and a quarterly certificate of compliance by the 15th of the month after the quarter.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "This Circular shall come into force with immediate effect.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Monthly Reporting Format Latest by 10th of Succeeding Month",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Quarterly Certificate of Compliance Latest by 15th of First Month of the Succeeding Quarter",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An annual report is due by 31 May, audited financial statements for the preceding year by 30 September, and a compliance certificate from an independent third-party practising professional by 31 May.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Annual Reporting Format Latest by 31st May of Succeeding Year",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Audited Annual Financial Statements of the Latest by 30th September Preceding Financial Year of the Ongoing Financial Year",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Certificate of Compliance issued by an independent Latest by 31st May of the third-party practising professional",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Returns go to IFSCA by email.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "These reports/certificates/disclosures shall be submitted to the Authority by way of an email at fsssd-dot@ifsca.gov.in.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Material changes in the information given at registration must be reported within 30 days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Material changes, if any, in the information furnished Within 30 days from the at the time of registration",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 7(6), however, requires material changes to be furnished immediately; one reading is that the circular fixes the outer limit for the formal return without displacing that duty.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "immediately furnish to the Authority any material changes",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Material changes, if any, in the information furnished Within 30 days from the at the time of registration",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "In each year after the year of registration, a flat annual fee of USD 2,500 falls due on 1 April and is payable by 30 April, and a turnover-based conditional fee is payable in addition.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Global In-House Centres $1,000 Registration $2,500 Annual fee $2,500",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "For the subsequent financial years, i.e., after the financial year in which the licence, registration, recognition or authorisation was granted",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the flat recurring fee shall become due on 01st of April and be paid by 30th of April",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "the Regulated Entity shall pay the conditional recurring fee in addition to the flat recurring fee, wherever applicable.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The conditional fee is nil below USD 1 million of annual turnover and USD 2,500 from USD 1 million to under USD 5 million, rising in slabs to USD 7,500 for turnover from USD 25 million to under USD 50 million and USD 10,000 above USD 50 million.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "< $1 Mn. Nil >= $1 Mn. & < $5 Mn. $2,500",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": ">=$25Mn. & <$50Mn. $7,500 > $50 Mn. $10,000",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "In a full year, therefore, a small unit pays USD 2,500 and the largest USD 12,500.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Global In-House Centres $1,000 Registration $2,500 Annual fee $2,500",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "< $1 Mn. Nil >= $1 Mn. & < $5 Mn. $2,500",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": ">=$25Mn. & <$50Mn. $7,500 > $50 Mn. $10,000",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "FEMA and currency points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Regulations borrow FEMA's definitions: a 'non-resident' is a person resident outside India under the Foreign Exchange Management Act, 1999.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "a ‘person resident outside India’ under the Foreign Exchange Management Act, 1999",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The term is widened to include financial institutions in an IFSC, so a group's financial institutions in GIFT City count as non-resident recipients.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "include financial institutions in an International Financial Service Centre",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect appears to be that services to such institutions fall under the main rule for non-residents rather than the 10% allowance, though the proviso's reference to group entities in India does not say so expressly.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "include financial institutions in an International Financial Service Centre",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "must not exceed 10% of the total revenue of the GIC Unit in a financial year.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "provide services to the entities of the Financial Institution Group which are ‘non-resident’",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "A GIC unit must carry out its operations in a specified foreign currency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "carry out its operation in any of the Specified Foreign Currency",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2020 Regulations anchored a financial services group on an entity regulated by a financial services regulator in its home jurisdiction; the 2025 test turns instead on whether group entities are engaged in financial services.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall mean any entity which is regulated by a financial services regulator or any other competent body regulating financial services activities in its home jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "engaged in providing financial services or carrying out financial activities including banks, Non-Banking Financial Companies (NBFCs)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2020 text allowed services to non-resident entities only, with no domestic allowance.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "A Global In-House Centre, meeting requirements under regulation 3, shall provide services to non-resident entities only.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It also limited relocation of domestic staff to supervisory personnel, up to 20 per cent of that category and with prior approval.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "Relocation of employees from an existing entity in the domestic area in India shall be permissible with respect to supervisory personnel only",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "with prior approval of the Authority up to a maximum of twenty percent of the strength in such category.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The 2020 text required dealing in freely convertible foreign currency; the 2025 text refers instead to specified foreign currencies.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "A Global In-House Centre shall deal in freely convertible foreign currency only;",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "carry out its operation in any of the Specified Foreign Currency",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under the superseded 2020 circular the annual fee ran from USD 5,000 for units of fewer than 2,500 employees; the 2026 schedule replaces headcount with turnover.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "Following annual membership fee is applicable for the GICs GICs with less than 2,500 employees : USD 5,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "< $1 Mn. Nil >= $1 Mn. & < $5 Mn. $2,500",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs, issued before the March 2026 fee circular, refer fee payments to the circular of 8 April 2025, which the March 2026 circular superseded from its commencement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "as per IFSCA fees circular dated 8th April, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "On and from the date of commencement of this circular, the following circulars shall stand superseded:",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Circular IFSCA-DTFA/1/2025 dated April 08, 2025;",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The 2025 Regulations trade one constraint for another: staff may move freely from India, but contracts may not.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "There are no restrictions on transfer of existing employees",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall not be set up in International Financial Service Centre by way of transferring of existing contracts or work arrangements",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an Indian financial group, a GIFT GIC is therefore a platform for work for non-resident group entities or work repatriated from an offshore affiliate, not a relabelling of an existing domestic captive.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "shall not be set up in International Financial Service Centre by way of transferring of existing contracts or work arrangements",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "may undertake the same activities from the International Financial Service Centre, subject to the prior approval of the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "bring back the India centric financial services and transactions that are currently carried out in offshore financial centres",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a foreign group, the low fixed cost and absence of a capital floor are offset by the need for a full-time principal officer and compliance officer in the IFSC and a monthly reporting cycle.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Global In-House Centres $1,000 Registration $2,500 Annual fee $2,500",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "(PO and CO) must be full-time employees; and must be based in the IFSC Unit",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Monthly Reporting Format Latest by 10th of Succeeding Month",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Neither the Regulations nor the FAQs say whether revenue from onshored services approved under regulation 8(3) counts towards the total revenue against which the 10% ceiling is measured.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "must not exceed 10% of the total revenue of the GIC Unit in a financial year.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "may undertake the same activities from the International Financial Service Centre, subject to the prior approval of the Authority.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "However, the above ceiling is not applicable in the following case:",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Nor do they define when a transfer of employees becomes a transfer of a 'work arrangement'.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "There are no restrictions on transfer of existing employees",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "shall not be set up in International Financial Service Centre by way of transferring of existing contracts or work arrangements",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Until IFSCA updates the FAQs' fee reference, the March 2026 fee circular is the operative text.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "as per IFSCA fees circular dated 8th April, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "On and from the date of commencement of this circular, the following circulars shall stand superseded:",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "It is reiterated that the Fee Circular dated March 02, 2026, shall be applicable for FY 2026-27 and onwards.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the text, the move from a regulated-entity test to an activity test also opens the door to groups whose financial entities are not regulated at home, which the 2020 definition did not.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "shall mean any entity which is regulated by a financial services regulator or any other competent body regulating financial services activities in its home jurisdiction",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "engaged in providing financial services or carrying out financial activities including banks, Non-Banking Financial Companies (NBFCs)",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "The IFSCA (Global In-House Centres) Regulations, 2025 replaced the 2020 regime, which IFSCA now lists as repealed.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 7,
+            "quote": "International Financial Services Centres Authority (Global In-House Centres) Regulations, 2025 IFSCA IFSCA/GN/2025/012 24-12-2025 Regulation",
+            "note": ""
+          },
+          {
+            "source": 7,
+            "quote": "International Financial Services Centres Authority (Global In-House Centres) Regulations, 2020 (Repealed)",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A GIC unit serves non-resident group entities, with work for Indian group entities capped at 10% of revenue unless onshored with IFSCA's approval.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "provide services to the entities of the Financial Institution Group which are ‘non-resident’",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "must not exceed 10% of the total revenue of the GIC Unit in a financial year.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "may undertake the same activities from the International Financial Service Centre, subject to the prior approval of the Authority.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Under the FAQs, employees may transfer from Indian group entities, but under regulation 8(4) existing contracts and work arrangements may not.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "There are no restrictions on transfer of existing employees",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "shall not be set up in International Financial Service Centre by way of transferring of existing contracts or work arrangements",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "A full-time principal officer and compliance officer must be based in the IFSC; the Regulations set no minimum capital.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "(PO and CO) must be full-time employees; and must be based in the IFSC Unit",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "A company or LLP incorporated in the IFSC; or (ii) A branch of a company or LLP incorporated outside the IFSC.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Fees are USD 1,000 to apply, USD 2,500 to register and USD 2,500 a year, plus a turnover-based fee of up to USD 10,000.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "Global In-House Centres $1,000 Registration $2,500 Annual fee $2,500",
+            "note": ""
+          },
+          {
+            "source": 3,
+            "quote": ">=$25Mn. & <$50Mn. $7,500 > $50 Mn. $10,000",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "The design rewards groups that have India-facing work sitting offshore, since that work can be brought into the IFSC with approval and, on the FAQs' reading, outside the 10% ceiling.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "may undertake the same activities from the International Financial Service Centre, subject to the prior approval of the Authority.",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "However, the above ceiling is not applicable in the following case:",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compliance cost lies mainly in staffing and a monthly, quarterly and annual reporting calendar rather than in capital.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 1,
+              "quote": "(PO and CO) must be full-time employees; and must be based in the IFSC Unit",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "Monthly Reporting Format Latest by 10th of Succeeding Month",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "Quarterly Certificate of Compliance Latest by 15th of First Month of the Succeeding Quarter",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Compare the 2020 definition of a financial services group, tied to home-country regulation, with the 2025 test based on activity and group links.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 4,
+              "quote": "shall mean any entity which is regulated by a financial services regulator or any other competent body regulating financial services activities in its home jurisdiction",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "engaged in providing financial services or carrying out financial activities including banks, Non-Banking Financial Companies (NBFCs)",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "common brand name; (v). investment in equity shares or capital contribution of 20 per cent",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note how a reporting circular can sit alongside a regulation that uses different language for the same duty.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "immediately furnish to the Authority any material changes",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "Material changes, if any, in the information furnished Within 30 days from the at the time of registration",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What share of a GIC unit's revenue may come from services to its group entities in India, outside the onshoring route?",
+        "options": [
+          "None",
+          "Up to 10% in a financial year",
+          "Up to 20%",
+          "Up to 50%"
+        ],
+        "answer": 1,
+        "why": "The FAQs state that such services must not exceed 10% of the unit's total revenue in a financial year.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "must not exceed 10% of the total revenue of the GIC Unit in a financial year.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which of these may not be used to set up a GIC unit in GIFT IFSC?",
+        "options": [
+          "Transferring existing employees from Indian group entities",
+          "Transferring existing contracts or work arrangements from Indian group entities",
+          "A branch of a foreign company",
+          "A build-operate-transfer model"
+        ],
+        "answer": 1,
+        "why": "Regulation 8(4) bars setting up a unit by transferring existing contracts or work arrangements, while the FAQs allow employee transfers.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "shall not be set up in International Financial Service Centre by way of transferring of existing contracts or work arrangements",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "There are no restrictions on transfer of existing employees",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "By when must a GIC unit file its monthly report under the November 2026 circular?",
+        "options": [
+          "The last day of the month",
+          "The 10th of the succeeding month",
+          "The 15th of the succeeding month",
+          "31 May"
+        ],
+        "answer": 1,
+        "why": "The circular sets the monthly reporting format as due by the 10th of the succeeding month.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "Monthly Reporting Format Latest by 10th of Succeeding Month",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "global-in-house-centres-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "134477298",
+      "alt": "A desk lamp lighting a stack of files in a dark office",
+      "focus": "60% 55%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:26.267Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:14:00+05:30"
+  },
+  {
+    "title": "IFSC banking units in GIFT City: the law as at 13 December 2026",
+    "shortTitle": "IFSC banking units guide",
+    "dek": "How banks set up and run an IBU in GIFT IFSC: licensing, USD 20 million parent-held capital, permitted business, prudential norms, FEMA limits on resident clients and the 2025-26 circulars.",
+    "eventDate": "2026-12-13",
+    "dateLabel": "Law as at 13 December 2026",
+    "court": "International Financial Services Centres Authority",
+    "bench": "",
+    "citation": "International Financial Services Centres Authority (Banking) Regulations, 2020 (Notification No. IFSCA/2020-21/GN/REG004, 18 November 2020), as amended up to 14 July 2023; IFSCA (Banking) (Amendment) Regulations, 2024 (IFSCA/GN/2024/004, 4 July 2024)",
+    "section": "gift-city",
+    "audience": "global",
+    "format": "Guide",
+    "statutes": [
+      "International Financial Services Centres Authority (Banking) Regulations, 2020 (as amended up to 14 July 2023), regulations 2(1)(eb), 2(1)(ec), 3(1A), 3(3), 3(3A), 3(8) (omitted), 8, 9, 12 and 13",
+      "IFSCA (Banking) (Amendment) Regulations, 2024 (IFSCA/GN/2024/004), First Schedule items xii to xv",
+      "IFSCA Banking Handbook: General Directions v5.0, Modules 1, 2 and 3",
+      "IFSCA Banking Handbook: Conduct of Business Directions v6.0, Modules 1, 2, 11 and 16 (as amended on 8 December 2025)",
+      "IFSCA circulars of 8 April 2025, 12 December 2025, 29 December 2025, 26 February 2026, 2 March 2026, 30 June 2026 and 31 July 2026",
+      "Banking Regulation Act, 1949, section 20(1); Banking Laws (Amendment) Act, 2025, sections 10 to 13",
+      "Foreign Exchange Management Act, 1999"
+    ],
+    "tags": [
+      "IFSCA",
+      "GIFT IFSC",
+      "banking",
+      "IBU",
+      "IFSC Banking Unit",
+      "internet banking",
+      "SWIFT",
+      "FEMA",
+      "prudential norms"
+    ],
+    "sources": [
+      {
+        "title": "International Financial Services Centres Authority (Banking) Regulations, 2020 [As amended upto 14th July, 2023] (Consolidated IFSCA (Banking) Regulations)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f31123a2&fileName=consolidated-ifsca-banking-regulations-as-on-july-14-202314082023111415.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2023-08-14"
+      },
+      {
+        "title": "International Financial Services Centres Authority (Banking) (Amendment) Regulations, 2024 (Notification IFSCA/GN/2024/004, Gandhinagar, 4 July 2024; Gazette of India Extraordinary No. 512, 11 July 2024)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f315a86b&fileName=ifsca-banking-amendment-regulations-202415072024015354.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-07-04"
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs) On IFSCA (Banking) Regulations, 2020 (as amended), IFSCA Banking Handbook and the Circulars on Internet Banking",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=850da50e42b9c192894a42a7d2d02cc3&fileName=FAQs_on_Banking__Nov_5___approved_1_20261105_0649.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-11-05"
+      },
+      {
+        "title": "Circular: Implementation of provisions of the Banking Laws (Amendment) Act, 2025 (e-File No. IFSCA-FMPP0BR/35/2025-Banking)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=38fea9cc5969551d78bf00e670663a2d&fileName=circular_nomination_of_depositor_money__v1__dec_12_20251212_0211.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-12-12"
+      },
+      {
+        "title": "Circular: Internet banking services to clients of IBUs –Review (e.F.No. IFSCA-FMPP0BR/5/2024-Banking)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=38fea9cc5969551d78bf00e670d8a951&fileName=Circular_on_Internet_Banking_Services_IBUs_Review_final_20251229_0534.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-12-29"
+      },
+      {
+        "title": "Circular: Amendment to the Circular titled \"Internet banking services to clients of IBUs –Review\" (e.F.No. IFSCA-FMPP0BR/5/2024-Banking /1)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7d0c0279&fileName=Circular_on_Internet_banking_services__June_30_2026_20260630_1148.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-06-30"
+      },
+      {
+        "title": "Circular: Amendment to the circular dated December 29, 2025 titled \"Internet banking services to clients of IBUs – Review\" and circular dated June 30, 2026 titled \"Amendment to the Circular titled Internet banking services to clients of IBUs –Review\" (e.F.No. IFSCA-FMPP0BR/5/2024-Banking /2)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=29709e474fe6b066fc0cb19f7da6f6f9&fileName=circular__internet_banking_July_31_20260731_0201.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-07-31"
+      },
+      {
+        "title": "Circular: Directions on SWIFT-related operational requirements (Directions to IBUs pertaining to SWIFT-related operational requirements; File No. IFSCA-FMPP0BR/12/2025-Banking)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a8026049&fileName=Directions_to_IBUs_pertaining_to_SWIFT_related_operational_requirements_20260226_0116.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-02-26"
+      },
+      {
+        "title": "The IFSCA Banking Handbook: General Directions- v 5.0",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f313cc83&fileName=the-ifsca-banking-handbook-gen-directions-v5-005042024051405.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-04-05"
+      },
+      {
+        "title": "The IFSCA Banking Handbook: Conduct Of Business Directions- V 6.0",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f313d755&fileName=the-ifsca-banking-handbook-cob-directions-v6-005042024051513.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2024-04-05"
+      },
+      {
+        "title": "Circular: Revision to the requirement of meetings of the governing body of the IBUs in IFSC (F No. IFSCA-FMPP0BR/8/2025-Banking/001)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d09c93fc98191af1801a5914f318bbb7&fileName=circular-pertaining-to-governing-body-meetings08042025071616.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-04-08"
+      },
+      {
+        "title": "Circular: Amendments to Module no. 16 (Providing Credit) of the IFSCA Banking Handbook: COB directions v6.0 (e-file No. 110/IFSCA/Banking Regulation/2020-21)",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=38fea9cc5969551d78bf00e6704adcfe&fileName=circular_on_amendment_to_providing_credit_module___Dec_8__Final_20251208_0419.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2025-12-08"
+      },
+      {
+        "title": "Circular: Fee structure for the entities undertaking or intending to undertake permissible activities in IFSC or persons seeking guidance under the Informal Guidance Scheme",
+        "url": "https://ifsca.gov.in/CommonDirect/PreviewPdf?id=d575554ec59b09e7fde503d3a810d93a&fileName=02_03_2026_IFSCA_Fee_Circular_FY_2026_27_20260302_0641.pdf",
+        "publisher": "International Financial Services Centres Authority",
+        "byline": "",
+        "date": "2026-03-02"
+      }
+    ],
+    "significance": 4,
+    "sections": [
+      {
+        "heading": "What the regime is and who it is for",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "A bank that wants to carry on banking business from GIFT IFSC needs a licence from the International Financial Services Centres Authority (IFSCA), and the grant of that licence is at IFSCA's sole discretion.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Grant of a license to open an IBU shall be at the sole discretion of the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under regulation 3(1A) of the IFSCA (Banking) Regulations, 2020, the business may be set up either as an IFSC Banking Unit (IBU) or as an IFSC Banking Company (IBC).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A Banking unit may be set up in an IFSC as an: a) IFSC Banking Unit or IBU; or b) IFSC Banking Company or IBC",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An IBU is a branch of the parent bank, while an IBC is a subsidiary company of the parent.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "At present, a Banking Unit in the IFSC may be established as a branch of the parent bank.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a Banking Unit licensed or permitted by the Authority to operate in an IFSC as a subsidiary company of the Parent Bank",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A bank with no presence in India may also apply to set up an IBU.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A Banking company not having a presence in India may apply to the Authority to set up an IBU.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IBUs must carry out all transactions in a specified foreign currency and only by bank transfer.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "IBUs shall undertake all transactions in IFSCs in a specified foreign currency and only via bank transfers.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An IBU may take deposits in those currencies from persons resident outside India, persons resident in India and other financial institutions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "IBUs may accept deposits from a person resident in India or a person resident outside India or any other financial institution, in any specified foreign currency",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The regime therefore serves banks that want an offshore, foreign-currency booking centre on Indian soil, with clients both inside and outside India.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "IBUs shall undertake all transactions in IFSCs in a specified foreign currency and only via bank transfers.",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "IBUs may accept deposits from a person resident in India or a person resident outside India or any other financial institution, in any specified foreign currency",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "A Banking company not having a presence in India may apply to the Authority to set up an IBU.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The governing instruments",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The principal instrument is the IFSCA (Banking) Regulations, 2020, which IFSCA publishes in a consolidated text as amended up to 14 July 2023.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "As amended upto 14th July, 2023",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The IFSCA (Banking) (Amendment) Regulations, 2024, notified on 4 July 2024 and in force on publication in the Gazette, added the Swedish krone, Norwegian krone, New Zealand dollar and Danish krone to the First Schedule, taking the list of specified foreign currencies to fifteen.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "after the item number “xi” in the First Schedule the following item numbers shall be inserted",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "xii. Swedish Krone (SEK) xiii. Norwegian Krone (NOK) xiv. New Zealand Dollar (NZD) xv. Danish Krone (DKK)",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "They shall come into force on the date of their publication in the Official Gazette.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Detailed rules sit in the IFSCA Banking Handbook, which has three parts: General Directions, Conduct of Business Directions and Prudential Directions.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Banking Handbook consists of three components viz. a) General Directions b) Conduct of Business Directions and c) Prudential Directions.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IFSCA amends the Handbook by circular, as it did for governing-body meetings in April 2025 and for the credit module in December 2025.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "The governing body of the IBU shall meet at least once each quarter during a financial year, with the flexibility to convene additional meetings as needed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 11,
+                    "quote": "Restrictions on loans or advances under section 20(1) of the Banking Regulation Act,1949 shall not apply to the IBU of a foreign bank.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "IFSCA's FAQs of 5 November 2026 restate the licensing and prudential framework and clarify the internet-banking circulars.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "At present, a Banking Unit in the IFSC may be established as a branch of the parent bank.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "At present, the Authority has not specified the requirement for NSFR while the minimum LCR prescribed is 100 per cent.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The obtaining of consent for registering/deregistering internet banking services applies only for existing customers.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the texts IFSCA has published, the Regulations were last amended in July 2024, so the changes of 2025 and 2026 discussed below came by circular rather than by amending regulation.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "xii. Swedish Krone (SEK) xiii. Norwegian Krone (NOK) xiv. New Zealand Dollar (NZD) xv. Danish Krone (DKK)",
+                    "note": ""
+                  },
+                  {
+                    "source": 10,
+                    "quote": "The governing body of the IBU shall meet at least once each quarter during a financial year, with the flexibility to convene additional meetings as needed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "IBUs shall report compliance to the instructions of this circular to the Department of Banking Supervision by June 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Eligibility and registration",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The parent bank applies through IFSCA's Single Window IT System portal.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "shall be made by the Parent Bank on the Single Window IT System portal of IFSCA",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an IBU, the parent must provide capital of at least USD 20 million, maintained at the parent bank and in place from the date the IBU commences operations.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Such capital shall be maintained at the Parent Bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "a minimum capital of USD 20 million (Base Capital requirement) to be maintained from the date of commencement of operations of the IBU.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an IBC, the minimum capital is USD 50 million.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "necessary capital for the IBC, subject to a minimum of USD 50 million",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A bank without a presence in India must also satisfy IFSCA that its home supervisor carries out effective global consolidated supervision of the bank.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "A Banking company not having a presence in India may apply to the Authority to set up an IBU.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "the applicant shall satisfy the Authority that the home supervisor carries out effective global consolidated supervision of the Banking company.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under the fee circular of 2 March 2026, an IBU pays an application fee of USD 1,000 and a licence fee of USD 25,000, payable in US dollars.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 12,
+                    "quote": "IFSC Banking Units (IBUs) $1,000 Licence $25,000",
+                    "note": ""
+                  },
+                  {
+                    "source": 12,
+                    "quote": "The fees as specified at Schedule-I of this circular shall be paid in USD only",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Because the USD 20 million is held at the parent, the requirement operates as a commitment of the parent's balance sheet rather than as capital locked up in GIFT City.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Such capital shall be maintained at the Parent Bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "a minimum capital of USD 20 million (Base Capital requirement) to be maintained from the date of commencement of operations of the IBU.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The General Directions still say that regulation 3(8) permits only one IBU in each IFSC, in the form of a branch.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Section 3(8) of the Regulations permits the Banking Company to establish only one IBU in each IFSC and in the form of a branch of the Banking Company.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 3(8), which had limited each parent bank to one Banking Unit in each IFSC as a branch, was omitted from the Regulations in July 2023.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Prior to omission, it read as: “Every Parent Bank under sub-regulation (1) shall be permitted to establish only one Banking Unit",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Handbook text on this point has therefore not caught up with the amended Regulations.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "Section 3(8) of the Regulations permits the Banking Company to establish only one IBU in each IFSC and in the form of a branch of the Banking Company.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Prior to omission, it read as: “Every Parent Bank under sub-regulation (1) shall be permitted to establish only one Banking Unit",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Key conditions",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "An IBU may undertake the activities the Regulations permit, except those expressly prohibited by its parent's home regulator or by IFSCA.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "except those which are expressly prohibited either by the Home Regulator of the Parent Bank or by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The home regulator's veto means that the scope of an IBU can differ from bank to bank, depending on what its parent's supervisor allows.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "except those which are expressly prohibited either by the Home Regulator of the Parent Bank or by the Authority",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Individual clients may hold current, savings and term deposit accounts in any specified foreign currency.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "IBUs shall permit opening of Current account, Savings account and Term Deposit account, in any specified foreign currency, by an individual client.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Each IBU must have a governing body of at least three members.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "The governing body of an IBU shall have at least 3 members.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The CEO or Head of the IBU and its compliance officer must at all times be individuals approved by IFSCA, and the CEO or Head must operate out of the IFSC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 8,
+                    "quote": "ensure that they are held by an Approved Individual at all times: (i) CEO/Head - IBU (ii) Compliance Officer",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "The CEO/Head-IBU of an IBU shall operate out of IFSC.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On prudential norms, the FAQs state that the minimum Liquidity Coverage Ratio is 100 per cent and that IFSCA has not yet specified a Net Stable Funding Ratio requirement.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "At present, the Authority has not specified the requirement for NSFR while the minimum LCR prescribed is 100 per cent.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IBUs must maintain a Retail Deposit Reserve Ratio of 3 per cent of deposits raised from individuals, on a daily basis.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "IBUs are required to maintain RDRR on daily basis at 3 per cent of the deposits raised from individuals",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Under regulation 8(1), liabilities other than deposits from individuals are exempt from the Cash Reserve Ratio.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "other than the deposits raised from individuals resident in India or outside India shall be exempted from Cash Reserve Ratio",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Regulation 9 provides that lender of last resort support is not available to a Banking Unit.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Lender of Last Resort support shall not be available to a Banking Unit.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The combination spares wholesale funding from reserve requirements, reserves against retail deposits, and leaves the parent, not a central bank facility, to absorb a liquidity shock.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "other than the deposits raised from individuals resident in India or outside India shall be exempted from Cash Reserve Ratio",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "IBUs are required to maintain RDRR on daily basis at 3 per cent of the deposits raised from individuals",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Lender of Last Resort support shall not be available to a Banking Unit.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ongoing obligations",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Since April 2025 the governing body must meet at least once each quarter, replacing the earlier rule of at least six meetings in a financial year.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 10,
+                    "quote": "The governing body of the IBU shall meet at least once each quarter during a financial year, with the flexibility to convene additional meetings as needed.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "The governing body of an IBU shall meet at least once each quarter and at least 6 times a financial year.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Since 8 December 2025, the restrictions on loans and advances in section 20(1) of the Banking Regulation Act, 1949 do not apply to the IBU of a foreign bank.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "Restrictions on loans or advances under section 20(1) of the Banking Regulation Act,1949 shall not apply to the IBU of a foreign bank.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Loans to a director of the parent bank or the director's related parties must be reported to IFSCA's Department of Banking Supervision within fifteen working days.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "intimate the Department of Banking Supervision (DOBS) of the Authority about the grant of loans or advances to such persons within fifteen (15) working days",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An IBU may lend to a company for a buy-back of its securities if the law of the company's jurisdiction permits such loans.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 11,
+                    "quote": "IBUs may provide loans to a company for buy-back of its securities, subject to the condition that the applicable law in the jurisdiction",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Under the SWIFT directions of 26 February 2026, an IBU's BIC name must include the words \"GIFT IFSC Banking Unit\", and messages reaching its onshore BIC must be routed automatically to the IBU's BIC.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "including the words “GIFT IFSC Banking Unit” in the BIC name",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "automatically routed to the correct IBU BIC for processing.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IBUs must broadcast their BIC through SWIFT once a quarter for one year, starting with the quarter ending 31 March 2026, and had to report compliance by 30 June 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Such broadcast messaging shall be undertaken once a quarter, starting with the quarter ending March 31, 2026, for the next one year from the date of this circular.",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "IBUs shall report compliance to the instructions of this circular to the Department of Banking Supervision by June 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular of 12 December 2025, noting that sections 10 to 13 of the Banking Laws (Amendment) Act, 2025 came into force on 1 November 2025, directs IBUs to comply with the provisions of that Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "appointing November 1, 2025, as the date for coming into force of the provisions of sections 10, 11, 12 and 13 of the Banking Laws (Amendment) Act, 2025",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "IBUs are directed to ensure compliance with the provisions of the Act.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Tax and FEMA points",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The FAQs state that transactions with persons resident in India are subject to the Foreign Exchange Management Act, 1999.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Transactions with persons resident in India shall be subject to the provisions of the Foreign Exchange Management Act, 1999 (FEMA).",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Before a capital account transaction with a resident, the IBU must satisfy itself that the transaction complies with the Reserve Bank's rules on permissible capital account transactions by residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "satisfy itself prior to undertaking a capital account transaction with a person resident in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "in compliance with the regulations or directions or guidelines issued by the Reserve Bank of India regarding permissible capital account transactions",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An IBU may lend in rupees, in any form, to residents and non-residents.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "An IBU is permitted to lend in INR denominated loans, in any form, to persons resident in India and persons resident outside India.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Remittances by clients to residents are allowed subject to the Foreign Exchange Management Act, 1999.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "IBUs may permit remittances by their clients to persons resident in India, subject to the provisions of the Foreign Exchange Management Act, 1999",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The effect is that the check on a resident customer's transaction sits with the IBU, which must test it against onshore exchange-control rules even though it operates offshore.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 9,
+                    "quote": "satisfy itself prior to undertaking a capital account transaction with a person resident in India",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Transactions with persons resident in India shall be subject to the provisions of the Foreign Exchange Management Act, 1999 (FEMA).",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Recent changes in 2025-26",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The SWIFT directions responded to reports from non-bank regulated entities of delays in receiving funds at IBUs, caused among other things by remittances meant for an IBU's nostro account being credited to the onshore bank's nostro account.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 7,
+                    "quote": "Certain non-bank regulated entities have informed the Authority about cases of delay in receipt of funds in their accounts with IBUs",
+                    "note": ""
+                  },
+                  {
+                    "source": 7,
+                    "quote": "remittances using the SWIFT network intended for the Nostro account of the IBU being wrongly credited to the Nostro account of the bank in onshore India",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The internet-banking review of 29 December 2025 requires a unified digital banking dashboard and transactional features including dual-layer authentication, but exempts IBUs that offer no liability products.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "IBUs shall make available a unified digital banking dashboard to their customers",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Dual-layer authentication (by means of hardware tokens and/or OTPs)",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "An IBU that does not offer liability products to its customers shall be exempt from implementing the requirements",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The minimum features include real-time balances across all linked accounts, statements in machine-readable formats, payments to accounts at another IBU or bank, and validation tools for errors such as currency mismatches.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "the ability to view real-time balances across all linked accounts",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "the ability to view and download account statements in machine-readable formats",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Ability to initiate payments to third parties holding accounts with another IBU or Bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "Validation tools to identify incorrect account numbers to the extent feasible, currency mismatches, or regulatory non-compliance",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IBUs must also display prominently the specified currencies in which they transact.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "prominently display the list of specified currencies in which transactions are being offered by them to their customers",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Existing IBUs originally had until 30 June 2026, failing which they had to stop onboarding new customers for liability products from 1 July 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 4,
+                    "quote": "comply with the requirements of the circular by June 30, 2026 and, on failure to do so, cease onboarding new customers for liability products from July 1, 2026",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A circular of 30 June 2026 moved the date to 31 July 2026, made one dashboard requirement non-mandatory, and clarified that linked accounts include deposit and loan accounts.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 5,
+                    "quote": "shall ensure compliance with the requirements specified herein by July 31, 2026",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "the requirement under para 8.i.b. of the Circular referred at 1(b) above, shall not be mandatory.",
+                    "note": ""
+                  },
+                  {
+                    "source": 5,
+                    "quote": "shall mean all accounts of the customer, including deposit account(s) and/or loan account(s)",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On 31 July 2026, at the request of IBUs seeking time until the Reserve Bank's FCNR (B) deposit swap facility closed, IFSCA granted a one-time extension to 30 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "In view of the requests from IBUs to extend the time for compliance",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "till the closure of the “Swap Facility for FCNR (B) Deposits” scheme of the Reserve Bank of India",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "provide a one-time extension to the date of compliance with the provisions of the abovementioned circulars.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "shall ensure compliance with the requirements specified herein by September 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "From 1 October 2026, a non-compliant IBU must stop onboarding new customers for the liability product in respect of which it is non-compliant.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "with effect from October 1, 2026, cease onboarding new customers for the liability product(s) that in respect of which it is non-compliant",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "IBUs that began operations after the December 2025 circular could offer liability products without complying until 30 September 2026.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "may offer liability products to its customers without complying with the requirements of the circular upto September 30, 2026.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The FAQs add that the consent requirement for registering or deregistering internet banking applies only to existing customers.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The obtaining of consent for registering/deregistering internet banking services applies only for existing customers.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Lawthal lens: what it means for a business choosing GIFT City",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The clearest gap is on legal form: the Regulations have provided for a subsidiary since 2023, yet the November 2026 FAQs describe the branch as the form available at present, and the Handbook still cites the omitted one-branch rule.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "A Banking unit may be set up in an IFSC as an: a) IFSC Banking Unit or IBU; or b) IFSC Banking Company or IBC",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "a Banking Unit licensed or permitted by the Authority to operate in an IFSC as a subsidiary company of the Parent Bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "At present, a Banking Unit in the IFSC may be established as a branch of the parent bank.",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "Section 3(8) of the Regulations permits the Banking Company to establish only one IBU in each IFSC and in the form of a branch of the Banking Company.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The published texts do not say when the IBC route, with its USD 50 million floor, becomes available in practice.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "necessary capital for the IBC, subject to a minimum of USD 50 million",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "At present, a Banking Unit in the IFSC may be established as a branch of the parent bank.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a bank weighing GIFT City, the branch model is capital-light locally because the USD 20 million is held at the parent, but the absence of a lender of last resort makes the parent the real backstop.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Such capital shall be maintained at the Parent Bank",
+                    "note": ""
+                  },
+                  {
+                    "source": 8,
+                    "quote": "a minimum capital of USD 20 million (Base Capital requirement) to be maintained from the date of commencement of operations of the IBU.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Lender of Last Resort support shall not be available to a Banking Unit.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "The internet-banking sanction is targeted rather than terminal: a lapse stops new onboarding for the particular liability product, not the licence, and an IBU without liability products falls outside it.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "with effect from October 1, 2026, cease onboarding new customers for the liability product(s) that in respect of which it is non-compliant",
+                    "note": ""
+                  },
+                  {
+                    "source": 4,
+                    "quote": "An IBU that does not offer liability products to its customers shall be exempt from implementing the requirements",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The successive extensions, the last granted at the request of IBUs and described as one-time, moved the deadline but kept the same sanction for non-compliance.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 6,
+                    "quote": "In view of the requests from IBUs to extend the time for compliance",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "provide a one-time extension to the date of compliance with the provisions of the abovementioned circulars.",
+                    "note": ""
+                  },
+                  {
+                    "source": 6,
+                    "quote": "with effect from October 1, 2026, cease onboarding new customers for the liability product(s) that in respect of which it is non-compliant",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For a business in India using an IBU, the FEMA overlay means that an offshore account does not displace onshore exchange-control limits.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Transactions with persons resident in India shall be subject to the provisions of the Foreign Exchange Management Act, 1999 (FEMA).",
+                    "note": ""
+                  },
+                  {
+                    "source": 9,
+                    "quote": "satisfy itself prior to undertaking a capital account transaction with a person resident in India",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "An IBU is a branch of its parent bank, licensed by IFSCA at its sole discretion, with at least USD 20 million of capital maintained at the parent.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "At present, a Banking Unit in the IFSC may be established as a branch of the parent bank.",
+            "note": ""
+          },
+          {
+            "source": 8,
+            "quote": "Grant of a license to open an IBU shall be at the sole discretion of the Authority",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "Such capital shall be maintained at the Parent Bank",
+            "note": ""
+          },
+          {
+            "source": 8,
+            "quote": "a minimum capital of USD 20 million (Base Capital requirement) to be maintained from the date of commencement of operations of the IBU.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "The Regulations also allow a subsidiary IBC with USD 50 million, but IFSCA's November 2026 FAQs describe the branch as the form available at present.",
+        "kind": "analysis",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "a Banking Unit licensed or permitted by the Authority to operate in an IFSC as a subsidiary company of the Parent Bank",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "necessary capital for the IBC, subject to a minimum of USD 50 million",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "At present, a Banking Unit in the IFSC may be established as a branch of the parent bank.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Lender of last resort support is not available, and individuals' deposits carry a 3 per cent Retail Deposit Reserve Ratio.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "Lender of Last Resort support shall not be available to a Banking Unit.",
+            "note": ""
+          },
+          {
+            "source": 2,
+            "quote": "IBUs are required to maintain RDRR on daily basis at 3 per cent of the deposits raised from individuals",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "Since 1 October 2026, an IBU that does not meet the internet-banking standards must stop onboarding new customers for the affected liability product.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "with effect from October 1, 2026, cease onboarding new customers for the liability product(s) that in respect of which it is non-compliant",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "IBUs must use BIC names that include \"GIFT IFSC Banking Unit\", a response to remittances for IBUs being credited to onshore nostro accounts.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 7,
+            "quote": "including the words “GIFT IFSC Banking Unit” in the BIC name",
+            "note": ""
+          },
+          {
+            "source": 7,
+            "quote": "remittances using the SWIFT network intended for the Nostro account of the IBU being wrongly credited to the Nostro account of the bank in onshore India",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "A company using an IBU deals with an offshore, foreign-currency bank whose dealings with Indian residents remain subject to FEMA and to the Reserve Bank's rules on capital account transactions.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 9,
+              "quote": "IBUs shall undertake all transactions in IFSCs in a specified foreign currency and only via bank transfers.",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "Transactions with persons resident in India shall be subject to the provisions of the Foreign Exchange Management Act, 1999 (FEMA).",
+              "note": ""
+            },
+            {
+              "source": 9,
+              "quote": "in compliance with the regulations or directions or guidelines issued by the Reserve Bank of India regarding permissible capital account transactions",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "For a company receiving funds at an IBU, the SWIFT directions address delays caused by misrouted remittances, and IBUs must now make their own BIC widely available to payers.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 7,
+              "quote": "Certain non-bank regulated entities have informed the Authority about cases of delay in receipt of funds in their accounts with IBUs",
+              "note": ""
+            },
+            {
+              "source": 7,
+              "quote": "remittances using the SWIFT network intended for the Nostro account of the IBU being wrongly credited to the Nostro account of the bank in onshore India",
+              "note": ""
+            },
+            {
+              "source": 7,
+              "quote": "IBUs shall ensure that its SWIFT BIC code, are widely disseminated and made easily accessible through appropriate channels",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "The Banking Regulations distinguish an IBU, a branch of the parent bank, from an IBC, a subsidiary company of the parent.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 2,
+              "quote": "At present, a Banking Unit in the IFSC may be established as a branch of the parent bank.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "a Banking Unit licensed or permitted by the Authority to operate in an IFSC as a subsidiary company of the Parent Bank",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The GIFT banking framework shows layered regulation: IFSCA rules sit on top of the home regulator's, which can prohibit activities the Regulations otherwise permit.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "except those which are expressly prohibited either by the Home Regulator of the Parent Bank or by the Authority",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What minimum capital must a parent bank provide for an IBU, and where is it maintained?",
+        "options": [
+          "USD 50 million, in GIFT IFSC",
+          "USD 20 million, at the parent bank",
+          "USD 20 million, in an Indian rupee account",
+          "USD 10 million, at the IBU"
+        ],
+        "answer": 1,
+        "why": "The capital for an IBU is at least USD 20 million and is maintained at the parent bank.",
+        "evidence": [
+          {
+            "source": 8,
+            "quote": "a minimum capital of USD 20 million (Base Capital requirement) to be maintained from the date of commencement of operations of the IBU.",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "Such capital shall be maintained at the Parent Bank",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What happens to an IBU that has not met the internet-banking requirements after the extended deadline?",
+        "options": [
+          "Its licence is cancelled",
+          "It pays a fixed penalty",
+          "It must stop onboarding new customers for the non-compliant liability product from 1 October 2026",
+          "Nothing; the requirements are optional"
+        ],
+        "answer": 2,
+        "why": "The 31 July 2026 circular requires a non-compliant IBU to cease onboarding new customers for the affected liability product from 1 October 2026.",
+        "evidence": [
+          {
+            "source": 6,
+            "quote": "with effect from October 1, 2026, cease onboarding new customers for the liability product(s) that in respect of which it is non-compliant",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Which liabilities of an IBU are not exempt from the Cash Reserve Ratio?",
+        "options": [
+          "Interbank borrowings",
+          "Deposits raised from individuals",
+          "Borrowings from the parent bank",
+          "Certificates of deposit"
+        ],
+        "answer": 1,
+        "why": "Regulation 8(1) exempts liabilities other than deposits raised from individuals.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "other than the deposits raised from individuals resident in India or outside India shall be exempted from Cash Reserve Ratio",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "slug": "ifsc-banking-units-gift-ifsc-guide-20261213",
+    "published": "2026-12-13",
+    "kind": "guide",
+    "image": {
+      "id": "421136593",
+      "alt": "Black globe with country outlines, low-key light",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T17:43:26.450Z",
+      "flagsAcknowledged": []
+    },
+    "publishAt": "2026-12-13T23:15:00+05:30"
   }
 ]
