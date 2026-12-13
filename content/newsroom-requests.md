@@ -35,3 +35,8 @@ Mark a request done (with the slug, or the reason it was dropped) when finished.
 `node scripts/schedule.mjs`.
 
 ## Done
+
+- Request 1 (Twinstar, 2026 INSC 1214): published as supreme-court-debentures-are-not-payment-to-dissenting-creditors-and-v-20261116 (significance 7). Judgment read from the IBBI copy (api.sci.gov.in URL not located).
+- Request 2 (S.O. 6195(E)/6196(E)): published by another session as ifsc-commodity-trading-notified-financial-service-product-20261113.
+- Request 3 (MCA G.S.R. 968(E)): published as direct-listing-at-gift-ifsc-widens-to-debentures-preference-shares-and-20261103 (significance 6).
+- Request 4 (45-day sweep): done in the 21:40 run; nothing else rated 6 or more found beyond the items already listed in the 2132 catch-up log (see content/newsroom-log/2026-12-13-2140.md).
