@@ -1,7 +1,7 @@
 # Grievance desk (rule 10, IT Rules 2021): acknowledges every message to the grievance mailbox within
 # minutes and decides each grievance well inside 15 days. See scripts/grievance.mjs.
-# Needs repository secrets MAIL_PASSWORD (the mailbox password) and ANTHROPIC_API_KEY (decisions only).
-# Optional: NOTIFY_EMAIL (gets a copy of every decision).
+# Makes no AI or paid calls: grievances are analysed by the "Lawthal grievance analyst" scheduled Claude
+# task and decided by the publisher. Needs repository secret MAIL_PASSWORD (the mailbox password).
 name: grievances
 on:
   schedule:
@@ -22,8 +22,7 @@ jobs:
         env:
           MAIL_USER: contact@lawthal.com
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          PUBLISHER_EMAILS: parth.wrrites@gmail.com,hello@septembers.in
         run: node scripts/grievance.mjs
       - name: Record takedowns
         run: |
