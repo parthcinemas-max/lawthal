@@ -9,6 +9,9 @@ before starting, and `README.md` sections "The Lawthal lens" and "Evidence and b
 
 ## The run
 
+0. **Requests first.** Read `content/newsroom-requests.md`. Work through every open request before anything
+   else, whatever its date, then mark each one done (slug or reason) in that file and commit it.
+
 1. **Set up.** Clone the repository, run `npm ci`, and read `content/articles.json`, so that nothing already
    covered is repeated. Note today's date in India (IST).
 
