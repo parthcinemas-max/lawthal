@@ -209,7 +209,10 @@ async function carryOut(t, opt, how) {
 const inbox = (await imap.status("INBOX", { messages: true })).messages ? await readFolder("INBOX") : [];
 let tickets = await openTickets();
 for (const { uid, received, msg } of inbox) {
-  if (fromPublisher(msg)) {
+  // The publisher can test the desk end to end: mail from them whose subject starts with [TEST] is handled
+  // exactly like a reader's grievance.
+  const isTest = fromPublisher(msg) && /^\s*\[TEST\]/i.test(msg.subject || "");
+  if (fromPublisher(msg) && !isTest) {
     const ref = (msg.subject || "").match(REF_RE)?.[0];
     const letter = chosenOption(msg.text);
     const t = ref && tickets.get(ref);
