@@ -3,9 +3,9 @@
 # Makes no AI or paid calls: grievances are analysed by the "Lawthal grievance analyst" scheduled Claude
 # task and decided by the publisher. Needs repository secret MAIL_PASSWORD (the mailbox password).
 name: grievances
-# Not scheduled: grievances now go to grievance@lawthal.com, which forwards to the publisher's Gmail, and the
-# "Lawthal grievance analyst" scheduled Claude task handles them there (GRIEVANCES.md). Kept for manual use only.
 on:
+  schedule:
+    - cron: "*/15 * * * *"
   workflow_dispatch: {}
 permissions: { contents: write, actions: write }
 concurrency: { group: grievances, cancel-in-progress: false }
