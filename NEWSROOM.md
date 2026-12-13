@@ -49,8 +49,12 @@ before starting, and `README.md` sections "The Lawthal lens" and "Evidence and b
 7. **Publish.** Commit `content/` with the message `Newsroom (Claude session): <n> new pieces` and push to
    `main`. The site rebuilds within 15 minutes.
 
-Accuracy before volume: a day with no piece is acceptable; a wrong fact is not. If nothing clears the bar,
-commit nothing.
+8. **Log.** Always, even if nothing was published: write `content/newsroom-log/<date>-<HHMM>.md` with, per
+   section, the window searched, every candidate found (title, date, URL), the rating you gave it, and what
+   happened to it (published with slug, or dropped and the exact reason, including gate failures from
+   newsroom-add). Commit and push it. This is how the publisher sees why a run published what it did.
+
+Accuracy before volume: a day with no piece is acceptable; a wrong fact is not.
 
 ## Grievances
 
