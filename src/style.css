@@ -515,3 +515,36 @@ html.js .qz-nojs{display:none}html:not(.js) .qz-opts{display:none}
 .report{margin-top:28px;padding-top:18px;border-top:1px solid var(--faint);font:15px/1.7 var(--sans)}
 .report .wa-btn{margin:0 4px}
 @media print{.report,.wa-btn{display:none}}
+
+/* Opening: the painting of Lothal splits, one half up and one down */
+html.intro-on{overflow:hidden}
+.intro{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:#0a0806;color:#fff;cursor:pointer}
+.intro .half{position:absolute;left:0;right:0;height:50.2%;overflow:hidden;transition:transform 1.6s cubic-bezier(.77,0,.18,1)}
+.intro .ht{top:0}.intro .hb{bottom:0}
+.intro .half::before{content:"";position:absolute;left:0;right:0;height:100vh;height:100dvh;background:url(media/lothal.jpg) center 60%/cover;transform:scale(1.06);transition:transform 6s ease-out}
+.intro .ht::before{top:0}.intro .hb::before{bottom:0}
+.intro.show .half::before{transform:scale(1)}
+.intro .half::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,6,4,.25),rgba(8,6,4,.55))}
+.intro .cut{position:absolute;left:50%;top:50%;width:0;height:2px;background:#e8b04a;box-shadow:0 0 18px 2px rgba(232,176,74,.7);transform:translate(-50%,-50%);transition:width .7s cubic-bezier(.6,0,.2,1),opacity .4s 1s;z-index:3}
+.intro-copy{position:relative;z-index:2;max-width:760px;padding:0 24px;text-align:center;opacity:0;transform:translateY(14px);transition:opacity 1.2s .3s,transform 1.2s .3s}
+.intro.show .intro-copy{opacity:1;transform:none}
+.intro .ik{font:600 13px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#e8b04a;margin:0 0 10px}
+.intro h1{font:700 clamp(54px,11vw,128px)/.95 var(--cond,'Roboto Condensed',sans-serif);letter-spacing:.08em;text-transform:uppercase;margin:0 0 18px;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.intro .il{font:400 clamp(16px,2.1vw,20px)/1.6 var(--serif,'Source Serif 4',serif);margin:0 auto 26px;max-width:620px;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.intro .ib{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:0}
+.intro .ib button,.intro .ib a{font:600 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;min-height:44px;padding:0 24px;border-radius:24px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.intro .ib button{background:#e8b04a;color:#1a1208;border:0}
+.intro .ib a{color:#fff;border:1px solid rgba(255,255,255,.7)}
+.intro .icap{position:absolute;right:16px;bottom:12px;margin:0;z-index:2;font:12px var(--sans);color:rgba(255,255,255,.7)}
+.intro.split{pointer-events:none;background:transparent}
+.intro.split .intro-copy,.intro.split .icap{opacity:0;transform:translateY(-8px);transition:opacity .35s,transform .35s}
+.intro.split .cut{width:100%;opacity:0}
+.intro.split .ht{transform:translateY(-101%);transition-delay:.55s}
+.intro.split .hb{transform:translateY(101%);transition-delay:.55s}
+.intro.fade{opacity:0;transition:opacity .5s;pointer-events:none}
+@media (max-width:700px){.intro .half::before{background-image:url(media/lothal-m.jpg);background-position:center}}
+/* Why Lawthal page */
+.why-fig{margin:0 0 28px}.why-fig img{width:100%;height:auto;border-radius:6px;display:block}
+.why-fig figcaption{font:13px var(--sans);color:var(--soft);margin-top:8px}
+.why-lede{font-size:1.25em;line-height:1.55}
+.why-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:22px;background:#e8b04a;color:#1a1208!important;font:600 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none!important}

@@ -3,8 +3,22 @@
 export const PAGES = (cfg) => {
   const p = cfg.publisher, g = p.grievanceOfficer;
   return {
+    "why-lawthal": { title: "Why Lawthal", body: `
+<figure class="why-fig"><img src="media/lothal.jpg" alt="An artist's impression of the Harappan port of Lothal at sunset: boats in a brick-walled dock, porters carrying goods to a warehouse, the town and the river beyond." loading="lazy"><figcaption>An artist's impression of Lothal, created with the help of AI. It is an illustration, not an archaeological reconstruction.</figcaption></figure>
+<p class="why-lede">More than four thousand years ago, on the coast of what is now Gujarat, the people of the Harappan civilisation built a port. Its name today is Lothal. Our name, Lawthal, joins <i>law</i> to it.</p>
+<h2>A port built for trade</h2>
+<p>Lothal lies in the Bhal region of Gujarat, about 80 kilometres from Ahmedabad, near the old course of the Sabarmati and the Gulf of Khambhat. At the northern edge of the town stands a large brick-built enclosure around a trapezoidal basin. The Archaeological Survey of India, which excavated the site between 1955 and 1960 under the archaeologist S. R. Rao, identified it as a dockyard: by its account, arguably the earliest known in the world.</p>
+<p>For decades scholars debated whether the basin really was a dock. In 2024 a study by IIT Gandhinagar traced more than 140 ancient river channels around Lothal and concluded that the town sat on a major water route, supporting the dockyard reading.</p>
+<h2>Seals, weights and trust</h2>
+<p>Lothal is known for an unusually large number of sealings: lumps of clay pressed with a carved seal over packed goods. Harappan seals, weights and carnelian beads have also been found as far away as Mesopotamia and the Persian Gulf. A sealed bale carried a promise about who sent it, what was inside and that no one had opened it on the way. Standard weights meant that a measure in one town was the same in another.</p>
+<p>That, in our reading, is the beginning of commercial law: rules that let strangers trust each other enough to trade across the sea.</p>
+<h2>The same coast, the same question</h2>
+<p>Gujarat is again where Indian business meets the world: in GIFT City and its International Financial Services Centre, in the Special Economic Zones and the ports, and in the courts that settle the rules of trade. At Lothal itself, the Government of India is building the National Maritime Heritage Complex to tell the story of India's maritime past.</p>
+<p>The question has not changed in four thousand years: can a trader rely on the rules? ${cfg.name} reads the decided law of India's courts and regulators to answer it, piece by piece, with the evidence for every sentence.</p>
+<p><a class="why-cta" href="#">Read today's analysis</a></p>` },
     about: { title: "About", body: `
 <h2>Why "Lawthal"</h2>
+<p><a href="#why-lawthal">Read the story of the name</a>.</p>
 <p>The name joins <i>law</i> to Lothal. Lothal, in present-day Gujarat, was a port of the Harappan civilisation, with one of the earliest known dockyards in the world. Its trade reached distant markets more than four thousand years ago. Today Gujarat is again where Indian business meets the world: in GIFT City's International Financial Services Centre, in the Special Economic Zones and in the courts that settle the rules of trade. Our line, <i>Analysis of Indian law for global trade</i>, is that journey, read through the law that governs it. It is written equally for competitive-exam aspirants and law students. The name is a coined word; we have no connection with any heritage site, museum or government project at Lothal.</p>
 <h2>What we publish</h2>
 <p>${cfg.name} publishes deep analysis of significant decided developments in the courts of Gujarat, the Supreme Court of India and the High Courts, GIFT City and its International Financial Services Centre, and India's Special Economic Zones. It is written for corporate counsel, investors, competitive-exam aspirants and law students in India and abroad.</p>
@@ -52,6 +66,7 @@ ${p.grievanceWhatsApp ? `<p><a class="wa-btn wa-big" href="https://wa.me/${Strin
 <p>The share buttons are plain links: nothing is sent to LinkedIn, X, WhatsApp or your email program unless you click one, and then only the piece's title and link.</p>
 <p>If you write to us, we use your email only to respond and keep it no longer than needed. We will process personal data in accordance with the Digital Personal Data Protection Act, 2023 and the rules made under it. Requests about your data can be sent to ${g.email}.</p>` },
     credits: { title: "Image credits", body: `
-<p>Photographs are licensed from Adobe Stock under its standard licence and are used as representational images. They do not depict the courts, parties or people in the pieces. Each image's Adobe Stock number is shown on the piece.</p>` },
+<p>Photographs are licensed from Adobe Stock under its standard licence and are used as representational images. They do not depict the courts, parties or people in the pieces. Each image's Adobe Stock number is shown on the piece.</p>
+<p>The painting of Lothal on the opening screen and on the Why Lawthal page is an artist's impression created for ${cfg.name} with the help of AI (Canva). It is an illustration, not an archaeological reconstruction.</p>` },
   };
 };

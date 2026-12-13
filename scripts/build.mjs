@@ -76,10 +76,47 @@ const index = `<!DOCTYPE html>
 <title>${esc(CONFIG.name)} · ${esc(CONFIG.motto || CONFIG.tagline)}</title>
 <meta name="description" content="${esc(CONFIG.tagline)}">
 <link rel="alternate" type="application/rss+xml" title="${esc(CONFIG.name)}" href="feed.xml">
+<meta property="og:title" content="${esc(CONFIG.name)}: ${esc(CONFIG.motto || "")}"><meta property="og:description" content="${esc(CONFIG.tagline)}"><meta property="og:image" content="${CONFIG.siteUrl.replace(/\/$/, "")}/media/lothal-og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="media/lothal.jpg" media="(min-width: 701px)"><link rel="preload" as="image" href="media/lothal-m.jpg" media="(max-width: 700px)">
 ${fonts()}
 <style>${css}</style>
 </head>
 <body>
+<div id="intro" class="intro" role="dialog" aria-label="${esc(CONFIG.name)}: from Lothal to Lawthal">
+  <div class="half ht" aria-hidden="true"></div><div class="half hb" aria-hidden="true"></div>
+  <i class="cut" aria-hidden="true"></i>
+  <div class="intro-copy">
+    <p class="ik">From Lothal to ${esc(CONFIG.name)}</p>
+    <h1>${esc(CONFIG.name)}</h1>
+    <p class="il">More than four thousand years ago, ships left Lothal in Gujarat, one of the world's earliest known dockyards, carrying sealed goods as far as Mesopotamia. Trade needed trust; trust needed rules.</p>
+    <p class="ib"><button type="button" id="introGo">Enter</button><a href="#why-lawthal" id="introWhy">Why ${esc(CONFIG.name)}</a></p>
+  </div>
+  <p class="icap">An artist's impression of Lothal, created with AI</p>
+</div>
+<script>{
+  const el = document.getElementById("intro");
+  let seen = false; try { seen = sessionStorage.getItem("lw-intro") === "1"; } catch {}
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (seen || location.hash.length > 1) el.remove();
+  else {
+    try { sessionStorage.setItem("lw-intro", "1"); } catch {}
+    document.documentElement.classList.add("intro-on");
+    let done = false, timer;
+    const open = () => {
+      if (done) return; done = true; clearTimeout(timer);
+      el.classList.add(still ? "fade" : "split");
+      document.documentElement.classList.remove("intro-on");
+      setTimeout(() => el.remove(), still ? 500 : 2200);
+    };
+    requestAnimationFrame(() => el.classList.add("show"));
+    timer = setTimeout(open, 5200);
+    document.getElementById("introGo").addEventListener("click", open);
+    document.getElementById("introWhy").addEventListener("click", open);
+    addEventListener("keydown", (e) => { if (["Enter", "Escape", " ", "ArrowDown"].includes(e.key)) open(); });
+    addEventListener("wheel", open, { passive: true, once: true });
+    el.addEventListener("touchmove", open, { passive: true, once: true });
+  }
+}</script>
 ${topBar()}
 <main id="main"></main>
 ${footer()}
