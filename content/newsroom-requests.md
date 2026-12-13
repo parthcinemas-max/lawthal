@@ -6,22 +6,11 @@ Mark a request done (with the slug, or the reason it was dropped) when finished.
 
 ## Open
 
-5. The bar is now 6/10 (publisher's decision, 13 Dec 2026). Reconsider the items the 13 December runs dropped
-   only for rating 6-7.5 (see content/newsroom-log/2026-12-13-2105.md), for example: Union of India v. Vedanta
-   Ltd (Delhi HC, 10 Dec, Ssangyong); PISLA v. Haldia Coke (NCLT Special Bench, 7 Dec, applying Videocon);
-   IFSCA circular IFSCA-CMIR/63/2026-CMIR (11 Dec, ODI in capital market intermediaries); IFSCA CERT-In
-   advisories circular (25 Nov); Naval Overseas v. ITO (Gujarat HC, 10 Dec); Mukesh Malhotra v. Ramniwas
-   Rawat (SC, 9 Dec); Accelarated Freeze Drying v. CIT (SC, 8 Dec, slump sale); IOCL v. Madan Ram (Calcutta HC,
-   11 Dec); Pr. CIT v. Teras Ispat (Delhi HC, 7 Dec). Also every item rated 6 to 7.5 in content/newsroom-log/2026-12-13-2132-catchup.md, starting with the MCA
-   G.S.R. 968(E) overseas-listing rules (already researched and verified, re-rated 7) and the Supreme Court items
-   rated 7-7.5 there (Kanhaiya Lal, Seclink/Dharavi tender, Dhanalakshmi Srinivasan Trust, Muhammed Ayoob v. BPCL,
-   Sucheta Dalal, IOCL v. Karnataka) and the High Court items rated 7 (Jiostar v. CCI, Karrvin Power v. RBI, DGFT v.
-   Alstom, Kit Cat v. Mars etc.). Publish those that reach 6 and pass every other gate
-   (official primary source, verified, compliance). Still drop anything pending, interim or reserved.
-: use `--catch-up` with both `node scripts/newsroom-add.mjs` and
-`node scripts/schedule.mjs`.
+(none from the original list; see Requests 6-9 below)
 
 ## Done
+
+- Request 5 (reconsider 6-7.5 items): done in the 22:27 run, limited by Request 8 to decisions of 1 Dec 2026 onwards. Published vedanta-rajasthan-exploration-costs-award-set-aside-20261210, vijaypur-election-disclosure-framed-charges-convictions-20261209, union-of-india-v-kanhaiya-lal-interest-on-refund-interest-20261204, nclt-consolidates-haldia-coke-group-cirps-asia-coke-v-aditya-coke-20261207, bpcl-kerala-section-106-lease-expiry-no-perpetual-tenancy-20261201, pmla-section-42-limitation-runs-from-dispatch-mansukh-shah-huf-20261203. Other items dropped (re-rated 5, before 1 Dec, no official copy, or already covered by Desk C); reasons in content/newsroom-log/2026-12-13-2227.md.
 
 - Request 1 (Twinstar, 2026 INSC 1214): published as supreme-court-debentures-are-not-payment-to-dissenting-creditors-and-v-20261116 (significance 7). Judgment read from the IBBI copy (api.sci.gov.in URL not located).
 - Request 2 (S.O. 6195(E)/6196(E)): published by another session as ifsc-commodity-trading-notified-financial-service-product-20261113.

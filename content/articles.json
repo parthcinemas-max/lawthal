@@ -11983,5 +11983,1014 @@
       ]
     },
     "publishAt": "2026-12-13T22:22:00+05:30"
+  },
+  {
+    "slug": "pmla-section-42-limitation-runs-from-dispatch-mansukh-shah-huf-20261203",
+    "title": "Supreme Court: PMLA appeal time runs from service of the Tribunal's order, not its pronouncement or upload",
+    "shortTitle": "PMLA appeals: clock at service",
+    "dek": "In Union of India v. Mansukh Shah HUF, the Court read 'communication' in Section 42 through the PMLA's own service rules, refused to borrow from electricity and insolvency cases, and held that an appeal is filed when presented.",
+    "eventDate": "2026-12-03",
+    "dateLabel": "Order",
+    "court": "Supreme Court of India",
+    "bench": "Justice Joymalya Bagchi and Justice V. Mohana",
+    "citation": "Union of India v. Mansukh Shah HUF etc., Civil Appeals arising out of SLP(C) Nos. 20385-20392/2024 with Diary No. 57739/2025 (signed order of 3 December 2026)",
+    "section": "supreme-court",
+    "audience": "india",
+    "format": "Deep dive",
+    "relatedSlug": "",
+    "sections": [
+      {
+        "heading": "The development",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "On 3 December 2026 a Supreme Court bench of Justice Joymalya Bagchi and Justice V. Mohana allowed, to a limited extent, the Union of India's appeals against Gujarat High Court orders that had refused to condone delay in eight appeals under Section 42 of the Prevention of Money-laundering Act, 2002 (PMLA).",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Court was considering appeals filed by the Union of India challenging the Gujarat High Court's decision dismissing its applications seeking condonation of delay in filing eight appeals",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "Accordingly, the top court allowed the appeals, set aside the impugned orders",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The appeals in the High Court challenged an Appellate Tribunal order of 3 September 2019 that set aside the Adjudicating Authority's confirmation of the attachment of the respondents' properties.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "set aside the Adjudicating Authority's decision confirming the attachment of properties belonging to the respondents.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The respondents argued that limitation commenced on the date of pronouncement, September 3, 2019, or, at the latest, when the order was uploaded",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court held that the 60-day period for appealing to the High Court runs from the date the Tribunal's order is communicated in a manner the rules prescribe, not from its pronouncement or its upload on the Tribunal's website.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the PMLA Appellate Tribunal's order is communicated in the manner prescribed under the relevant rules, and not from the date of its pronouncement or uploading",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On the facts, it fixed the start as 24 September 2019, the day the Tribunal dispatched its order by registered post.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "the limitation period commenced on September 24, 2019, when the Tribunal dispatched the order by registered post,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It set aside the High Court's orders and sent the matters back for a fresh decision on whether the Union had shown sufficient cause for its delay.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "whether sufficient cause has been made out to explain the delay in preferring the appeals.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The reasoning",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Section 42 starts the clock on the 'communication' of the Tribunal's decision, and the Court read that word together with the Tribunal's duty under Section 26(5) of the PMLA to send its orders to the parties and the modes of service in Rule 5 of the Prevention of Money-laundering (Appeal) Rules, 2005.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Thus, read with Section 26(5) and Rule 5, it is the transmission of the order by the Appellate Tribunal to the aggrieved party which sets the clock running.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "On that reading, communication is an act of transmission by the Tribunal, a view the Court drew from State of Punjab v. Khemi Ram.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Relying on State of Punjab v. Khemi Ram, it held that it is the transmission of the order by the Tribunal to the aggrieved party that sets the clock running.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Thus, read with Section 26(5) and Rule 5, it is the transmission of the order by the Appellate Tribunal to the aggrieved party which sets the clock running.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court also treated the choice of word as deliberate: as Shilpa Soman summarises the order in LiveLaw Biz, Section 42 adopts neither the date of the order nor the date a party learns of it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "Section 42 adopts neither the date of the order nor the date on which a party acquires knowledge of it.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "Rule 5 provides for delivery or tender, registered post with acknowledgement due, affixation and, only where none of these is possible, publication in a newspaper.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "and, only where none of these modes is possible, by publication in a newspaper.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "Publication in a widely circulated newspaper is permitted only when the other modes of service are not possible.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court held that time runs from whichever of the first three modes occurs first, and that e-mailing the uploaded order to the party or its advocate counts as delivery.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "whichever is earlier, and the earliest date shall be the starting point of limitation.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "However, forwarding the uploaded order through email to the party or their advocate would constitute service.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An order sent by registered post to the correct address is treated as served on the day of dispatch, whenever it actually arrives.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "it is deemed to have been communicated on the date of its dispatch, irrespective of when the party actually receives it.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "sentences": [
+              {
+                "text": "On the second issue, the High Court had treated the date of the condonation applications, filed a month after the appeals were presented, as the date of filing, relying on Rule 67(v) of the Gujarat High Court Rules, 1993, which LiveLaw's Debby Jain describes as providing for registration once a delay application is made.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "which provides for registration of an appeal when an application seeking condonation of delay is made, provided no other office objection survives.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The appeals were presented on the 104th day from dispatch and the 98th day from receipt, while the applications for condonation of delay were filed a month later.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Supreme Court held that an appeal is filed when it is presented and, following Sesh Nath Singh, that a court may condone delay without a formal application.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "An appeal is filed on the day it is presented,",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Relying on Sesh Nath Singh v. Baidyabati Sheoraphuli Co-operative Bank Ltd., the Court said there is no bar on a court condoning delay even without a formal application.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Counted from dispatch, the appeals presented on 6 January 2020 were within the 120-day outer limit, on the 104th day.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "The appeals were presented on the 104th day from dispatch and the 98th day from receipt, while the applications for condonation of delay were filed a month later.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the limitation period commenced on September 24, 2019, when the Tribunal dispatched the order by registered post,",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The lineage",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The oldest strand is Khemi Ram (1969), on which the Court relied for the proposition that an order is communicated when it is sent out.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Relying on State of Punjab v. Khemi Ram, it held that it is the transmission of the order by the Tribunal to the aggrieved party that sets the clock running.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The respondents relied on Chhattisgarh State Electricity Board v. Central Electricity Regulatory Commission and ONGC v. Gujarat Energy Transmission Corporation, two electricity-sector rulings, to argue for the date of pronouncement or upload.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "They relied on Chhattisgarh State Electricity Board v. Central Electricity Regulatory Commission and ONGC v. Gujarat Energy Transmission Corporation,",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The respondents argued that limitation commenced on the date of pronouncement, September 3, 2019, or, at the latest, when the order was uploaded",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court distinguished those cases because, as Aastha Kaushik reports in Verdictum, they rested on an Electricity Rules provision requiring prior notice of the pronouncement date in the cause list, which the 2005 Rules lack.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "which requires prior notification of the date of pronouncement in the cause list, and that the 2005 Rules contain no such provision.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Given this clear and unequivocal mode of service under the 2005 Rules, it would be incorrect to import the contextual interpretation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "It distinguished V. Nagarajan v. SKS Ispat and Power Ltd., an insolvency case, on the ground that Section 61(2) of the Insolvency and Bankruptcy Code (IBC) does not use the word 'communication' at all.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Court also distinguished the IBC, observing that Section 61(2) does not use the expression \"communication\" as the starting point for limitation.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Underneath all of this sits Vijay Madanlal Choudhary, whose description of the PMLA as sui generis gave the Court its premise that the Act's words must be read within its own scheme rather than borrowed from other statutes.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Referring to Vijay Madanlal Choudhary v. Union of India, the Court described the PMLA as a sui generis legislation.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The trade lens",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "What is at stake under Section 42 is often property: here the Tribunal set aside the confirmation of the attachment of the respondents' properties in September 2019, and the Union's challenge to that order is still at the threshold of limitation more than seven years later.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "set aside the Adjudicating Authority's decision confirming the attachment of properties belonging to the respondents.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "whether sufficient cause has been made out to explain the delay in preferring the appeals.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "The respondents argued that limitation commenced on the date of pronouncement, September 3, 2019, or, at the latest, when the order was uploaded",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "For an owner who wins before the Tribunal, the dispatch rule means the Union's appeal period can begin on a day the owner does not see, because dispatch happens inside the Tribunal's registry.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Thus, read with Section 26(5) and Rule 5, it is the transmission of the order by the Appellate Tribunal to the aggrieved party which sets the clock running.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The rule applies equally when the owner loses, so an owner's own appeal period also runs from dispatch rather than from the day the envelope arrives.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "it is deemed to have been communicated on the date of its dispatch, irrespective of when the party actually receives it.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Because the earliest mode governs and e-mail counts, a Tribunal that e-mails its orders can fix the start of the appeal period almost immediately, which shortens the time during which it remains uncertain whether its order will be challenged.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "whichever is earlier, and the earliest date shall be the starting point of limitation.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "However, forwarding the uploaded order through email to the party or their advocate would constitute service.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Buyers, lenders and other counterparties dealing with property whose attachment has been set aside gain, in principle, a record-based way to date the end of the appeal window, provided they can see the Tribunal's dispatch or e-mail record.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "However, forwarding the uploaded order through email to the party or their advocate would constitute service.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Second-order effects",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "Tribunal registries become keepers of decisive evidence, since a date in a dispatch register or an e-mail log can determine whether an appeal is heard at all.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "whichever is earlier, and the earliest date shall be the starting point of limitation.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Parties have a strong reason to keep their address of service and e-mail details current, because the Court tied deemed service to the correct address.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "However, forwarding the uploaded order through email to the party or their advocate would constitute service.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The ruling on Rule 67(v) reaches beyond PMLA appeals: under the Gujarat High Court Rules, an office practice of registering an appeal once a delay application is made cannot shift the date on which the appeal was filed.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "An appeal is filed on the day it is presented,",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "which provides for registration of an appeal when an application seeking condonation of delay is made, provided no other office objection survives.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Read with Sesh Nath Singh, the order also confirms that courts may condone delay without a formal application, a point of law relevant wherever, as in these appeals, the delay applications were filed after the appeals were presented.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Relying on Sesh Nath Singh v. Baidyabati Sheoraphuli Co-operative Bank Ltd., the Court said there is no bar on a court condoning delay even without a formal application.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "The appeals were presented on the 104th day from dispatch and the 98th day from receipt, while the applications for condonation of delay were filed a month later.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The unasked question",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The order makes time run from dispatch, but it does not say how a party is to learn the dispatch date, which sits in the Tribunal's records rather than on the copy the party receives.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "it is deemed to have been communicated on the date of its dispatch, irrespective of when the party actually receives it.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "LiveLaw's Debby Jain reports that a party disputing service must rebut the presumption of service in Section 27 of the General Clauses Act, 1897; the order does not separately address a dispute over the date on which an order was sent.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 1,
+                    "quote": "The party seeking to dispute such service would have to rebut the presumption of service under Section 27 of the General Clauses Act, 1897.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Notably, the Union succeeded in the appeal without succeeding on its own argument: it contended for the date of receipt, and the Court chose the earlier date of dispatch.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Union of India contended that limitation began when it received the Tribunal's order by registered post on September 30, 2019.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "the limitation period commenced on September 24, 2019, when the Tribunal dispatched the order by registered post,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The order leaves open whether the Union showed sufficient cause; that is for the High Court on remand, and the Supreme Court did not decide it.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "whether sufficient cause has been made out to explain the delay in preferring the appeals.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The counter-reading",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The respondents' reading had a real attraction, because pronouncement or upload gives a single public date that both sides can see, and the electricity cases had adopted that logic.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The respondents argued that limitation commenced on the date of pronouncement, September 3, 2019, or, at the latest, when the order was uploaded",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "which requires prior notification of the date of pronouncement in the cause list, and that the 2005 Rules contain no such provision.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Court did not adopt it because those cases rested on a cause-list notice rule absent from the PMLA framework, and because the 2005 Rules prescribe their own modes of service.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "which requires prior notification of the date of pronouncement in the cause list, and that the 2005 Rules contain no such provision.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Given this clear and unequivocal mode of service under the 2005 Rules, it would be incorrect to import the contextual interpretation",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The Union's reading, the date of receipt, tracks actual knowledge most closely, but the Court followed Khemi Ram in treating the Tribunal's transmission of the order as decisive, whenever it arrives.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "The Union of India contended that limitation began when it received the Tribunal's order by registered post on September 30, 2019.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Relying on State of Punjab v. Khemi Ram, it held that it is the transmission of the order by the Tribunal to the aggrieved party that sets the clock running.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "it is deemed to have been communicated on the date of its dispatch, irrespective of when the party actually receives it.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Between knowledge and formality, the Court chose a formal date tied to the Tribunal's own act, while confirming that condonation does not depend on a formal application.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Thus, read with Section 26(5) and Rule 5, it is the transmission of the order by the Appellate Tribunal to the aggrieved party which sets the clock running.",
+                    "note": ""
+                  },
+                  {
+                    "source": 3,
+                    "quote": "Relying on Sesh Nath Singh v. Baidyabati Sheoraphuli Co-operative Bank Ltd., the Court said there is no bar on a court condoning delay even without a formal application.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The global view",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "For a foreign investor whose Indian assets are attached, the order means the appeal clock turns on the Tribunal's records, not on what the investor knows.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "Thus, read with Section 26(5) and Rule 5, it is the transmission of the order by the Appellate Tribunal to the aggrieved party which sets the clock running.",
+                    "note": ""
+                  },
+                  {
+                    "source": 1,
+                    "quote": "it is deemed to have been communicated on the date of its dispatch, irrespective of when the party actually receives it.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Such a reader would ask how service by registered post works for a party abroad, a point the order does not address beyond tying deemed service to the correct address.",
+                "kind": "question",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "The e-mail route may matter most to overseas parties, since the Court accepted forwarding the order to the party or its advocate as delivery.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 2,
+                    "quote": "However, forwarding the uploaded order through email to the party or their advocate would constitute service.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "An overseas lawyer will also note the Court's insistence that the PMLA be read on its own terms rather than through rulings on regulatory statutes such as the Electricity Act.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 3,
+                    "quote": "Referring to Vijay Madanlal Choudhary v. Union of India, the Court described the PMLA as a sui generis legislation.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to watch",
+        "paragraphs": [
+          {
+            "sentences": [
+              {
+                "text": "The Gujarat High Court must now consider afresh whether sufficient cause was shown for the delay; the Supreme Court decided only how limitation is to be computed.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "whether sufficient cause has been made out to explain the delay in preferring the appeals.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "A separate petition taken up with these appeals, SLP(C) No. 30872/2025, remains pending: the Record of Proceedings notes only that service is incomplete and posts it on 25 January 2027.",
+                "kind": "fact",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "As per the office report service is incomplete.",
+                    "note": ""
+                  },
+                  {
+                    "source": 0,
+                    "quote": "Post the matter on 25.01.2027.",
+                    "note": ""
+                  }
+                ]
+              },
+              {
+                "text": "Registries of the Appellate Tribunal and the High Courts may have occasion to review how they record dispatch and e-mail service in light of the earliest-date rule.",
+                "kind": "analysis",
+                "evidence": [
+                  {
+                    "source": 0,
+                    "quote": "whichever is earlier, and the earliest date shall be the starting point of limitation.",
+                    "note": ""
+                  },
+                  {
+                    "source": 2,
+                    "quote": "However, forwarding the uploaded order through email to the party or their advocate would constitute service.",
+                    "note": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      {
+        "text": "Limitation for a PMLA appeal to the High Court runs from communication of the Tribunal's order in a mode under Rule 5, not from pronouncement or upload.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "the PMLA Appellate Tribunal's order is communicated in the manner prescribed under the relevant rules, and not from the date of its pronouncement or uploading",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "An order sent by registered post to the correct address is treated as served on the day of dispatch, and the earliest prescribed mode governs.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+            "note": ""
+          },
+          {
+            "source": 0,
+            "quote": "whichever is earlier, and the earliest date shall be the starting point of limitation.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "E-mailing the uploaded order to the party or its advocate counts as delivery.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "However, forwarding the uploaded order through email to the party or their advocate would constitute service.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "text": "An appeal is filed when presented; a later delay application does not move that date.",
+        "kind": "fact",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "An appeal is filed on the day it is presented,",
+            "note": ""
+          },
+          {
+            "source": 1,
+            "quote": "which provides for registration of an appeal when an application seeking condonation of delay is made, provided no other office objection survives.",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "forCorporates": {
+      "sentences": [
+        {
+          "text": "Businesses whose assets are attached may find that appeal periods turn on the Tribunal's dispatch and e-mail records rather than on when an order reaches them.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "an order sent by registered post to the correct address of the party concerned is deemed to be served on the date of its dispatch,",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "However, forwarding the uploaded order through email to the party or their advocate would constitute service.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Counterparties dealing with property released by the Tribunal have a firmer reference point for when the appeal window closes.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "whichever is earlier, and the earliest date shall be the starting point of limitation.",
+              "note": ""
+            },
+            {
+              "source": 1,
+              "quote": "the limitation period commenced on September 24, 2019, when the Tribunal dispatched the order by registered post,",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "The ruling does not decide whether any particular delay will be condoned; that remains a question of sufficient cause for the High Court.",
+          "kind": "fact",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "whether sufficient cause has been made out to explain the delay in preferring the appeals.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "forStudents": {
+      "sentences": [
+        {
+          "text": "Trace how the Court built the meaning of 'communication' from the text of Section 42, the duty in Section 26(5), the modes in Rule 5 and Khemi Ram.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 0,
+              "quote": "Thus, read with Section 26(5) and Rule 5, it is the transmission of the order by the Appellate Tribunal to the aggrieved party which sets the clock running.",
+              "note": ""
+            },
+            {
+              "source": 3,
+              "quote": "Relying on State of Punjab v. Khemi Ram, it held that it is the transmission of the order by the Tribunal to the aggrieved party that sets the clock running.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Compare the treatment of Chhattisgarh State Electricity Board and V. Nagarajan: the first turned on a cause-list notice rule, the second on a provision that does not use the word 'communication'.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "which requires prior notification of the date of pronouncement in the cause list, and that the 2005 Rules contain no such provision.",
+              "note": ""
+            },
+            {
+              "source": 2,
+              "quote": "The Court also distinguished the IBC, observing that Section 61(2) does not use the expression \"communication\" as the starting point for limitation.",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "text": "Note the two parts of the second holding: an appeal is filed on the day it is presented, and, following Sesh Nath Singh, delay may be condoned without a formal application.",
+          "kind": "analysis",
+          "evidence": [
+            {
+              "source": 3,
+              "quote": "Relying on Sesh Nath Singh v. Baidyabati Sheoraphuli Co-operative Bank Ltd., the Court said there is no bar on a court condoning delay even without a formal application.",
+              "note": ""
+            },
+            {
+              "source": 0,
+              "quote": "An appeal is filed on the day it is presented,",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "statutes": [
+      "Prevention of Money-laundering Act, 2002, Sections 26(5) and 42",
+      "Prevention of Money-laundering (Appeal) Rules, 2005, Rule 5",
+      "Limitation Act, 1963, Sections 5 and 29(2)",
+      "General Clauses Act, 1897, Section 27",
+      "Gujarat High Court Rules, 1993, Rule 67(v)"
+    ],
+    "tags": [
+      "PMLA",
+      "limitation",
+      "appeals",
+      "service of orders",
+      "Appellate Tribunal",
+      "condonation of delay",
+      "Supreme Court"
+    ],
+    "quiz": [
+      {
+        "q": "From which date did the Court hold that limitation ran in this case?",
+        "options": [
+          "3 September 2019, the date of pronouncement",
+          "20 September 2019, the date of upload",
+          "24 September 2019, the date of dispatch by registered post",
+          "30 September 2019, the date of receipt"
+        ],
+        "answer": 2,
+        "why": "The Court held that limitation began when the Tribunal dispatched the order by registered post on 24 September 2019.",
+        "evidence": [
+          {
+            "source": 1,
+            "quote": "the limitation period commenced on September 24, 2019, when the Tribunal dispatched the order by registered post,",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "Why did the Court decline to follow the Electricity Act cases?",
+        "options": [
+          "The Electricity Act has no appeal provision",
+          "Those cases rested on a rule requiring prior cause-list notice of pronouncement, which the 2005 Rules lack",
+          "They were overruled in V. Nagarajan",
+          "The PMLA has no time limit for appeals"
+        ],
+        "answer": 1,
+        "why": "The electricity cases rested on prior notification of the pronouncement date in the cause list, and the 2005 Rules contain no such provision.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "which requires prior notification of the date of pronouncement in the cause list, and that the 2005 Rules contain no such provision.",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "q": "What did the Court say about the date on which an appeal is filed?",
+        "options": [
+          "It is the date the delay application is filed",
+          "It is the date the appeal is registered",
+          "It is the date the appeal is presented",
+          "It is the date notice is issued"
+        ],
+        "answer": 2,
+        "why": "The Court held that an appeal is filed on the day it is presented.",
+        "evidence": [
+          {
+            "source": 0,
+            "quote": "An appeal is filed on the day it is presented,",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Union of India v. Mansukh Shah HUF etc., Civil Appeals arising out of SLP(C) Nos. 20385-20392/2024 with Diary No. 57739/2025, signed order and Record of Proceedings",
+        "url": "https://api.sci.gov.in/supremecourt/2024/27463/27463_2024_19_18_76893_Order_03-Dec-2026.pdf",
+        "publisher": "Supreme Court of India",
+        "byline": "",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "PMLA | Limitation For Appeal Under S.42 Starts From Communication Of Tribunal Order, Not Pronouncement : Supreme Court",
+        "url": "https://www.livelaw.in/top-stories/supreme-court-pmla-limitation-period-be-computed-from-date-of-presentation-of-appeal-not-date-when-delay-condonation-application-filed-561979",
+        "publisher": "LiveLaw",
+        "byline": "Debby Jain",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "PMLA Appeal Limitation Begins From Date Tribunal Order Is Served, Not Pronounced Or Uploaded: Supreme Court",
+        "url": "https://www.livelawbiz.com/pmla/supreme-court/supreme-court-pmla-appeal-limitation-begins-from-date-tribunal-order-served-not-pronounced-or-uploaded-561850",
+        "publisher": "LiveLaw Biz",
+        "byline": "Shilpa Soman",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "PMLA Appeal Limitation Starts From Communication Of Order, Not From Pronouncement: Supreme Court",
+        "url": "https://www.verdictum.in/supreme-court/pmla-appeal-limitation-runs-communication-pronouncement-or-website-upload-1627452",
+        "publisher": "Verdictum",
+        "byline": "Aastha Kaushik",
+        "date": "2026-12-10"
+      }
+    ],
+    "significance": 6,
+    "published": "2026-12-13",
+    "kind": "analysis",
+    "image": {
+      "id": "611879443",
+      "alt": "A kraft envelope with a red wax seal",
+      "focus": "50% 50%"
+    },
+    "status": "published",
+    "catchUp": true,
+    "review": {
+      "editor": "Automated standards check (AI, Claude session)",
+      "at": "2026-12-13T16:57:10.340Z",
+      "flagsAcknowledged": [
+        "pending-matter"
+      ]
+    },
+    "publishAt": "2026-12-13T22:27:00+05:30"
   }
 ]
