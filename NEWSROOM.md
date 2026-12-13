@@ -14,12 +14,15 @@ before starting, and `README.md` sections "The Lawthal lens" and "Evidence and b
 
 2. **Screen.** For each section in `site.config.json` (Gujarat, Supreme Court, High Courts, GIFT City & IFSC,
    SEZs; take them in a different order each day), read the listing pages in `sourcePages` and search the
-   web for **decided or issued** developments since the section's latest piece (at most 7 days back):
+   web for **decided or issued** developments since the section's latest piece (at most 7 days back; in a
+   catch-up run, at most 45 days back):
    final judgments and orders, enacted Acts and rules, issued notifications and circulars. Never pending,
    interim or reserved matters, drafts or consultation papers. Keep only what plausibly rates at least
    `schedule.minSignificance` (8) out of 10 for legal significance and practical impact.
 
-3. **Research.** For each of up to `schedule.postsPerDay` (3) candidates, most significant first, read the
+3. **Research.** For every candidate that clears the bar (there is no daily cap: research and writing cost
+   nothing extra on the Claude plan, so cover everything significant; `schedule.postsPerDay`, 12, spreads them
+   one every 2 hours), most significant first, read the
    primary document itself (court website, Indian Kanoon, e-Gazette, IFSCA, RBI, SEBI, Department of
    Commerce), the provisions it turns on, the earlier law it follows or changes, the commercial context, and
    reputable commentary. Write a dossier to `content/dossiers/<date>-<section>-session.md`: numbered facts,
@@ -40,7 +43,8 @@ before starting, and `README.md` sections "The Lawthal lens" and "Evidence and b
 
 6. **Gate and schedule.** Put the checked pieces in a JSON array and run
    `node scripts/newsroom-add.mjs <pieces.json> <dossier.md>`. Only pieces that pass every gate are saved.
-   Then run `node scripts/schedule.mjs` and `node scripts/validate.mjs`.
+   Then run `node scripts/schedule.mjs` and `node scripts/validate.mjs`. In a catch-up run, add `--catch-up`
+   to both newsroom-add and schedule, so the backlog goes live at once instead of over several days.
 
 7. **Publish.** Commit `content/` with the message `Newsroom (Claude session): <n> new pieces` and push to
    `main`. The site rebuilds within 15 minutes.
@@ -50,5 +54,6 @@ commit nothing.
 
 ## Grievances
 
-Grievances are acknowledged and decided by `scripts/grievance.mjs` on GitHub Actions, not in this session.
+Grievances are handled by `scripts/grievance.mjs` (GitHub Actions) and the "Lawthal grievance analyst"
+scheduled task, not in this session.
 If a piece has `takedown` set, never republish or rewrite it in this session.

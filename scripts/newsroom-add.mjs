@@ -1,7 +1,7 @@
 // Adds pieces researched and written in a Claude session (see NEWSROOM.md) to content/articles.json,
 // after the same gates the API pipeline applies. Nothing reaches the site without passing all of them.
 //
-//   node scripts/newsroom-add.mjs <pieces.json> <dossier.md> [--dry-run]
+//   node scripts/newsroom-add.mjs <pieces.json> <dossier.md> [--catch-up] [--dry-run]
 //
 // pieces.json: an array of article objects in the content/articles.json schema (without status, review
 // or publishAt), each with "significance" (1-10, as re-rated by the fact-checker), "verified": true and
@@ -13,6 +13,7 @@ import { CONFIG, ROOT, loadArticles, saveArticles, validateArticle, articleWords
 
 const [file, dossierFile] = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const DRY = process.argv.includes("--dry-run");
+const CATCH_UP = process.argv.includes("--catch-up");   // publish at once (schedule.mjs --catch-up)
 if (!file || !dossierFile) { console.error("usage: node scripts/newsroom-add.mjs <pieces.json> <dossier.md> [--dry-run]"); process.exit(1); }
 const pieces = JSON.parse(fs.readFileSync(file, "utf8"));
 const dossier = fs.readFileSync(dossierFile, "utf8");
@@ -43,6 +44,7 @@ for (const p of pieces) {
   const pic = LIBRARY.find((i) => String(i.id) === String(imageId));
   if (pic) rec.image = { id: pic.id, alt: pic.alt, focus: pic.focus || "50% 50%" };
   rec.status = "approved";
+  if (CATCH_UP) rec.catchUp = true;
   rec.review = { editor: "Automated standards check (AI, Claude session)", at: new Date().toISOString(), flagsAcknowledged: [] };
   const flags = complianceFlags(rec);
   rec.review.flagsAcknowledged = flags.map((f) => f.id);

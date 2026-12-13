@@ -45,12 +45,12 @@
   ],
   "schedule": {
     "timezone": "Asia/Kolkata",
-    "postsPerDay": 3,
+    "postsPerDay": 12,
     "nightStart": "22:00",
     "nightEnd": "06:00",
     "nightAudience": "global",
     "researchRunsPerDay": 1,
-    "maxQueueAgeHours": 24,
+    "maxQueueAgeHours": 72,
     "sectionTargets": {
       "gujarat": 1,
       "supreme-court": 1,
@@ -58,7 +58,7 @@
       "gift-city": 1,
       "sez": 1
     },
-    "note": "At most 3 analysis pieces a day (parts of a series count separately). Sections take turns, starting from a different one each day, so every section is covered across the week. Empty slots are never padded.",
+    "note": "Up to 12 analysis pieces a day (one slot every 2 hours). Research and writing run in a Claude session on the publisher's plan (NEWSROOM.md), so volume is limited only by quality: empty slots are never padded.",
     "maxAnalysisPerRun": 1,
     "minSignificance": 8,
     "analysisSectionsPerDay": 1
