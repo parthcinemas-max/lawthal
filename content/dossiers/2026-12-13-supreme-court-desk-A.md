@@ -696,3 +696,648 @@ Counter-reading: the State's reading (18) — "and the like" after steel drums a
 Global view: questions a foreign reader would ask: whether Indian courts classify by heading and function, how sub-national entry levies on durable equipment are treated; no comparator in dossier.
 
 What to watch: no further directions issued; pending applications disposed of (para 31, not quoted). Connected appeals (SLP 27735 of 2018, Diary 21438 of 2020) decided together (fact 1 header).
+
+
+# DOSSIER: gururamdas
+
+# DOSSIER: gururamdas
+
+# Dossier: M/s Guru Ramdas Constructions v. Govt. of NCT of Delhi & Ors., 2026 INSC 1346 (Supreme Court, 11 December 2026)
+
+Sources
+- [J] Judgment, Supreme Court of India (official copy), https://api.sci.gov.in/supremecourt/2026/64369/64369_2026_2_1502_77172_Judgement_11-Dec-2026.pdf — no byline — 2026-12-11. Retrieved with curl (50 pages, digitally signed by Shipra Narang, 11.12.2026); whole text read via pdftotext. Civil Appeal Nos. ___ of 2026 (arising out of SLP(C) Nos. 39223-39226 of 2026). Bench: Vikram Nath and Aparesh Kumar Singh JJ; judgment by Vikram Nath J. Marked REPORTABLE. Cross-checked against the Verdictum-hosted copy (https://www.verdictum.in/pdf_upload/2026/12/12/guru-ramdas-v-delhi-1789310.pdf): text identical after removal of the watermark and page footers (similarity 0.999); not listed as a source.
+- [V] Verdictum, report on the judgment, https://www.verdictum.in/supreme-court/ms-guru-ramdas-constructions-v-government-of-nct-of-delhi-and-others-2026-insc-1346-1627607 — byline: Muhib Makhdoomi — 2026-12-12. Retrieved with curl; body text read.
+- [T] LawTrend, "Stay of Blacklisting Order Does Not Erase Fact of Blacklisting; Bidder Cannot Suppress Such Information: Supreme Court", https://lawtrend.in/supreme-court-stay-of-blacklisting-does-not-erase-fact-tender-undertaking/ — byline: Law Trend — 2026-12-11. Retrieved with curl; body text read.
+- [D] Deccan Herald, "Lowest bid cannot override tender conditions: SC sets aside Ghazipur project award", https://www.deccanherald.com/india/lowest-bid-cannot-override-tender-conditions-sc-sets-aside-ghazipur-project-award-4251023 — byline: Ashish Tripathi — 2026-12-11. Retrieved with curl; article body read. CAUTION: this report names the blacklisting authority as the "Municipal Corporation of Greater Mumbai (MCGM)" and describes a "Rs 69 crore" project; the judgment says the Municipal Corporation of Gurugram (MCG) and refers to about 69 lakh MT of waste. Neither statement is used.
+- [L] LiveLaw, "Interim Protection Against Blacklisting Does Not Dispense With Bidder's Obligation Of Disclosure In Tender: Delhi High Court", https://www.livelaw.in/high-court/delhi-high-court/interim-protection-against-blacklisting-does-not-dispense-with-bidders-obligation-of-disclosure-in-tender-delhi-high-court-534877 — byline: LIVELAW NEWS NETWORK — 2026-05-20. Retrieved with curl; body text read. An earlier, separate Delhi High Court decision (Velocis Systems); it is NOT cited in the Supreme Court judgment and is used only as a parallel, attributed to LiveLaw.
+
+Statutory provision: Constitution of India, Article 136 (the judgment's stated jurisdiction). The tender clauses (RFP Clauses 2.2, 2.3(8), 2.4, 3.4(iii), 4.3, 6, 7.3) are quoted in the judgment itself; the RFP was not separately available.
+
+Status: FINAL. The appeals against the Delhi High Court's orders of 23 September 2026 and 12 October 2026 were allowed and decided; the Court also directed that the writ petitions before the High Court (W.P.(C) Nos. 14007/2026 and 14873/2026) stand disposed of (para 74). Nothing remains before the Delhi High Court in these writ petitions. The Punjab and Haryana High Court petition (CWP No. 11500/2026) is mentioned only as history; the judgment records only that the blacklisting was stayed there and later withdrawn by MCG; nothing is said on it.
+
+## Facts
+
+### The case and the outcome
+1. Neutral citation, reportable, court.
+   "2026 INSC 1346 REPORTABLE IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION"
+   [J] Supreme Court, no byline, 2026-12-11
+2. Cause title and case numbers (LawTrend).
+   "Case Title: M/s Guru Ramdas Constructions v. Govt. of NCT of Delhi & Ors."
+   [T] LawTrend, Law Trend, 2026-12-11
+3. Case numbers.
+   "Case No.: Civil Appeal Nos. ___ of 2026 (arising out of SLP(C) Nos. 39223-39226 of 2026)"
+   [T] LawTrend, Law Trend, 2026-12-11
+4. Bench.
+   "A Bench comprising Justice Vikram Nath and Justice Aparesh Kumar Singh observed:"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+5. Neutral citation and cause title (Verdictum).
+   "Cause Title: M/s Guru Ramdas Constructions v. Government of NCT of Delhi and Others (Neutral Citation: 2026 INSC 1346)"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+6. The appeals arise out of orders of the Delhi High Court.
+   "The present appeals arise out of following orders passed by the High Court of Delhi at New Delhi"
+   [J] Supreme Court, no byline, 2026-12-11
+7. The first impugned order (23 September 2026).
+   "the High Court issued notice and directed that the financial bid of Respondent No. 4 be considered at the time of opening of the financial bids"
+   [J] Supreme Court, no byline, 2026-12-11
+8. Outcome.
+   "the appeals are allowed. The impugned orders passed by the High Court are set aside."
+   [J] Supreme Court, no byline, 2026-12-11
+9. Letter of Award set aside.
+   "Consequently, the Letter of Award issued in favour of Respondent Nos. 4 and 5 is also set aside."
+   [J] Supreme Court, no byline, 2026-12-11
+10. Writ petitions before the High Court disposed of (para 74).
+   "nothing further survives for consideration in the writ proceedings pending before the High Court. The said proceedings shall accordingly stand disposed of."
+   [J] Supreme Court, no byline, 2026-12-11
+11. Verdictum on the disposal.
+   "The connected writ proceedings before the Delhi High Court and all pending applications were disposed of."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+12. Date judgment was reserved (heard and reserved 4 December 2026; pronounced 11 December 2026).
+   "this Court reserved judgment in the present appeals on 4th December, 2026"
+   [J] Supreme Court, no byline, 2026-12-11
+13. Opening words of the judgment.
+   "A court of law cannot be made a forum for sustaining a falsehood, much less by a party seeking its protection."
+   [J] Supreme Court, no byline, 2026-12-11
+
+### The tender and the facts
+14. The tender's subject.
+   "for reclamation of land through disposal of waste by bio-remediation and bio-mining at the Ghazipur Dumpsite, Delhi."
+   [J] Supreme Court, no byline, 2026-12-11
+15. Scale of the project.
+   "the bio-remediation and bio-mining of approximately 69 lakh MT of legacy waste at the Ghazipur Dumpsite"
+   [J] Supreme Court, no byline, 2026-12-11
+16. Gurugram blacklisting and termination.
+   "Respondent No. 4 had been blacklisted and terminated by the Municipal Corporation of Gurugram"
+   [J] Supreme Court, no byline, 2026-12-11
+17. Stay by the Punjab and Haryana High Court.
+   "Vide an interim order dated 17th April, 2026, the High Court stayed the blacklisting."
+   [J] Supreme Court, no byline, 2026-12-11
+18. Stay did not cover termination (LawTrend).
+   "On 17th April, 2026, the Punjab and Haryana High Court stayed the blacklisting, but it did not stay the termination."
+   [T] LawTrend, Law Trend, 2026-12-11
+19. Withdrawal by MCG.
+   "Subsequently, on 25th August, 2026, MCG withdrew the blacklisting order."
+   [J] Supreme Court, no byline, 2026-12-11
+20. MCD's two grounds of disqualification (Verdictum).
+   "The MCD declared the consortium technically disqualified on the grounds that its lead member stood blacklisted when the bids were opened"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+21. Second MCD ground.
+   "The bidder had not submitted details of any ongoing work, as required under the RFP."
+   [J] Supreme Court, no byline, 2026-12-11
+22. Neither the consortium partner nor the competitors were made parties.
+   "Respondent No. 4 had not impleaded Respondent No. 5, its own consortium partner, or any of the competing bidders, including the appellant."
+   [J] Supreme Court, no byline, 2026-12-11
+23. Financial bids.
+   "The consortium comprising Respondent Nos. 4 and 5 quoted ₹361/- per MT, whereas the appellant quoted ₹404/- per MT."
+   [J] Supreme Court, no byline, 2026-12-11
+24. Difference in total bid value (respondents' submission).
+   "The difference in the total bid value was approximately ₹29,67,00,000."
+   [J] Supreme Court, no byline, 2026-12-11
+25. LawTrend on the ₹29.67 crore argument.
+   "excluding the lowest bid would cost the public exchequer about ₹29.67 crore more."
+   [T] LawTrend, Law Trend, 2026-12-11
+26. Letter of Acceptance.
+   "Respondent Nos. 2 and 3 issued a Letter of Acceptance in favour of the consortium comprising Respondent Nos. 4 and 5"
+   [J] Supreme Court, no byline, 2026-12-11
+27. Award subject to outcome of writ petitions.
+   "The Letter of Award itself expressly made the award subject to the outcome of the pending writ petitions."
+   [J] Supreme Court, no byline, 2026-12-11
+28. Performance guarantee and mobilisation (respondents' submission).
+   "The consortium had furnished a performance guarantee of approximately ₹12.45 crore and had mobilised for execution of the work."
+   [J] Supreme Court, no byline, 2026-12-11
+29. MCD/Government's position (Solicitor General).
+   "the Government’s foremost priority was to ensure that the work commenced at the earliest"
+   [J] Supreme Court, no byline, 2026-12-11
+30. Verdictum on MCD's position.
+   "The MCD emphasised the environmental urgency of commencing the Ghazipur remediation project without further delay."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+31. Appellant's offer to match.
+   "The appellant also submitted that it is willing to match the bid made by the consortium"
+   [J] Supreme Court, no byline, 2026-12-11
+
+### Holding 1: the undertaking (Clauses 2.2 and 2.3(8))
+32. Scope of the undertaking: three-year look-back.
+   "The requirement was not confined to the bidder's subsisting status on the date of submission of the bid."
+   [J] Supreme Court, no byline, 2026-12-11
+33. Coverage includes foreign governments and funding agencies (Clause 2.3(8)).
+   "Government of any sovereign countries/ Private agencies and Funding agencies in the last 3years."
+   [J] Supreme Court, no byline, 2026-12-11
+34. Termination was not stayed.
+   "Significantly, however, the order of termination was not stayed."
+   [J] Supreme Court, no byline, 2026-12-11
+35. A stay does not erase the fact of blacklisting.
+   "The fact that the order of blacklisting had been stayed did not erase the fact that Respondent No. 4 had, in fact, been declared blacklisted."
+   [J] Supreme Court, no byline, 2026-12-11
+36. Para 15: stay and setting aside distinct.
+   "A stay of the order and the setting aside of the order are distinct in their legal effect."
+   [J] Supreme Court, no byline, 2026-12-11
+37. Later withdrawal cannot cure.
+   "An event occurring subsequently cannot retrospectively render an incorrect declaration true."
+   [J] Supreme Court, no byline, 2026-12-11
+38. Disclosure came only on being asked.
+   "The disclosure was thus made only after the tendering authority specifically called upon it to explain the position."
+   [J] Supreme Court, no byline, 2026-12-11
+39. Characterisation.
+   "This was not a mere omission or an imprecise statement."
+   [J] Supreme Court, no byline, 2026-12-11
+40. Every consortium member must give the undertaking.
+   "Clauses 2.2 and 2.3(8) of the RFP expressly required every member of a consortium to furnish the undertaking independently."
+   [J] Supreme Court, no byline, 2026-12-11
+41. Late undertaking = modifying the bid (Clause 4.3).
+   "Permitting its subsequent submission to cure the omission would amount to allowing the consortium to supplement its bid after the submission deadline"
+   [J] Supreme Court, no byline, 2026-12-11
+42. Clause 3.4(iii) (EMD forfeiture for misrepresentation).
+   "Clause 3.4(iii) provides for forfeiture of the bid security in cases of material misrepresentation, whether made knowingly or otherwise"
+   [J] Supreme Court, no byline, 2026-12-11
+43. Clause 6.
+   "Clause 6 treats the suppression of material facts as a fraudulent practice warranting rejection of the bid."
+   [J] Supreme Court, no byline, 2026-12-11
+
+### Holding 2: technical capacity (Clause 2.4)
+44. "AND" makes requirements cumulative.
+   "The use of the word “AND” makes the two requirements cumulative."
+   [J] Supreme Court, no byline, 2026-12-11
+45. Surplusage reasoning.
+   "If completed work alone were sufficient to meet both requirements, sub-clause (b) would add little, if anything"
+   [J] Supreme Court, no byline, 2026-12-11
+46. Holding on ongoing work order.
+   "also to hold a work order for at least one project of the prescribed capacity which was ongoing."
+   [J] Supreme Court, no byline, 2026-12-11
+47. The High Court's prima facie view to the contrary.
+   "It observed that the clause did not expressly require the work order to relate to an ongoing project"
+   [J] Supreme Court, no byline, 2026-12-11
+48. The 9 August addendum the High Court referred to related to a 2024 tender (MCD's counter affidavit, as recorded).
+   "the addendum referred to by the High Court was dated 9th August, 2024, and pertained to a separate tender issued in that year."
+   [J] Supreme Court, no byline, 2026-12-11
+
+### Holding 3: the High Court's orders
+49. Caution in tender cases at the preliminary stage.
+   "The exercise of interim jurisdiction in matters concerning public tenders calls for particular caution."
+   [J] Supreme Court, no byline, 2026-12-11
+50. Afcons (2016) 16 SCC 818, para 18, as quoted.
+   "it would be more appropriate for the constitutional courts to insist on all eligible bidders being made parties to the proceedings filed by an unsuccessful or ineligible bidder."
+   [J] Supreme Court, no byline, 2026-12-11
+51. Afcons para 18 also: eligible bidder may raise additional reasons.
+   "an eligible bidder could bring to the notice of the owner or employer of the project that the ineligible bidder was ineligible for additional reasons"
+   [J] Supreme Court, no byline, 2026-12-11
+52. Prakash Asphaltings 2025 INSC 1108 reiterated Afcons.
+   "The aforesaid principle was reiterated by this Court in Prakash Asphaltings and Toll Highways (India) Limited v. Mandeepa Enterprises"
+   [J] Supreme Court, no byline, 2026-12-11
+53. The principle (para 44).
+   "a bidder challenging its exclusion cannot be permitted to obtain relief that affects the position of competing eligible bidders without affording them an opportunity of hearing."
+   [J] Supreme Court, no byline, 2026-12-11
+54. Hearing must precede the direction.
+   "The opportunity of hearing ought to have been afforded before the direction was issued."
+   [J] Supreme Court, no byline, 2026-12-11
+55. Preliminary relief should not grant the final relief (Deoraj (2004) 4 SCC 697).
+   "Interim relief should not ordinarily have the effect of granting the substantive relief sought in the proceedings."
+   [J] Supreme Court, no byline, 2026-12-11
+56. Deoraj, as quoted: rare and exceptional cases.
+   "Of course, such would be rare and exceptional cases."
+   [J] Supreme Court, no byline, 2026-12-11
+57. "Subject to outcome" clause does not cure.
+   "Such a condition could not eliminate the consequences that might follow if the consortium were ultimately found ineligible after substantial execution of the work."
+   [J] Supreme Court, no byline, 2026-12-11
+58. Price follows eligibility.
+   "The comparison of financial bids necessarily follows the determination of technical eligibility."
+   [J] Supreme Court, no byline, 2026-12-11
+59. Lower quote cannot cure ineligibility.
+   "A bidder who has not satisfied the prescribed eligibility conditions cannot claim the benefit of its lower quotation to overcome that deficiency."
+   [J] Supreme Court, no byline, 2026-12-11
+
+### Holding 4: judicial restraint (Article 136)
+60. Courts do not sit in appeal over tendering authorities.
+   "Courts do not sit in appeal over the decisions of the tendering authority"
+   [J] Supreme Court, no byline, 2026-12-11
+61. Steag Energy Services (2026 SCC OnLine SC 478), as quoted.
+   "constitutional courts do not exercise, should not exercise ex-ante jurisdiction to pre-empt executive actions."
+   [J] Supreme Court, no byline, 2026-12-11
+62. N.G. Projects (2022) 6 SCC 127, para 23, as quoted.
+   "relegate the parties to seek damages for the wrongful exclusion rather than to injunct the execution of the contract."
+   [J] Supreme Court, no byline, 2026-12-11
+63. Para 58.
+   "The principle of judicial restraint in tender matters cannot be invoked selectively."
+   [J] Supreme Court, no byline, 2026-12-11
+64. Para 58 continued.
+   "they do not permit a Court to displace such a decision without examining whether a recognised ground for interference is made out."
+   [J] Supreme Court, no byline, 2026-12-11
+65. Para 60: compliance with express conditions, not technical assessment.
+   "These were not matters involving competing technical assessments or the exercise of commercial discretion by the MCD."
+   [J] Supreme Court, no byline, 2026-12-11
+
+### Directions
+66. Undertaking in three days.
+   "the appellant shall be required to furnish an undertaking within three days from today to the MCD"
+   [J] Supreme Court, no byline, 2026-12-11
+67. Match rate.
+   "The appellant shall match the rate quoted by the consortium comprising Respondent Nos. 4 and 5 in its financial bid."
+   [J] Supreme Court, no byline, 2026-12-11
+68. Mobilisation in fifteen days (Court gave 15 instead of SG's 10, the RFP addendum allowing 20).
+   "a period of ten days would be insufficient for full mobilisation."
+   [J] Supreme Court, no byline, 2026-12-11
+69. Fifteen days.
+   "within fifteen days from the date of issuance of the work order"
+   [J] Supreme Court, no byline, 2026-12-11
+70. No extension.
+   "The appellant shall not seek any extension of the stipulated period for completion of the work."
+   [J] Supreme Court, no byline, 2026-12-11
+71. Completion period.
+   "Total Project completion period – 16 months from date of signing of agreement including mobilisation period."
+   [J] Supreme Court, no byline, 2026-12-11
+72. MCD to issue LoA on receipt.
+   "Upon receipt of the undertaking, the MCD shall issue the Letter of Award in favour of the appellant"
+   [J] Supreme Court, no byline, 2026-12-11
+
+### Reports and parallel
+73. Verdictum framing of the headline holding.
+   "courts must hear competing eligible bidders before granting relief to a disqualified bidder where the direction could affect their position in the tender process."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+74. Verdictum: affected bidders are necessary participants.
+   "eligible bidders whose relative positions may be altered are necessary participants in such proceedings."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+75. Verdictum on the same restraint applying both ways.
+   "the same restraint also governed a request asking a court to direct the tendering authority to act contrary to its completed technical evaluation."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+76. Deccan Herald framing.
+   "a bidder’s lowest financial quote cannot compensate for failure to meet mandatory eligibility conditions or concealment of material facts."
+   [D] Deccan Herald, Ashish Tripathi, 2026-12-11
+77. Deccan Herald: uniform enforcement.
+   "held that tender requirements must be enforced uniformly and that a bidder cannot use a subsequent development to justify a declaration"
+   [D] Deccan Herald, Ashish Tripathi, 2026-12-11
+78. LawTrend: disclosure only after MCD asked.
+   "The Court said the firm disclosed the orders only after MCD sought an explanation"
+   [T] LawTrend, Law Trend, 2026-12-11
+79. Parallel: Delhi High Court in Velocis Systems (May 2026), per LiveLaw.
+   "interim protection granted against a blacklisting order does not dispense with a bidder's obligation to make complete and candid disclosure about pending action in a tender process."
+   [L] LiveLaw, LIVELAW NEWS NETWORK, 2026-05-20
+80. Velocis: Division Bench; writ petition dismissed.
+   "while dismissing a writ petition filed by M/s Velocis Systems Pvt. Ltd. challenging its technical disqualification"
+   [L] LiveLaw, LIVELAW NEWS NETWORK, 2026-05-20
+81. Velocis: the stay preceded the bid there too.
+   "the operation of the blacklisting order had been stayed by the Delhi High Court on December 29, 2025."
+   [L] LiveLaw, LIVELAW NEWS NETWORK, 2026-05-20
+82. Velocis: ambiguity in a material declaration.
+   "Any ambiguity in a material declaration going to eligibility cannot be treated as a mere technical irregularity"
+   [L] LiveLaw, LIVELAW NEWS NETWORK, 2026-05-20
+
+83. The appellant's separate writ petition sought disqualification on additional grounds.
+   "to declare the consortium disqualified on grounds additional to those recorded in the communication dated 17th September, 2026"
+   [J] Supreme Court, no byline, 2026-12-11
+84. The matching-rate award came from the Solicitor General's proposal.
+   "The learned Solicitor General submitted that the appellant may be permitted to undertake the work, subject to furnishing an undertaking"
+   [J] Supreme Court, no byline, 2026-12-11
+85. The consortium's case on the stay (respondents' submission).
+   "no operative order of blacklisting remained in force when the undertaking was furnished."
+   [J] Supreme Court, no byline, 2026-12-11
+
+86. Verdictum on the outcome.
+   "The Supreme Court allowed the appeals and set aside the Delhi High Court’s interim orders"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+87. Verdictum on the scope of the undertaking.
+   "the undertaking required disclosure of any blacklisting, debarment or contract termination during the preceding three years."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+88. Verdictum on Deoraj.
+   "Referring to Deoraj v. State of Maharashtra (2004), the Court reiterated that interim relief effectively granting final relief may be issued only in rare and compelling circumstances."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+89. Verdictum on Afcons and Prakash Asphaltings.
+   "Referring to Afcons Infrastructure Ltd. v. Nagpur Metro Rail Corporation Ltd. (2016) and Prakash Asphaltings and Toll Highways (India) Ltd. v. Mandeepa Enterprises (2025)"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+90. Verdictum on the restraint cases.
+   "Michigan Rubber (India) Ltd. v. State of Karnataka (2012) and Steag Energy Services (India) Pvt. Ltd. v. GSPC Pipavav Power Co. Ltd. (2026)."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+91. LawTrend: tender issued by MCD.
+   "the Municipal Corporation of Delhi (MCD) issued a tender to reclaim land at the Ghazipur dumpsite through bio-remediation and bio-mining."
+   [T] LawTrend, Law Trend, 2026-12-11
+92. LawTrend: Clause 2.4(i)(b) requires an ongoing work order.
+   "It also held that the words “having work order” in Clause 2.4(i)(b) required a work order for an ongoing project, and the consortium had not produced one."
+   [T] LawTrend, Law Trend, 2026-12-11
+93. LawTrend: second member's undertaking.
+   "the second consortium member, which held a 49% share, had not filed its own undertaking with the bid."
+   [T] LawTrend, Law Trend, 2026-12-11
+94. LawTrend: Clause 4.3.
+   "because Clause 4.3 of the RFP barred any modification of a bid after that date."
+   [T] LawTrend, Law Trend, 2026-12-11
+95. LawTrend: prices and Letter of Award.
+   "The consortium quoted ₹361 per MT, below the appellant’s ₹404 per MT, and MCD later issued a Letter of Award to it."
+   [T] LawTrend, Law Trend, 2026-12-11
+96. Deccan Herald: bench and uniform enforcement.
+   "A bench of Justices Vikram Nath and Aparesh Kumar Singh held that tender requirements must be enforced uniformly"
+   [D] Deccan Herald, Ashish Tripathi, 2026-12-11
+97. Deccan Herald: directions.
+   "Guru Ramdas must furnish an undertaking within three days, mobilise resources within 15 days of the work order and complete the project within 16 months"
+   [D] Deccan Herald, Ashish Tripathi, 2026-12-11
+98. Deccan Herald: High Court faulted.
+   "It also faulted the Delhi High Court for directing consideration of the consortium’s financial bid without first determining its technical eligibility and hearing competing bidders affected by the decision."
+   [D] Deccan Herald, Ashish Tripathi, 2026-12-11
+99. Deccan Herald: award to appellant at matched rate.
+   "the Supreme Court directed the MCD to award the project to M/s Guru Ramdas Constructions, subject to its matching the consortium’s rate of Rs 361 per metric tonne."
+   [D] Deccan Herald, Ashish Tripathi, 2026-12-11
+100. Deccan Herald: price follows eligibility.
+   "Financial bids, it said, can be compared only after technical eligibility is established."
+   [D] Deccan Herald, Ashish Tripathi, 2026-12-11
+101. Deccan Herald: no extension.
+   "adhering to quarterly milestones without seeking an extension, the court ordered."
+   [D] Deccan Herald, Ashish Tripathi, 2026-12-11
+102. Verdictum: MCD's first ground, shortened.
+   "its lead member stood blacklisted when the bids were opened"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-12
+
+## Analytical points
+
+### The development
+- Final decision on appeals from two Delhi HC orders made at notice stage; SC itself decided eligibility, set aside LoA, directed award to appellant at matched rate, disposed of the HC writs (6-11, 66-72).
+
+### The reasoning
+- Three layers: (a) undertaking false: look-back, stay ≠ setting aside, termination never stayed, withdrawal later cannot cure (32-39); (b) partner's missing undertaking cannot be supplied late (40-41); (c) Clause 2.4(i)(b) requires ongoing work order (44-46). Then the HC's order: unheard competitors, preliminary relief = final relief (49-57); price follows eligibility (58-59); restraint symmetric (63-65).
+
+### The lineage
+- Afcons (2016) para 18; Prakash Asphaltings (2025); Deoraj (2004); Steag (2026), N.G. Projects (2022), Michigan Rubber (2012) (50-56, 60-62). Delhi HC Velocis (May 2026) reached a similar disclosure view (79-82; not cited by the SC).
+
+### The trade lens
+- ₹43/MT gap, ₹29.67 crore; neutralised by match undertaking (23-25, 31, 67). Consortium's ₹12.45 crore guarantee and mobilisation; award "subject to outcome" offers no protection (27-28, 57).
+
+### Second-order effects
+- Disclosure forms: three-year look-back reads as history, not current status (32-36). Consortium documents: each member (40-41). Litigation: challengers must implead competitors; competitors may raise additional grounds (Afcons para 18) (22, 50-51, 53).
+
+### The unasked question
+- The SC upheld exclusion on grounds (undertaking; partner's undertaking) different from MCD's first ground (blacklisted at opening) (20, 32-41). The judgment records no direction on EMD forfeiture/performance guarantee/Clause 6 consequences (42-43, 28). Matching-rate award came from SG's proposal and appellant's consent (29, 31, 67), not a stated rule.
+
+### The counter-reading
+- Respondents: stay meant no operative blacklisting; HC's literal reading of 2.4(i)(b); price saving (24, 47). Court: look-back; surplusage; HC relied on a 2024 addendum (32, 45, 48). Restraint argument turned around (63-65).
+
+### The global view
+- Clause 2.3(8) covers foreign governments and funding agencies (33). Foreign bidders ask: does a stay abroad count; what of a court-stayed order at home.
+
+### What to watch
+- Undertaking within 3 days; LoA; work order; 15-day mobilisation; 16-month period; no extension (66-72). HC writ petitions disposed of; nothing remains there (10-11).
+
+
+# DOSSIER: prakash
+
+# Dossier: Prakash Singh & Ors. v. Union of India & Ors., 2026 INSC 1304 (Supreme Court, 1 December 2026)
+
+Sources
+- [J] Judgment, Supreme Court of India (official copy), https://api.sci.gov.in/supremecourt/1996/79972/79972_1996_1_1501_75796_Judgement_01-Dec-2026.pdf — no byline — 2026-12-01. Retrieved with curl (67 pages, digitally signed by Nitin Talreja, 2026.12.01 16:26:50 IST); whole text read via pdftotext -layout. Cause title: I.A. No. 236884 of 2026 in Writ Petition (Civil) No. 310 of 1996, Prakash Singh & Ors. v. Union of India & Ors., with I.A. Nos. 236908, 244287, 244597, 272046 and 281931 of 2026. Marked REPORTABLE; neutral citation 2026 INSC 1304 printed on page 1. Bench: Surya Kant CJI, Joymalya Bagchi J and V. Mohana J; judgment by Surya Kant CJI. Dated 01.12.2026. Final: the Court "dispose[s] of these applications" (para 115) and orders the IAs allowed / dismissed / disposed of (para 116). The writ petition itself continues as a continuing mandamus; nothing is reserved. Cross-checked against the Verdictum-hosted copy (https://www.verdictum.in/pdf_upload/2026/12/02/prakash-singh-v-union-of-india-1788717.pdf): text identical apart from watermark and signature block; not listed as a source.
+- [V] Verdictum, "States Cannot Alter Empanelment Proposal Without Leave: Supreme Court Issues Directions To States For Appointment Of DGPs", https://www.verdictum.in/supreme-court/prakash-singh-ors-v-union-of-india-ors-2026-insc-1304-dgp-appointments-1626921 — byline: Muhib Makhdoomi — 2026-12-02. Retrieved with curl; whole text read.
+- [S] SCC Times (SCC Online blog), "Supreme Court issues nationwide directions to govern DGP appointments", https://www.scconline.com/blog/post/2026/12/02/supreme-court-dgp-appointments-process-prakash-singh-upsc-guidelines-odisha/ — byline: Malika Bhola — 2026-12-02. Retrieved with curl; text read.
+- [B] Bar & Bench, "Supreme Court issues nationwide directions to govern DGP appointments", https://www.barandbench.com/news/litigation/supreme-court-issues-nationwide-directions-to-govern-dgp-appointments — byline: Debayan Roy — 2026-12-01. Retrieved with curl (AMP version for body text); text read.
+
+Notes: the citation 2026 INSC 1304 is confirmed from page 1 of the official copy. The CBI investigation concerns an alleged question-paper leak; Mr Nath is not an accused (per the Court). One applicant (Jayanta Das) is described as charge-sheeted, not convicted; the piece does not name him. No statute is central: the case turns on the Court's own directions and the UPSC Guidelines (non-statutory), Articles 14, 16, 32 and 142 of the Constitution.
+
+## Facts
+
+### The case and the outcome
+1. Date and nationwide reach (Tuesday, 1 December 2026).
+   "The Supreme Court on Tuesday issued a set of nationwide directions to govern the appointment of Directors General of Police"
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+2. Bench.
+   "A Bench comprising Chief Justice Surya Kant, Justice Joymalya Bagchi and Justice V. Mohana observed"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+3. Cause title and neutral citation.
+   "Cause Title: Prakash Singh & Ors. v. Union of India & Ors. (Neutral Citation: 2026 INSC 1304)"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+4. Nature of the proceedings.
+   "The Court was hearing interlocutory applications in the continuing police-reform proceedings"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+5. The issue as framed by the Court.
+   "whether a State, having set the process of empanelment in motion, can thereafter alter the field of Officers"
+   [J] Supreme Court, no byline, 2026-12-01
+6. Core holding (Verdictum headline summary).
+   "it cannot independently alter or enlarge the proposal"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+7. Direction (v) as quoted.
+   "Once a proposal has been forwarded to the Commission, the State shall not alter or enlarge it on its own."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+8. Leave route.
+   "Any revised proposal may be forwarded only with the Court’s leave under Clause 5(xii) of the applicable Guidelines."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+9. Bar & Bench summary of the leave requirement.
+   "Once an eligibility list is forwarded to the UPSC, the State cannot alter or enlarge it without the Supreme Court's permission."
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+10. Effect on States' discretion.
+   "restricts the State’s discretion in preparing and subsequently altering lists of IPS officers eligible for appointment as DGPs"
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+11. No combined lists (direction iii).
+   "no State shall forward a combined list of Officers in Level-16 and Level-15"
+   [J] Supreme Court, no byline, 2026-12-01
+12. Directions (i)-(v) apply to all States.
+   "Directions (i) to (v) shall govern every empanelment for the post of DGP (HoPF) in all States"
+   [J] Supreme Court, no byline, 2026-12-01
+13. Eight-week amendment of Guidelines (Verdictum).
+   "The Court directed the Commission to amend Clause 5(ii) of the Guidelines and its existing practice within eight weeks"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+14. Eight weeks runs from pronouncement.
+   "The decision shall be incorporated in the Guidelines within eight weeks from the date of pronouncement of this judgment"
+   [J] Supreme Court, no byline, 2026-12-01
+15. Process vitiated beyond the original proposal (SCC).
+   "the Court held that the empanelment process stood vitiated beyond the stage of the original proposal"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+16. Restoration to 14.05.2026 proposal.
+   "the process of empanelment shall stand restored to the stage of the Proposal dated 14.05.2026"
+   [J] Supreme Court, no byline, 2026-12-01
+17. Nath's application allowed.
+   "I.A. No. 281931 of 2026, preferred by Susanta Kumar Nath, is allowed in the above terms."
+   [J] Supreme Court, no byline, 2026-12-01
+18. One PIL application not entertained for lack of candour.
+   "The Court declined to entertain one public-interest application for lack of candour."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+19. SCC summary of the binding directions.
+   "issued a set of binding directions to govern future empanelments for the post of DGP (HoPF) across all States"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+20. Insulation from executive interference (SCC).
+   "held that the selection process must remain insulated from executive interference"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+
+### The framework and lineage
+21. Prakash Singh-I (2006): seven directions, until legislation.
+   "issued seven substantive directions, which were to operate until appropriate legislation was enacted by the Union and the States"
+   [J] Supreme Court, no byline, 2026-12-01
+22. B&B on the 2006 ruling.
+   "The 2006 ruling laid down seven directives to insulate the police from political interference"
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+23. Panel of three seniormost officers (Direction No. 2).
+   "This Court confined the State's choice of DGP (HoPF) to a panel of three seniormost officers"
+   [J] Supreme Court, no byline, 2026-12-01
+24. Nagaland Order (23.01.2023) refusing relaxation.
+   "would open the door to arbitrary selections"
+   [J] Supreme Court, no byline, 2026-12-01
+25. Guidelines notified 8 January 2026; proposal three months ahead.
+   "Under the Guidelines notified on 8 January 2026, the State is required to forward its proposal"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+26. Guidelines are non-statutory.
+   "the Guidelines do not derive their force from any statute"
+   [J] Supreme Court, no byline, 2026-12-01
+27. Guidelines subordinate to directions (Verdictum).
+   "the Guidelines were subordinate instruments intended to implement its binding directions and could not dilute their purpose"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+28. Strict construction rule.
+   "Where a provision admits of more than one construction, the one that advances objectivity, seniority and insulation from executive influence must be preferred"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+29. State's discretion at end of process.
+   "The State may thus choose from the panel, but it cannot compose the field from which the panel is drawn."
+   [J] Supreme Court, no byline, 2026-12-01
+30. Earlier order of 12.02.2026 on acting DGP sitting on Committee (A.K. Kraipak).
+   "an acting DGP who is himself an aspirant for appointment as the regular DGP cannot sit as a Member of the Committee"
+   [J] Supreme Court, no byline, 2026-12-01
+
+### Facts of the Odisha selection
+31. The Odisha cadre.
+   "The Odisha cadre had 4 sanctioned posts in the grade of Director General"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+32. MHA refusal in February.
+   "The request was declined by the MHA on 9 February 2026"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+33. Combined proposal.
+   "Odisha initially forwarded a proposal containing three Level 16 officers and eight Level 15 officers."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+34. CBI letter.
+   "stated that the entire examination process was under investigation and that Mr Nath might be required to be examined"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+35. Postponement request.
+   "the Chief Secretary of Odisha requested the UPSC to postpone the meeting on account of certain developments"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+36. MHA concurrence in August.
+   "The MHA accorded its concurrence on 9 August 2026."
+   [S] SCC Times, Malika Bhola, 2026-12-02
+37. Promotions.
+   "they were promoted to Level-16 and posted in situ"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+38. MHA gave no reason for its change (Court).
+   "without assigning any specific reason for its change of stand"
+   [J] Supreme Court, no byline, 2026-12-01
+39. Allegation framing (B&B).
+   "after it was alleged that the State circumvented the mandatory police reforms directions"
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+
+### Parties' cases
+40. Odisha's submission (Verdictum).
+   "Odisha submitted that it had merely informed the Commission of changes in the officers’ eligibility and sought to provide the Committee with a wider pool."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+41. Solicitor General in court (B&B).
+   "As a measure of abundant caution and due diligence, the State reviewed the integrity certificates of all eligible officers."
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+42. UPSC's position (Verdictum).
+   "The Commission maintained that eligibility was determined on the date of the vacancy"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+
+### Reasoning
+43. Sequential structure of Clause 2.
+   "A plain reading of Clause 2 reveals that its structure is sequential."
+   [J] Supreme Court, no byline, 2026-12-01
+44. Why combined lists are barred.
+   "such a list gives an imperceptible nudge to the Committee to dip into the pool of Officers in Level-15"
+   [J] Supreme Court, no byline, 2026-12-01
+45. UPSC practice cannot override Clause 2.
+   "We can appreciate the administrative rationale behind this practice. It cannot, however, override the sequence prescribed by Clause 2"
+   [J] Supreme Court, no byline, 2026-12-01
+46. Wider field.
+   "In our considered view, a wider field is not necessarily a fairer one."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+47. Integrity certificate rests on service record.
+   "The certificate is, thus, an attestation founded on the service record of the Officer."
+   [J] Supreme Court, no byline, 2026-12-01
+48. Withholding means automatic exclusion.
+   "its withholding results in the automatic exclusion of the Officer from the zone of consideration, without any assessment by the Committee"
+   [J] Supreme Court, no byline, 2026-12-01
+49. Reasons judged as recorded (Mohinder Singh Gill).
+   "cannot be supplemented by fresh reasons in affidavits filed before this Court"
+   [J] Supreme Court, no byline, 2026-12-01
+50. Standards of exclusion.
+   "must, however, be relatable to the standards of exclusion which the Guidelines themselves prescribe in Clauses 6.2 and 7(ii)"
+   [J] Supreme Court, no byline, 2026-12-01
+51. DoPT OM 02.11.2012.
+   "merely on the basis of suspicion or doubt or where the matter is under preliminary investigation"
+   [J] Supreme Court, no byline, 2026-12-01
+52. Integrity personal.
+   "Integrity is a personal attribute, and must be assessed with reference to the conduct of the Officer."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+53. Holding on certificate.
+   "the withholding of his Integrity Certificate was unreasoned, arbitrary, and in violation of his right to be considered for promotion"
+   [J] Supreme Court, no byline, 2026-12-01
+54. State's confidence belongs at the choice stage.
+   "the confidence of the State has its rightful place in the choice it makes from the panel"
+   [J] Supreme Court, no byline, 2026-12-01
+55. Additional material may go to the Committee (B&B).
+   "The Court, however, permitted the placement of any additional material concerning him before the empanelment committee."
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+56. UPSC does not sit in appeal.
+   "the Commission does not sit in appeal over the certificate"
+   [J] Supreme Court, no byline, 2026-12-01
+57. Cut-off at vacancy date.
+   "the date of the vacancy is the only date common to all Officers"
+   [J] Supreme Court, no byline, 2026-12-01
+58. Genuine promotees can be considered (Verdictum).
+   "officers genuinely promoted before the vacancy could ordinarily claim consideration"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+59. No clause allows alteration.
+   "No clause in the Guidelines envisages the alteration of a proposal once it has been forwarded."
+   [J] Supreme Court, no byline, 2026-12-01
+60. Liberal reading of Clause 5(xii).
+   "A liberal reading of Clause 5(xii) may, in an appropriate case, accommodate a revised proposal as a delayed submission"
+   [J] Supreme Court, no byline, 2026-12-01
+61. The balance.
+   "the need to prevent the executive from creating eligibility in order to frustrate the real purpose of Prakash Singh"
+   [J] Supreme Court, no byline, 2026-12-01
+62. Promotions not set aside.
+   "Their promotions on 10.08.2026 have not been set aside"
+   [J] Supreme Court, no byline, 2026-12-01
+63. Not adverse to the promotees.
+   "It is not to be construed as reflecting adversely upon either Officer, his merit or his record of service"
+   [J] Supreme Court, no byline, 2026-12-01
+64. No view on CBI investigation.
+   "nothing in this judgment shall be construed as an expression of opinion on the merits of the investigation being conducted by the CBI"
+   [J] Supreme Court, no byline, 2026-12-01
+65. Premature plea rejected (Verdictum quoting the Court).
+   "address a deviation before it hardens into a fait accompli"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+66. PIL and service matters (SCC).
+   "public interest litigation ought not to become a vehicle for pursuing private grievances in matters of service"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+67. Acting arrangement left undisturbed.
+   "the police force of a State cannot be left without a head even for a day"
+   [J] Supreme Court, no byline, 2026-12-01
+68. Commission must decide and codify.
+   "The Commission must take a categorical decision in this regard, incorporate it expressly in the Guidelines, and apply it uniformly to all States."
+   [J] Supreme Court, no byline, 2026-12-01
+
+### Odisha directions and next steps
+69. One week for the Committee.
+   "Within one week from the date of pronouncement of this judgment, the Committee shall assess the suitability"
+   [J] Supreme Court, no byline, 2026-12-01
+70. One week to appoint (B&B).
+   "The Court further directed that the Odisha government must appoint its DGP within a week of receiving the list from UPSC."
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+71. Additional charge to senior-most officer.
+   "the senior-most officer in the original proposal to hold additional charge as Director General of Police"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+72. Circulation.
+   "The Commission shall circulate a copy of this judgment to the Chief Secretaries of all States, and to the Union Ministry of Home Affairs"
+   [J] Supreme Court, no byline, 2026-12-01
+
+### Additional quotations (verified against the source pages)
+73. Bench as captioned by Bar & Bench.
+   "CJI Surya Kant, Justice Joymalya Bagchi, Justice V Mohana"
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+74. Sequential zones (Verdictum).
+   "The Court noted that the 2026 Guidelines prescribed sequential zones of consideration."
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+75. Nath's application allowed (Verdictum).
+   "The Court allowed the application filed by the officer whose integrity certificate had been withheld"
+   [V] Verdictum, Muhib Makhdoomi, 2026-12-02
+76. Restoration (SCC Times).
+   "Restoring the process to the proposal dated 14 May 2026, the Court directed fresh consideration of the eligible Level-16 officers"
+   [S] SCC Times, Malika Bhola, 2026-12-02
+77. Assessment of the three Level-16 officers (Bar & Bench).
+   "The UPSC was directed to assess the suitability of three Level 16 officers (including Nath)."
+   [B] Bar & Bench, Debayan Roy, 2026-12-01
+
+## Analytical points
+
+The development: nationwide directions (i)-(v) plus Odisha-specific directions; final disposal of the IAs (facts 1-20).
+The reasoning: (a) Guidelines are subordinate to the Court's directions and read strictly (26-28); (b) Clause 2 is sequential, so combined lists are barred (43-46); (c) integrity certificate = service-record attestation, withholding reviewable on recorded reasons (47-54); (d) eligibility at vacancy date but no post-proposal reshaping (57-61).
+The lineage: 2006 directions (21-23), Nagaland Order (24), Guidelines 8 Jan 2026 (25), Kraipak order 12.02.2026 (30).
+The trade lens: indirect; the case concerns public administration. The transferable points are the contemporaneous-reasons rule (49) and the bar on reshaping a field after a process starts (59) — analogous to procurement/selection integrity; framed as analysis only.
+Second-order effects: UPSC practice changes (45, 68, 13); State cadre management (31-37, 61); integrity certificates now tied to Clauses 6.2/7(ii) standards (50-51); smaller panels possible via Clause 4.
+Unasked question: the MHA's unexplained reversal (38) drew no direction to the Union; officers legitimately promoted between proposal and vacancy still need the Court's leave route (60) — case-by-case; promotees ranked in a tier the Guidelines do not name (62).
+Counter-reading: Odisha's "wider pool" and Clause-2-binds-only-Committee readings (40, 46); UPSC's simultaneous-list practice (42, 45); right to be considered under Articles 14/16 (58).
+Global view: judge-made interim framework pending legislation (21); supervisory continuing jurisdiction (4).
+What to watch: eight-week Guidelines amendment from 1 December 2026 (14); one-week Committee and appointment timelines (69-70); circulation (72); CBI investigation continues with no view expressed (64).

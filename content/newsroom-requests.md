@@ -22,7 +22,7 @@ The publisher removed every piece from the original launch batch. Do not re-add 
 
 ## Request 7 (13 Dec 2026, publisher): archive of at least 100 more pieces
 Being done by eight one-off "Lawthal archive desk" sessions, one partition each. The daily newsroom must NOT work these partitions; it continues with new developments only. Each desk marks its line done here with its count.
-- A. supreme-court, decided 1 Nov - 13 Dec 2026
+- A. supreme-court, decided 1 Nov - 13 Dec 2026: DONE under Request 8 (1-13 Dec only), 5 pieces (see content/newsroom-log/2026-12-13-*-desk-A.md)
 - B. supreme-court, decided 1 Sep - 31 Oct 2026 (stopped under Request 8, 0 pieces)
 - C. supreme-court, decided 1 Jul - 31 Aug 2026
 - D. high-courts (other than Gujarat), decided 1 Nov - 13 Dec 2026
@@ -37,6 +37,7 @@ Only developments decided or issued on or after 1 December 2026. newsroom-add an
 - Desk C (high-courts: Delhi and Bombay High Courts, decided 1-13 Dec 2026): DONE, 5 pieces (see content/newsroom-log/2026-12-13-2215-desk-C.md).
 - Desk G (gift-city: IFSCA and DEA/RBI/SEBI/MCA IFSC instruments, issued 1-13 Dec 2026): DONE, 0 pieces. Two written and checked, both re-rated below 6 (see content/newsroom-log/2026-12-13-2230-desk-G.md).
 - Desk F (gujarat: Gujarat HC and NCLT Ahmedabad, decided 1-13 Dec 2026): DONE, 0 pieces. Three written and checked (Naval Overseas, Vapi v. Shashijit, Rasna CIRP costs), all re-rated 5 (see content/newsroom-log/2026-12-13-2244-desk-F.md).
+- Desk A (supreme-court, decided 1-13 Dec 2026): DONE, 5 pieces; 10 November drafts withheld by minEventDate (see content/newsroom-log/2026-12-13-*-desk-A.md).
 - Desk B (supreme-court, decided 1 Sep - 31 Oct 2026): STOPPED, 0 pieces (partition wholly before December; see content/newsroom-log/2026-12-13-*-desk-B.md).
 
 ## Request 9 (13 Dec 2026, publisher): SEZ commentary
