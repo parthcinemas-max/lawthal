@@ -124,12 +124,14 @@
       "nic.in",
       "indiankanoon.org",
       "rbi.org.in",
-      "egazette.gov.in"
+      "egazette.gov.in",
+      "giftgujarat.in"
     ],
     "maxFetchesPerStory": 8,
     "maxCandidatesPerSection": 4,
     "batchMaxWaitMinutes": 180,
-    "minUsdToStartJob": 0.8
+    "minUsdToStartJob": 0.8,
+    "officialSourceNote": "Official sources first: IFSCA (circulars, regulations, notifications, press releases, What's New), GIFT City (giftgujarat.in/updates), the e-Gazette and sezindia.gov.in. Aggregators are used only to find items, never as the source."
   },
   "sourcePages": {
     "gujarat": [
@@ -147,12 +149,19 @@
       "https://www.livelawbiz.com/ibc"
     ],
     "gift-city": [
-      "https://teamleaseregtech.com/updates/",
-      "https://www.india-briefing.com/news/"
+      "https://ifsca.gov.in/Home/NewSection",
+      "https://ifsca.gov.in/Legal/Index/wF6kttc1JR8=",
+      "https://ifsca.gov.in/Legal/Index/ogGPf3wx5GE=",
+      "https://ifsca.gov.in/PressRelease/Index/MEdJSLhva0M=",
+      "https://www.giftgujarat.in/updates",
+      "https://egazette.gov.in/",
+      "https://teamleaseregtech.com/updates/"
     ],
     "sez": [
-      "https://a2ztaxcorp.net/",
-      "https://www.taxheal.com/"
+      "https://sezindia.gov.in/",
+      "https://www.giftgujarat.in/gift-sez",
+      "https://egazette.gov.in/",
+      "https://a2ztaxcorp.net/"
     ]
   },
   "topics": [

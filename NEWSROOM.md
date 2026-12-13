@@ -12,7 +12,10 @@ before starting, and `README.md` sections "The Lawthal lens" and "Evidence and b
 1. **Set up.** Clone the repository, run `npm ci`, and read `content/articles.json`, so that nothing already
    covered is repeated. Note today's date in India (IST).
 
-2. **Screen.** For each section in `site.config.json` (Gujarat, Supreme Court, High Courts, GIFT City & IFSC,
+2. **Screen.** Start with the official sources in `sourcePages`: for GIFT City, IFSCA's What's New, circulars,
+   regulations and press releases, GIFT City's own updates page (giftgujarat.in/updates) and the e-Gazette;
+   for SEZs, sezindia.gov.in, GIFT SEZ and the e-Gazette. Aggregators only help find items; the piece always
+   rests on the official document. For each section in `site.config.json` (Gujarat, Supreme Court, High Courts, GIFT City & IFSC,
    SEZs; take them in a different order each day), read the listing pages in `sourcePages` and search the
    web for **decided or issued** developments since the section's latest piece (at most 7 days back; in a
    catch-up run, at most 45 days back):
