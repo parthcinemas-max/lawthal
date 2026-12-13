@@ -259,9 +259,11 @@
     const list = frontList();
     main.innerHTML = R.renderTimed(list, { secOf, href, media: MEDIA, label: "Today's analysis", kicker: "Today's analysis",
       next: "Your briefing", empty: "The first analysis of the day will appear here shortly." })
+      + wireBox()
       + hub(list)
       + `<div class="shelves">${shelves.map((v) => R.renderShelf(v.list.slice(0, SHELF), { secOf, href, media: MEDIA, label: v.label, kicker: v.kicker, all: `#${v.id}`, follow: v.id })).join("")}
         <p class="shelves-all"><a class="tc-pill dark" href="#sections">All ${ALLSECS().length} sections</a></p></div>`;
+    fillWire();
     // Phones read the front page as a reel: the briefing and the reader tools come after the first five stories.
     if (matchMedia("(max-width:900px)").matches) {
       const tiles = main.querySelectorAll(".shelves .tile"), h = main.querySelector(".hub");

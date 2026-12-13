@@ -8,6 +8,20 @@
   "maxWordsPerArticle": 1800,
   "sections": [
     {
+      "id": "gift-city",
+      "label": "GIFT City & IFSC",
+      "motif": "towers",
+      "beat": "GIFT City and the GIFT International Financial Services Centre: the International Financial Services Centres Authority (IFSCA) regulations and circulars, banking units, funds, capital markets, insurance, aircraft and ship leasing, bullion exchange, fintech, tax incentives, and major entrants.",
+      "navLabel": "GIFT City"
+    },
+    {
+      "id": "sez",
+      "label": "Special Economic Zones",
+      "motif": "port",
+      "beat": "Special Economic Zones across India: the SEZ Act 2005 and SEZ Rules 2006, amendments, Department of Commerce notifications, Board of Approval decisions, Development Commissioner orders, court and tribunal rulings on SEZ tax, customs and GST, and proposed replacement legislation.",
+      "navLabel": "SEZs"
+    },
+    {
       "id": "gujarat",
       "label": "Gujarat Courts",
       "motif": "arch",
@@ -27,20 +41,6 @@
       "motif": "dome",
       "beat": "The High Courts of India other than Gujarat (for example Delhi, Bombay, Madras, Calcutta, Karnataka, Allahabad, Punjab and Haryana, Kerala, Telangana): rulings with national significance.",
       "navLabel": "High Courts"
-    },
-    {
-      "id": "gift-city",
-      "label": "GIFT City & IFSC",
-      "motif": "towers",
-      "beat": "GIFT City and the GIFT International Financial Services Centre: the International Financial Services Centres Authority (IFSCA) regulations and circulars, banking units, funds, capital markets, insurance, aircraft and ship leasing, bullion exchange, fintech, tax incentives, and major entrants.",
-      "navLabel": "GIFT City"
-    },
-    {
-      "id": "sez",
-      "label": "Special Economic Zones",
-      "motif": "port",
-      "beat": "Special Economic Zones across India: the SEZ Act 2005 and SEZ Rules 2006, amendments, Department of Commerce notifications, Board of Approval decisions, Development Commissioner orders, court and tribunal rulings on SEZ tax, customs and GST, and proposed replacement legislation.",
-      "navLabel": "SEZs"
     }
   ],
   "schedule": {
