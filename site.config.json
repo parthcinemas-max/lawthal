@@ -633,5 +633,6 @@
   "minWordsFrom": "2026-12-09",
   "maxQuoteWords": 30,
   "maxQuotedWordsPerSource": 150,
-  "minQuoteWords": 5
+  "minQuoteWords": 5,
+  "indexNowKey": "bf1f2bc0ee93e393205c6b134ec97563"
 }

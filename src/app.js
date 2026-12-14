@@ -328,7 +328,7 @@
   }
 
   // GIFT City live wire: the latest official updates (IFSCA, GIFT City, GIFT SEZ), from /api/wire.json.
-  const wireBox = () => `<section class="wire-box"><p class="shelf-kicker">Live wire</p><h2>Every official GIFT City update</h2><ol class="wire-list" id="wirelist"><li>Loading…</li></ol><p class="shelves-all"><a class="tc-pill dark" href="/wire.html">Open the full live wire</a></p></section>`;
+  const wireBox = () => `<section class="wire-box"><p class="shelf-kicker">Live wire</p><h2>Every official GIFT City update</h2><ol class="wire-list" id="wirelist"><li>Loading…</li></ol><p class="shelves-all"><a class="tc-pill dark" href="/wire.html">Open the full live wire</a> <a class="tc-pill" href="/gift-city.html">GIFT City guide for investors</a></p></section>`;
   function fillWire() {
     const ol = document.getElementById("wirelist"); if (!ol) return;
     fetch("/api/wire.json?t=" + Date.now()).then((r) => r.json()).then((w) => {

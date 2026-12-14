@@ -198,10 +198,59 @@ fs.writeFileSync(path.join(DIST, "feed.xml"), `<?xml version="1.0" encoding="UTF
 ${live.slice(0, 100).map((a) => `<item><title>${xml(a.title)}</title><link>${site}/a/${a.slug}.html</link><guid>${site}/a/${a.slug}.html</guid><pubDate>${new Date(a.publishAt).toUTCString()}</pubDate><description>${xml(a.dek)}</description><category>${xml(secOf(a).label)}</category></item>`).join("\n")}
 </channel></rss>`);
 fs.writeFileSync(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${site}/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${site}/</loc></url><url><loc>${site}/gift-city.html</loc></url><url><loc>${site}/wire.html</loc></url>
 ${live.map((a) => `<url><loc>${site}/a/${a.slug}.html</loc><lastmod>${a.publishAt.slice(0, 10)}</lastmod></url>`).join("\n")}
 </urlset>`);
-fs.writeFileSync(path.join(DIST, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${site}/sitemap.xml\n`);
+fs.writeFileSync(path.join(DIST, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /progress.html\nSitemap: ${site}/sitemap.xml\n`);
+
+if (CONFIG.indexNowKey) fs.writeFileSync(path.join(DIST, `${CONFIG.indexNowKey}.txt`), CONFIG.indexNowKey);
+
+// GIFT City for global investors: a static, indexable landing page grouping the live GIFT City guides by the
+// question a family office, fund manager or treasury head starts from. Rebuilt with every build.
+{
+  const gift = live.filter((a) => a.section === "gift-city");
+  const GROUPS = [
+    ["Funds, fund managers and family offices", /fund management|venture capital|retail scheme|family investment|exemptions for non-residents|relocation/i],
+    ["Banking, treasury and finance", /banking unit|finance compan|treasury|in-house|payment|insurance|fintech|techfin/i],
+    ["Aircraft and ship leasing", /aircraft leasing|ship leasing/i],
+    ["Capital markets, listing and bullion", /exchange|listing|depository|broker|intermediar|market abuse|bullion/i],
+    ["Tax, FEMA and setting up", /tax holiday|section 147|gst|fema|setting up|aml|enforcement|complaints|universit/i],
+  ];
+  const used = new Set();
+  const groups = GROUPS.map(([h, re]) => [h, gift.filter((a) => a.kind === "guide" && !used.has(a.slug) && re.test(a.title) && used.add(a.slug))]);
+  const rest = gift.filter((a) => a.kind === "guide" && !used.has(a.slug));
+  if (rest.length) groups.push(["More guides", rest]);
+  const latest = gift.filter((a) => a.kind !== "guide").sort((x, y) => y.publishAt.localeCompare(x.publishAt)).slice(0, 6);
+  const li = (a) => `<li><a href="/a/${a.slug}.html">${esc(a.title)}</a><span>${esc(a.dek || "")}</span></li>`;
+  const desc = "GIFT City IFSC explained for global investors, family offices, fund managers and treasury teams: funds, banking, leasing, listing, tax and FEMA, with the law in force today and every official IFSCA update.";
+  fs.writeFileSync(path.join(DIST, "gift-city.html"), `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GIFT City for global investors and family offices · ${esc(CONFIG.name)}</title>
+<meta name="description" content="${esc(desc)}"><link rel="canonical" href="${site}/gift-city.html">
+<meta property="og:title" content="GIFT City for global investors and family offices"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="${site}/gift-city.html"><meta property="og:image" content="${site}/media/lothal-og.jpg">
+<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "GIFT City for global investors and family offices", description: desc, url: `${site}/gift-city.html`, publisher: { "@type": "Organization", name: CONFIG.name, url: site }, hasPart: gift.map((a) => ({ "@type": "Article", headline: a.title, url: `${site}/a/${a.slug}.html` })) }).replace(/</g, "\\u003c")}</script>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0f10);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#666,#9a9a9a);--rule:light-dark(#e4e4e4,#2a2a2c);--gold:#d9a93a}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit}.w{max-width:960px;margin:0 auto;padding:18px 18px 56px}
+header a{display:flex;align-items:center;gap:12px;text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:14px}
+.l{width:38px;height:38px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-weight:700}
+header b{font:800 22px "Roboto Condensed",sans-serif;letter-spacing:.2em}
+h1,h2{font-family:"Roboto Condensed",sans-serif;font-weight:800;line-height:1.05}
+h1{font-size:clamp(34px,6vw,54px);margin:34px 0 12px}h1::before{content:"";display:block;width:48px;height:4px;background:var(--gold);margin-bottom:16px}
+.lede{font-size:19px;max-width:62ch;color:var(--mute);margin:0 0 18px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}.cta a{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:22px;border:1px solid var(--ink);text-decoration:none;font-weight:600}.cta a:first-child{background:var(--ink);color:var(--bg)}
+h2{font-size:26px;margin:40px 0 8px;padding-top:16px;border-top:2px solid var(--ink)}
+ul{list-style:none;margin:0;padding:0}li{padding:12px 0;border-bottom:1px solid var(--rule)}li a{font-weight:600;text-decoration:none}li a:hover{text-decoration:underline}li span{display:block;color:var(--mute);font-size:14px;margin-top:3px}
+.foot{margin-top:36px;color:var(--mute);font-size:13px}</style></head><body><div class="w">
+<header><a href="/"><div class="l">L</div><b>LAWTHAL</b></a></header>
+<h1>GIFT City for global investors and family offices</h1>
+<p class="lede">India's international financial centre, explained: what you can run from GIFT City, the rules that apply today, and every new official update as it is issued.</p>
+<div class="cta"><a href="/wire.html">Every official update</a><a href="/#gift-city">Latest analysis</a></div>
+${groups.filter(([, l]) => l.length).map(([h, l]) => `<h2>${esc(h)}</h2><ul>${l.map(li).join("")}</ul>`).join("")}
+${latest.length ? `<h2>Latest analysis</h2><ul>${latest.map(li).join("")}</ul>` : ""}
+<p class="foot">Analysis, not legal advice. Each guide states the law as at its date and links to the official texts.</p>
+</div></body></html>`);
+}
 // Weekly digest: the Boardroom Brief for the week (Monday to Sunday, India time). dist/digest.xml is an RSS feed
 // that an email service can send as a weekly newsletter ("RSS to email"); dist/digest/latest.html is the same
 // issue as an email-ready page with inline styles. Only our own text is used: title, summary and the note for corporates.
