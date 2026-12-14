@@ -6,7 +6,9 @@ Mark a request done (with the slug, or the reason it was dropped) when finished.
 
 ## Open
 
-(none from the original list; see Requests 6-9 below)
+(none from the original list; see Requests 6-11 below)
+
+- 14 Dec 2026 daily run: no open requests; Request 10 wire continued (nothing new after 11 Dec); Request 9 SEZ commentary continued (2 pieces). See content/newsroom-log/2026-12-14-0710.md.
 
 ## Done
 
