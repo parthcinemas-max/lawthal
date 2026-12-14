@@ -24,7 +24,7 @@
   const rank = (list) => [...list].sort((a, b) => (b.significance || 0) - (a.significance || 0) || Date.parse(b.publishAt) - Date.parse(a.publishAt));
 
   // Everything a reader does (saved pieces, follows, pieces read, quiz answers) stays in this browser's
-  // local storage. Nothing is sent anywhere; there are no accounts, cookies or analytics.
+  // local storage. Nothing is sent anywhere; there are no accounts or cookies.
   const box = (key, empty) => ({ get() { try { return JSON.parse(localStorage.getItem(key)) ?? empty; } catch { return empty; } },
     set(v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* storage unavailable */ } } });
   const store = box("bb-saved", []), follows = box("bb-follow", []), reads = box("bb-read", []), quizzes = box("bb-quiz", {});

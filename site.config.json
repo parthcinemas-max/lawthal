@@ -634,5 +634,6 @@
   "maxQuoteWords": 30,
   "maxQuotedWordsPerSource": 150,
   "minQuoteWords": 5,
-  "indexNowKey": "bf1f2bc0ee93e393205c6b134ec97563"
+  "indexNowKey": "bf1f2bc0ee93e393205c6b134ec97563",
+  "cloudflareBeaconToken": "34d8931eb1c7487a9f2c3047cb323291"
 }

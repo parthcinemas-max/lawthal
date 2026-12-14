@@ -277,3 +277,13 @@ ${weeks.map(([wk, list]) => `<item><title>${xml(`Boardroom Brief: the week of ${
 fs.mkdirSync(path.join(DIST, "digest"), { recursive: true });
 if (weeks[0]) fs.writeFileSync(path.join(DIST, "digest", "latest.html"), `<!DOCTYPE html><html lang="${CONFIG.language}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(CONFIG.name)} · Boardroom Brief</title></head><body style="margin:0;padding:24px;background:#fff">${issueHTML(...weeks[0])}</body></html>`);
 console.log(`Built ${live.length} live stories (${embed.length - live.length} queued within the lookahead) into dist/.`);
+
+// Anonymous visit counts (Cloudflare Web Analytics: no cookies, no individual tracking) on every reader page.
+if (CONFIG.cloudflareBeaconToken) {
+  const beacon = `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${CONFIG.cloudflareBeaconToken}"}'></script>`;
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+  for (const f of walk(DIST).filter((f) => f.endsWith(".html") && !/progress\.html$|[\/]digest[\/]/.test(f))) {
+    const h = fs.readFileSync(f, "utf8");
+    if (!h.includes("cloudflareinsights") && h.includes("</body>")) fs.writeFileSync(f, h.replace(/<\/body>(?![\s\S]*<\/body>)/, beacon + "</body>"));
+  }
+}
