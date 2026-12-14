@@ -332,7 +332,7 @@
   function fillWire() {
     const ol = document.getElementById("wirelist"); if (!ol) return;
     fetch("/api/wire.json?t=" + Date.now()).then((r) => r.json()).then((w) => {
-      ol.innerHTML = (w.items || []).slice(0, 8).map((i) => `<li><span>${R.esc(i.date.split("-").reverse().join("/"))} · ${R.esc(i.source)} · ${R.esc(i.type)}</span><a href="${R.esc(i.url)}" target="_blank" rel="noopener">${R.esc(i.title)}</a></li>`).join("");
+      ol.innerHTML = (w.items || []).slice(0, matchMedia("(max-width:900px)").matches ? 4 : 8).map((i) => `<li><span>${R.esc(i.date.split("-").reverse().join("/"))} · ${R.esc(i.source)} · ${R.esc(i.type)}</span><a href="${R.esc(i.url)}" target="_blank" rel="noopener">${R.esc(i.title)}</a></li>`).join("");
     }).catch(() => { ol.innerHTML = `<li><a href="/wire.html">Open the live wire</a></li>`; });
   }
 

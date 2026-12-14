@@ -386,6 +386,10 @@ html.js .qz-nojs{display:none}html:not(.js) .qz-opts{display:none}
   html.feed .tile{scroll-snap-align:start;scroll-snap-stop:always}
   html.feed .tc,html.feed .top,html.feed .hub-screen,html.feed footer{scroll-snap-align:start}
   html.feed .hub-screen{scroll-snap-stop:always}
+  html.feed .wire-box{scroll-snap-align:start;scroll-snap-stop:always;min-height:100svh;display:flex;flex-direction:column;justify-content:center;margin-top:0;padding-top:max(16px,env(safe-area-inset-top));padding-bottom:16px}
+  html.feed .wire-box h2{font-size:22px}
+  html.feed .wire-list li{padding:8px 0}
+  html.feed .wire-list a{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   html.feed .hub{padding-top:0;padding-bottom:0}
   .row > .hub{padding-left:max(4vw,18px);padding-right:max(4vw,18px);background:#fff;width:100%;box-sizing:border-box}
   html.feed .hub-screen{min-height:100vh;min-height:100svh;box-sizing:border-box;padding:96px 0 28px;display:flex;flex-direction:column}
