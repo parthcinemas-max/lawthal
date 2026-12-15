@@ -16,6 +16,17 @@
  },
  "items": [
   {
+   "source": "GIFT City",
+   "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
+   "type": "Tender",
+   "title": "Request for Proposal for Empanelment of Transaction Advisor for Development of International School with International Baccalaureate (IB) and/or Cambridge Assessment International Education (CAIE) Board in GIFT City",
+   "ref": "GIFT/RFP/BO/2026/06",
+   "date": "2026-12-14",
+   "url": "https://api.giftgujarat.in/public/tenders/tenders_1797238796630_tenders_1796625492455_GIFT-RFP-BO-2026-06.zip",
+   "id": "5c17bb520e4007b8",
+   "firstSeen": "2026-12-15T00:54:00.533Z"
+  },
+  {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
    "type": "Circular",
@@ -63,17 +74,6 @@
    "date": "2026-12-09",
    "url": "https://ifsca.gov.in/PressRelease/Index?MId=F5XI%203B1kU8=",
    "id": "c39cdfda5cfc0d5b",
-   "firstSeen": ""
-  },
-  {
-   "source": "GIFT City",
-   "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
-   "type": "Tender",
-   "title": "Request For Proposal For “Empanellment Of Transaction Advisor For Development Of International School With International Baccalaureate (Ib) And/Or Cambridge Assessment International Education (Caie) In GIFT City",
-   "ref": "GIFT/RFP/BO/2026/06",
-   "date": "2026-12-07",
-   "url": "https://api.giftgujarat.in/public/tenders/tenders_1796625492455_GIFT-RFP-BO-2026-06.zip",
-   "id": "a27e54d0bbfe881f",
    "firstSeen": ""
   },
   {

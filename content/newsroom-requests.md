@@ -10,6 +10,8 @@ Mark a request done (with the slug, or the reason it was dropped) when finished.
 
 - 14 Dec 2026 daily run: no open requests; Request 10 wire continued (nothing new after 11 Dec); Request 9 SEZ commentary continued (2 pieces). See content/newsroom-log/2026-12-14-0710.md.
 
+- 15 Dec 2026 daily run: no open requests; Request 10 wire continued (only a tender since 11 Dec); Request 9 SEZ commentary continued (nothing new found). See content/newsroom-log/2026-12-15-0625.md.
+
 ## Done
 
 - Request 5 (reconsider 6-7.5 items): done in the 22:27 run, limited by Request 8 to decisions of 1 Dec 2026 onwards. Published vedanta-rajasthan-exploration-costs-award-set-aside-20261210, vijaypur-election-disclosure-framed-charges-convictions-20261209, union-of-india-v-kanhaiya-lal-interest-on-refund-interest-20261204, nclt-consolidates-haldia-coke-group-cirps-asia-coke-v-aditya-coke-20261207, bpcl-kerala-section-106-lease-expiry-no-perpetual-tenancy-20261201, pmla-section-42-limitation-runs-from-dispatch-mansukh-shah-huf-20261203. Other items dropped (re-rated 5, before 1 Dec, no official copy, or already covered by Desk C); reasons in content/newsroom-log/2026-12-13-2227.md.
