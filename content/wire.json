@@ -7,7 +7,7 @@
   },
   "gift": {
    "ok": true,
-   "count": 119
+   "count": 121
   },
   "sez": {
    "ok": true,
@@ -15,6 +15,28 @@
   }
  },
  "items": [
+  {
+   "source": "GIFT City",
+   "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
+   "type": "Tender",
+   "title": "Appointment of a Professional Agency for Business Delegation Management, Meeting Facilitation and Stakeholder Engagement at WEF 2027, Davos",
+   "ref": "GIFT/RFP/MRKT/2026/27",
+   "date": "2026-12-21",
+   "url": "https://api.giftgujarat.in/public/tenders/tenders_1797828840322_RFP_Document_Davos.pdf",
+   "id": "18e0f0cb1174a3f5",
+   "firstSeen": "2026-12-21T07:21:22.483Z"
+  },
+  {
+   "source": "GIFT City",
+   "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
+   "type": "Tender",
+   "title": "Supply, Installation, Operation & Dismantling of Rental LED Screen at various location at GIFT City for Vibrant Gujarat Summit 2027 at Gandhinagar, Gujarat",
+   "ref": "GIFT/RFP/MRKT/2026/28",
+   "date": "2026-12-21",
+   "url": "https://api.giftgujarat.in/public/tenders/tenders_1797828684596_RFP_Document_LED.pdf",
+   "id": "51fca621c683f14c",
+   "firstSeen": "2026-12-21T07:21:22.483Z"
+  },
   {
    "source": "GIFT City",
    "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
