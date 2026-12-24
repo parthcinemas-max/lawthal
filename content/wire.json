@@ -3,11 +3,11 @@
  "sources": {
   "ifsca": {
    "ok": true,
-   "count": 1463
+   "count": 1464
   },
   "gift": {
    "ok": true,
-   "count": 121
+   "count": 122
   },
   "sez": {
    "ok": true,
@@ -15,6 +15,27 @@
   }
  },
  "items": [
+  {
+   "source": "GIFT City",
+   "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
+   "type": "Tender",
+   "title": "Expression of Interest (EOI) for Selection of Experienced Travel Management Agency for Operation of Travel Help Desk and Provision of Transportation Services within GIFT City",
+   "ref": "GIFT/CA/SC/2026/19",
+   "date": "2026-12-24",
+   "url": "https://api.giftgujarat.in/public/tenders/tenders_1798115282367_EOI_document.pdf",
+   "id": "3ed7f9d11db37a06",
+   "firstSeen": "2026-12-24T16:46:04.172Z"
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Extension of timeline for obtaining International Securities Identification Numbers (ISINs) from a recognised depository in IFSC",
+   "date": "2026-12-24",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=PkWjQoz2AQI=",
+   "id": "3887e22ef7b25ccd",
+   "firstSeen": "2026-12-24T16:46:04.172Z"
+  },
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
@@ -3357,21 +3378,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "AML Compliance",
-   "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
-   "date": "2026-02-26",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=ibc8qtYWBYw=",
-   "id": "91ac57b3f16457c5",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "Circular",
    "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
    "date": "2026-02-26",
    "url": "https://ifsca.gov.in/Legal/Index?MId=deZ644lDKs0=",
    "id": "0d7c831cd8517d39",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "AML Compliance",
+   "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
+   "date": "2026-02-26",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=ibc8qtYWBYw=",
+   "id": "91ac57b3f16457c5",
    "firstSeen": ""
   },
   {
@@ -3948,21 +3969,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Circular",
-   "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
-   "date": "2026-01-05",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=ZxZY7rmLejs=",
-   "id": "b0e1c0b6bd2f7e40",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "AML Compliance",
    "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
    "date": "2026-01-05",
    "url": "https://ifsca.gov.in/Legal/Index?MId=kNFVvoLvgmU=",
    "id": "d5663bc9a45a7d61",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
+   "date": "2026-01-05",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=ZxZY7rmLejs=",
+   "id": "b0e1c0b6bd2f7e40",
    "firstSeen": ""
   },
   {
@@ -6443,8 +6464,8 @@
    "type": "Public Comments",
    "title": "Public Comments on draft IFSCA (Capital Market Intermediaries) Regulations, 2025",
    "date": "2025-04-09",
-   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=3vKEeT9N5Ns=",
-   "id": "00c57f6b59e87151",
+   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=YEvJU7QYlVQ=",
+   "id": "f0ac1398bc98a129",
    "firstSeen": ""
   },
   {
@@ -6453,8 +6474,8 @@
    "type": "Public Comments",
    "title": "Public Comments on draft IFSCA (Capital Market Intermediaries) Regulations, 2025",
    "date": "2025-04-09",
-   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=YEvJU7QYlVQ=",
-   "id": "f0ac1398bc98a129",
+   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=3vKEeT9N5Ns=",
+   "id": "00c57f6b59e87151",
    "firstSeen": ""
   },
   {
@@ -7604,21 +7625,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Circular",
-   "title": "Exempting certain entities/activities from the applicability of International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
-   "date": "2024-11-18",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=o0D28BqyxwQ=",
-   "id": "3f00b5ae296764e0",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "AML Compliance",
    "title": "Exempting certain entities/activities from the applicability of International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
    "date": "2024-11-18",
    "url": "https://ifsca.gov.in/Legal/Index?MId=Ejyg9oFFKFE=",
    "id": "5e6bee910a4cc551",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Exempting certain entities/activities from the applicability of International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
+   "date": "2024-11-18",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=o0D28BqyxwQ=",
+   "id": "3f00b5ae296764e0",
    "firstSeen": ""
   },
   {
@@ -7805,21 +7826,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Circular",
-   "title": "Listing of Commercial Paper and Certificates of Deposit on the recognised stock exchanges in the IFSC",
-   "date": "2024-10-17",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=l6WtCS2TEMM=",
-   "id": "b4b1c3bea8efc502",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "Press Release",
    "title": "Listing of Commercial Paper and Certificates of Deposit on the recognised stock exchanges in the IFSC",
    "date": "2024-10-17",
    "url": "https://ifsca.gov.in/PressRelease/Index?MId=-fAcdq-6O6w=",
    "id": "580ac7a822c5c8a6",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Listing of Commercial Paper and Certificates of Deposit on the recognised stock exchanges in the IFSC",
+   "date": "2024-10-17",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=l6WtCS2TEMM=",
+   "id": "b4b1c3bea8efc502",
    "firstSeen": ""
   },
   {
@@ -10626,21 +10647,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Circular",
-   "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
-   "date": "2023-10-26",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=lmzl0EOddcY=",
-   "id": "6a0d02f72277fa44",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "AML Compliance",
    "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
    "date": "2023-10-26",
    "url": "https://ifsca.gov.in/Legal/Index?MId=8QO9sEZ%20sPo=",
    "id": "77dc97c1905e26a6",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
+   "date": "2023-10-26",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=lmzl0EOddcY=",
+   "id": "6a0d02f72277fa44",
    "firstSeen": ""
   },
   {
@@ -10698,21 +10719,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Circular",
-   "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022 for specifying additional AML/CFT/KYC measures and clarifications",
-   "date": "2023-10-13",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=96tFYwQMfvw=",
-   "id": "8713fc48db382998",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "AML Compliance",
    "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022 for specifying additional AML/CFT/KYC measures and clarifications",
    "date": "2023-10-13",
    "url": "https://ifsca.gov.in/Legal/Index?MId=YD9Ql%20z-NJY=",
    "id": "48d46744a93b38ed",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Modifications under the International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022 for specifying additional AML/CFT/KYC measures and clarifications",
+   "date": "2023-10-13",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=96tFYwQMfvw=",
+   "id": "8713fc48db382998",
    "firstSeen": ""
   },
   {
