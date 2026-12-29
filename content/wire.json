@@ -3,7 +3,7 @@
  "sources": {
   "ifsca": {
    "ok": true,
-   "count": 1467
+   "count": 1468
   },
   "gift": {
    "ok": true,
@@ -15,6 +15,16 @@
   }
  },
  "items": [
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Tender",
+   "title": "Inviting Bids: Purchase of 02 Nos. of Cars",
+   "date": "2026-12-29",
+   "url": "https://ifsca.gov.in/Tender/Index?MId=hh9NPMgS4N4=",
+   "id": "5f2803bc727ba8fc",
+   "firstSeen": "2026-12-29T20:27:04.480Z"
+  },
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
@@ -1956,21 +1966,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "FAQs",
-   "title": "Frequently Asked Questions (FAQs) on International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing And Know Your Customer) Guidelines, 2022",
-   "date": "2026-08-03",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=Ll9UOgfgqJ4=",
-   "id": "e3b6dee3a19f330d",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "AML Compliance",
    "title": "Frequently Asked Questions (FAQs) on International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing And Know Your Customer) Guidelines, 2022",
    "date": "2026-08-03",
    "url": "https://ifsca.gov.in/Legal/Index?MId=lnWeUVTW2AM=",
    "id": "7968c0d818fdf13b",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "FAQs",
+   "title": "Frequently Asked Questions (FAQs) on International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing And Know Your Customer) Guidelines, 2022",
+   "date": "2026-08-03",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=Ll9UOgfgqJ4=",
+   "id": "e3b6dee3a19f330d",
    "firstSeen": ""
   },
   {
@@ -6505,8 +6515,8 @@
    "type": "Public Comments",
    "title": "Public Comments on draft IFSCA (Capital Market Intermediaries) Regulations, 2025",
    "date": "2025-04-09",
-   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=3vKEeT9N5Ns=",
-   "id": "00c57f6b59e87151",
+   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=YEvJU7QYlVQ=",
+   "id": "f0ac1398bc98a129",
    "firstSeen": ""
   },
   {
@@ -6515,8 +6525,8 @@
    "type": "Public Comments",
    "title": "Public Comments on draft IFSCA (Capital Market Intermediaries) Regulations, 2025",
    "date": "2025-04-09",
-   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=YEvJU7QYlVQ=",
-   "id": "f0ac1398bc98a129",
+   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=3vKEeT9N5Ns=",
+   "id": "00c57f6b59e87151",
    "firstSeen": ""
   },
   {
@@ -6993,21 +7003,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Circular",
-   "title": "Registration on FIU-IND FINGate 2.0 portal for compliance with International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
-   "date": "2025-02-26",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=A5-v6A4USd8=",
-   "id": "ac7a1ec539aae942",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "AML Compliance",
    "title": "Registration on FIU-IND FINGate 2.0 portal for compliance with International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
    "date": "2025-02-26",
    "url": "https://ifsca.gov.in/Legal/Index?MId=yg6SG1zeSMw=",
    "id": "83be7626269ea4ea",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Registration on FIU-IND FINGate 2.0 portal for compliance with International Financial Services Centres Authority (Anti Money Laundering, Counter-Terrorist Financing and Know Your Customer) Guidelines, 2022",
+   "date": "2025-02-26",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=A5-v6A4USd8=",
+   "id": "ac7a1ec539aae942",
    "firstSeen": ""
   },
   {
@@ -14418,21 +14428,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Circular",
-   "title": "Global Access to Broker Dealers",
-   "date": "2021-11-25",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=L%20uI5RZ7Q9Y=",
-   "id": "8fae52e0ced22ccf",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "Press Release",
    "title": "Global Access to Broker Dealers",
    "date": "2021-11-25",
    "url": "https://ifsca.gov.in/PressRelease/Index?MId=yjQxwUzcL6A=",
    "id": "abc577bdca501518",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Global Access to Broker Dealers",
+   "date": "2021-11-25",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=L%20uI5RZ7Q9Y=",
+   "id": "8fae52e0ced22ccf",
    "firstSeen": ""
   },
   {
@@ -14778,21 +14788,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Circular",
-   "title": "Invitation for applications to set up International Trade Financing Services Platform (‘ITFS’) at International Financial Services Centre(‘IFSC’), GIFT SEZ, GIFT City, Gujarat",
-   "date": "2021-08-23",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=4hAg-LzznlM=",
-   "id": "2092763bf30871b2",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "Press Release",
    "title": "Invitation for applications to set up International Trade Financing Services Platform (‘ITFS’) at International Financial Services Centre(‘IFSC’), GIFT SEZ, GIFT City, Gujarat",
    "date": "2021-08-23",
    "url": "https://ifsca.gov.in/PressRelease/Index?MId=G-6BeeDYKvs=",
    "id": "4e7b61394bbfdced",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Invitation for applications to set up International Trade Financing Services Platform (‘ITFS’) at International Financial Services Centre(‘IFSC’), GIFT SEZ, GIFT City, Gujarat",
+   "date": "2021-08-23",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=4hAg-LzznlM=",
+   "id": "2092763bf30871b2",
    "firstSeen": ""
   },
   {
@@ -14948,21 +14958,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Public Consultation",
-   "title": "Consultation Paper on proposed IFSCA (Registration of Insurance Business) Regulations, 2021",
-   "date": "2021-07-30",
-   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=yEx5srOnJgA=",
-   "id": "6afa53f2807c56d5",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "Press Release",
    "title": "Consultation Paper on proposed IFSCA (Registration of Insurance Business) Regulations, 2021",
    "date": "2021-07-30",
    "url": "https://ifsca.gov.in/PressRelease/Index?MId=MJQ8t%20F2db4=",
    "id": "bd15e25a03ce7ab4",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Public Consultation",
+   "title": "Consultation Paper on proposed IFSCA (Registration of Insurance Business) Regulations, 2021",
+   "date": "2021-07-30",
+   "url": "https://ifsca.gov.in/ReportPublication/Index?MId=yEx5srOnJgA=",
+   "id": "6afa53f2807c56d5",
    "firstSeen": ""
   },
   {
@@ -15688,21 +15698,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Circular",
-   "title": "Framework for enabling Ancillary Services at International Financial Services Centres",
-   "date": "2021-02-10",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=BibuvVYmnuI=",
-   "id": "2d8a0c3d2e7a1b2a",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "Press Release",
    "title": "Framework for enabling Ancillary Services at International Financial Services Centres",
    "date": "2021-02-10",
    "url": "https://ifsca.gov.in/PressRelease/Index?MId=YEvJU7QYlVQ=",
    "id": "2e2d27f1645bc898",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Circular",
+   "title": "Framework for enabling Ancillary Services at International Financial Services Centres",
+   "date": "2021-02-10",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=BibuvVYmnuI=",
+   "id": "2d8a0c3d2e7a1b2a",
    "firstSeen": ""
   },
   {
@@ -16248,21 +16258,21 @@
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
-   "type": "Press Release",
-   "title": "Framework for Regulatory Sandbox",
-   "date": "2020-10-19",
-   "url": "https://ifsca.gov.in/PressRelease/Index?MId=IeTjhim8HvY=",
-   "id": "8e0cb4c722c7148b",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
    "type": "Circular",
    "title": "Framework for Regulatory Sandbox",
    "date": "2020-10-19",
    "url": "https://ifsca.gov.in/Legal/Index?MId=6R5ARjI0dug=",
    "id": "c0be9d5563ab06a5",
+   "firstSeen": ""
+  },
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "Press Release",
+   "title": "Framework for Regulatory Sandbox",
+   "date": "2020-10-19",
+   "url": "https://ifsca.gov.in/PressRelease/Index?MId=IeTjhim8HvY=",
+   "id": "8e0cb4c722c7148b",
    "firstSeen": ""
   },
   {
