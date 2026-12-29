@@ -7,7 +7,7 @@
   },
   "gift": {
    "ok": true,
-   "count": 122
+   "count": 123
   },
   "sez": {
    "ok": true,
@@ -15,6 +15,27 @@
   }
  },
  "items": [
+  {
+   "source": "IFSCA",
+   "issuer": "International Financial Services Centres Authority",
+   "type": "FAQs",
+   "title": "Frequently Asked Questions (FAQs) on Complaint Handling and Grievance Redressal by Regulated Entities in the IFSC",
+   "date": "2026-12-29",
+   "url": "https://ifsca.gov.in/Legal/Index?MId=dHD-v2N1RMo=",
+   "id": "613d4ff0c4ae9d96",
+   "firstSeen": "2026-12-29T12:31:15.523Z"
+  },
+  {
+   "source": "GIFT City",
+   "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
+   "type": "Tender",
+   "title": "Supply of Traffic Cones",
+   "ref": "GEM/2026/B/8449900",
+   "date": "2026-12-29",
+   "url": "https://api.giftgujarat.in/public/tenders/tenders_1798545980276_Final_BID_Traffic_Corn-GeM-Bidding-10369405.pdf",
+   "id": "ec53051da369809c",
+   "firstSeen": "2026-12-29T12:31:15.523Z"
+  },
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
@@ -1314,16 +1335,6 @@
    "date": "2026-09-18",
    "url": "https://ifsca.gov.in/Legal/Index?MId=KMZ5djvTZ4U=",
    "id": "9074bc9a6016e7f7",
-   "firstSeen": ""
-  },
-  {
-   "source": "IFSCA",
-   "issuer": "International Financial Services Centres Authority",
-   "type": "FAQs",
-   "title": "Frequently Asked Questions (FAQs) on Complaint Handling and Grievance Redressal by Regulated Entities in the IFSC",
-   "date": "2026-09-18",
-   "url": "https://ifsca.gov.in/Legal/Index?MId=ikN2AYrO7hw=",
-   "id": "ba64c04ce017b10c",
    "firstSeen": ""
   },
   {
