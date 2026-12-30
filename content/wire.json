@@ -7,7 +7,7 @@
   },
   "gift": {
    "ok": true,
-   "count": 124
+   "count": 125
   },
   "sez": {
    "ok": true,
@@ -16,14 +16,25 @@
  },
  "items": [
   {
+   "source": "GIFT City",
+   "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
+   "type": "Tender",
+   "title": "Annulment Notice - Supply, Installation, Operation & Dismantling of Rental LED Screen at various location at GIFT City for Vibrant Gujarat Summit 2027 at Gandhinagar, Gujarat",
+   "ref": "GIFT/RFP/MRKT/2026/28",
+   "date": "2026-12-30",
+   "url": "https://api.giftgujarat.in/public/tenders/tenders_1798625590374_Annulment_Notice_LED_Screen_.pdf",
+   "id": "b698d63d5c295116",
+   "firstSeen": "2026-12-30T16:24:35.075Z"
+  },
+  {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
    "type": "Press Release",
-   "title": "Deferral of Go-Live of CKYCRR 2.0 and Registration of New REs",
+   "title": "IFSCA cautions regulated entities on heightened cyber threat environment",
    "date": "2026-12-30",
-   "url": "https://ifsca.gov.in/PressRelease/Index?MId=Rf6LSVocIJI=",
-   "id": "ca417326ffee4c5e",
-   "firstSeen": "2026-12-30T08:25:55.577Z"
+   "url": "https://ifsca.gov.in/PressRelease/Index?MId=NAjF4%20boZe8=",
+   "id": "bbc5a904fccec670",
+   "firstSeen": "2026-12-30T16:24:35.075Z"
   },
   {
    "source": "GIFT City",
