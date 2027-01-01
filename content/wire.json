@@ -7,7 +7,7 @@
   },
   "gift": {
    "ok": true,
-   "count": 126
+   "count": 127
   },
   "sez": {
    "ok": true,
@@ -15,6 +15,17 @@
   }
  },
  "items": [
+  {
+   "source": "GIFT City",
+   "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
+   "type": "Tender",
+   "title": "Selection of an Agency for Conceptualization, Design, Execution and Management of a Drone Show at GIFT City During Vibrant Gujarat 2027 event",
+   "ref": "GIFT/CA/SC/2026/21",
+   "date": "2027-01-01",
+   "url": "https://api.giftgujarat.in/public/tenders/tenders_1798798546717_Revised_RFP_document_0101.pdf",
+   "id": "345ab15dfd53c73e",
+   "firstSeen": "2027-01-01T12:10:05.938Z"
+  },
   {
    "source": "IFSCA",
    "issuer": "International Financial Services Centres Authority",
